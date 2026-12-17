@@ -720,6 +720,8 @@
               "sourceIds": [
                 "federalist_no_10_madison",
                 "opensecrets_lobbying_pacs",
+                "public_citizen_revolving_door",
+                "openthebooks_federal_payroll",
                 "atlanta_fed_benefit_cliffs"
               ]
             }
@@ -812,6 +814,84 @@
               "stat": {
                 "en": "Only way to break it: Expose the 6 beneficiaries & cap the federal/state cash valve!",
                 "zh": "唯一破局法：彻底曝光 6 大幕后受益人，立法封顶联邦与各州的无上限资金闸门！"
+              }
+            }
+          ]
+        },
+        {
+          "id": "iron_triangles",
+          "tone": "amber",
+          "label": {
+            "en": "🏛️ Iron Triangles & Revolving Door (\"The Swamp\")",
+            "zh": "🏛️ 铁三角与旋转门（“沼泽”跨党派解剖）"
+          },
+          "bannerBadge": {
+            "en": "POLITICAL SCIENCE & WATCHDOG AUDIT // WHY \"THE SWAMP\" SURVIVES EVERY ELECTION",
+            "zh": "政治学与独立审计 // 为什么两党都喊“排干沼泽”，这台机器却越换届越庞大？"
+          },
+          "summary": {
+            "en": "Both parties have campaigned on \"draining the swamp\" (Ronald Reagan in 1983, Nancy Pelosi in 2006, Donald Trump since 2016). Political scientists call the underlying machine \"Iron Triangles\"—a bipartisan alliance of congressional committees, permanent agencies, and K Street lobbyists that outlives every administration:",
+            "zh": "美国两党都喊过“排干沼泽（Drain the Swamp）”（里根 1983、佩洛西 2006、特朗普 2016 至今）。政治学把背后这座跨党派永动堡垒称为“铁三角（Iron Triangles）”——国会委员会、常设官僚机构与 K 街游说/承包商结成利益共同体，无论谁入主白宫都能继续膨胀："
+          },
+          "steps": [
+            {
+              "num": "01",
+              "title": {
+                "en": "12,000+ Registered Federal Lobbyists (OpenSecrets)",
+                "zh": "第一角：12,000+ 注册联邦游说客围猎 535 名国会议员"
+              },
+              "desc": {
+                "en": "OpenSecrets data shows over 12,000 registered federal lobbyists (~23 lobbyists per member of Congress) spending billions every year to protect uncapped Medicaid FMAP, ACA subsidies, corporate tax carve-outs, and agency contracts across both parties.",
+                "zh": "OpenSecrets 公开统计显示，华盛顿常年盘踞超 12,000 名注册联邦游说客（平均每名国会议员配 ~23 名游说客），每年砸下数十亿美元跨党派游说，死保无上限白卡配套、ACA 补贴与政府合同不被砍。"
+              },
+              "stat": {
+                "en": "OpenSecrets: ~23+ lobbyists for every U.S. Representative & Senator",
+                "zh": "OpenSecrets 实锤：每位国会议员身边围绕约 23 名专职游说客"
+              }
+            },
+            {
+              "num": "02",
+              "title": {
+                "en": "59% Congress-to-Lobbying Revolving Door (Public Citizen)",
+                "zh": "第二角：59% 卸任国会议员秒变游说客（Public Citizen）"
+              },
+              "desc": {
+                "en": "A 2019 Public Citizen audit found 59% of departing members of the 115th Congress who took outside jobs became lobbyists—while political science studies confirm lobbyists' revenue drops ~$182k/yr the moment their former lawmaker boss exits Congress (proving connections trump expertise 2-to-1).",
+                "zh": "Public Citizen 2019 审计发现，第 115 届国会离任转行议员中高达 59% 直接成为游说客；学术研究进一步证实，一旦前上司议员卸任，对应游说客年收入立刻暴跌约 $18.2 万——证明他们卖的就是权力关系网。"
+              },
+              "stat": {
+                "en": "Public Citizen: Nearly 3 in 5 departing lawmakers join the lobbying industry",
+                "zh": "Public Citizen 数据：近五分之三卸任国会议员直接转身吃游说饭"
+              }
+            },
+            {
+              "num": "03",
+              "title": {
+                "en": "Bureaucracy Grows Under Both Parties (OpenTheBooks)",
+                "zh": "第三角：跨党派官僚膨胀——换总统也砍不掉的常设工资单"
+              },
+              "desc": {
+                "en": "Watchdog OpenTheBooks documented that non-defense federal executive-agency payrolls and $100k+ bureaucrats grew across Democratic and Republican administrations alike (surpassing 1.4M disclosed executive employees and 530k+ six-figure staff), proving slogans alone never shrink permanent agencies.",
+                "zh": "独立审计机构 OpenTheBooks 实锤：无论民主党还是共和党执政，非国防联邦行政机构编制与十万美元以上高薪官僚人数均持续走高（突破 140 万编制与 53 万+ 六位数年薪）——证明光靠竞选口号永远缩不了编。"
+              },
+              "stat": {
+                "en": "OpenTheBooks: Federal executive workforce costs $1.1B/day regardless of party",
+                "zh": "OpenTheBooks 审计：联邦行政机构每天消耗纳税人 $11 亿，换届不减反增"
+              }
+            },
+            {
+              "num": "04",
+              "title": {
+                "en": "Real Drain = Statutory Caps, Audits & Lobbying Bans",
+                "zh": "唯一真解药：立法封顶拨款 + 强制独立审计 + 封死旋转门"
+              },
+              "desc": {
+                "en": "You cannot drain an Iron Triangle with speeches or party loyalty—you must cut the cash valve by law: replace open-ended Medicaid FMAP with fixed per-capita Block Grants, mandate GAO outcome audits for every NGO/agency dollar, and enact binding 10-year lobbying bans for ex-officials.",
+                "zh": "光喊口号或换个政党永远排不干铁三角——必须用硬法律掐断水龙头：把无上限白卡配套改为固定人均整笔拨款（Block Grants）、对所有 NGO 与机构实施强制 GAO 绩效审计，并立法对卸任官员实施 10 年旋转门禁令。"
+              },
+              "stat": {
+                "en": "Cut the statutory money valve — not just the campaign slogans!",
+                "zh": "想真正“排干沼泽”，必须用法律掐断无上限拨款水龙头！"
               }
             }
           ]

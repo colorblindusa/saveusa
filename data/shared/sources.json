@@ -394,5 +394,13 @@
   "opensecrets_lobbying_pacs": {
     "label": "OpenSecrets — Federal Lobbying, Industry & Union PAC Contributions",
     "url": "https://www.opensecrets.org/federal-lobbying"
+  },
+  "public_citizen_revolving_door": {
+    "label": "Public Citizen — Congress-to-Lobbying Revolving Door Report",
+    "url": "https://www.citizen.org/article/revolving-congress/"
+  },
+  "openthebooks_federal_payroll": {
+    "label": "OpenTheBooks — Federal Executive Agency Payroll & Bureaucracy Audits",
+    "url": "https://www.openthebooks.com/"
   }
 }

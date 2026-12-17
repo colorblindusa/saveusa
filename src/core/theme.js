@@ -82,6 +82,14 @@ export const ACCENTS = {
     btn: 'bg-cyan-700 hover:bg-cyan-800 dark:bg-cyan-600 dark:hover:bg-cyan-500 text-white',
     pill: 'bg-cyan-100 text-cyan-950 dark:bg-cyan-950 dark:text-cyan-200 border border-cyan-200/80 dark:border-cyan-800/80',
     activeTab: 'bg-slate-950 text-white dark:bg-cyan-600 dark:text-white shadow-sm'
+  },
+  indigo: {
+    borderTop: 'border-t-indigo-600 dark:border-t-indigo-500',
+    borderLeft: 'border-l-indigo-600 dark:border-l-indigo-500',
+    badge: 'bg-indigo-50 text-indigo-800 border-indigo-200 dark:bg-indigo-950/80 dark:text-indigo-200 dark:border-indigo-800',
+    btn: 'bg-indigo-600 hover:bg-indigo-700 dark:bg-indigo-600 dark:hover:bg-indigo-500 text-white',
+    pill: 'bg-indigo-100 text-indigo-900 dark:bg-indigo-950 dark:text-indigo-200 border border-indigo-200/80 dark:border-indigo-800/80',
+    activeTab: 'bg-slate-950 text-white dark:bg-indigo-600 dark:text-white shadow-sm'
   }
 };
 

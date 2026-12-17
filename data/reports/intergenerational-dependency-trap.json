@@ -1,0 +1,859 @@
+{
+  "id": "intergenerational-dependency-trap",
+  "meta": {
+    "version": "2026.1",
+    "updatedAt": "2026-12-17",
+    "llmSources": "Federal Reserve Bank of Atlanta Policy Rules Database (Benefit Cliffs), Brookings Institution Success Sequence, U.S. Dept. of Labor Moynihan Report (1965), CBO Effective Marginal Tax Rates, U.S. BLS Labor Force Participation, Harvard Opportunity Insights, U.S. Census Family Structure, NAEP National Report Card"
+  },
+  "theme": {
+    "accent": "indigo",
+    "icon": "🧭"
+  },
+  "badge": {
+    "en": "WORK DIGNITY & DEPENDENCY AUDIT",
+    "zh": "劳动尊严与代际依赖审计"
+  },
+  "title": {
+    "en": "THE INTERGENERATIONAL DEPENDENCY TRAP: HOW FREE EVERYTHING & ZERO CRITICISM STRIP AWAY WORK, DIGNITY & CHOICES",
+    "zh": "多代福利依赖陷阱：无条件免费与“零批评”如何吞噬劳动尊严、常识与人生出路"
+  },
+  "footerNote": {
+    "en": "Primary Sources: Atlanta Fed Benefit Cliffs Database · Brookings Success Sequence · U.S. DOL Moynihan Report · CBO · BLS · Harvard Opportunity Insights · NAEP",
+    "zh": "官方权威数据源：亚特兰大联储福利悬崖数据库 · 布鲁金斯学会成功序列研究 · 美国劳工部莫伊尼汉报告 · CBO · BLS · 哈佛机会洞察 · NAEP"
+  },
+  "views": {
+    "default": "trap",
+    "options": [
+      {
+        "id": "trap",
+        "label": {
+          "en": "🔄 The Dependency & Zero-Criticism Trap",
+          "zh": "🔄 多代依赖与“零批评”陷阱"
+        }
+      },
+      {
+        "id": "work",
+        "label": {
+          "en": "🔨 Earned Work & Cross-Cultural Dignity",
+          "zh": "🔨 天道酬勤与劳动立身文明"
+        }
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "showViewSwitcher": true,
+      "headline": {
+        "en": "Civilization Runs on Hard Work and Honest Standards — When Generations Get Everything Free and Never Hear Criticism, Recipients Become Victims Too",
+        "zh": "文明建立在勤劳与诚实标准之上：当几代人习惯一切免费、从听不到一句批评，受助者自己也沦为没有出路的受害者"
+      },
+      "sub": {
+        "en": "Every enduring culture teaches the same truth: Heaven rewards diligence, and labor transforms both the world and the self. People learn how reality works, earn self-respect, and learn to respect others' effort through hard work. Decades of unconditional transfers, 80%–120% benefit cliffs, and 'zero-criticism' coddling teach entire generations to take everything for granted — trapping them without agency or viable choices.",
+        "zh": "古今中外所有文明都记录着同一条铁律：“天道酬勤”、“劳动改造世界”。文明人通过辛勤劳动认识世界、赢得尊严，并因为自己流过汗而懂得尊重他人的劳动成果。而美国长达数代人的“一切免费”加上绝对禁止批评的溺爱话术，让一代又一代人把所有供给当成理所当然——他们自己也成了体制下几乎没有选择的受害者。"
+      }
+    },
+    {
+      "type": "radial-xray",
+      "defaultRayId": "zero_criticism",
+      "hint": {
+        "en": "CLICK ANY MECHANISM BELOW TO INSPECT HOW DEPENDENCY & ZERO CRITICISM TRAP GENERATIONS 👇",
+        "zh": "点击下方任意机制，拆解多代免费福利与“零批评”如何锁死人生与劳动尊严 👇"
+      },
+      "resetLabel": {
+        "en": "Show All 6 Mechanisms",
+        "zh": "显示全部 6 大机制"
+      },
+      "hub": {
+        "top": {
+          "en": "3-GEN SUBSIDY ENGINE",
+          "zh": "三代无条件供养机器"
+        },
+        "mid": {
+          "en": "$1.2T+ / Yr",
+          "zh": "$1.2万亿+ / 年"
+        },
+        "sub": {
+          "en": "Free Aid + Zero Bars",
+          "zh": "免费兜底 + 零批评标准"
+        },
+        "bot": {
+          "en": "6 AGENCY FORCES",
+          "zh": "6 大能动性塑造力量"
+        }
+      },
+      "geometry": [
+        { "id": "benefit_cliffs", "stroke": "#ef4444", "fill": "#2b1117", "tagFill": "#fca5a5", "bodyFill": "#fecaca", "statFill": "#f87171", "line": [550, 310, 215, 125, 5], "rect": [25, 42, 330, 122], "pct": 22 },
+        { "id": "marriage_penalty", "stroke": "#ec4899", "fill": "#2a1226", "tagFill": "#f9a8d4", "bodyFill": "#fbcfe8", "statFill": "#f472b6", "line": [550, 310, 885, 125, 5], "rect": [745, 42, 330, 122], "pct": 18 },
+        { "id": "zero_criticism", "stroke": "#f59e0b", "fill": "#291d0e", "tagFill": "#fde68a", "bodyFill": "#fef3c7", "statFill": "#fbbf24", "line": [550, 310, 885, 495, 5], "rect": [745, 456, 330, 122], "pct": 20 },
+        { "id": "school_standards", "stroke": "#a855f7", "fill": "#1e1530", "tagFill": "#d8b4fe", "bodyFill": "#e9d5ff", "statFill": "#c084fc", "line": [550, 310, 215, 495, 5], "rect": [25, 456, 330, 122], "pct": 16 },
+        { "id": "entitlement_victims", "stroke": "#f97316", "fill": "#2a160c", "tagFill": "#fdba74", "bodyFill": "#ffedd5", "statFill": "#fb923c", "line": [550, 225, 550, 145, 4.5], "rect": [390, 18, 320, 114], "pct": 14 },
+        { "id": "work_dignity", "stroke": "#10b981", "fill": "#0c261d", "tagFill": "#6ee7b7", "bodyFill": "#d1fae5", "statFill": "#34d399", "line": [550, 395, 550, 475, 6], "rect": [390, 486, 320, 114], "pct": 10 }
+      ],
+      "rays": {
+        "benefit_cliffs": {
+          "stage": "RAY 1 · 80%–120% BENEFIT CLIFFS (PENALIZING WORK)",
+          "title": {
+            "en": "The Benefit Cliff: When Taking a Full-Time Job Cuts Your Net Household Resources",
+            "zh": "福利悬崖：老实去上全职班，家庭总资源反而断崖式暴跌"
+          },
+          "svgLabel": {
+            "tag": { "en": "RAY 1 · BENEFIT CLIFF (80%–120%)", "zh": "管道 1 · 福利悬崖 (80%–120% 隐形税)" },
+            "title": { "en": "Working Harder Makes You Poorer", "zh": "越努力上班，到手越少" },
+            "line1": { "en": "• Full-time job strips $25k–$45k aid", "zh": "• 上全职班瞬间失去 $2.5万–$4.5万补贴" },
+            "line2": { "en": "• Effective tax rate exceeds 100%", "zh": "• 实际边际税率常常突破 100%" },
+            "stat": { "en": "▶ Policy Punishes Stepping Up", "zh": "▶ 制度用真金白银惩罚自食其力" }
+          },
+          "views": {
+            "trap": {
+              "nums": {
+                "en": [
+                  "80%–120% Effective Marginal Tax Rate: Atlanta Fed and CBO models prove moving from non-work into a $35k–$55k full-time job strips stacked Medicaid, SNAP, Section 8 housing, and childcare vouchers simultaneously.",
+                  "$35,000–$55,000+ Tax-Free Aid Stack: In high-cost metros (NYC, LA, NJ), combined tax-free means-tested transfers rival or beat an entry-level $65k gross paycheck.",
+                  "Rational Conditioning Against Work: When 40 hours/week of sweat yields less net security than staying under the income cap, policy actively trains people away from self-reliance."
+                ],
+                "zh": [
+                  "80%–120% 有效边际税率：亚特兰大联储与 CBO 精算证实，一旦找一份 $3.5万–$5.5万 全职工作，白卡、粮票、Section 8 房补与托儿券同时一刀切取消。",
+                  "$3.5万–$5.5万+ 免税福利叠加包：在纽约、洛杉矶、新泽西等高成本都会区，全套免费福利等效价值直逼甚至超过税前 $6.5万 工资。",
+                  "用冰冷算术驯化人们远离劳动：辛苦每周干满 40 小时反而过得不如待在门槛下——把整代人死死锁在依赖陷阱里。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Household receives $35k–$55k+ in stacked tax-free housing, healthcare, food, and childcare aid.",
+                  "2. Taking a full-time wage triggers FICA taxes plus sudden loss of multiple stacked benefits.",
+                  "3. Working 40 hours/week yields less net security than staying below the cutoff — locking families in dependency."
+                ],
+                "zh": [
+                  "1. 不工作或低报收入时，家庭叠加领取价值 $3.5万–$5.5万+ 的免税房补、白卡、粮票与托儿券。",
+                  "2. 一旦努力上全职班，既要扣工资税，又瞬间触发多项福利断崖式取消。",
+                  "3. 辛苦干满每周 40 小时反而过得不如待在门槛下——把整代人死死锁在依赖陷阱里。"
+                ]
+              },
+              "sourceIds": [
+                "atlanta_fed_benefit_cliffs",
+                "cbo_effective_marginal_tax_rates",
+                "aei_work_dignity_dependency"
+              ]
+            },
+            "work": {
+              "nums": {
+                "en": [
+                  "Work-First Smooth Phase-Outs: Replacing abrupt 100%+ cliffs with gradual phase-outs guarantees that every extra hour worked ALWAYS increases household prosperity.",
+                  "Trampoline, Never a Cage: Time-limited transitional aid paired with work or vocational training restores the direct link between effort and reward.",
+                  "Dignity of Every Paycheck: When work reliably pays more than non-work, millions choose independence and upward mobility."
+                ],
+                "zh": [
+                  "平滑退坡机制：用渐进退坡取代 100%+ 一刀切悬崖，确保多干一小时永远实打实多留一分钱。",
+                  "安全网是蹦床，绝不是笼子：限时过渡援助配合就业或技能培训，重新打通“付出→回报”的文明因果链。",
+                  "让每一张工资单都有尊严：只要上班稳稳比躺平过得更好，无数人都会主动选择独立向上。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Require able-bodied adults to participate in work, vocational training, or community service.",
+                  "2. Eliminate 100%+ benefit cliffs so every extra hour worked increases net take-home prosperity.",
+                  "3. Restore the direct, unmistakable link between personal effort and real-world reward."
+                ],
+                "zh": [
+                  "1. 对有劳动能力的成年人恢复基本工作、技能培训或社区服务要求。",
+                  "2. 彻底消除 100%+ 断崖，保证每多付出一小时汗水都实打实改善生活。",
+                  "3. 重新打通“个人付出 → 真实回报”的文明因果链。"
+                ]
+              },
+              "sourceIds": [
+                "atlanta_fed_benefit_cliffs",
+                "aei_work_dignity_dependency",
+                "bls_labor_force_participation"
+              ]
+            }
+          }
+        },
+        "marriage_penalty": {
+          "stage": "RAY 2 · MARRIAGE & TWO-PARENT PENALTIES",
+          "title": {
+            "en": "From the 1965 Moynihan Warning to Today: How Policy Financially Penalized Intact Families",
+            "zh": "从 1965 年莫伊尼汉报告预警到今天：政策如何用真金白银拆散双亲家庭"
+          },
+          "svgLabel": {
+            "tag": { "en": "RAY 2 · MARRIAGE PENALTY", "zh": "管道 2 · 婚姻与双亲惩罚" },
+            "title": { "en": "Subsidies Penalize Two Parents", "zh": "结婚领证反而丢掉补贴" },
+            "line1": { "en": "• Combined wages erase aid status", "zh": "• 两人合并收入立刻丧失福利资格" },
+            "line2": { "en": "• Kids lose daily father role model", "zh": "• 孩子成长中长期缺失父职与家教" },
+            "stat": { "en": "▶ State Replaces the Family Unit", "zh": "▶ 政府支票取代完整家庭结构" }
+          },
+          "views": {
+            "trap": {
+              "nums": {
+                "en": [
+                  "$10,000–$18,000/Yr Marriage Penalty: When two low-to-moderate-income parents legally marry, combining wages strips EITC maximums, Medicaid, SNAP, and subsidized housing.",
+                  "1965 Moynihan Report Vindicated: U.S. Dept. of Labor archives warned six decades ago that eroding the two-parent household would lock children out of daily structure and mobility.",
+                  "Intergenerational Loss of Role Models: Growing up without working parents in the home deprives kids of watching punctuality, budgeting, and quiet daily sacrifice."
+                ],
+                "zh": [
+                  "每年倒亏 $1万–$1.8万 婚姻惩罚：两位中低收入父母一旦合法领证，合并申报收入立刻导致丧失最高档 EITC、白卡、粮票和廉租房资格。",
+                  "1965 年莫伊尼汉报告预警成真：美国劳工部档案六十年前就警告，系统性削弱双亲家庭将让下一代失去日常规矩与上升通道。",
+                  "成长榜样断层：从小看不见双亲早起上班、精打细算与共同担当，孩子自然难以习得成人的责任感。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Unmarried status maximizes per-child cash, food, housing, and healthcare subsidies.",
+                  "2. Legal marriage triggers an immediate $10k–$18k/yr subsidy loss for working couples.",
+                  "3. Over 2–3 generations, fatherless households become normalized and intergenerational mobility collapses."
+                ],
+                "zh": [
+                  "1. 保持未婚单亲身份可最大化按人头领取现金、粮票、房补与白卡医保。",
+                  "2. 合法结婚组建完整家庭反而每年立刻倒亏 $1万–$1.8万 补贴。",
+                  "3. 经过两三代循环，缺父家庭被制度常态化，下一代向上流动通道彻底锁死。"
+                ]
+              },
+              "sourceIds": [
+                "moynihan_report_dol_1965",
+                "u_s_census_bureau_family_structure_data",
+                "opportunity_insights_mobility"
+              ]
+            },
+            "work": {
+              "nums": {
+                "en": [
+                  "Harvard Opportunity Insights #1 Predictor: Across tens of millions of U.S. records, two-parent family stability in a neighborhood is the single strongest predictor of escaping poverty.",
+                  "Daily Home Discipline: Children who watch both parents keep commitments and solve hard problems internalize delayed gratification long before their first job.",
+                  "Zero-Penalty Family Policy: Ending marriage penalties in tax and aid formulas lets working parents build stable homes without financial punishment."
+                ],
+                "zh": [
+                  "哈佛机会洞察最强预测指标：追踪全美数千万样本证实，社区双亲家庭稳定度是跨越一切背景摆脱贫困的最强决定因素。",
+                  "家庭日常规矩的力量：孩子从小看着父母信守承诺、用双手扛起责任，早在踏入职场前就学会了延迟满足。",
+                  "废除婚姻惩罚：把税法与福利公式改为婚姻中性，让勤劳父母能够毫无惩罚地组建完整家庭。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Children watch both parents wake up early, keep commitments, and solve hard problems.",
+                  "2. Daily home discipline teaches delayed gratification long before a child enters the workforce.",
+                  "3. Family solidarity builds generational wealth and dignity that no bureaucracy can manufacture."
+                ],
+                "zh": [
+                  "1. 孩子从小看着父母早起劳作、信守承诺、用双手解决难题。",
+                  "2. 家庭日常规矩早在进入社会前就教会了延迟满足与责任感。",
+                  "3. 完整家庭凝聚的代际尊严与积累，是任何官僚支票永远造不出来的。"
+                ]
+              },
+              "sourceIds": [
+                "opportunity_insights_mobility",
+                "brookings_success_sequence",
+                "u_s_census_bureau_family_structure_data"
+              ]
+            }
+          }
+        },
+        "zero_criticism": {
+          "stage": "RAY 3 · ZERO-CRITICISM CODDLING (SOFT BIGOTRY OF LOW EXPECTATIONS)",
+          "title": {
+            "en": "Never Hearing Criticism: How 'Soft Bigotry of Low Expectations' Victimizes Recipients Most",
+            "zh": "从不听一句真批评：“低预期溺爱”如何把受助者惯成彻底失去自省的受害者"
+          },
+          "svgLabel": {
+            "tag": { "en": "RAY 3 · ZERO CRITICISM TRAP", "zh": "管道 3 · 禁止批评的软性歧视" },
+            "title": { "en": "Never Hearing Honest Criticism", "zh": "从不听批评 → 认为理所当然" },
+            "line1": { "en": "• Any standard called 'judgmental'", "zh": "• 一切标准与问责都被贴恶意标签" },
+            "line2": { "en": "• Entitlement replaces self-growth", "zh": "• 索取心态彻底取代自省与改进" },
+            "stat": { "en": "▶ Soft Bigotry of Low Expectations", "zh": "▶ 低预期溺爱才是最大的害人陷阱" }
+          },
+          "views": {
+            "trap": {
+              "nums": {
+                "en": [
+                  "0 Honest Criticism = 100% Entitlement: When media, bureaucrats, and activists ban every candid critique of work habits, punctuality, or personal conduct, recipients never hear the corrective feedback every human needs to grow.",
+                  "Taking Everyone Else's Sweat for Granted: Told for decades that every setback is someone else's fault and support is unconditionally owed, people genuinely come to believe they deserve everything without effort.",
+                  "Fake Compassion Hurts Recipients Most: Shielding adults from all standards and truth doesn't protect them—it traps them inside an echo chamber with no compass for real-world improvement."
+                ],
+                "zh": [
+                  "零批评反馈 = 100% 索取心态：当媒体、官僚与话术体系把对守时、敬业、守法与个人责任的一切诚实批评贴上“恶意标签”，受助者永远听不到成长必需的纠偏真话。",
+                  "把他人血汗视为理所当然：几十年被反复灌输“一切错都在社会、你天生就该拿”，让人真心相信无需努力也理应坐享其成。",
+                  "虚假同情害得最深的是受助者自己：把成年人当成说不得、碰不得的易碎品，剥夺了他们自我反思与变强的指南针。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Institutions treat honest critique of work habits, punctuality, or conduct as taboo.",
+                  "2. Without real feedback or consequences, recipients internalize that support is owed regardless of action.",
+                  "3. Shielded from truth for decades, people lose the internal compass needed to improve — becoming trapped victims of fake compassion."
+                ],
+                "zh": [
+                  "1. 机构与舆论把对守时、敬业、守法与家庭责任的诚实批评全盘污名化。",
+                  "2. 长期听不到真话、不承担后果，让人真心以为无论做什么别人都欠自己一份供养。",
+                  "3. 在虚假同情中长大，失去自我修正与成长的罗盘——沦为“零批评文化”最深的受害者。"
+                ]
+              },
+              "sourceIds": [
+                "aei_work_dignity_dependency",
+                "nyc_doe_school_discipline_code",
+                "naep_national_report_card_math_reading"
+              ]
+            },
+            "work": {
+              "nums": {
+                "en": [
+                  "High Expectations = True Respect: In every real workshop, kitchen, engineering team, and locker room, coaches give blunt, honest criticism precisely because they believe you are capable of rising.",
+                  "Early Feedback Prevents Lifelong Ruin: Correcting bad habits while the stakes are small turns struggling youth into dependable, respected professionals.",
+                  "One Equal Human Standard: Holding every citizen to the same clear bar of conduct and contribution unlocks authentic pride that hollow praise can never fake."
+                ],
+                "zh": [
+                  "高标准与诚实批评才是真正的尊重：在任何过硬的工厂、后厨、实验室与球队里，严师直言批评你，恰恰是因为把你当成有能力变强的平等成年人。",
+                  "趁早纠偏胜过一生沉沦：在代价尚小时指出问题，才能把迷茫的年轻人带成值得信赖的专业人。",
+                  "一视同仁的人类标准：用同样清晰的做人与做事标准要求每一个人，才能激发出廉价夸奖永远伪造不了的真自信。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Clear standards tell every young person: 'You are capable, responsible, and needed.'",
+                  "2. Honest criticism corrects bad habits early while the stakes are small and fixable.",
+                  "3. Meeting a real standard generates authentic self-confidence that slogans can never fake."
+                ],
+                "zh": [
+                  "1. 明确标准向每个年轻人传递真正尊重：“你有能力、要负责，社会需要你的创造。”",
+                  "2. 诚实批评在代价尚小时及时纠偏，避免小毛病拖成毁掉一生的习惯。",
+                  "3. 靠真本事跨过真实标准所获得的底气，是任何廉价夸奖永远伪造不了的。"
+                ]
+              },
+              "sourceIds": [
+                "aei_work_dignity_dependency",
+                "brookings_success_sequence"
+              ]
+            }
+          }
+        },
+        "school_standards": {
+          "stage": "RAY 4 · ZERO-EXPECTATION SCHOOLS & SKILL COLLAPSE",
+          "title": {
+            "en": "Social Promotion & Zero Discipline: Handing Teenagers a Worthless Diploma and No Skills",
+            "zh": "全员保送与取消校纪：把毫无谋生技能的年轻人推向死胡同"
+          },
+          "svgLabel": {
+            "tag": { "en": "RAY 4 · ZERO-BAR SCHOOLS", "zh": "管道 4 · 校园去标准与放任" },
+            "title": { "en": "Passed Without Reading or Math", "zh": "零规矩毕业 → 失去谋生技能" },
+            "line1": { "en": "• NAEP: <25% proficient in big cities", "zh": "• 大城市公校读写数学达标率不足 25%" },
+            "line2": { "en": "• No failing grades or discipline", "zh": "• 取消不及格与纪律处分，掩盖危机" },
+            "stat": { "en": "▶ Graduated Unemployable at 18", "zh": "▶ 18 岁拿文凭却毫无市场竞争力" }
+          },
+          "views": {
+            "trap": {
+              "nums": {
+                "en": [
+                  "<25% Proficiency Despite $28k–$38k/Student Spend: NAEP National Report Card data shows big-city districts spending record sums while most 8th graders fail basic math and reading.",
+                  "Abolished Failing Grades & Classroom Discipline: Banning zeros, deadlines, and suspensions inflates paper graduation rates while leaving diligent students unprotected.",
+                  "Graduated Unemployable at 18: Teenagers who cannot read a technical manual, calculate change, or follow workplace norms are trapped with few choices except lifelong aid."
+                ],
+                "zh": [
+                  "生均狂烧 $2.8万–$3.8万，达标率却不足 25%：NAEP 全国统考证实，大城市公校经费屡创新高，多数八年级学生却连基础读写和数学都不过关。",
+                  "废除挂科与课堂纪律：取消零分、截止日和停学处分，纸面毕业率一路飙升，却把同班想认真读书的穷人家孩子一起拖垮。",
+                  "18 岁毕业即丧失竞争力：读不懂操作手册、算不清账、不适应基本职场规矩，等于被体制提前宣判了终身依赖。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Schools spend $28k–$38k per student while banning homework deadlines, tests, and suspensions.",
+                  "2. Disruptive conduct goes uncorrected; diligent kids in the same classroom cannot learn.",
+                  "3. Graduates hit the adult job market without skills — left with few choices except government aid."
+                ],
+                "zh": [
+                  "1. 公校生均狂烧 $2.8万–$3.8万，却废除作业截止日、考试门槛与课堂纪律。",
+                  "2. 违规者零后果，连同班想认真读书的穷人家孩子也被一起拖垮。",
+                  "3. 毕业踏入社会手无一技之长——除了继续领救济几乎没有其他出路。"
+                ]
+              },
+              "sourceIds": [
+                "naep_national_report_card_math_reading",
+                "nyc_doe_school_discipline_code"
+              ]
+            },
+            "work": {
+              "nums": {
+                "en": [
+                  "Mastery + Trades = Real Freedom: Strict reading, math, punctuality, and vocational trades (electricians, HVAC, nursing, logistics, coding) unlock $60k–$100k careers.",
+                  "Orderly Classrooms Protect Striving Youth: Enforcing firm, fair school discipline gives every low-income child who wants to learn a safe runway to excel.",
+                  "Independence Over Handouts: Real market competence lets young adults stand tall and never beg politicians for subsistence."
+                ],
+                "zh": [
+                  "真本事 + 技工手艺 = 真正的人生选择权：严格抓读写、数学、守时与电工、暖通、护理、编程等实操技能，直接打通年薪 $6万–$10万 通道。",
+                  "有序课堂保护寒门学子：恢复公平严格的校纪，才能护住每一个想靠读书改变命运的孩子。",
+                  "靠手艺吃饭不看政客脸色：手握硬核市场技能的年轻人，一辈子拥有真正的自由与尊严。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Enforce quiet, safe classrooms so every child who wants to learn is protected.",
+                  "2. Require objective reading/math mastery and expand high-school trade apprenticeships.",
+                  "3. Young adults graduate with $60k–$100k career pathways and genuine independence."
+                ],
+                "zh": [
+                  "1. 恢复安静有序的课堂纪律，保护每一个想靠读书改变命运的孩子。",
+                  "2. 坚持客观学业考核，大力扩建高中阶段的技工与现代学徒通道。",
+                  "3. 年轻人毕业手握年薪 $6万–$10万 的真本事与彻底独立的人生。"
+                ]
+              },
+              "sourceIds": [
+                "naep_national_report_card_math_reading",
+                "brookings_success_sequence"
+              ]
+            }
+          }
+        },
+        "entitlement_victims": {
+          "stage": "RAY 5 · LEARNED HELPLESSNESS & DOUBLE VICTIMIZATION",
+          "title": {
+            "en": "Why Recipients Are Victims Too: Trapped Without Skills, Purpose, or Earned Self-Respect",
+            "zh": "为什么说受助者自己也是受害者：被抽空技能、目标感与尊严，几乎没有选择"
+          },
+          "svgLabel": {
+            "tag": { "en": "RAY 5 · AGENCY COLLAPSE", "zh": "管道 5 · 能动性与自尊枯萎" },
+            "title": { "en": "Recipients Are Victims Too", "zh": "受助者自己也沦为无选择受害者" },
+            "line1": { "en": "• Never built value with own hands", "zh": "• 缺乏亲手创造价值的成就感与自尊" },
+            "line2": { "en": "• Trapped with few real choices", "zh": "• 既不懂成本，也失去改变命运的选项" },
+            "stat": { "en": "▶ Permanent Political Captivity", "zh": "▶ 被彻底困成永恒的政治票仓" }
+          },
+          "views": {
+            "trap": {
+              "nums": {
+                "en": [
+                  "Prime-Age Male Non-Work Up ~3x Since 1960s: BLS Current Population Survey trends document millions of able-bodied working-age adults permanently detached from the labor force.",
+                  "Robbed of the Adult Forge of Work: Growing up across 2–3 generations where survival is detached from effort deprives people of solving real problems and earning quiet pride.",
+                  "Both Sides Lose — Only the Patronage Machine Wins: Working families are bled dry by taxes and bills, while multi-generational recipients are left stranded in jobless neighborhoods with few choices."
+                ],
+                "zh": [
+                  "壮年男性退出劳动力市场比例较 1960 年代暴增约 3 倍：美国劳工统计局（BLS）数据记录了数百万有劳动能力的成年人永久脱离就业市场。",
+                  "被剥夺了劳动锻造人格的成人礼：在两三代都不靠生产劳动也能拿到基本供给的环境里长大，人永远体味不到靠双手克服困难的踏实尊严。",
+                  "双输格局，唯有官僚机器获利：打工人被重税与账单掏空，受助者被困在企业逃离、机会枯竭的社区里几乎没有选择。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Decades of unconditional aid detach daily survival from personal effort and cause-and-effect.",
+                  "2. People never experience the pride of building something or paying their own way.",
+                  "3. Both taxpayers (bled dry) and recipients (robbed of agency and future) lose — only the political patronage machine wins."
+                ],
+                "zh": [
+                  "1. 几十年无条件兜底彻底切断了“日常生存”与“个人努力和因果律”的联系。",
+                  "2. 从未体味过亲手创造价值、养活家庭的踏实自尊，便轻易把一切视作理所当然。",
+                  "3. 纳税人被抽干，受助者被毁掉一生选择权——唯一获利的是永续收割选票与预算的官僚机器。"
+                ]
+              },
+              "sourceIds": [
+                "bls_labor_force_participation",
+                "aei_work_dignity_dependency",
+                "opportunity_insights_mobility"
+              ]
+            },
+            "work": {
+              "nums": {
+                "en": [
+                  "Earned Success Rebuilds Identity: Studies across psychology and economics confirm that moving from permanent aid into real employment dramatically boosts mental health, family stability, and civic pride.",
+                  "First Real Paycheck Teaches Reality: Earning money through service immediately reveals the exact sweat behind every dollar, product, and public service.",
+                  "Breaking the Generational Chain: When a child watches a parent go to work every morning, multi-generational dependency ends in a single generation."
+                ],
+                "zh": [
+                  "靠双手赢得的成功重塑人格：心理学与经济学实证一致表明，走出永久救济进入真实工作后，心理健康、家庭稳定与公民自尊全面回升。",
+                  "第一张亲手挣来的工资单：让人瞬间明白每一块钱、每一件商品与公共服务背后沉甸甸的汗水。",
+                  "一代人就能斩断恶性循环：只要孩子每天清晨看见父母踏实出门工作，多代福利依赖就能在这一代彻底终结。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. First real paycheck teaches exact value of time, effort, and money.",
+                  "2. Mastering a skill creates earned self-respect and mutual respect for coworkers and neighbors.",
+                  "3. Children see a working parent — breaking the multi-generational dependency cycle permanently."
+                ],
+                "zh": [
+                  "1. 靠双手挣来的第一张工资单，让人瞬间明白时间、汗水与每一块钱的分量。",
+                  "2. 掌握一门技能带来货真价实的自尊，并自然懂得尊重邻里与他人的劳动成果。",
+                  "3. 孩子亲眼看见父母勤劳立身——彻底斩断多代依赖的恶性循环。"
+                ]
+              },
+              "sourceIds": [
+                "bls_labor_force_participation",
+                "brookings_success_sequence",
+                "aei_work_dignity_dependency"
+              ]
+            }
+          }
+        },
+        "work_dignity": {
+          "stage": "RAY 6 · UNIVERSAL CIVILIZATION CODE (97%–98% SUCCESS SEQUENCE)",
+          "title": {
+            "en": "'Heaven Rewards Diligence' & 'Labor Builds the World': How Hard Work Creates Self-Respect & Respect for Others",
+            "zh": "“天道酬勤”与“劳动改造世界”：勤劳如何造就自尊与对他人的尊重"
+          },
+          "svgLabel": {
+            "tag": { "en": "RAY 6 · WORK DIGNITY (98% ESCAPE)", "zh": "管道 6 · 天道酬勤 (98% 脱贫率)" },
+            "title": { "en": "Work Builds Respect & Civilization", "zh": "天道酬勤 · 劳动造就相互尊重" },
+            "line1": { "en": "• Brookings: 97%–98% avoid poverty", "zh": "• 毕业+全职+先婚后育：98% 脱贫" },
+            "line2": { "en": "• Sweat teaches respect for others", "zh": "• 自己流过汗，才懂珍惜他人心血" },
+            "stat": { "en": "▶ Every Culture's Timeless Truth", "zh": "▶ 全人类共通的文明立身之道" }
+          },
+          "views": {
+            "trap": {
+              "nums": {
+                "en": [
+                  "Why People Who Never Built Easily Destroy: If you have never saved for years to open a shop or labored to maintain a home, smashing a storefront or skipping a fare feels costless.",
+                  "Invisibility of Human Effort: Unconditional free goods hide the thousands of hours of farmers, truckers, nurses, and engineers required to keep civilization running.",
+                  "Collapse of Mutual Trust: Once effort is detached from survival, society splits into an exhausted builder class and an alienated dependent class."
+                ],
+                "zh": [
+                  "为什么从未辛苦创造过的人最容易轻率破坏：如果从未省吃俭用攒钱开过一家小店、从未流汗修过一个家，砸毁商铺或逃票就显得毫无心理成本。",
+                  "隐形化了他人的血汗：无条件免费供给遮蔽了农民、卡车司机、护士与工程师维持文明运转的无数汗水。",
+                  "社会互信瓦解：一旦付出与生存脱钩，社会便撕裂成筋疲力尽的建设者与疏离绝望的依赖者。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Unconditional free goods erase all visibility into the human sweat required to produce them.",
+                  "2. Without personal labor experience, property and public infrastructure feel 'free' and replaceable.",
+                  "3. Society fractures into an exhausted builder class and an alienated dependent class."
+                ],
+                "zh": [
+                  "1. 无条件免费供给把商品与服务背后无数人的汗水彻底隐形化。",
+                  "2. 缺乏亲身劳动体验，就容易把他人财物与公共设施当成天上掉下来的消耗品。",
+                  "3. 社会最终撕裂成筋疲力尽的建设者阶层与被体制困死的被动依赖阶层。"
+                ]
+              },
+              "sourceIds": [
+                "brookings_success_sequence",
+                "aei_work_dignity_dependency",
+                "bls_labor_force_participation"
+              ]
+            },
+            "work": {
+              "nums": {
+                "en": [
+                  "97%–98% Avoid Poverty (Brookings Success Sequence): Young adults who (1) finish high school, (2) work full-time, and (3) marry before having children escape poverty at a 97%–98% rate across all backgrounds.",
+                  "Timeless Cross-Cultural Wisdom: From 'Heaven rewards diligence' (Tiandao Chouqin) and 'Labor transforms the world' to modern mobility research, every thriving society rests on earned contribution.",
+                  "The Moral School of Hard Work: Working teaches you how the physical world works, earns you quiet self-respect, and inspires deep respect for what your neighbors worked to build."
+                ],
+                "zh": [
+                  "97%–98% 脱贫铁律（布鲁金斯成功序列）：做到（1）高中毕业、（2）全职工作、（3）结婚后再育，跨越一切族裔与家庭背景，97%–98% 都能彻底摆脱贫困。",
+                  "东西方共通的千年文明密码：从东方古训“天道酬勤”、“劳动改造世界”到现代大数据，所有繁荣文明都建立在勤劳贡献之上。",
+                  "劳动是最好的道德课堂：通过流汗认识真实世界、赢得自我尊严，并打心底尊重邻里与全社会每一个流汗建设者。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Understand the world through work: learn gravity, budgets, craftsmanship, and cause-and-effect.",
+                  "2. Earn self-respect through contribution: stand on your own two feet with quiet pride.",
+                  "3. Respect others through shared effort: protect your neighbor's shop, home, and labor because you know what it cost."
+                ],
+                "zh": [
+                  "1. 在劳动中认识世界：懂得成本、工艺、协作与真实的因果律。",
+                  "2. 在贡献中赢得自尊：凭双手养活自己与家人，活得坦荡有底气。",
+                  "3. 在共情中尊重他人：因为自己流过汗，所以打心底珍惜并守护邻里的商铺、家园与劳动成果。"
+                ]
+              },
+              "sourceIds": [
+                "brookings_success_sequence",
+                "opportunity_insights_mobility",
+                "aei_work_dignity_dependency"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "pipeline-tabs",
+      "badge": {
+        "en": "TWO COMPETING CIVILIZATION MODELS // SIDE-BY-SIDE",
+        "zh": "两种文明路径深度解剖 // 对比对照"
+      },
+      "title": {
+        "en": "Free Everything + Zero Criticism vs. Hard Work + Honest Standards: How Generations Are Shaped",
+        "zh": "“免费兜底 + 零批评” vs “天道酬勤 + 诚实标准”：几代人的命运如何被彻底改写"
+      },
+      "defaultTabId": "dependency_machine",
+      "tabs": [
+        {
+          "id": "dependency_machine",
+          "tone": "rose",
+          "label": {
+            "en": "🔄 Path A: How Free Everything & Zero Criticism Trap Generations",
+            "zh": "🔄 路径 A：一切免费 + 零批评如何困死几代人"
+          },
+          "bannerBadge": {
+            "en": "DEPENDENCY PIPELINE // BENEFIT CLIFFS + ZERO CRITICISM + AGENCY LOSS",
+            "zh": "多代依赖链条 // 福利悬崖 + 零批评溺爱 + 剥夺选择权"
+          },
+          "summary": {
+            "en": "Fake compassion that gives everything for free and outlaws honest criticism isn't kindness—it's a four-stage cage that turns capable people into trapped victims while exhausting working taxpayers.",
+            "zh": "一切免费却绝不给一句诚实批评的“虚假同情”根本不是善良——它是一套四步黄金牢笼，一边榨干勤劳纳税人，一边把受助者困成失去技能与出路的受害者。"
+          },
+          "steps": [
+            {
+              "num": "01",
+              "title": { "en": "Unconditional Free Basics + 80%–120% Benefit Cliff", "zh": "第一环：无条件全包供给 + 80%–120% 福利悬崖" },
+              "desc": {
+                "en": "Stacked housing, Medicaid, food, cash, and utility relief deliver $35k–$55k+ in tax-free value—while taking an entry-level job triggers an abrupt cliff that punishes effort.",
+                "zh": "叠加房补、白卡、粮票、现金与水电减免价值 $3.5万–$5.5万+，一旦老实上全职班就触发断崖式扣减，直接惩罚努力。"
+              },
+              "stat": { "en": "Atlanta Fed / CBO: Working full-time can cut net resources", "zh": "亚特兰大联储/CBO：全职上班反而可能让家庭净资源下降" }
+            },
+            {
+              "num": "02",
+              "title": { "en": "Marriage Penalties & Zero-Standard Classrooms", "zh": "第二环：婚姻惩罚拆散家庭 + 校园全面放水" },
+              "desc": {
+                "en": "Benefit rules penalize intact two-parent homes by $10k–$18k/yr while big-city schools abolish failing grades and discipline—leaving teens at 18 without reading, math, or trade skills.",
+                "zh": "福利规则每年倒扣合法双亲家庭 $1万–$1.8万，大城市公校取消挂科与纪律，让 18 岁青年走出校门却无一技之长。"
+              },
+              "stat": { "en": "NAEP: <25% math/reading proficiency in high-spend big cities", "zh": "NAEP 统考：高经费大城市公校达标率不足 25%" }
+            },
+            {
+              "num": "03",
+              "title": { "en": "Zero Criticism = 'I Deserve Everything' Entitlement", "zh": "第三环：全面禁止批评 → 把一切视为理所当然" },
+              "desc": {
+                "en": "When institutions outlaw honest criticism of personal choices and blame 'the system' for every outcome, recipients never receive corrective feedback—convincing them society owes them everything unconditionally.",
+                "zh": "当舆论与机构全面封杀对个人选择的诚实批评、把一切后果归咎社会，受助者从听不到纠偏真话，最终坚信社会天生欠自己一切。"
+              },
+              "stat": { "en": "Zero candid feedback destroys self-reflection & mutual respect", "zh": "听不到一句真批评，便失去自省能力与对他人劳动的尊重" }
+            },
+            {
+              "num": "04",
+              "title": { "en": "Double Victimization: Exhausted Workers & Trapped Dependents", "zh": "第四环：双重受害——掏空打工人，也毁掉受助者的人生" },
+              "desc": {
+                "en": "Taxpayers absorb $1.2T+/yr in soaring taxes, insurance, utilities, and crime—while multi-generational recipients are left stripped of skills, earned pride, and real pathways out.",
+                "zh": "纳税人背负每年 $1.2万亿+ 重税、天价保费与治安恶化；多代受助者同样沦为受害者——失去谋生技能、自尊与真正的人生出路。"
+              },
+              "stat": { "en": "Both taxpayers and recipients lose; only patronage politics wins", "zh": "纳税人与受助者双输，唯有收割选票与预算的官僚体制赢麻" }
+            }
+          ]
+        },
+        {
+          "id": "civilization_code",
+          "tone": "emerald",
+          "label": {
+            "en": "🔨 Path B: Hard Work, Honest Standards & Mutual Respect",
+            "zh": "🔨 路径 B：天道酬勤、诚实标准与文明互敬"
+          },
+          "bannerBadge": {
+            "en": "UNIVERSAL CIVILIZATION CODE // EARNED DIGNITY + 98% SUCCESS SEQUENCE",
+            "zh": "全人类文明底色 // 天道酬勤 + 劳动改造世界 + 98% 脱贫序列"
+          },
+          "summary": {
+            "en": "The highest respect you can show any human being is to expect them to work, learn, hear honest feedback, and build their own proud life—restoring both self-respect and respect for others.",
+            "zh": "对一个人最高的尊重，是相信他有能力劳动、学习、听取诚实批评，并用自己的双手建起值得骄傲的人生——同时找回自尊与社会互敬。"
+          },
+          "steps": [
+            {
+              "num": "01",
+              "title": { "en": "Understand Reality Through Hard Work (Tiandao Chouqin)", "zh": "基石一：天道酬勤——通过劳动认识真实世界" },
+              "desc": {
+                "en": "Every thriving culture teaches 'Heaven rewards diligence.' Working with your hands and mind teaches real-world physics, budgets, patience, and cause-and-effect that no slogan can replace.",
+                "zh": "古今中外皆言“天道酬勤”。用双手和头脑解决真实问题，让人真正理解成本、规律、耐心与因果律，这是任何空谈无法替代的成人礼。"
+              },
+              "stat": { "en": "Real effort builds real mastery and grounded judgment", "zh": "亲身流汗创造价值，是建立常识与判断力的唯一课堂" }
+            },
+            {
+              "num": "02",
+              "title": { "en": "Earn Self-Respect Through Contribution (Labor Builds the World)", "zh": "基石二：劳动改造世界——靠贡献赢得真正的自尊" },
+              "desc": {
+                "en": "A paycheck earned by serving customers, building homes, healing patients, or writing code creates authentic dignity—eliminating resentment and dependence on political favors.",
+                "zh": "靠服务客户、建造房屋、治病救人或编写代码挣来的工资，赋予人无需看人眼色的踏实自尊，从根源消除怨恨与对政客施舍的依赖。"
+              },
+              "stat": { "en": "Nobody can take away the pride you earned with your own hands", "zh": "凭自己双手挣来的底气与尊严，谁也拿不走" }
+            },
+            {
+              "num": "03",
+              "title": { "en": "Respect Others Because You Know What Effort Costs", "zh": "基石三：推己及人——自己流过汗，才懂尊重他人的劳动" },
+              "desc": {
+                "en": "Once you have sweated to earn your own car, storefront, or home, you instinctively respect your neighbor's property, pay your fare, and guard shared public spaces.",
+                "zh": "一旦亲手流汗挣过自己的车、小店和家，你就会发自内心尊重邻居的财产、自觉刷卡买票、珍惜公共秩序——这就是文明社会的底层互信。"
+              },
+              "stat": { "en": "Mutual respect for labor is the glue of every safe city", "zh": "对他人劳动成果的尊重，是一切安全文明城市的粘合剂" }
+            },
+            {
+              "num": "04",
+              "title": { "en": "The Proven Exit: Success Sequence + Work-First Reform", "zh": "基石四：实证出路——成功序列 + 劳动优先改革" },
+              "desc": {
+                "en": "End marriage penalties, flatten 100% benefit cliffs, restore school standards & trades, and champion the Brookings Success Sequence (finish high school, work full-time, marry before kids).",
+                "zh": "废除婚姻惩罚、拉平 100% 福利悬崖、恢复校园真标准与技工培养，向每个社区推广布鲁金斯“成功序列”（毕业、全职、先婚后育）。"
+              },
+              "stat": { "en": "Brookings data: 97%–98% avoid poverty across all backgrounds", "zh": "布鲁金斯大数据：跨越所有背景，97%–98% 彻底摆脱贫困" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "badge": {
+        "en": "WORK DIGNITY & POLICY REALITY CHECK // 4-QUESTION AUDIT",
+        "zh": "劳动尊严与政策真相测试 // 4 题核验"
+      },
+      "title": {
+        "en": "Can You Spot How 'Free Everything + Zero Criticism' Traps Generations?",
+        "zh": "你能看穿“一切免费 + 零批评”如何跨代毁掉劳动尊严与人生出路吗？"
+      },
+      "restartLabel": {
+        "en": "Restart Quiz",
+        "zh": "重新测试"
+      },
+      "completeSummary": {
+        "en": "Every thriving civilization rests on hard work, honest standards, and earned dignity. Eliminating benefit cliffs, marriage penalties, and zero-criticism coddling rescues both taxpayers and recipients.",
+        "zh": "一切繁荣文明都建立在勤劳、诚实标准与自我尊严之上。消除福利悬崖、婚姻惩罚与“零批评溺爱”，才能同时拯救纳税人与被困在依赖陷阱里的受助者。"
+      },
+      "items": [
+        {
+          "question": {
+            "en": "1. According to Atlanta Fed and CBO benefit-cliff models, what often happens when a recipient on stacked benefits takes a full-time job or modest raise?",
+            "zh": "1. 根据亚特兰大联储与 CBO 的福利悬崖模型，领取叠加补贴的人一旦找一份全职工作或小幅涨薪，常常会发生什么？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Sudden loss of Medicaid, SNAP, housing, and childcare creates an 80%–120% effective marginal tax rate—leaving them financially worse off for working",
+                "zh": "白卡、粮票、房补与托儿券断崖式取消，等效 80%–120% 隐形重税——努力上班反而更穷"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "They automatically keep 100% of all benefits until earning $150,000/year",
+                "zh": "所有补贴自动保留至年薪 $150,000"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Correct! Abrupt benefit cliffs mathematically punish work—trapping households below the income threshold across generations.",
+            "zh": "✅ 精准！断崖式福利悬崖在算术上直接惩罚上班，把家庭死死困在低收入门槛之下。"
+          }
+        },
+        {
+          "question": {
+            "en": "2. Why does banning all honest criticism and personal standards ('soft bigotry of low expectations') actually victimize recipients?",
+            "zh": "2. 为什么全面封杀诚实批评与个人标准（“低预期溺爱”）反而让受助者成为最大的受害者？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Without candid feedback or accountability, people never build self-correction skills, come to take others' labor for granted, and remain trapped in lifelong dependency",
+                "zh": "缺乏真话反馈与问责，让人失去自我修正与成长能力，把他人血汗当成理所当然，终身困在依赖牢笼里"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Eliminating all standards and feedback automatically produces high-skilled engineers and entrepreneurs",
+                "zh": "取消一切标准与批评会自动培养出高技能工程师与创业者"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Spot on! Real respect means holding people capable of meeting real standards and hearing honest feedback—not shielding them into helplessness.",
+            "zh": "✅ 一针见血！真正的尊重是相信人能通过诚实批评与真实标准变强，而不是用溺爱把人圈养成无助依赖者。"
+          }
+        },
+        {
+          "question": {
+            "en": "3. In Brookings Institution research on the 'Success Sequence' (finish high school, work full-time, marry before having children), what share of young adults who follow all three avoid poverty?",
+            "zh": "3. 在布鲁金斯学会的“成功序列”（高中毕业、全职工作、先婚后育）研究中，做到这三点的年轻人有多大比例摆脱贫困？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "97%–98% avoid poverty—across all racial and family income backgrounds",
+                "zh": "高达 97%–98% 摆脱贫困——跨越所有族裔与原生家庭收入背景"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Less than 25% escape poverty",
+                "zh": "不到 25% 能摆脱贫困"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Verified! Education, full-time work, and stable family formation remain the strongest, most reliable engine of upward mobility in America.",
+            "zh": "✅ 核验无误！完成学业、踏实工作与稳定家庭，依然是美国最可靠、最普适的向上流动引擎。"
+          }
+        },
+        {
+          "question": {
+            "en": "4. Why do enduring civilizations across East and West teach 'Heaven rewards diligence' and 'Labor builds the world'?",
+            "zh": "4. 为什么东西方历久弥新的文明都强调“天道酬勤”与“劳动改造世界”？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Because productive work teaches how reality works, builds earned self-respect, and creates genuine respect for what other people worked to build",
+                "zh": "因为踏实劳动教会人认识真实世界、赢得自我尊严，并让人因为流过汗而懂得尊重他人的劳动成果"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Because work has no moral or civic value beyond printing tax receipts",
+                "zh": "因为劳动除了缴税之外没有任何道德与公民意义"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Bullseye! Hard work is the foundation of both self-respect and mutual respect—without it, a free society's trust quickly unravels.",
+            "zh": "✅ 命中要害！勤劳既是自尊的根基，也是社会互敬的根基——抽空劳动尊严，文明秩序便会迅速崩塌。"
+          }
+        }
+      ]
+    },
+    {
+      "type": "causal-bridge",
+      "targetReportId": "fair-share-unconstitutional",
+      "accent": "red",
+      "badge": {
+        "en": "FINAL AUDIT · THE CONSTITUTIONAL & MORAL BOTTOM LINE",
+        "zh": "终极审计 · 支撑整套依赖机器的违宪话术"
+      },
+      "headline": {
+        "en": "After Funding This Entire Multi-Generational Dependency Machine, Politicians Still Lecture Working Families About Paying Their 'Fair Share'!",
+        "zh": "掏钱养活了整套多代依赖与高账单机器之后，政客竟然还反过来训斥勤劳家庭没交够“Fair Share”！"
+      },
+      "desc": {
+        "en": "Complete the full 8-report journey with our Constitutional & Common Law Audit exposing why 'Fair Share' and 'Collective Responsibility' violate Anglo-American individual culpability and the 5th, 10th, and 14th Amendments:",
+        "zh": "进入全站第 8 篇终章宪政与常识审计，彻底拆穿“Fair Share（公平份额）”与“集体责任”如何违背英美海洋法系个人罪责底线与宪法第 5/10/14 修正案："
+      },
+      "ctaLabel": {
+        "en": "Exposing the \"Fair Share\" & Collective Responsibility Lie",
+        "zh": "进入终章：拆穿“公平份额”与集体责任的违宪谎言"
+      }
+    }
+  ],
+  "shareCard": {
+    "title": {
+      "en": "The Intergenerational Dependency Trap: Work, Dignity & Zero Criticism",
+      "zh": "多代福利依赖陷阱：天道酬勤、零批评溺爱与双重受害"
+    },
+    "bullets": [
+      {
+        "label": { "en": "80%–120% Benefit Cliffs & $10k–$18k Marriage Penalties", "zh": "80%–120% 福利悬崖 & 每年 $1万–$1.8万 婚姻惩罚" },
+        "text": {
+          "en": "Unconditional aid stacks penalize full-time work and intact two-parent families—training rational people away from independence.",
+          "zh": "叠加无条件福利在算术上惩罚全职上班与合法双亲家庭，把几代人锁死在门槛之下。"
+        }
+      },
+      {
+        "label": { "en": "Zero Criticism = Entitlement & Trapped Victims", "zh": "“零批评”溺爱 = 把一切视作理所当然" },
+        "text": {
+          "en": "Banning honest feedback and school standards robs recipients of self-correction and skills—turning them into victims with few choices.",
+          "zh": "封杀诚实批评与校园标准，剥夺了受助者的自我纠偏与谋生技能，让他们自己也沦为无出路的受害者。"
+        }
+      },
+      {
+        "label": { "en": "Universal Civilization Code: 97%–98% Poverty Escape", "zh": "跨文化铁律“天道酬勤”：成功序列 97%–98% 脱贫" },
+        "text": {
+          "en": "Through hard work people understand reality, earn self-respect, and respect others' labor; the Brookings Success Sequence achieves 97%–98% poverty escape.",
+          "zh": "劳动让人认识世界、赢得自尊并懂得尊重他人心血；布鲁金斯“毕业+全职+先婚后育”脱贫率高达 97%–98%。"
+        }
+      }
+    ]
+  }
+}

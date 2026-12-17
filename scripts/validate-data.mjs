@@ -26,7 +26,7 @@ const ALLOWED_SECTION_TYPES = new Set([
   'causal-bridge'
 ]);
 
-const ALLOWED_ACCENTS = new Set(['blue', 'amber', 'rose', 'red', 'emerald', 'purple', 'cyan']);
+const ALLOWED_ACCENTS = new Set(['blue', 'amber', 'rose', 'red', 'emerald', 'purple', 'cyan', 'indigo']);
 const CJK_RE = /[\u4e00-\u9fff]/;
 
 const errors = [];
@@ -169,6 +169,30 @@ if (registry) {
           if (sec.type === 'causal-bridge') {
             if (!registry.reports.some(r => r.id === sec.targetReportId)) {
               fail(`reports/${entry.id}.sections[${idx}].targetReportId unknown: "${sec.targetReportId}"`);
+            }
+          }
+          if (sec.type === 'radial-xray') {
+            if (!Array.isArray(sec.geometry) || sec.geometry.length === 0) {
+              fail(`reports/${entry.id}.sections[${idx}].geometry must be a non-empty array`);
+            } else {
+              for (const g of sec.geometry) {
+                const ray = sec.rays?.[g.id];
+                if (!ray) fail(`reports/${entry.id}.sections[${idx}].rays.${g.id} missing`);
+                else if (!ray.svgLabel?.tag || !ray.svgLabel?.title) {
+                  fail(`reports/${entry.id}.sections[${idx}].rays.${g.id}.svgLabel incomplete`);
+                }
+              }
+            }
+          }
+          if (sec.type === 'pipeline-tabs') {
+            if (!Array.isArray(sec.tabs) || sec.tabs.length === 0) {
+              fail(`reports/${entry.id}.sections[${idx}].tabs must be a non-empty array`);
+            } else {
+              sec.tabs.forEach((tab, tIdx) => {
+                if (!Array.isArray(tab.steps) || tab.steps.length === 0) {
+                  fail(`reports/${entry.id}.sections[${idx}].tabs[${tIdx}].steps must be a non-empty array`);
+                }
+              });
             }
           }
         });

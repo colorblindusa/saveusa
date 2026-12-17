@@ -749,23 +749,23 @@
     },
     {
       "type": "causal-bridge",
-      "targetReportId": "fair-share-unconstitutional",
-      "accent": "red",
+      "targetReportId": "intergenerational-dependency-trap",
+      "accent": "indigo",
       "badge": {
-        "en": "FINAL AUDIT · THE POLITICAL LIE BEHIND ALL OF THESE BILLS",
-        "zh": "终极审计 · 支撑上述全部高账单的底层洗脑话术"
+        "en": "THE HUMAN COST · WHAT DECADES OF FREE MONEY ACTUALLY PRODUCE",
+        "zh": "深层恶果 · 几代人“一切免费 + 零批评”究竟养出了什么？"
       },
       "headline": {
-        "en": "After Paying Taxes, $28k Healthcare, $10k Insurance, $5k Utilities & $5k Commute—Politicians Still Say You Didn't Pay Your 'Fair Share'!",
-        "zh": "交完重税、$2.8万医保、$1万三险、$5千水电气与 $5千烂通勤——政客竟然还骂你没交够“Fair Share”！"
+        "en": "Where Did Decades of Unconditional Aid & Zero Criticism Lead? Recipients Became Victims Trapped Without Work Ethic, Standards, or Real Choices",
+        "zh": "砸下去数代人的免费供养与“零批评溺爱”，最终造成了什么后果？受助者自己也沦为失去劳动尊严与出路的受害者"
       },
       "desc": {
-        "en": "Complete the full loop with our Constitutional & Common Law Audit exposing how 'Fair Share' and 'Collective Responsibility' violate the 5th, 10th, and 14th Amendments—and where the confiscated money actually launders:",
-        "zh": "进入最终宪政与常识审计，彻底扒皮政客嘴里“Fair Share（公平份额）”与“集体责任”如何违背常识、海洋法系与宪法第 5/10/14 修正案："
+        "en": "Every thriving civilization teaches 'Heaven rewards diligence' and 'Labor builds the world.' See how 80%–120% benefit cliffs, marriage penalties, zero-standard schools, and zero-criticism coddling erode earned dignity and mutual respect across generations:",
+        "zh": "古今中外皆言“天道酬勤”、“劳动改造世界”。点击拆解 80%–120% 福利悬崖、婚姻惩罚、校园去标准与“从听不到批评”的溺爱文化，如何跨代吞噬劳动尊严与社会互敬："
       },
       "ctaLabel": {
-        "en": "Exposing the \"Fair Share\" & Collective Responsibility Lie",
-        "zh": "进入终章：拆穿“公平份额”与集体责任的违宪谎言"
+        "en": "Inspect The Intergenerational Dependency Trap (Work, Dignity & Zero Criticism)",
+        "zh": "深入解剖：多代福利依赖陷阱（天道酬勤、零批评与双重受害）"
       }
     }
   ],

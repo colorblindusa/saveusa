@@ -346,5 +346,33 @@
   "panynj_tolls": {
     "label": "Port Authority NY & NJ Bridge/Tunnel Toll Schedules",
     "url": "https://www.panynj.gov/bridges-tunnels/en/tolls.html"
+  },
+  "atlanta_fed_benefit_cliffs": {
+    "label": "Federal Reserve Bank of Atlanta — Policy Rules Database (Benefit Cliffs)",
+    "url": "https://www.atlantafed.org/economic-mobility-and-resilience/advancing-careers-for-low-income-families/policy-rules-database"
+  },
+  "brookings_success_sequence": {
+    "label": "Brookings Institution — The Success Sequence & Economic Mobility",
+    "url": "https://www.brookings.edu/articles/three-simple-rules-poor-teens-should-follow-to-join-the-middle-class/"
+  },
+  "moynihan_report_dol_1965": {
+    "label": "U.S. Dept. of Labor — The Moynihan Report (1965 Historical Archive)",
+    "url": "https://www.dol.gov/general/aboutdol/history/webid-moynihan"
+  },
+  "bls_labor_force_participation": {
+    "label": "U.S. BLS — Current Population Survey (Labor Force Participation)",
+    "url": "https://www.bls.gov/cps/"
+  },
+  "cbo_effective_marginal_tax_rates": {
+    "label": "CBO — Effective Marginal Tax Rates for Low- & Moderate-Income Workers",
+    "url": "https://www.cbo.gov/topics/taxes"
+  },
+  "opportunity_insights_mobility": {
+    "label": "Opportunity Insights (Harvard) — Intergenerational Mobility Atlas",
+    "url": "https://opportunityinsights.org/"
+  },
+  "aei_work_dignity_dependency": {
+    "label": "AEI — Work, Earned Dignity & Safety-Net Reform Studies",
+    "url": "https://www.aei.org/research-products/report/"
   }
 }

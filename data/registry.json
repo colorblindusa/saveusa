@@ -14,12 +14,12 @@
       "zh": "中英双语交互式数据与因果审计平台 (EN / 中文)"
     },
     "title": {
-      "en": "Seven Interactive Reports Tracing Taxes, ObamaCare, Insurance, Power/Water, Transit & Constitutional Principles",
-      "zh": "七份交互式报告：追踪税收流向、奥巴马医保、车房保费、水电账单、NJ Transit 通勤与宪法底线"
+      "en": "Eight Interactive Reports Tracing Taxes, ObamaCare, Insurance, Power/Water, Transit, Intergenerational Dependency & Constitutional Principles",
+      "zh": "八份交互式报告：追踪税收、奥巴马医保、保费、水电、通勤、多代福利依赖与宪法底线"
     },
     "sub": {
-      "en": "Follow the complete paycheck-to-policy causal chain below — from paycheck withholdings and interstate transfers to ObamaCare healthcare, auto/home insurance, power/water bills, NJ Transit/MTA commuting, and constitutional limits.",
-      "zh": "沿着下方完整的“工资单→政策”因果链条逐层深入：从税单暗扣与跨州转移支付，到奥巴马医保、车险房险、水电账单、NJ Transit/MTA 通勤，再到宪法底线。"
+      "en": "Follow the complete paycheck-to-civilization causal chain below — from taxes and interstate transfers to healthcare, insurance, utilities, transit, how multi-generational dependency and zero-criticism coddling erode earned dignity, and constitutional limits.",
+      "zh": "沿着下方完整的“工资单→文明底线”因果链条逐层深入：从税单暗扣、医保、车房险、水电与通勤账单，到多代免费福利与零批评如何吞噬劳动尊严，再到宪法底线。"
     }
   },
   "reports": [
@@ -153,6 +153,28 @@
       "desc": {
         "en": "Dissect why NJ Transit commuters pay $400+/month for 114-year-old tunnels, catenary meltdowns, and chronic delays while MTA absorbs $700M+ in annual fare evasion, $2B/mile construction costs, and stacked tolls.",
         "zh": "拆解新泽西通勤族为何每月掏 $400+ 却忍受 114 年老隧道、接触网停摆与常态晚点，同时 MTA 每年吞下 $7 亿+ 逃票黑洞、每英里 $20 亿造价与层层叠加的过桥拥堵费。"
+      }
+    },
+    {
+      "id": "intergenerational-dependency-trap",
+      "path": "intergenerational-dependency-trap/",
+      "icon": "🧭",
+      "accent": "indigo",
+      "dataTag": {
+        "en": "Work Dignity · Zero Criticism · Benefit Cliffs",
+        "zh": "天道酬勤 · 零批评溺爱 · 福利悬崖"
+      },
+      "badge": {
+        "en": "WORK DIGNITY & DEPENDENCY AUDIT",
+        "zh": "劳动尊严与代际依赖审计"
+      },
+      "title": {
+        "en": "The Intergenerational Dependency Trap: How Free Everything & Zero Criticism Strip Away Work, Dignity & Choices",
+        "zh": "多代福利依赖陷阱：无条件免费与“零批评”如何吞噬劳动尊严、常识与人生出路"
+      },
+      "desc": {
+        "en": "Examine how 80%–120% benefit cliffs, marriage penalties, zero-standard schools, and 'zero-criticism' coddling turn recipients themselves into victims with few choices—contrasted with cross-cultural work dignity and the 98% Brookings Success Sequence.",
+        "zh": "拆解 80%–120% 福利悬崖、婚姻惩罚、校园去标准与“从听不到批评”的溺爱如何让受助者自己也沦为无选择的受害者，并对照“天道酬勤”、“劳动改造世界”与 98% 脱贫成功序列。"
       }
     },
     {

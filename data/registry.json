@@ -14,12 +14,12 @@
       "zh": "中英双语交互式数据与因果审计平台 (EN / 中文)"
     },
     "title": {
-      "en": "Four Interactive Reports Tracing Taxes, Healthcare Costs, Deterrence & Constitutional Principles",
-      "zh": "四份交互式报告：追踪税收流向、医保账单、司法威慑与宪法底线"
+      "en": "Seven Interactive Reports Tracing Taxes, ObamaCare, Insurance, Power/Water, Transit & Constitutional Principles",
+      "zh": "七份交互式报告：追踪税收流向、奥巴马医保、车房保费、水电账单、NJ Transit 通勤与宪法底线"
     },
     "sub": {
-      "en": "Select any interactive report below to explore visual causal diagrams, macro-to-household breakdowns, primary government data citations, and bilingual fact cards.",
-      "zh": "点击下方任意交互式报告，浏览动态因果闭环图、宏观与个人账单拆解、官方原始数据溯源链接及中英双语事实卡。"
+      "en": "Follow the complete paycheck-to-policy causal chain below — from paycheck withholdings and interstate transfers to ObamaCare healthcare, auto/home insurance, power/water bills, NJ Transit/MTA commuting, and constitutional limits.",
+      "zh": "沿着下方完整的“工资单→政策”因果链条逐层深入：从税单暗扣与跨州转移支付，到奥巴马医保、车险房险、水电账单、NJ Transit/MTA 通勤，再到宪法底线。"
     }
   },
   "reports": [
@@ -51,8 +51,8 @@
       "icon": "🗽",
       "accent": "amber",
       "dataTag": {
-        "en": "20-Yr Trend · FL→NY Audit · Role Sim",
-        "zh": "20 年趋势 · 跨州账本 · 选民模拟"
+        "en": "20-Yr Trend · FL→NY Audit · Share Sim",
+        "zh": "20 年趋势 · 跨州账本 · 供养测算"
       },
       "badge": {
         "en": "INTERSTATE TRANSFER AUDIT",
@@ -63,8 +63,8 @@
         "zh": "佛州纳税人如何远程供养纽约地铁谋杀案"
       },
       "desc": {
-        "en": "Trace interstate federal transfers, hidden bills, and deterrence collapse from monthly Florida & NYC taxes to the Brooklyn D-Train tragedy and all-class fallout.",
-        "zh": "从佛州与纽约的联邦税单、保费和电费出发，追踪跨州转移支付如何传导至布鲁克林 D 线悲剧并反噬每一个阶层。"
+        "en": "Trace interstate federal transfers, hidden bills, and decades-long funding shares from monthly Florida & NYC taxes to the Brooklyn D-Train tragedy and all-class fallout.",
+        "zh": "从佛州与纽约的联邦税单、保费和电费出发，测算几十年累计供养份额如何传导至布鲁克林 D 线悲剧并反噬每一个阶层。"
       }
     },
     {
@@ -73,20 +73,86 @@
       "icon": "🏥",
       "accent": "rose",
       "dataTag": {
-        "en": "6-Ray Radial X-Ray · NYC vs LA",
-        "zh": "六大并行放射图 · NYC 对比 LA"
+        "en": "ObamaCare (ACA) · 6-Ray X-Ray · NYC vs LA",
+        "zh": "奥巴马医保 · 六大放射图 · NYC 对比 LA"
       },
       "badge": {
-        "en": "HEALTHCARE COST X-RAY",
-        "zh": "医保账单解剖室"
+        "en": "HEALTHCARE & OBAMACARE X-RAY",
+        "zh": "医保与奥巴马医保解剖室"
       },
       "title": {
-        "en": "NYC & LA Healthcare Cost X-Ray: Where Did the Money Go?",
-        "zh": "NYC & LA 医保账单解剖室：每年 $28,000 保费去哪了？"
+        "en": "NYC & LA Healthcare & ObamaCare Cost X-Ray: Where Did the Money Go?",
+        "zh": "NYC & LA 医保与奥巴马医保账单解剖室：每年 $28,000 保费去哪了？"
       },
       "desc": {
-        "en": "Inspect the Star-Shape Radial Diagram comparing NYC & LA to see how six parallel drains consume ~66% of health premiums, leaving only ~34% for frontline clinical care.",
-        "zh": "对比纽约与洛杉矶，通过六大并行吸金管道拆解行政编码、单亲孕产、创伤急救、医院垄断与 PBM 如何吞噬 66% 医保资金。"
+        "en": "Drill into the #1 largest paycheck drain: inspect the 6-ray NYC vs LA radial diagram plus what ObamaCare (ACA) 90% FMAP expansion, subsidy cliffs, and the 80/20 MLR trap really mean.",
+        "zh": "深挖工资单里最大的一块抽血：对比纽约与洛杉矶六大并行吸金管道，并彻底拆解奥巴马医保 90% 联邦 FMAP、补贴悬崖与 80/20 MLR 反向激励。"
+      }
+    },
+    {
+      "id": "insurance-cost-xray",
+      "path": "insurance-cost-xray/",
+      "icon": "🛡️",
+      "accent": "purple",
+      "dataTag": {
+        "en": "Auto · Home · Shop · NY/NJ vs FL/CA",
+        "zh": "车险 · 房险 · 商铺险 · 纽约新泽西对比佛州加州"
+      },
+      "badge": {
+        "en": "AUTO & HOME INSURANCE X-RAY",
+        "zh": "车险、房险与商铺险解剖室"
+      },
+      "title": {
+        "en": "Auto, Home & Shop Insurance Cost X-Ray: Why Clean Drivers & Homeowners Pay 2x–3x",
+        "zh": "车险、房险与商铺险解剖室：零事故车主与房主为何被迫多交 2–3 倍保费？"
+      },
+      "desc": {
+        "en": "Trace how uninsured drivers, staged no-fault PIP rings, nuclear tort verdicts, zero-prosecution theft, and state rate-cap exits turn your auto and home policies into a private redistribution tax.",
+        "zh": "拆解无证无险驾驶、无过错医疗碰瓷团伙、天价惩罚性诉讼、零抓捕砸车盗窃以及各州限价逼退险企如何把你的保单变成隐形劫富税。"
+      }
+    },
+    {
+      "id": "power-water-bill-xray",
+      "path": "power-water-bill-xray/",
+      "icon": "⚡",
+      "accent": "cyan",
+      "dataTag": {
+        "en": "Electric · Gas · Water · ConEd vs PSE&G",
+        "zh": "电费 · 燃气 · 水费 · ConEd 对比 PSE&G"
+      },
+      "badge": {
+        "en": "POWER & WATER BILL X-RAY",
+        "zh": "电费、燃气与水费账单解剖室"
+      },
+      "title": {
+        "en": "Power (Electric & Gas) & Water Bill X-Ray: Why Delivery Costs Exceed Your Actual Energy",
+        "zh": "电费、燃气与水费解剖室：为什么“输配与附加费”比你实际用的电还贵？"
+      },
+      "desc": {
+        "en": "Audit Con Edison and PSE&G monthly statements to see how bad-debt arrears socialization, EAP cross-subsidies, forced green mandates, property taxes, and municipal water hikes double household utility bills.",
+        "zh": "逐项审计 ConEd 与 PSE&G 账单，揭开烂账呆账平摊、低收入账单交叉补贴、强制绿能转型摊派、市政房产税转嫁与水费连年暴涨的真实去向。"
+      }
+    },
+    {
+      "id": "commute-njtransit-mta-xray",
+      "path": "commute-njtransit-mta-xray/",
+      "icon": "🚆",
+      "accent": "emerald",
+      "dataTag": {
+        "en": "NJ Transit · MTA · Tolls · Worst Rail Audit",
+        "zh": "NJ Transit · MTA · 过桥费 · 最烂铁路审计"
+      },
+      "badge": {
+        "en": "COMMUTE & TRANSIT X-RAY",
+        "zh": "通勤与轨道交通解剖室"
+      },
+      "title": {
+        "en": "Commute & Transit Cost X-Ray: NJ Transit (Worst Rail Service Ever), MTA & Tolls",
+        "zh": "通勤与轨道交通解剖室：史上最烂 NJ Transit 铁路、MTA 逃票黑洞与过桥费抽血"
+      },
+      "desc": {
+        "en": "Dissect why NJ Transit commuters pay $400+/month for 114-year-old tunnels, catenary meltdowns, and chronic delays while MTA absorbs $700M+ in annual fare evasion, $2B/mile construction costs, and stacked tolls.",
+        "zh": "拆解新泽西通勤族为何每月掏 $400+ 却忍受 114 年老隧道、接触网停摆与常态晚点，同时 MTA 每年吞下 $7 亿+ 逃票黑洞、每英里 $20 亿造价与层层叠加的过桥拥堵费。"
       }
     },
     {

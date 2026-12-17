@@ -1121,6 +1121,27 @@
         "schoolPupilYr": 35000,
         "breakupSubsidyYr": 85000
       }
+    },
+    {
+      "type": "causal-bridge",
+      "targetReportId": "nyc-la-healthcare-cost-xray",
+      "accent": "rose",
+      "badge": {
+        "en": "DRILL DOWN THE #1 BIGGEST CHUNK · HEALTHCARE & OBAMACARE",
+        "zh": "深度拆解最大一块资金黑洞 · 医保与奥巴马医保"
+      },
+      "headline": {
+        "en": "Medicaid & Healthcare Account for the Largest Chunk of That $192B/Yr Siphon — X-Ray Every Dollar",
+        "zh": "这 $1,920 亿跨州抽血里，最大的一块正是医保与白卡（Medicaid）——立即解剖每一块钱的去向"
+      },
+      "desc": {
+        "en": "See how ObamaCare’s 90% uncapped FMAP match, 80/20 MLR monopoly rules, 2.5x–3x hospital cost-shifting, administrative coding traps, and $250k street-violence trauma ICUs inflate family plans to $28,000/yr.",
+        "zh": "点击进入医保账单解剖室，拆解奥巴马医保 90% 无上限配套、80/20 垄断魔咒、医院 2.5–3 倍商业加价、行政编码陷阱与 $25万 街头暴力创伤 ICU 如何把家庭医保推上 $28,000/年："
+      },
+      "ctaLabel": {
+        "en": "NYC & LA Healthcare & ObamaCare Cost X-Ray",
+        "zh": "进入解剖：NYC & LA 医保与奥巴马医保账单 X 光"
+      }
     }
   ],
   "shareCard": {

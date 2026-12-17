@@ -1,0 +1,809 @@
+{
+  "id": "insurance-cost-xray",
+  "meta": {
+    "version": "2026.1",
+    "updatedAt": "2026-12-17",
+    "llmSources": "Insurance Information Institute (III), NAIC Auto & Homeowners Data, U.S. Chamber ILR Nuclear Verdicts Report, NYS DFS, Florida OIR Property Insurance Stability Report, CA Dept. of Insurance"
+  },
+  "theme": {
+    "accent": "purple",
+    "icon": "🛡️"
+  },
+  "badge": {
+    "en": "AUTO, HOME & SHOP INSURANCE X-RAY",
+    "zh": "车险 · 房屋险 · 商业险账单解剖"
+  },
+  "title": {
+    "en": "AUTO, HOME & SHOP INSURANCE COST X-RAY: WHY DO ZERO-CLAIM FAMILIES PAY $7,000–$12,000+/YR?",
+    "zh": "车险、房屋险与小店商业险解剖室：为什么零出险家庭照样年年暴涨？"
+  },
+  "footerNote": {
+    "en": "Primary Sources: Insurance Information Institute (III) · NAIC · U.S. Chamber ILR Tort Reports · NYS DFS · Florida OIR · CA Dept. of Insurance",
+    "zh": "官方权威数据源：美国保险信息研究所(III) · NAIC · 美国商会侵权诉讼报告 · NYS DFS · 佛州保险监管局(OIR) · 加州保险局"
+  },
+  "views": {
+    "default": "ny_nj",
+    "options": [
+      {
+        "id": "ny_nj",
+        "label": {
+          "en": "🗽 NY / NJ Metro",
+          "zh": "🗽 纽约 / 新泽西大都会"
+        }
+      },
+      {
+        "id": "fl_ca",
+        "label": {
+          "en": "🌴 Florida & California",
+          "zh": "🌴 佛罗里达 & 加州"
+        }
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "showViewSwitcher": true,
+      "headline": {
+        "en": "Why Do Clean-Record Drivers & Law-Abiding Homeowners Get Hit With 20%–45% Annual Insurance Hikes?",
+        "zh": "零事故好司机、老实自住房东和社区小老板，为什么每年收到暴涨 20%–45% 的保费账单？"
+      },
+      "sub": {
+        "en": "Even if you never file a single claim, your auto, home, and small-business BOP premiums sit inside shared ZIP-code and state risk pools. Inspect the 6 parallel siphons below to see how billboard personal-injury tort lawsuits, uninsured drivers, unchecked street theft, litigation-driven roof fraud, and global reinsurance spikes turn your insurance policy into a hidden shadow tax.",
+        "zh": "哪怕你十年零出险、一分钱理赔没拿过，你的车险、房屋险与小店商业险（BOP）依然和整个邮编及全州风险池捆绑在一起。点击下方六大并行吸金管道，看清广告牌律师天价滥诉、无保险撞车、零元购盗窃与再保险危机如何把你的保单变成每年 $7,000–$12,000+ 的隐形重税。"
+      }
+    },
+    {
+      "type": "radial-xray",
+      "defaultRayId": "tort",
+      "hint": {
+        "en": "CLICK ANY PARALLEL DRAIN BELOW TO INSPECT TORT, THEFT & ZIP-POOL NUMBERS 👇",
+        "zh": "点击下方任意放射管道，拆解广告牌滥诉、盗窃风险池与官方数据出处 👇"
+      },
+      "resetLabel": {
+        "en": "Show All 6 Drains",
+        "zh": "显示全部 6 条管道"
+      },
+      "hub": {
+        "top": {
+          "en": "100% PROPERTY & AUTO POOL",
+          "zh": "100% 车险·房险·商险池"
+        },
+        "mid": {
+          "en": "$7k–$12k / Yr",
+          "zh": "$7千–$1.2万 / 年"
+        },
+        "sub": {
+          "en": "Auto + Home + Shop BOP",
+          "zh": "车险 + 房屋险 + 商业险"
+        },
+        "bot": {
+          "en": "6 PARALLEL DRAINS",
+          "zh": "六大并行涨价黑洞"
+        }
+      },
+      "geometry": [
+        { "id": "tort", "stroke": "#a855f7", "fill": "#1e1530", "tagFill": "#d8b4fe", "bodyFill": "#e9d5ff", "statFill": "#c084fc", "line": [550, 310, 215, 125, 5], "rect": [25, 42, 330, 122], "pct": 24 },
+        { "id": "uninsured", "stroke": "#ec4899", "fill": "#2a1226", "tagFill": "#f9a8d4", "bodyFill": "#fbcfe8", "statFill": "#f472b6", "line": [550, 310, 885, 125, 5], "rect": [745, 42, 330, 122], "pct": 16 },
+        { "id": "theft", "stroke": "#ef4444", "fill": "#2b1117", "tagFill": "#fca5a5", "bodyFill": "#fecaca", "statFill": "#f87171", "line": [550, 310, 885, 495, 5], "rect": [745, 456, 330, 122], "pct": 14 },
+        { "id": "reinsurance", "stroke": "#f59e0b", "fill": "#291d0e", "tagFill": "#fde68a", "bodyFill": "#fef3c7", "statFill": "#fbbf24", "line": [550, 310, 215, 495, 5], "rect": [25, 456, 330, 122], "pct": 14 },
+        { "id": "bop", "stroke": "#f97316", "fill": "#2a160c", "tagFill": "#fdba74", "bodyFill": "#ffedd5", "statFill": "#fb923c", "line": [550, 225, 550, 145, 4.5], "rect": [390, 18, 320, 114], "pct": 10 },
+        { "id": "payout", "stroke": "#10b981", "fill": "#0c261d", "tagFill": "#6ee7b7", "bodyFill": "#d1fae5", "statFill": "#34d399", "line": [550, 395, 550, 475, 6], "rect": [390, 486, 320, 114], "pct": 22 }
+      ],
+      "rays": {
+        "tort": {
+          "stage": "RAY 1 · BILLBOARD TORT LAWSUITS & NUCLEAR VERDICTS (~24%)",
+          "title": {
+            "en": "Billboard Trial Lawyers, Staged Crashes & Nuclear Verdicts ($4,200+/Household US Tort Tax)",
+            "zh": "高速广告牌律师、碰瓷诈保与天价陪审团裁决（全美每户隐形诉讼税 $4,200+/年）"
+          },
+          "svgLabel": {
+            "tag": { "en": "RAY 1 · TORT LAWSUITS (~24%)", "zh": "管道 1 · 天价侵权滥诉 (~24%)" },
+            "title": { "en": "Billboard Lawyers & Nuclear Verdicts", "zh": "广告牌律师与天价诉讼" },
+            "line1": { "en": "• 33%–40% trial-lawyer contingency cut", "zh": "• 律师抽成 33%–40%，鼓励夸大索赔" },
+            "line2": { "en": "• Third-party litigation funding boom", "zh": "• 华尔街基金注资诉讼推高赔付数倍" },
+            "stat": { "en": "▶ $529B/Yr U.S. Tort Tax ($4,200/Home)", "zh": "▶ 全美年诉讼成本 $5,290亿 ($4,200/户)" }
+          },
+          "views": {
+            "ny_nj": {
+              "nums": {
+                "en": [
+                  "U.S. Tort Tax Hits $529B/Yr: U.S. Chamber ILR calculates the U.S. tort system costs ~$4,200 per household every year—with NY ranked #1 highest tort cost per household nationwide (~$6,500+/yr).",
+                  "NY Scaffold Law (Labor Law §240) & Slip-and-Fall Machine: Absolute-liability rules make NY commercial property & construction liability insurance 2x–3x higher than neighboring states.",
+                  "Staged No-Fault Auto Fraud Rings: NY’s $50,000 no-fault PIP pool attracts organized staged-crash and medical-mill rings—billed directly to every clean-record driver in Brooklyn, Queens, and NJ."
+                ],
+                "zh": [
+                  "全美诉讼税高达 $5,290 亿/年：美国商会 ILR 测算，全美侵权诉讼体系相当于每户每年交 $4,200 隐形税——其中纽约州高居全美第一（每户超 $6,500/年）。",
+                  "纽约《脚手架法》与滑倒滥诉机器：绝对责任条款让纽约商铺与工程责任险比邻州贵 2–3 倍，房东和老板防不胜防。",
+                  "有组织无过错车险（No-Fault PIP）诈保团伙：纽约 $50,000 无过错医疗池催生大量假撞车与诊所套现链条，坏账全摊到布鲁克林、皇后区和新泽西好司机保单上。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Highway billboard trial lawyers and Wall Street litigation funders bankroll massive bodily-injury lawsuits.",
+                  "2. Insurers face $10M+ 'nuclear verdicts' and settle inflated soft-tissue claims to avoid courtroom roulette.",
+                  "3. Carriers pass every dollar of legal defense and settlement inflation directly onto your semi-annual renewal."
+                ],
+                "zh": [
+                  "1. 高速广告牌律师与对冲基金联手批量资助人身伤害与滑倒诉讼。",
+                  "2. 保险公司畏惧千万级“核弹裁决”，被迫对注水理赔妥协和解。",
+                  "3. 律师费与和解金全部打入精算模型，每半年直接涨在你的续保单上。"
+                ]
+              },
+              "sourceIds": ["us_chamber_nuclear_verdicts", "nys_dfs_auto_insurance_fraud_data", "iii_auto_home_rates"]
+            },
+            "fl_ca": {
+              "nums": {
+                "en": [
+                  "Florida Lawsuit Explosion (Before 2023 Tort Reform): Florida accounted for ~9% of U.S. homeowner claims yet generated nearly 79% of all U.S. homeowner insurance lawsuits—driving 6+ carriers into insolvency.",
+                  "California Nuclear Auto Verdicts: Rising bodily-injury minimums and aggressive trial-bar litigation pushed LA/Bay Area full-coverage auto premiums up +35%–50% since 2021.",
+                  "Attorney Fees Consume 33%–40%: Injured claimants often wait years while contingency fees and medical liens swallow half the payout."
+                ],
+                "zh": [
+                  "佛州诉讼风暴（2023 改革前）：佛州仅占全美房屋险理赔量的约 9%，却制造了全美近 79% 的房屋险诉讼，直接逼垮 6 家以上保险公司！",
+                  "加州天价车祸裁决：激进的诉讼环境与理赔通胀推动洛杉矶与湾区全险车险自 2021 年暴涨 +35%–50%。",
+                  "律师抽成吞掉 33%–40%：真正受害人苦等数年，近半赔款流进了律师事务所与医疗留置权口袋。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Assignment-of-Benefits (AOB) and one-way attorney fee rules turned minor roof wear into $100k+ lawsuits.",
+                  "2. Regional insurers collapsed or exited FL and CA, concentrating remaining customers into state-backed pools.",
+                  "3. Even homeowners who never filed a claim saw premiums double from $2,400 to $5,200+/yr."
+                ],
+                "zh": [
+                  "1. 屋顶权益转让（AOB）与单向律师费条款把轻微屋顶磨损变成十万美元起诉生意。",
+                  "2. 区域保险公司成批破产撤离佛州和加州，幸存公司大幅提价自保。",
+                  "3. 零出险老实房东的年保费照样从 $2,400 翻倍飙到 $5,200+。"
+                ]
+              },
+              "sourceIds": ["fl_oir_property", "us_chamber_nuclear_verdicts", "ca_doi_home_insurance"]
+            }
+          }
+        },
+        "uninsured": {
+          "stage": "RAY 2 · UNINSURED & UNDERINSURED MOTORISTS (~16%)",
+          "title": {
+            "en": "Hit-and-Run & Uninsured Drivers: Lawful Policyholders Pay Twice",
+            "zh": "无保险驾驶与肇事逃逸：守法买保险的人替违法者交两份钱"
+          },
+          "svgLabel": {
+            "tag": { "en": "RAY 2 · UNINSURED DRIVERS (~16%)", "zh": "管道 2 · 无保险驾驶 (~16%)" },
+            "title": { "en": "Ghost Plates & Hit-and-Run Shift", "zh": "假牌照与肇事逃逸转嫁" },
+            "line1": { "en": "• ~1 in 7 US drivers carries $0 insurance", "zh": "• 全美约 1/7 司机裸奔零保险上路" },
+            "line2": { "en": "• Fake paper tags evade tolls & police", "zh": "• 假临时牌照逃费、肇事逃逸零追责" },
+            "stat": { "en": "▶ You Buy Coverage for Their Wreck", "zh": "▶ 守法司机被迫加买 UM/UIM 兜底" }
+          },
+          "views": {
+            "ny_nj": {
+              "nums": {
+                "en": [
+                  "Ghost Plates & Fake Paper Tags Epidemic: Tens of thousands of unregistered vehicles with fake paper plates roam NYC & NJ highways—paying $0 tolls and $0 insurance.",
+                  "Mandatory UM/UIM Surcharge: Because uninsured/underinsured drivers cannot pay when they rear-end you, you must pay extra UM/UIM premiums just to protect your own family.",
+                  "NJ & NY Auto Average $2,800–$4,200/Yr: Urban ZIP codes in Brooklyn, Bronx, Newark, and Jersey City pay nearly 2x the national average."
+                ],
+                "zh": [
+                  "假牌照（Ghost Plates）横行：数以万计挂假临时纸牌的黑车在纽约和新泽西高速裸奔——不交过桥费、不买车险、撞车就跑。",
+                  "强制自掏 UM/UIM 附加险：因为对方没保险赔不起，守法车主被迫多花钱买“无保险对方险”替违法者擦屁股。",
+                  "NY & NJ 车险均价 $2,800–$4,200/年：布鲁克林、布朗克斯、纽瓦克与泽西市等邮编区保费近乎全美均值两倍。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Lax traffic stops and non-prosecution let ghost-plate and uninsured cars multiply on metro roads.",
+                  "2. When an uninsured driver causes a crash or flees, the victim’s own insurer absorbs the entire loss.",
+                  "3. Every law-abiding commuter in the same ZIP code pays higher UM/UIM and collision rates."
+                ],
+                "zh": [
+                  "1. 路面执法松懈让假牌照和无保险车辆大行其道。",
+                  "2. 无保险车肇事逃逸后，受害者的保险公司被迫全额兜底赔付。",
+                  "3. 同邮编所有老实交保费的通勤族一起分摊涨价账单。"
+                ]
+              },
+              "sourceIds": ["iii_auto_home_rates", "naic_auto_insurance", "nys_dfs_auto_insurance_fraud_data"]
+            },
+            "fl_ca": {
+              "nums": {
+                "en": [
+                  "Florida ~16%–20% & California ~17% Uninsured Rate: Nearly 1 in 5 vehicles on South Florida and Southern California freeways carries zero liability coverage.",
+                  "Hit-and-Run Epidemic in LA: Unchecked hit-and-run collisions force lawful drivers to pay steep collision deductibles and face surcharges.",
+                  "Cross-Subsidy Built Into Every Policy: Compliant families subsidize both the wrecks and the unpaid ER bills of uninsured drivers."
+                ],
+                "zh": [
+                  "佛州约 16%–20%、加州约 17% 无保险率：南佛州与南加州高速上几乎每 5 辆车就有 1 辆零保险裸奔。",
+                  "洛杉矶肇事逃逸高发：守法司机被撞后对方逃逸，只能走自己全险、掏高额免赔额还可能被涨保费。",
+                  "每张保单都藏着交叉补贴：守法家庭同时替无保险者的车祸修车费和急诊账单埋单。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. High premiums push marginal drivers to drop coverage while penalties remain rarely enforced.",
+                  "2. Uninsured wrecks spike claim losses inside metro risk pools.",
+                  "3. Insurers raise rates again on the shrinking pool of compliant drivers—a classic death spiral."
+                ],
+                "zh": [
+                  "1. 保费高企叠加执法缺位，越来越多违规司机直接弃保裸奔。",
+                  "2. 无保险事故推高大都会理赔亏损。",
+                  "3. 保险公司只能向剩下的守法投保人继续加价，形成恶性死亡螺旋。"
+                ]
+              },
+              "sourceIds": ["iii_auto_home_rates", "naic_auto_insurance", "ca_doi_home_insurance"]
+            }
+          }
+        },
+        "theft": {
+          "stage": "RAY 3 · ZIP-CODE THEFT, CAR BREAK-INS & SQUATTERS (~14%)",
+          "title": {
+            "en": "Zero-Deterrence Crime Tax: Car Thefts, Catalytic Converters & Squatter Damage",
+            "zh": "零威慑治安税：盗车、偷三元催化器与“租霸”破坏直接写进邮编费率"
+          },
+          "svgLabel": {
+            "tag": { "en": "RAY 3 · ZIP CRIME & THEFT (~14%)", "zh": "管道 3 · 邮编盗窃治安税 (~14%)" },
+            "title": { "en": "Car Theft, Vandalism & Squatters", "zh": "偷车砸窗与租霸破坏" },
+            "line1": { "en": "• Organized auto & airbag theft rings", "zh": "• 有组织偷车、偷气囊与三元催化器" },
+            "line2": { "en": "• 18-mo squatter damage billed to ZIP", "zh": "• 租霸破坏与入室盗窃推高同邮编房险" },
+            "stat": { "en": "▶ Soft-on-Crime = Higher Comp Rates", "zh": "▶ 治安放水 ➔ 守法邻居年年涨保费" }
+          },
+          "views": {
+            "ny_nj": {
+              "nums": {
+                "en": [
+                  "NYC Home Insurance Averages $3,295/Yr ($3,500–$5,000+ for 2-Family Homes): Break-ins, vandalism, and 12–18 month HSTPA squatter eviction delays drive massive property losses.",
+                  "Comprehensive Auto Theft Surge: Organized rings stealing Hondas, Kias, wheels, and airbags walk out on cashless bail—driving comprehensive premiums up +30%–60%.",
+                  "ZIP-Code Collective Punishment: Insurers price by neighborhood loss ratio, forcing law-abiding families to pay for repeat thieves released without bail."
+                ],
+                "zh": [
+                  "纽约房屋险均价飙至 $3,295/年（两家庭普遍 $3,500–$5,000+）：入室盗窃、破坏及 12–18 个月驱逐租霸僵局造成巨额房产损毁。",
+                  "偷车与偷配件暴涨：专偷本田气囊、轮胎与整车的团伙当天零保释获释，推高全车盗抢险（Comprehensive）+30%–60%。",
+                  "邮编连坐定价：保险精算按邮编赔付率定价，守法良民被迫替零保释惯犯买单。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Cashless bail and juvenile release policies reduce street theft penalties to near $0.",
+                  "2. Auto/property theft claims surge across targeted urban & suburban commuter ZIP codes.",
+                  "3. Carriers apply blanket ZIP-code surcharges to every homeowner and car owner in the area."
+                ],
+                "zh": [
+                  "1. 无现金保释与轻判政策让偷车和破坏公物几乎零成本。",
+                  "2. 城市及通勤郊区邮编盗抢理赔额直线飙升。",
+                  "3. 保险公司对整个邮编区统一上调费率，守法家庭无处可逃。"
+                ]
+              },
+              "sourceIds": ["nys_dfs_auto_insurance_fraud_data", "iii_auto_home_rates", "naic_auto_insurance"]
+            },
+            "fl_ca": {
+              "nums": {
+                "en": [
+                  "California Smash-and-Grab & Catalytic Theft Wave: Years of weakened theft prosecution (Prop 47 era) made CA #1 in auto & catalytic converter theft claims.",
+                  "Repair Inflation + Parts Theft: Modern bumper sensors and stolen catalytic converters turn minor thefts into $4,000–$8,000 claims.",
+                  "Insurer Pullbacks: Major carriers tightened underwriting or halted new policies in high-loss CA & FL ZIP codes."
+                ],
+                "zh": [
+                  "加州砸车盗窃与偷三元催化器浪潮：长期轻判纵容让加州稳居全美偷车与三元催化器理赔榜首。",
+                  "传感器与维修通胀：现代车头雷达与三元催化器被盗一次就是 $4,000–$8,000 理赔。",
+                  "保险公司大撤退：多家头部保险商收紧核保甚至暂停加州与佛州高损邮编新单。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Organized theft crews target suburban driveways and shopping plazas with minimal arrest deterrence.",
+                  "2. Comprehensive claim severity doubles due to sensor-packed parts and labor inflation.",
+                  "3. Families pay higher deductibles and steeper renewal rates just to keep basic coverage."
+                ],
+                "zh": [
+                  "1. 有组织盗窃团伙专挑社区车道与商圈下手，几乎不受威慑。",
+                  "2. 精密配件与人工通胀令单次盗抢理赔额翻倍。",
+                  "3. 普通家庭被迫接受更高免赔额和更贵保费。"
+                ]
+              },
+              "sourceIds": ["iii_auto_home_rates", "ca_doi_home_insurance", "naic_auto_insurance"]
+            }
+          }
+        },
+        "reinsurance": {
+          "stage": "RAY 4 · INFLATION, REBUILDING COSTS & REINSURANCE (~14%)",
+          "title": {
+            "en": "Monetary Inflation + Reinsurance Shock + Price-Control Distortions",
+            "zh": "货币通胀、重建成本飙升与再保险危机（叠加价格管制反噬）"
+          },
+          "svgLabel": {
+            "tag": { "en": "RAY 4 · INFLATION & REINS (~14%)", "zh": "管道 4 · 通胀与再保险 (~14%)" },
+            "title": { "en": "Repair Inflation & Reinsurance", "zh": "修车重建通胀与再保险" },
+            "line1": { "en": "• Repair parts & labor up +40% since 2020", "zh": "• 2020 以来修车与建材人工暴涨 +40%" },
+            "line2": { "en": "• Global reinsurance hikes hit every state", "zh": "• 全球再保险涨价无差别波及全美 50 州" },
+            "stat": { "en": "▶ $36T Debt Inflation = Permanently Higher", "zh": "▶ $36万亿印钞通胀推高所有重置保额" }
+          },
+          "views": {
+            "ny_nj": {
+              "nums": {
+                "en": [
+                  "Rebuild & Auto Body Costs +40% Since 2020: Deficit-fueled inflation hiked lumber, roofing, skilled trades, and ADAS bumper repair costs—forcing higher insured replacement values.",
+                  "Global Reinsurance Spillover: Catastrophe losses in CA/FL raise global reinsurance rates charged to NY and NJ home insurers too.",
+                  "Slow Rate Approvals Create Sudden Shocks: Multi-year regulatory freezes followed by sudden +15%–25% catch-up hikes blindside household budgets."
+                ],
+                "zh": [
+                  "2020 年以来重建与修车成本暴涨 +40%：赤字印钞通胀推高建材、屋顶人工与雷达保险杠维修费，迫使房屋重置保额大幅上调。",
+                  "全球再保险连坐溢出：加州山火与佛州飓风推高全球再保险费率，纽约和新泽西房东跟着一起涨价。",
+                  "监管延迟导致断崖式补涨：保费压制后往往迎来 +15%–25% 一次性猛涨，令家庭预算措手不及。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. $36T+ federal deficit spending inflates construction labor, building materials, and auto repair parts.",
+                  "2. Every fender-bender or kitchen leak now costs 40%–50% more to settle than in 2019.",
+                  "3. Reinsurers reprice nationwide risk pools, raising base rates even in low-disaster suburbs."
+                ],
+                "zh": [
+                  "1. $36 万亿+联邦赤字推高建材、装修人工与汽车配件价格。",
+                  "2. 同一次小剐蹭或管道漏水，如今赔付成本比 2019 年贵 40%–50%。",
+                  "3. 全球再保险公司统一调高全美费率，连无灾郊区家庭也难幸免。"
+                ]
+              },
+              "sourceIds": ["iii_auto_home_rates", "naic_auto_insurance", "u_s_treasury_fiscal_data_debt_to_the_pen"]
+            },
+            "fl_ca": {
+              "nums": {
+                "en": [
+                  "California Prop 103 Price Controls Backfired: Blocking insurers from pricing forward wildfire risk caused State Farm, Allstate, and others to halt new CA policies—dumping 450,000+ homes into the costly FAIR Plan.",
+                  "Florida Property Average $5,200+/Yr: Reinsurance spikes + historical roof-litigation abuse pushed FL home insurance to 2.5x–3x the national average.",
+                  "Zero-State-Tax Relocators Still Hit: Families fleeing NY/CA taxes to FL immediately confront $5k–$9k/yr property insurance bills."
+                ],
+                "zh": [
+                  "加州 Prop 103 价格管制反噬：强行禁止保险商按前瞻山火风险定价，逼走 State Farm、Allstate 等巨头，45 万+家庭被迫挤进昂贵的州保底计划（FAIR Plan）。",
+                  "佛州房险均价 $5,200+/年：再保险暴涨叠加历史屋顶滥诉，让佛州房险高达全美均价 2.5–3 倍。",
+                  "逃离州税也逃不掉保单暴击：从 NY/CA 搬到免税佛州的家庭，立刻撞上 $5,000–$9,000/年房屋险墙。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Price controls and litigation abuse drive private insurers out of competitive markets.",
+                  "2. State insurers of last resort (Citizens / FAIR Plan) swell with underpriced risk—backed by future taxpayer assessments.",
+                  "3. Working homeowners pay $5,000–$10,000/yr while getting worse deductibles and thinner coverage."
+                ],
+                "zh": [
+                  "1. 价格管制与滥诉逼走私营竞争保险商。",
+                  "2. 州保底池（Citizens / FAIR Plan）规模膨胀，缺口最终仍由全体投保人附加费分摊。",
+                  "3. 普通房东掏着 $5,000–$10,000/年天价保费，保障却越来越薄。"
+                ]
+              },
+              "sourceIds": ["fl_oir_property", "ca_doi_home_insurance", "iii_auto_home_rates"]
+            }
+          }
+        },
+        "bop": {
+          "stage": "RAY 5 · SMALL BUSINESS BOP & PREMISES LIABILITY (~10%)",
+          "title": {
+            "en": "Restaurant, Salon & Retail BOP Squeeze: One $5 Brawl Kills a Year's Profit",
+            "zh": "餐馆、美甲店与小零售商业险（BOP）绞杀：一桩 $5 冲突亏掉一年利润"
+          },
+          "svgLabel": {
+            "tag": { "en": "RAY 5 · SHOP BOP & LIABILITY (~10%)", "zh": "管道 5 · 小店商业险绞杀 (~10%)" },
+            "title": { "en": "Shoplifting & Slip-and-Fall Suits", "zh": "零元购与门店滑倒诉讼" },
+            "line1": { "en": "• +20%–35%/yr BOP & workers' comp hikes", "zh": "• 商业险与劳工险年涨 +20%–35%" },
+            "line2": { "en": "• $25k+ legal defense even if owner wins", "zh": "• 哪怕店主胜诉，律师费也先亏 $2.5万+" },
+            "stat": { "en": "▶ Crushes 5%–10% Main Street Margins", "zh": "▶ 吞噬小店主仅有的 5%–10% 利润" }
+          },
+          "views": {
+            "ny_nj": {
+              "nums": {
+                "en": [
+                  "2018 Brooklyn Salon Warning: A $5 service dispute escalated into a storefront brawl—costing the law-abiding shop owners $30,000+ in legal & security fallout.",
+                  "Commercial BOP Up +20%–35%: Small NYC & NJ restaurants, groceries, and salons face relentless premises-liability, liquor-liability, and workers' comp renewals.",
+                  "Every Hiked Shop Policy Hits Your Grocery Bill: Small businesses with 5%–10% margins have no choice but to raise menu and retail prices."
+                ],
+                "zh": [
+                  "2018 布鲁克林美甲店前车之鉴：一桩 $5 逃单冲突令守法店主背上 $30,000+ 法律与安保代价。",
+                  "商业综合险（BOP）暴涨 +20%–35%：纽约与新泽西小餐馆、杂货店和理发店年年面对场地责任险与劳工险猛涨。",
+                  "小店保费最终全加在你的菜价里：只有 5%–10% 微薄利润的实体小店别无选择，只能全面涨价。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Repeat shoplifters and sidewalk slip-and-fall plaintiffs target small immigrant-owned storefronts.",
+                  "2. Insurers hike commercial BOP premiums or drop coverage after a single nuisance claim.",
+                  "3. Shops raise prices or close—turning thriving neighborhoods into boarded-up food deserts."
+                ],
+                "zh": [
+                  "1. 零元购惯犯与滑倒碰瓷诉讼专盯社区移民小商铺下手。",
+                  "2. 只要出现一次滋扰索赔，商业险立刻大涨甚至拒保。",
+                  "3. 小店被迫涨价或关门，社区商业街逐渐空心化。"
+                ]
+              },
+              "sourceIds": ["us_chamber_nuclear_verdicts", "nys_dfs_auto_insurance_fraud_data", "iii_auto_home_rates"]
+            },
+            "fl_ca": {
+              "nums": {
+                "en": [
+                  "ADA Drive-By & PAGA Litigation in CA: Small California shops face serial technical lawsuits alongside soaring commercial property and liability rates.",
+                  "Retail Shrink Passed Straight to Consumers: Organized retail theft forces pharmacies and grocers to lock shelves behind plexiglass and hike prices.",
+                  "Commercial Property Reinsurance Shock in FL: Strip-mall insurance surcharges flow directly into NNN (triple-net) commercial rents."
+                ],
+                "zh": [
+                  "加州 ADA 碰瓷与 PAGA 劳工滥诉：加州小商铺在面对商业险暴涨的同时，还要应对职业原告团伙的连环技术诉讼。",
+                  "零售盗窃损耗直接转嫁给消费者：有组织零元购逼得超市把牙膏和洗衣液全锁进玻璃柜并涨价。",
+                  "佛州商铺财产险暴涨通过 NNN 租约直接转嫁给租户小老板。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Serial litigation and retail theft spike commercial loss ratios across strip malls and downtowns.",
+                  "2. Landlords pass commercial insurance hikes onto shopkeepers through triple-net (NNN) leases.",
+                  "3. Working families pay higher prices for every haircut, meal, and grocery basket."
+                ],
+                "zh": [
+                  "1. 连环滥诉与零元购推高商业地产赔付率。",
+                  "2. 房东通过 NNN 商业租约把暴涨的保费全数转嫁给小店主。",
+                  "3. 普通家庭理发、下馆子和买菜全面变贵。"
+                ]
+              },
+              "sourceIds": ["us_chamber_nuclear_verdicts", "ca_doi_home_insurance", "fl_oir_property"]
+            }
+          }
+        },
+        "payout": {
+          "stage": "RAY 6 · ACTUAL HONEST CLAIM PROTECTION (~22%)",
+          "title": {
+            "en": "Actual Storm, Fire & Honest Accident Protection for Compliant Families",
+            "zh": "真正用于保障守法家庭意外火灾、暴风雪与正常事故理赔的部分"
+          },
+          "svgLabel": {
+            "tag": { "en": "RAY 6 · HONEST CLAIMS (~22%)", "zh": "管道 6 · 正常灾害理赔 (~22%)" },
+            "title": { "en": "Actual Storm & Accident Relief", "zh": "真正的灾害与意外保障" },
+            "line1": { "en": "• Genuine weather, fire & crash repairs", "zh": "• 真正用于守法家庭火灾、暴风与意外" },
+            "line2": { "en": "• Squeezed by higher deductibles ($2.5k+)", "zh": "• 被迫搭配更高免赔额（$2,500+）" },
+            "stat": { "en": "▶ You Pay More Yet Fear Filing Claims", "zh": "▶ 交最贵的保费，却不敢轻易报险" }
+          },
+          "views": {
+            "ny_nj": {
+              "nums": {
+                "en": [
+                  "Punished for Using Your Own Policy: Because risk pools are strained by fraud and litigation, honest homeowners fear filing a legitimate $5,000 claim lest their policy get non-renewed.",
+                  "Deductibles Creeping Up to $2,500–$5,000: Families pay 2x the premiums of 2018 while self-insuring smaller repairs out of pocket."
+                ],
+                "zh": [
+                  "买了天价保险却不敢用：由于风险池被诈保和滥诉透支，老实房东连正常的 $5,000 理赔都不敢报，生怕明年被拒保。",
+                  "免赔额一路涨到 $2,500–$5,000：保费比 2018 年贵了一倍，小修小补却全靠自己掏腰包。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Tort abuse, uninsured drivers, and theft consume the majority of every premium dollar.",
+                  "2. Honest policyholders are left with high deductibles and non-renewal threats.",
+                  "3. Restoring deterrence and tort reform is the only way to bring auto and home premiums back to earth."
+                ],
+                "zh": [
+                  "1. 侵权滥诉、无保险驾驶和盗窃吞噬了保单的绝大部分资金。",
+                  "2. 守法投保人被迫承受高免赔额与拒保威胁。",
+                  "3. 唯有恢复治安威慑与遏制天价滥诉，车险与房险才能回归合理价位。"
+                ]
+              },
+              "sourceIds": ["iii_auto_home_rates", "naic_auto_insurance"]
+            },
+            "fl_ca": {
+              "nums": {
+                "en": [
+                  "2%–5% Hurricane/Wildfire Percentage Deductibles: On a $600,000 home, a 2%–5% catastrophe deductible means $12,000–$30,000 out-of-pocket BEFORE insurance pays $1.",
+                  "Tort Reform Works When Passed: After Florida curbed AOB & one-way attorney fee abuse in 2023, new insurers finally began re-entering the state and stabilizing rates."
+                ],
+                "zh": [
+                  "2%–5% 飓风/山火比例免赔额：$60 万的房子遇到灾害要先自掏 $12,000–$30,000，保险公司才开始赔第一块钱。",
+                  "证据证明改革有效：佛州 2023 年立法叫停单向律师费与 AOB 滥诉后，新保险公司开始重返市场、费率逐步企稳。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Eliminating one-way attorney fee incentives immediately slashes frivolous property lawsuits.",
+                  "2. Allowing forward-looking actuarial pricing restores private insurer competition.",
+                  "3. Lawful families win when insurance returns to pure risk protection instead of a litigation ATM."
+                ],
+                "zh": [
+                  "1. 叫停单向律师费激励后，恶意房屋诉讼断崖式下降。",
+                  "2. 恢复精算定价自由，吸引私营保险公司重返竞争。",
+                  "3. 让保险回归纯粹风险保障、不再充当律师提款机，守法家庭才能真正减负。"
+                ]
+              },
+              "sourceIds": ["fl_oir_property", "iii_auto_home_rates"]
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "pipeline-tabs",
+      "badge": {
+        "en": "HOW YOUR PREMIUM GETS HIJACKED // TWO PARALLEL MACHINES",
+        "zh": "拆解保费翻倍的两台抽血机 // 法律滥诉 + 治安连坐"
+      },
+      "title": {
+        "en": "Why Clean-Record Drivers & Homeowners Keep Paying More Every 6 Months",
+        "zh": "为什么你十年零出险，车险与房屋险还是每半年涨一次？"
+      },
+      "tabs": [
+        {
+          "id": "tort_machine",
+          "tone": "rose",
+          "label": {
+            "en": "⚖️ Machine A: Billboard Tort Lawsuits & Litigation Funding",
+            "zh": "⚖️ 抽血机 A：广告牌律师滥诉与基金注资套利"
+          },
+          "bannerBadge": {
+            "en": "TORT INFLATION PIPELINE // HOW A $4,200/YR HIDDEN LITIGATION TAX HITS EVERY HOME",
+            "zh": "天价侵权诉讼流水线 // 全美每户每年 $4,200 隐形诉讼税是怎么来的"
+          },
+          "summary": {
+            "en": "Every highway personal-injury billboard you drive past is funded out of your auto, home, and small-business premiums—with trial lawyers taking 33%–40% off the top.",
+            "zh": "你在高速路边看到的每一块天价车祸律师广告牌，广告费最终都出自你的车险、房险和小店保单——律师张口抽走 33%–40%。"
+          },
+          "steps": [
+            {
+              "num": "01",
+              "title": { "en": "Wall Street Litigation Funders Bankroll Mass Lawsuits", "zh": "第一步：资本基金批量注资人体伤害与滑倒起诉" },
+              "desc": {
+                "en": "Third-party hedge funds finance personal-injury law firms in exchange for a cut of massive settlements—turning ordinary fender-benders into high-stakes courtroom jackpots.",
+                "zh": "第三方对冲基金给律所提供诉讼本金并按赔款分成，把普通追尾和小滑倒包装成动辄百万的法庭彩票。"
+              },
+              "stat": { "en": "U.S. tort cost: $529B/yr (~$4,200 per household; $6,500+ in NY)", "zh": "全美年诉讼成本 $5,290 亿（每户 $4,200；纽约州超 $6,500）" }
+            },
+            {
+              "num": "02",
+              "title": { "en": "No-Fault PIP & Medical Lien Mills Inflate Bills 5x", "zh": "第二步：无过错医疗池与律师合作诊所虚报 5 倍账单" },
+              "desc": {
+                "en": "Plaintiff-friendly clinics bill inflated MRI and chiropractic charges on medical liens—multiplying 'economic damages' to justify multi-million-dollar pain-and-suffering demands.",
+                "zh": "律师关联诊所开出虚高核磁共振与理疗账单，成倍放大“医疗损失基数”以索要数百万精神损害赔偿。"
+              },
+              "stat": { "en": "NY No-Fault PIP pool ($50k/person) targeted by organized fraud rings", "zh": "纽约 $5万/人无过错医疗池长期遭有组织碰瓷团伙套现" }
+            },
+            {
+              "num": "03",
+              "title": { "en": "Nuclear Verdicts Force Insurers Into Early Inflated Settlements", "zh": "第三步：千万级“核弹裁决”逼迫保险公司高价妥协" },
+              "desc": {
+                "en": "Facing $10M+ jury awards on commercial trucks, apartments, and storefronts, insurers settle borderline claims for 3x–5x fair value just to avoid courtroom roulette.",
+                "zh": "面对针对卡车、公寓楼与商铺动辄千万的陪审团裁决，保险商被迫以真实损失 3–5 倍的价格破财消灾。"
+              },
+              "stat": { "en": "Commercial auto & BOP liability renewals up +20%–35%/yr", "zh": "商用车险与小店责任险年续保涨幅高达 +20%–35%" }
+            },
+            {
+              "num": "04",
+              "title": { "en": "Every Dollar Flows Back Into Your 6-Month Renewal Bill", "zh": "第四步：每一分和解金与律师费全部打进你的续保单" },
+              "desc": {
+                "en": "Insurance companies don't print money—actuaries spread every settlement, legal defense fee, and fraud loss across compliant policyholders in your state and ZIP code.",
+                "zh": "保险公司不会印钞——精算师把每一笔律师费、天价和解金和诈保坏账全部平摊进本州与同邮编守法投保人的保费里。"
+              },
+              "stat": { "en": "Clean-record families pay +$2,500–$5,000/yr extra for tort abuse", "zh": "零事故守法家庭每年被迫多交 +$2,500–$5,000 诉讼附加成本" }
+            }
+          ]
+        },
+        {
+          "id": "zip_crime_machine",
+          "tone": "amber",
+          "label": {
+            "en": "🚗 Machine B: Uninsured Drivers, ZIP Crime & Price-Control Backfire",
+            "zh": "🚗 抽血机 B：无保险驾驶、邮编盗窃与价格管制反噬"
+          },
+          "bannerBadge": {
+            "en": "RISK-POOL DEATH SPIRAL // HOW ZERO ENFORCEMENT & PRICE CONTROLS BREAK INSURANCE",
+            "zh": "风险池死亡螺旋 // 零执法与行政限价如何把守法家庭逼进天价保单"
+          },
+          "summary": {
+            "en": "When states stop enforcing license-plate/insurance laws and let repeat thieves walk without bail—then cap insurer pricing—carriers flee and honest families eat the fallout.",
+            "zh": "当州府不再严查假牌照与无保险车、零保释纵容偷车贼，随后又行政强压保费不准定价，保险公司只能撤退，守法家庭独自咽下暴涨苦果。"
+          },
+          "steps": [
+            {
+              "num": "01",
+              "title": { "en": "Ghost Plates & Uninsured Cars Multiply With Zero Stops", "zh": "第一步：假牌照与零保险车无人拦查，数量暴增" },
+              "desc": {
+                "en": "Roughly 1 in 7 U.S. drivers (nearly 1 in 5 in FL/CA) carries zero liability insurance, while fake paper tags dodge tolls and hit-and-run cameras across NY & NJ.",
+                "zh": "全美约 1/7（佛州与加州近 1/5）司机裸奔零保险，纽约和新泽西假纸牌黑车肆意逃过桥费与摄像头。"
+              },
+              "stat": { "en": "Lawful drivers pay mandatory UM/UIM surcharges to cover illegal wrecks", "zh": "守法司机被迫额外购买 UM/UIM 险替无保险肇事者兜底" }
+            },
+            {
+              "num": "02",
+              "title": { "en": "Cashless-Bail Auto & Property Theft Spikes ZIP Loss Ratios", "zh": "第二步：零保释偷车、砸窗与租霸破坏推高邮编赔付率" },
+              "desc": {
+                "en": "Organized catalytic-converter, airbag, and car-theft crews walk out hours after arrest, while 18-month eviction freezes let squatters trash rental homes.",
+                "zh": "偷车与偷三元催化器团伙被抓几小时即免保释放，18 个月驱逐拖延让租霸肆意毁房，损失全记在邮编账上。"
+              },
+              "stat": { "en": "NYC 2-family home insurance now $3,500–$5,000+/yr", "zh": "纽约两家庭自住房保费已飙升至 $3,500–$5,000+/年" }
+            },
+            {
+              "num": "03",
+              "title": { "en": "Price Controls Force Private Carriers to Exit (CA FAIR Plan)", "zh": "第三步：强行限价逼走私营保险巨头（加州 FAIR Plan 爆仓）" },
+              "desc": {
+                "en": "When regulators ban forward-looking actuarial pricing (CA Prop 103), major insurers halt new policies—dumping 450,000+ families into expensive state insurers of last resort.",
+                "zh": "监管机构强禁精算定价后，头部保险商干脆停售新单，逼得 45 万+加州家庭挤进昂贵且保障缩水的州保底计划。"
+              },
+              "stat": { "en": "State last-resort pools backstopped by surcharges on ALL policyholders", "zh": "州保底池一旦亏损，全州所有守法投保人还要交特别分摊费" }
+            },
+            {
+              "num": "04",
+              "title": { "en": "Fix: Enforce Plates/Theft + Pass Tort Reform + Free Competition", "zh": "第四步：解药——严打假牌盗窃 + 遏制天价滥诉 + 放开竞争" },
+              "desc": {
+                "en": "Impounding ghost-plate cars, prosecuting repeat theft, ending one-way attorney-fee abuse (as FL finally did in 2023), and allowing open insurer competition immediately stabilizes rates.",
+                "zh": "扣押假牌黑车、严惩盗窃惯犯、废除单向律师费滥诉（佛州 2023 改革已见成效）并恢复市场竞争，保费才能真正止涨回落。"
+              },
+              "stat": { "en": "Tort reform + deterrence = $1,500–$3,000/yr back in family pockets", "zh": "遏制滥诉 + 恢复治安 = 每年为守法家庭省回 $1,500–$3,000" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "badge": {
+        "en": "INSURANCE REALITY CHECK // 4-QUESTION AUDIT",
+        "zh": "保费真相防忽悠测试 // 4 题实战核验"
+      },
+      "title": {
+        "en": "Can You Spot Why Clean-Record Families Keep Getting Hit With 25%+ Insurance Hikes?",
+        "zh": "你能否一眼看穿零事故家庭保费年年暴涨 25%+ 的真正元凶？"
+      },
+      "restartLabel": {
+        "en": "Restart Quiz",
+        "zh": "重新测试"
+      },
+      "completeSummary": {
+        "en": "Insurance is pure math: when politicians tolerate uninsured ghost-plate cars, cashless-bail theft, and $529B/yr in trial-lawyer tort abuse, compliant families pay the entire tab.",
+        "zh": "保险本质是精算数学：政客越纵容假牌照无保险车、零保释偷车与每年 $5,290 亿律师滥诉，老实买保险的家庭就越被扒皮。"
+      },
+      "items": [
+        {
+          "question": {
+            "en": "1. According to the U.S. Chamber ILR tort audit, roughly how much does the U.S. tort lawsuit system cost the average American household each year (and how high is New York)?",
+            "zh": "1. 根据美国商会 ILR 侵权诉讼报告，全美诉讼体系相当于让普通家庭每年承担多少隐形诉讼税（纽约州又高达多少）？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "~$4,200/yr per household nationwide ($6,500+/yr in New York, #1 highest in America)",
+                "zh": "全美每户每年约 $4,200（纽约州高居全美第一，每户超 $6,500/年）"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Less than $50/yr because only billionaires get sued",
+                "zh": "不到 $50/年，因为只有亿万富翁才会被起诉"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Correct! Tort inflation hits every car, home, hospital, and grocery store—costing ~$4,200/household nationwide and $6,500+ in New York.",
+            "zh": "✅ 精准！天价诉讼成本打进了每一张车险、房险、医院账单和超市菜价，全美每户隐形负担约 $4,200/年，纽约州超 $6,500。"
+          }
+        },
+        {
+          "question": {
+            "en": "2. Before Florida's 2023 tort reform, Florida had ~9% of U.S. homeowner claims—what share of all U.S. homeowner insurance lawsuits came from Florida?",
+            "zh": "2. 2023 年佛州侵权改革前，佛州仅占全美房屋险理赔量的约 9%——却制造了全美多大比例的房屋险诉讼？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Nearly 79% of all U.S. homeowner lawsuits—driving 6+ insurers into insolvency",
+                "zh": "高达全美近 79% 的房屋险诉讼——直接逼垮 6 家以上保险公司"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "About 5%, roughly half its claim volume",
+                "zh": "大约 5%，只有理赔量的一半"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Spot on! One-way attorney-fee rules turned minor roof wear into a litigation gold rush until 2023 tort reform finally curbed the abuse.",
+            "zh": "✅ 完全正确！单向律师费条款把屋顶维修变成了诉讼淘金热，直到 2023 改革才开始止血。"
+          }
+        },
+        {
+          "question": {
+            "en": "3. What happened in California when regulators used Prop 103 price controls to block insurers from pricing forward wildfire and inflation risk?",
+            "zh": "3. 加州监管机构动用 Prop 103 强行限价、禁止保险公司按前瞻山火与通胀风险定价后，市场发生了什么？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Major private insurers stopped writing new CA policies, pushing 450,000+ homes into the expensive FAIR Plan",
+                "zh": "头部私营保险公司停售加州新单，45 万+家庭被迫挤进昂贵的州保底计划（FAIR Plan）"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Home insurance dropped by 50% and dozens of new insurers rushed into Los Angeles",
+                "zh": "房屋保费暴跌 50%，数十家新保险公司争先涌入洛杉矶"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Right! Price controls never eliminate risk—they simply destroy private supply and dump homeowners onto taxpayer-backstopped last-resort pools.",
+            "zh": "✅ 命中要害！行政限价消灭不了风险，只会赶走私营竞争者，把房东推入更贵的保底池。"
+          }
+        },
+        {
+          "question": {
+            "en": "4. Why does a zero-claim, safe driver in NYC, NJ, or LA still pay 2x the national average for auto insurance?",
+            "zh": "4. 为什么纽约、新泽西或洛杉矶的十年零事故好司机，车险保费依然高达全美均值的两倍？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Uninsured/ghost-plate drivers (~1 in 7 US drivers), cashless-bail theft, and staged-crash tort pools are priced directly into every compliant ZIP code",
+                "zh": "无保险/假牌照司机、零保释偷车与碰瓷诈保理赔全部按邮编风险池摊派到了守法车主头上"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Because safe drivers drive twice as many miles per year",
+                "zh": "因为安全司机每年开两倍里程"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Verified! Without impounding ghost plates, prosecuting auto theft, and curbing staged-crash mills, compliant drivers subsidize lawbreakers.",
+            "zh": "✅ 看透账本！不严查假牌照、不严惩偷车与碰瓷诈保，守法车主永远在替违法者交保费。"
+          }
+        }
+      ]
+    },
+    {
+      "type": "causal-bridge",
+      "targetReportId": "power-water-bill-xray",
+      "accent": "cyan",
+      "badge": {
+        "en": "NEXT COST DRILL-DOWN · UTILITIES BLEED #3",
+        "zh": "下一份账单解剖 · 家庭第三大刚性黑洞"
+      },
+      "headline": {
+        "en": "Taxes & Insurance Already Took Tens of Thousands — Now X-Ray Your Electric, Gas & Water Bills",
+        "zh": "税单和三险扒完两层皮，再拆开你每月的电费、燃气费与水费单：为什么电费一半以上都不是电钱？"
+      },
+      "desc": {
+        "en": "Open your Con Edison or PSE&G bill and look closely: actual electricity supply is often less than 40% of what you pay. Inspect how delivery surcharges, $200/mo SBC welfare credits, unpaid arrears, and PJM grid mandates inflate power & water bills every month:",
+        "zh": "打开你的 Con Edison 或 PSE&G 账单细看：真正的发电成本往往不到账单的 40%。点击进入水电气解剖室，看清输配费、每月 $200 的 SBC 福利暗扣、欠费坏账与电网强制令如何把水电气推上天价："
+      },
+      "ctaLabel": {
+        "en": "Power (Electric & Gas) & Water Bill X-Ray",
+        "zh": "继续解剖：电费、燃气费与水费账单 X 光"
+      }
+    }
+  ],
+  "shareCard": {
+    "title": {
+      "en": "Auto, Home & Shop Insurance Cost X-Ray: The $7k–$12k/Yr Shadow Tax",
+      "zh": "车险、房屋险与商业险账单解剖：每年 $7千–$1.2万的隐形重税"
+    },
+    "bullets": [
+      {
+        "label": { "en": "Billboard Tort Lawsuits ($529B/Yr US Tax)", "zh": "高速广告牌律师天价诉讼（全美每户隐形税 $4,200/年）" },
+        "text": {
+          "en": "Trial-lawyer contingency fees (33%–40%), litigation funding, and NY’s #1 tort burden ($6,500+/household) inflate every auto, home, and shop policy.",
+          "zh": "律师 33%–40% 抽成、基金注资诉讼与纽约全美第一高诉讼税（每户超 $6,500/年）直接写进每一张车险、房险与商铺保单。"
+        }
+      },
+      {
+        "label": { "en": "Uninsured Drivers & Ghost Plates (~1 in 7 US Drivers)", "zh": "无保险驾驶与假牌照（全美约 1/7 司机裸奔）" },
+        "text": {
+          "en": "Lawful commuters pay extra UM/UIM premiums to cover wrecks caused by uninsured and fake-tag drivers who face zero enforcement.",
+          "zh": "守法司机被迫额外花钱买 UM/UIM 险，替挂假牌照和零保险肇事逃逸的人擦屁股。"
+        }
+      },
+      {
+        "label": { "en": "ZIP-Code Crime & Reinsurance Spillover", "zh": "邮编治安连坐与通胀再保险" },
+        "text": {
+          "en": "Cashless-bail auto/property theft, 18-month squatter eviction delays, and +40% repair inflation punish every law-abiding family in the same ZIP code.",
+          "zh": "零保释偷车盗窃、18 个月租霸破坏与 +40% 修车重建通胀，让同邮编守法家庭全员连坐涨价。"
+        }
+      }
+    ]
+  }
+}

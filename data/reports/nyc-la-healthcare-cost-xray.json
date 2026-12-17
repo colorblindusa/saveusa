@@ -3,7 +3,7 @@
   "meta": {
     "version": "2026.1",
     "updatedAt": "2026-12-16",
-    "llmSources": "NYS Comptroller Health Report, KFF Employer Health Benefits Survey, CMS National Health Expenditure, NYS DOH / CA DHCS Medi-Cal Birth Shares, RAND Hospital Price Transparency"
+    "llmSources": "NYS Comptroller Health Report, KFF Employer Health Benefits Survey, CMS National Health Expenditure, NYS DOH / CA DHCS Medi-Cal Birth Shares, RAND Hospital Price Transparency, KFF ACA Subsidies & FMAP, CMS Medical Loss Ratio (MLR) Rule, CBO Health Insurance Subsidies"
   },
   "theme": {
     "accent": "rose",
@@ -14,8 +14,8 @@
     "zh": "星形并行医保抽血解剖"
   },
   "title": {
-    "en": "NYC & LA HEALTHCARE COST X-RAY: WHERE DID THE MONEY GO?",
-    "zh": "NYC & LA 医保账单解剖室：钱都去哪里了？"
+    "en": "NYC & LA HEALTHCARE & OBAMACARE COST X-RAY: WHERE DID THE MONEY GO?",
+    "zh": "NYC & LA 医保与奥巴马医保（ACA）账单解剖室：钱都去哪里了？"
   },
   "footerNote": {
     "en": "Primary Sources: NYS Comptroller · KFF Employer Health Survey · CMS · RAND Hospital Pricing · NYS DOH · CA DHCS Medi-Cal",
@@ -760,6 +760,175 @@
       }
     },
     {
+      "type": "pipeline-tabs",
+      "badge": {
+        "en": "WHAT OBAMACARE (ACA) ACTUALLY MEANS // THE ENGINE BEHIND THE $28,000 BILL",
+        "zh": "奥巴马医保（ObamaCare / ACA）到底意味着什么？拆解 $28,000 保单的底层发动机"
+      },
+      "title": {
+        "en": "Why Did Premiums, Deductibles & Cross-State Medicaid Spending Explode After ObamaCare (2010–2026)?",
+        "zh": "为什么奥巴马医保（ACA）推行十几年后，打工人保费翻倍、免赔额暴涨，跨州白卡抽血飙到 $1,920 亿？"
+      },
+      "tabs": [
+        {
+          "id": "aca_subsidy_engine",
+          "tone": "rose",
+          "label": {
+            "en": "🏛️ Part A: 90% Federal FMAP ATM & The Subsidy Cliff",
+            "zh": "🏛️ 机制 A：90% 无上限联邦抽血与中产补贴悬崖"
+          },
+          "bannerBadge": {
+            "en": "OBAMACARE STRUCTURAL MECHANISM A // HOW ACA TURNED MEDICAID INTO AN INTERSTATE ATM",
+            "zh": "奥巴马医保核心机制 A // 怎么把跨州白卡变成无限提款机，又把中产按在悬崖上割"
+          },
+          "summary": {
+            "en": "Most voters think ObamaCare just meant \"affordable exchange plans.\" In reality, ACA rewired the two biggest pipelines draining working families from Florida to NYC: it locked in a 90% uncapped federal Medicaid match and created a brutal middle-class subsidy cliff.",
+            "zh": "很多人以为奥巴马医保只是“平价买医保”。实际上，ACA 彻底改写了全美医疗资金流向：它用 90% 无上限联邦配套把蓝州白卡变成跨州提款机，同时给自雇与中产挖下了收入多赚 $1 就全价挨宰的补贴悬崖。"
+          },
+          "steps": [
+            {
+              "num": "01",
+              "title": {
+                "en": "90% Uncapped Federal Medicaid Match (FMAP Expansion)",
+                "zh": "第一刀：90% 无上限联邦白卡配套（跨州抽血发动机）"
+              },
+              "desc": {
+                "en": "Before ACA (2014), states split traditional Medicaid ~50/50 with Washington. ObamaCare created an \"expansion adult\" tier where Washington pays 90% with NO dollar cap—so every $1 NY or CA spends expanding Medi-Cal/Medicaid pulls $9 from federal taxpayers in FL, TX, and NJ.",
+                "zh": "2014 年 ACA 扩编前，各州白卡大致与联邦 50/50 分摊。奥巴马医保设立了“扩编成年人”档位，华盛顿无上限报销 90%——NY 和 CA 每扩编 $1 福利，就能从佛州、德州与新泽西联邦纳税人手里抽走 $9！"
+              },
+              "stat": {
+                "en": "NY ($74B/yr) + CA ($118B/yr) = $192B/yr federal pull (+231% since 2006)",
+                "zh": "NY ($740亿) + CA ($1,180亿) = 每年 $1,920 亿联邦抽血（较 2006 暴涨 231%）"
+              }
+            },
+            {
+              "num": "02",
+              "title": {
+                "en": "The Brutal ACA Subsidy Cliff on Working Earners",
+                "zh": "第二刀：悬崖式补贴（中产与小老板多赚 $1 立刻全价挨宰）"
+              },
+              "desc": {
+                "en": "ACA exchanges give near-$0 silver plans to low reported incomes while slamming middle-class self-employed and small-business families above the cutoff with 100% of bloated sticker prices ($24,500+/yr in NY) plus $7,500–$18,000 family out-of-pocket maxes.",
+                "zh": "ACA 交易平台给低报收入者提供接近 $0 的保单，却对跨过收入线的自雇者、小老板与中产家庭实施 100% 全价暴击（纽约年保费 $24,500+，叠加 $7,500–$18,000 家庭自付上限）。"
+              },
+              "stat": {
+                "en": "NY individual ACA sticker price: +41% above US average (+13% hike in 2026)",
+                "zh": "纽约个人 ACA 标价比全美均价贵 +41%（2026 年再核准暴涨 +13%）"
+              }
+            },
+            {
+              "num": "03",
+              "title": {
+                "en": "Community Rating Compression Shifts Risk Onto Healthy Workers",
+                "zh": "第三刀：强制社区统一定价（健康年轻打工人替高风险池平账）"
+              },
+              "desc": {
+                "en": "ACA mandated guaranteed issue and capped age-band pricing at 3:1 without cutting underlying hospital monopolies or admin overhead—forcing healthy 25–45-year-old workers to pay dramatically higher premiums and deductibles to cross-subsidize the pool.",
+                "zh": "ACA 强制无条件承保并将年龄保费差压死在 3:1 以内，却未动医院垄断和行政官僚一分钱——结果只能让 25–45 岁健康打工人的保费与免赔额飙升，暗中替整个高风险池兜底。"
+              },
+              "stat": {
+                "en": "Average individual ACA deductible surged >2x while network choices shrank",
+                "zh": "个人 ACA 平均免赔额翻倍暴涨，可选医生医院网络却越来越窄"
+              }
+            },
+            {
+              "num": "04",
+              "title": {
+                "en": "Employer Tax-Lock Left Untouched (155M+ Workers Trapped)",
+                "zh": "第四刀：保留“雇主团险独家免税”铁锁（锁死 1.55 亿打工人）"
+              },
+              "desc": {
+                "en": "ObamaCare preserved the 1940s tax distortion giving full tax-free status ONLY to employer-selected plans—preventing workers from owning portable, tax-free health accounts and shopping transparent cash clinics or direct primary care.",
+                "zh": "奥巴马医保原封不动保留了“只有公司团险免税”的旧税法，让 1.55 亿打工人无法用个人免税账户自由比价透明诊所，彻底堵死了市场竞争降价的出口。"
+              },
+              "stat": {
+                "en": "155M+ Americans locked into 2–3 employer oligopoly menus ($28k/yr family)",
+                "zh": "1.55 亿打工人被锁死在两三个寡头团险菜单里（家庭年费 $28,000）"
+              }
+            }
+          ]
+        },
+        {
+          "id": "aca_mlr_monopoly",
+          "tone": "amber",
+          "label": {
+            "en": "📈 Part B: Why 80/20 MLR & Coding Traps Made Insurers Richer",
+            "zh": "📈 机制 B：80/20 赔付率规则为何让保险巨头与医院越垄断越暴利"
+          },
+          "bannerBadge": {
+            "en": "OBAMACARE STRUCTURAL MECHANISM B // THE 80/20 MLR PERVERSE INCENTIVE",
+            "zh": "奥巴马医保核心机制 B // 80/20 医疗赔付率（MLR）如何制造“越贵越赚钱”魔咒"
+          },
+          "summary": {
+            "en": "ObamaCare sold the 80/20 Medical Loss Ratio (MLR) rule as a cap on insurer greed. Instead, capping profit as a fixed percentage of total spending guaranteed that giant insurers only grow profits when your total medical bill explodes.",
+            "zh": "奥巴马医保当年把 80/20 医疗赔付率（MLR）包装成“限制保险公司暴利”。结果把利润锁死为总支出的固定百分比后，数学上反而逼出了一条铁律：只有把全社会保费和医疗账单越做越大，保险巨头才能赚得更多！"
+          },
+          "steps": [
+            {
+              "num": "01",
+              "title": {
+                "en": "The 80/20 MLR Math Trap: Bigger Bills = Bigger Insurer Profits",
+                "zh": "第一环：80/20 数学陷阱（保费翻倍，保险公司合法利润就翻倍）"
+              },
+              "desc": {
+                "en": "Under ACA’s 80/20 rule, insurers must spend 80% on claims and keep max 20% for admin+profit. If a family plan costs $14,000, 20% = $2,800. If costs double to $28,000, 20% = $5,600! Insurers have ZERO financial incentive to lower total healthcare prices.",
+                "zh": "按 ACA 80/20 规则，保险公司最多留 20% 作行政与利润。家庭保单 $14,000 时 20% 是 $2,800；保单涨到 $28,000 时 20% 直接翻倍成 $5,600！保险巨头在数学上毫无动力压低医疗总价！"
+              },
+              "stat": {
+                "en": "Major health insurer stock prices surged 5x–10x+ in the decade after ACA",
+                "zh": "ACA 实施十年间，美国头部医保巨头股价集体暴涨 5 倍至 10 倍以上"
+              }
+            },
+            {
+              "num": "02",
+              "title": {
+                "en": "Vertical Integration Loophole: Insurers Buy PBMs & Clinics",
+                "zh": "第二环：垂直垄断闭环（保险巨头收购 PBM、药房与诊所左手倒右手）"
+              },
+              "desc": {
+                "en": "To bypass the 20% cap legally, mega-insurers acquired PBMs, specialty pharmacies, and clinic networks (UnitedHealth/Optum, CVS/Aetna, Cigna/Express Scripts)—paying inflated rates to their OWN subsidiaries and counting those profits as \"80% medical care.\"",
+                "zh": "为了合法绕开 20% 上限，医保巨头疯狂收购 PBM、特药房与诊所集团（UnitedHealth/Optum、CVS/Aetna 等），给自己旗下子公司开高价账单，把暴利伪装成“80% 医疗赔付”！"
+              },
+              "stat": {
+                "en": "Top 3 vertically integrated PBM/insurer giants control ~80% of US Rx claims",
+                "zh": "三大垂直垄断医保/PBM 巨头控制了全美约 80% 处方药理赔通道"
+              }
+            },
+            {
+              "num": "03",
+              "title": {
+                "en": "ACA Compliance Crushed Independent Doctors Into Hospital Chains",
+                "zh": "第三环：天价合规成本逼死独立诊所，医院巨无霸狂收“设施费”"
+              },
+              "desc": {
+                "en": "Massive ACA EHR/billing compliance mandates forced independent neighborhood physicians to sell to giant hospital conglomerates—which immediately added $300–$1,500 \"hospital outpatient facility fees\" onto the exact same 15-minute doctor visit.",
+                "zh": "ACA 繁杂的电子病历与编码合规门槛压垮了社区独立医生，迫使他们卖身给大型医院集团——同一间诊室看 15 分钟病，立刻凭空多出 $300–$1,500“医院门诊设施费”！"
+              },
+              "stat": {
+                "en": ">75% of US physicians are now employed by hospital chains or corporate groups",
+                "zh": "超 75% 美国医生已沦为大型医院集团或资本机构雇员，独立诊所濒危"
+              }
+            },
+            {
+              "num": "04",
+              "title": {
+                "en": "The \"Free Preventive\" Coding Trap ($5 Glucose Test ➔ $49 Copay)",
+                "zh": "第四环：“免费预防体检”编码陷阱（$5 血糖变 $49 免赔自付）"
+              },
+              "desc": {
+                "en": "ACA promised \"$0 preventive care,\" but hospital billing coders split visits by CPT code: mention one symptom or follow-up (\"fatigue\" or \"recheck\") and the visit reclassifies as \"diagnostic,\" instantly triggering your $3,000–$7,500 deductible.",
+                "zh": "ACA 承诺“每年体检 $0 免费”，但账单编码体系只要在病历里写上一个症状或复查词（如“疲劳”），立刻从预防转成“诊断编码”，瞬间触发 $3,000–$7,500 免赔额！"
+              },
+              "stat": {
+                "en": "Bottom Line: ACA subsidized monopoly prices without restoring cash competition",
+                "zh": "核心结论：奥巴马医保用纳税人的钱补贴了垄断高价，却彻底锁死了透明竞争"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "type": "healthcare-calc",
       "badge": {
         "en": "INTERACTIVE HOSPITAL & PREMIUM X-RAY",
@@ -1150,6 +1319,27 @@
           ]
         }
       ]
+    },
+    {
+      "type": "causal-bridge",
+      "targetReportId": "insurance-cost-xray",
+      "accent": "purple",
+      "badge": {
+        "en": "NEXT COST DRILL-DOWN · INSURANCE BLEED #2",
+        "zh": "下一份账单解剖 · 家庭第二大保费黑洞"
+      },
+      "headline": {
+        "en": "Healthcare Takes $28,000/Yr — Now X-Ray Your Auto, Home & Shop Insurance Bills",
+        "zh": "医保扒完一层皮，再拆开你的车险、房屋险与小店商业险：为什么零出险也年年暴涨？"
+      },
+      "desc": {
+        "en": "Your medical plan is only the first insurance siphon. Follow how ZIP-code theft pools, uninsured motorists, billboard personal-injury tort verdicts, and reinsurance crises add another $6,900–$12,000+/yr to working families and small shops.",
+        "zh": "医保只是第一层保费抽血。点击进入下一份 X 光解剖，看清同邮编盗窃、无保险撞车、高速公路广告牌律师天价诉讼与再保险危机如何再从你口袋里抽走每年 $6,900–$12,000+："
+      },
+      "ctaLabel": {
+        "en": "Auto, Home & Shop Insurance Cost X-Ray",
+        "zh": "继续解剖：车险、房屋险与小店商业险账单 X 光"
+      }
     }
   ],
   "shareCard": {
@@ -1206,6 +1396,16 @@
         "text": {
           "en": "Physician pay itself is only ~8%–10% of total U.S. health spending.",
           "zh": "其中医生薪酬本身仅占全美医疗总支出的约 8%–10%。"
+        }
+      },
+      {
+        "label": {
+          "en": "What ObamaCare (ACA) Actually Did",
+          "zh": "奥巴马医保（ACA）的真实后果"
+        },
+        "text": {
+          "en": "Locked in 90% uncapped federal Medicaid FMAP expansion ($192B/yr NY+CA pull), created the 80/20 MLR incentive where bigger premiums = bigger insurer profits, and trapped middle-class buyers on steep ACA subsidy cliffs.",
+          "zh": "用 90% 无上限联邦配套把 NY/CA 白卡抽血推到 $1,920 亿/年，用 80/20 规则造就“保费越贵巨头越赚”，并把中产与自雇者按在补贴悬崖上全价收割。"
         }
       }
     ]

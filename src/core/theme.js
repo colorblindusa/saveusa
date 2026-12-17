@@ -66,6 +66,22 @@ export const ACCENTS = {
     btn: 'bg-emerald-600 hover:bg-emerald-700 dark:bg-emerald-600 dark:hover:bg-emerald-500 text-white',
     pill: 'bg-emerald-100 text-emerald-900 dark:bg-emerald-950 dark:text-emerald-200 border border-emerald-200/80 dark:border-emerald-800/80',
     activeTab: 'bg-slate-950 text-white dark:bg-emerald-600 dark:text-white shadow-sm'
+  },
+  purple: {
+    borderTop: 'border-t-purple-600 dark:border-t-purple-500',
+    borderLeft: 'border-l-purple-600 dark:border-l-purple-500',
+    badge: 'bg-purple-50 text-purple-800 border-purple-200 dark:bg-purple-950/80 dark:text-purple-200 dark:border-purple-800',
+    btn: 'bg-purple-600 hover:bg-purple-700 dark:bg-purple-600 dark:hover:bg-purple-500 text-white',
+    pill: 'bg-purple-100 text-purple-900 dark:bg-purple-950 dark:text-purple-200 border border-purple-200/80 dark:border-purple-800/80',
+    activeTab: 'bg-slate-950 text-white dark:bg-purple-600 dark:text-white shadow-sm'
+  },
+  cyan: {
+    borderTop: 'border-t-cyan-600 dark:border-t-cyan-500',
+    borderLeft: 'border-l-cyan-600 dark:border-l-cyan-500',
+    badge: 'bg-cyan-50 text-cyan-900 border-cyan-200 dark:bg-cyan-950/80 dark:text-cyan-200 dark:border-cyan-800',
+    btn: 'bg-cyan-700 hover:bg-cyan-800 dark:bg-cyan-600 dark:hover:bg-cyan-500 text-white',
+    pill: 'bg-cyan-100 text-cyan-950 dark:bg-cyan-950 dark:text-cyan-200 border border-cyan-200/80 dark:border-cyan-800/80',
+    activeTab: 'bg-slate-950 text-white dark:bg-cyan-600 dark:text-white shadow-sm'
   }
 };
 

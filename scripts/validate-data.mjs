@@ -26,7 +26,7 @@ const ALLOWED_SECTION_TYPES = new Set([
   'causal-bridge'
 ]);
 
-const ALLOWED_ACCENTS = new Set(['blue', 'amber', 'rose', 'red', 'emerald']);
+const ALLOWED_ACCENTS = new Set(['blue', 'amber', 'rose', 'red', 'emerald', 'purple', 'cyan']);
 const CJK_RE = /[\u4e00-\u9fff]/;
 
 const errors = [];

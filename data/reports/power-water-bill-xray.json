@@ -1,0 +1,805 @@
+{
+  "id": "power-water-bill-xray",
+  "meta": {
+    "version": "2026.1",
+    "updatedAt": "2026-12-17",
+    "llmSources": "Con Edison EAP & Rate Schedules, NYS DPS Rate Cases, NJ BPU PSE&G Filings, PJM Capacity Auction Results, U.S. EIA Electricity/Gas Prices, NYC Water Board Rate Schedules"
+  },
+  "theme": {
+    "accent": "cyan",
+    "icon": "⚡"
+  },
+  "badge": {
+    "en": "POWER (ELECTRIC/GAS) & WATER BILL X-RAY",
+    "zh": "电费 · 燃气费 · 水费账单解剖"
+  },
+  "title": {
+    "en": "POWER (ELECTRIC & GAS) & WATER BILL X-RAY: WHY IS HALF YOUR BILL NOT EVEN ENERGY?",
+    "zh": "电费、燃气费与水费解剖室：为什么你交的钱里一半以上根本不是电费？"
+  },
+  "footerNote": {
+    "en": "Primary Sources: Con Edison EAP Schedule · NYS DPS · NJ BPU (PSE&G) · PJM Capacity Auction · U.S. EIA · NYC Water Board",
+    "zh": "官方权威数据源：Con Edison EAP 费率表 · NYS DPS · 新泽西公用事业局(NJ BPU) · PJM 电力容量拍卖 · 美国能源署(EIA) · 纽约水务局"
+  },
+  "views": {
+    "default": "coned",
+    "options": [
+      {
+        "id": "coned",
+        "label": {
+          "en": "🗽 NYC (Con Edison & Water)",
+          "zh": "🗽 纽约市 (ConEd 与水务)"
+        }
+      },
+      {
+        "id": "pseg",
+        "label": {
+          "en": "🌉 New Jersey (PSE&G & PJM)",
+          "zh": "🌉 新泽西 (PSE&G 与 PJM 电网)"
+        }
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "showViewSwitcher": true,
+      "headline": {
+        "en": "Why Do NY & NJ Families Pay $5,100+/Yr for Electric, Gas & Water—Even When Wholesale Natural Gas Is Cheap?",
+        "zh": "明明美国本土天然气充沛便宜，为什么纽约和新泽西家庭每年还要交 $5,100+ 电费、燃气费与水费？"
+      },
+      "sub": {
+        "en": "Look at the 'Delivery' half of your utility bill: actual power generation is only ~36%–42% of what you pay. Inspect the 6 parallel siphons below to see how SBC welfare/EAP cross-subsidies, unpaid arrearage write-offs, forced power-plant retirements (Indian Point & PJM capacity shocks), property-tax pass-throughs, and municipal water hikes turn your utility meter into a stealth tax collector.",
+        "zh": "翻开你账单里的“输配费（Delivery）”明细：真正的发电和气源成本只占约 36%–42%。点击下方六大并行吸金管道，看清 SBC 福利减免暗扣、赖账坏账平摊、强关核电/煤电引发的 PJM 容量暴涨、垄断输配税与市政水费如何把你家水电表变成隐形收税机器。"
+      }
+    },
+    {
+      "type": "radial-xray",
+      "defaultRayId": "sbc_eap",
+      "hint": {
+        "en": "CLICK ANY UTILITY BILL SLICE BELOW TO INSPECT SURCHARGES, EAP CREDITS & RATE CASES 👇",
+        "zh": "点击下方任意水电气管道，拆解 SBC 附加费、坏账转嫁与官方费率表 👇"
+      },
+      "resetLabel": {
+        "en": "Show All 6 Bill Slices",
+        "zh": "显示全部 6 项账单构成"
+      },
+      "hub": {
+        "top": {
+          "en": "100% UTILITY BILL POOL",
+          "zh": "100% 家庭水电气账单"
+        },
+        "mid": {
+          "en": "$5,100+ / Yr",
+          "zh": "$5,100+ / 年"
+        },
+        "sub": {
+          "en": "Electric + Gas + Water",
+          "zh": "电费 + 燃气 + 水务排污"
+        },
+        "bot": {
+          "en": "6 PARALLEL CHARGES",
+          "zh": "六大并行扣费管道"
+        }
+      },
+      "geometry": [
+        { "id": "delivery", "stroke": "#a855f7", "fill": "#1e1530", "tagFill": "#d8b4fe", "bodyFill": "#e9d5ff", "statFill": "#c084fc", "line": [550, 310, 215, 125, 5], "rect": [25, 42, 330, 122], "pct": 24 },
+        { "id": "sbc_eap", "stroke": "#ec4899", "fill": "#2a1226", "tagFill": "#f9a8d4", "bodyFill": "#fbcfe8", "statFill": "#f472b6", "line": [550, 310, 885, 125, 5], "rect": [745, 42, 330, 122], "pct": 12 },
+        { "id": "arrears", "stroke": "#ef4444", "fill": "#2b1117", "tagFill": "#fca5a5", "bodyFill": "#fecaca", "statFill": "#f87171", "line": [550, 310, 885, 495, 5], "rect": [745, 456, 330, 122], "pct": 8 },
+        { "id": "grid_mandates", "stroke": "#f59e0b", "fill": "#291d0e", "tagFill": "#fde68a", "bodyFill": "#fef3c7", "statFill": "#fbbf24", "line": [550, 310, 215, 495, 5], "rect": [25, 456, 330, 122], "pct": 12 },
+        { "id": "water_sewer", "stroke": "#06b6d4", "fill": "#0d252c", "tagFill": "#a5f3fc", "bodyFill": "#cffafe", "statFill": "#22d3ee", "line": [550, 225, 550, 145, 4.5], "rect": [390, 18, 320, 114], "pct": 8 },
+        { "id": "energy_supply", "stroke": "#10b981", "fill": "#0c261d", "tagFill": "#6ee7b7", "bodyFill": "#d1fae5", "statFill": "#34d399", "line": [550, 395, 550, 475, 6], "rect": [390, 486, 320, 114], "pct": 36 }
+      ],
+      "rays": {
+        "delivery": {
+          "stage": "RAY 1 · DELIVERY MONOPOLY & UTILITY PROPERTY TAXES (~24%)",
+          "title": {
+            "en": "Guaranteed-Profit Delivery Monopoly & Embedded City Property Taxes",
+            "zh": "旱涝保收的输配电垄断费 + 暗藏其中的巨额市政房产税"
+          },
+          "svgLabel": {
+            "tag": { "en": "RAY 1 · DELIVERY & TAXES (~24%)", "zh": "管道 1 · 输配垄断与暗税 (~24%)" },
+            "title": { "en": "Delivery Exceeds Actual Power", "zh": "过路费比电本身还贵" },
+            "line1": { "en": "• ConEd pays ~$3B+/yr NYC property tax", "zh": "• ConEd 每年替市府代收 $30亿+房产税" },
+            "line2": { "en": "• Guaranteed ~9%–10% ROE rate-base hikes", "zh": "• 垄断电网享 9%–10% 固定回报率" },
+            "stat": { "en": "▶ Delivery Often >55% of Your Bill", "zh": "▶ 输配与附加常占电费单 55% 以上" }
+          },
+          "views": {
+            "coned": {
+              "nums": {
+                "en": [
+                  "NYC’s #1 Stealth Tax Collector: Con Edison pays over $3 Billion/year in NYC municipal property taxes—100% of which is passed directly onto your monthly electric and gas delivery charges.",
+                  "Delivery Exceeds Supply: In NYC, residential electric rates top ~30¢–34¢/kWh (2x the national average), with delivery & surcharges routinely exceeding the actual electricity you used.",
+                  "Multi-Year Rate Cases Locked In: NYS DPS approved successive multi-year electric & gas delivery hikes from 2023–2026+."
+                ],
+                "zh": [
+                  "纽约第一隐形收税代理：Con Edison 每年向纽约市府缴纳超 $30 亿美元市政房产税——每一分钱都 100% 写进你每月的电费和燃气输配费里！",
+                  "过路费贵过电本身：纽约居民综合电价飙至 30¢–34¢/度（全美均价两倍），输配与政策附加经常超过实际用电费用。",
+                  "连年核准涨价：纽约公用事业局（NYS DPS）2023–2026 连续批复多轮电费与燃气输配涨价方案。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. City Hall hikes property taxes on utility pipes and wires instead of raising visible headline income taxes.",
+                  "2. Regulators guarantee the utility a ~9%–10% return on capital spending plus full tax pass-through.",
+                  "3. Working households pay double the U.S. average per kWh just to run an AC or refrigerator."
+                ],
+                "zh": [
+                  "1. 市政府向电网管线征收天价房产税，避免自己背“加税”骂名。",
+                  "2. 监管部门保证垄断电网 9%–10% 资本回报并允许把所有税费全额转嫁用户。",
+                  "3. 普通家庭开空调、用冰箱被迫支付全美均价两倍的电价。"
+                ]
+              },
+              "sourceIds": ["nys_dps_coned_rates", "eia_electricity_prices"]
+            },
+            "pseg": {
+              "nums": {
+                "en": [
+                  "PSE&G Double-Meter & Billing Blunders: Households face opaque delivery riders, Societal Benefits Charges (SBC), and painful billing disputes.",
+                  "2024–2026 NJ Rate Hikes: NJ BPU approved major PSE&G electric & gas delivery rate increases alongside a ~17%–20% summer supply shock from PJM capacity auctions.",
+                  "Fixed Customer Charges Keep Climbing: Even if you turn off every light, basic monthly connection and infrastructure riders keep rising."
+                ],
+                "zh": [
+                  "PSE&G 账单黑箱与双表乱象：新泽西家庭面对密密麻麻的输配附加条款、社会福利附加费（SBC）与漫长申诉。",
+                  "2024–2026 连续暴涨：NJ BPU 批准 PSE&G 输配涨价，叠加 PJM 容量拍卖令夏季电费猛涨 17%–20%。",
+                  "固定月租年年抬高：就算你全屋断电一个月，基础接入费与基建附加费照收不误。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. State utility regulators approve billions in capital-rider upgrades with guaranteed returns.",
+                  "2. Multiple policy surcharges stack quietly inside the delivery section of every PSE&G bill.",
+                  "3. NJ families pay $350–$550/mo during peak summer/winter months."
+                ],
+                "zh": [
+                  "1. 州监管机构批准数十亿美元基建附加费并锁定垄断回报率。",
+                  "2. 多项政策附加条款悄悄叠加在 PSE&G 输配费明细中。",
+                  "3. 新泽西普通家庭冬夏高峰月度水电气账单轻松冲上 $350–$550。"
+                ]
+              },
+              "sourceIds": ["nj_bpu_pseg_rates", "eia_electricity_prices", "pjm_capacity_auction"]
+            }
+          }
+        },
+        "sbc_eap": {
+          "stage": "RAY 2 · SBC WELFARE & EAP CROSS-SUBSIDIES (~12%)",
+          "title": {
+            "en": "System Benefits Charge (SBC) & EAP Discounts: Full-Rate Homes Pay Twice",
+            "zh": "SBC 社会福利附加费与 EAP 减免：全价缴费家庭替福利户付账"
+          },
+          "svgLabel": {
+            "tag": { "en": "RAY 2 · SBC & EAP SHIFT (~12%)", "zh": "管道 2 · SBC 福利暗扣 (~12%)" },
+            "title": { "en": "Welfare Credits on Your Meter", "zh": "水电表里藏着福利再分配" },
+            "line1": { "en": "• ConEd EAP gives up to -$200.81/mo off", "zh": "• ConEd EAP 福利减免高达 -$200.81/月" },
+            "line2": { "en": "• 100% funded by full-rate SBC fee", "zh": "• 100% 由全价家庭通过 SBC 附加平摊" },
+            "stat": { "en": "▶ Stealth Welfare Tax via Power Bill", "zh": "▶ 绕过议会表决的隐形水电福利税" }
+          },
+          "views": {
+            "coned": {
+              "nums": {
+                "en": [
+                  "Con Edison EAP Credits Up to $200.81/Mo: Verified ConEd Dec 2026 EAP schedules grant Tier-4 gas heating households up to $200.81/month off—plus separate electric discounts.",
+                  "Funded Directly by Working Households: Every dollar of EAP discount is recovered through delivery surcharges and SBC riders billed to non-subsidized middle-class ratepayers.",
+                  "Zero Tax-Bracket Transparency: Unlike income taxes, utility welfare surcharges hit a $55,000 working family at the exact same per-kWh rate as a millionaire."
+                ],
+                "zh": [
+                  "Con Edison EAP 减免高达 $200.81/月：官方费率表显示，四档取暖福利户仅燃气一项每月减免高达 $200.81，另享电费减免。",
+                  "全数转嫁给全价打工人：每一块钱减免都通过输配费与 SBC 附加回收到未享补贴的普通家庭账单上。",
+                  "毫无透明度的累退暗税：年薪 $5.5 万刚过福利悬崖的打工人，每度电承担的福利暗扣和千万富翁一模一样。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. State regulators expand automatic utility discount tiers for public-assistance recipients.",
+                  "2. Utilities recoup 100% of those discounts via mandatory SBC/EAP delivery riders.",
+                  "3. Working families above the $30k cliff pay both their own full bill AND their neighbor’s discount."
+                ],
+                "zh": [
+                  "1. 州监管机构不断扩大低保户自动电费/燃气减免档位。",
+                  "2. 电力公司通过强制 SBC/EAP 附加费 100% 回收全部折扣。",
+                  "3. 跨过福利悬崖的工薪家庭同时交自己的全价账单和别人的减免额度。"
+                ]
+              },
+              "sourceIds": ["con_edison_eap_rate_schedule_dec_2026", "nys_dps_coned_rates"]
+            },
+            "pseg": {
+              "nums": {
+                "en": [
+                  "NJ Societal Benefits Charge (SBC) on Every Bill: PSE&G collects dedicated SBC line items funding Universal Service Fund (USF), Lifeline credits, and clean-energy subsidies.",
+                  "Working Families Pay the Spread: Families earning $60k–$150k get $0 USF aid yet pay every SBC surcharge per kWh and per therm.",
+                  "Compounds Every Winter & Summer: Higher usage during heatwaves or freezes multiplies the stealth SBC surcharge automatically."
+                ],
+                "zh": [
+                  "新泽西每张账单必收 SBC：PSE&G 强制征收社会福利附加费，用于供养 USF 普及基金、Lifeline 补贴与清洁能源项目。",
+                  "工薪阶层全额埋单：年薪 $6万–$15万 家庭拿不到一分钱 USF 补贴，却要为每一度电和每一方气缴纳 SBC。",
+                  "冬夏高峰加倍抽血：酷暑开空调、严冬开暖气时，按用量计算的隐形 SBC 附加费水涨船高。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Trenton embeds social-transfer and subsidy programs inside utility tariffs instead of the general state budget.",
+                  "2. PSE&G bills those charges per kWh and per therm on every compliant meter.",
+                  "3. Homeowners feel squeezed even when natural gas commodity prices fall."
+                ],
+                "zh": [
+                  "1. 州府把社会转移支付与补贴塞进水电费率，避开公开预算审查。",
+                  "2. PSE&G 按度按方把附加费打进每一块正常缴费的电表气表。",
+                  "3. 哪怕国际天然气大跌，家庭账单依然居高不下。"
+                ]
+              },
+              "sourceIds": ["nj_bpu_pseg_rates", "eia_electricity_prices"]
+            }
+          }
+        },
+        "arrears": {
+          "stage": "RAY 3 · UNPAID BILLS, SHUTOFF MORATORIUMS & BAD DEBT (~8%)",
+          "title": {
+            "en": "When Shutoffs Are Frozen, Honest Ratepayers Absorb Billions in Unpaid Arrears",
+            "zh": "冻结欠费断电后，数十亿老赖坏账全部摊进老实缴费者的电费单"
+          },
+          "svgLabel": {
+            "tag": { "en": "RAY 3 · UNPAID ARREARS (~8%)", "zh": "管道 3 · 欠费坏账平摊 (~8%)" },
+            "title": { "en": "Deadbeat Write-Offs on Your Bill", "zh": "赖账不交电费 · 邻居平摊" },
+            "line1": { "en": "• >$1.5B+ NY/NJ utility arrears piled up", "zh": "• NY/NJ 累计积压超 $15亿+ 水电欠费" },
+            "line2": { "en": "• Uncollectible balances rolled into rates", "zh": "• 坏账核销直接计入全价用户费率" },
+            "stat": { "en": "▶ Pay Your Bill ➔ Pay Theirs Too", "zh": "▶ 老实交费 ➔ 顺带替老赖平账" }
+          },
+          "views": {
+            "coned": {
+              "nums": {
+                "en": [
+                  "$1.3B+ Con Edison Arrears Pile-Up: Prolonged shutoff moratoriums left hundreds of thousands of NYC accounts >60 days past due—forcing state bailouts and ratepayer write-offs.",
+                  "Bad-Debt Expense Is a Guaranteed Rate Recovery Item: Utilities legally include 'uncollectible bill expense' directly inside the base delivery rate paid by honest households."
+                ],
+                "zh": [
+                  "Con Edison 积压超 $13 亿欠费：长期禁止欠费断电令数十万纽约账户逾期超 60 天，最终靠财政兜底与全价用户坏账分摊平账。",
+                  "坏账合法写进基础费率：公用事业公司获准将“无法收回的呆坏账”直接计入守法家庭的输配电基础费率。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Multi-year shutoff bans remove the basic consequence of ignoring monthly utility bills.",
+                  "2. Past-due balances balloon past $1 Billion across NYC.",
+                  "3. Regulators approve ratepayer recovery riders so punctual payers absorb the deadbeat losses."
+                ],
+                "zh": [
+                  "1. 长期禁止断电拆除了“用电必须交钱”的最基本契约约束。",
+                  "2. 纽约市逾期水电欠费滚雪球般冲破十亿美元。",
+                  "3. 监管部门批准通过费率回收坏账，按时缴费的良民替赖账者买单。"
+                ]
+              },
+              "sourceIds": ["nys_dps_coned_rates", "con_edison_eap_rate_schedule_dec_2026"]
+            },
+            "pseg": {
+              "nums": {
+                "en": [
+                  "NJ Shutoff Bans & Winter Moratoriums: Extended non-termination rules accumulated hundreds of millions in unpaid PSE&G balances.",
+                  "Uncollectible Recovery Riders: Just like in NY, NJ utilities recover uncollected accounts across paying residential and small-business meters."
+                ],
+                "zh": [
+                  "新泽西长期禁断电令：持续的冬季与政策保护令让 PSE&G 积压数亿美元逾期坏账。",
+                  "坏账附加回收到缴费户：与纽约一样，收不回来的电费燃气费最终全部摊派给守法家庭与小商铺。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Broad shutoff moratoriums incentivize strategic non-payment.",
+                  "2. Utility bad-debt reserves swell every rate cycle.",
+                  "3. Compliant NJ homeowners and shopkeepers cover the deficit through higher delivery charges."
+                ],
+                "zh": [
+                  "1. 宽泛的禁断电令诱发策略性拖欠电费。",
+                  "2. 电网坏账拨备在每个调价周期不断膨胀。",
+                  "3. 老实缴费的新泽西房东和小店主通过更高输配费填平窟窿。"
+                ]
+              },
+              "sourceIds": ["nj_bpu_pseg_rates"]
+            }
+          }
+        },
+        "grid_mandates": {
+          "stage": "RAY 4 · SHUTTING BASELOAD POWER & PJM CAPACITY SHOCK (~12%)",
+          "title": {
+            "en": "Shutting Reliable Nuclear/Gas Plants While Mandating Electrification = Price Spike",
+            "zh": "一边强关廉价核电/煤电、一边强制全面电气化 ➔ 电价必然暴涨"
+          },
+          "svgLabel": {
+            "tag": { "en": "RAY 4 · GRID MANDATES (~12%)", "zh": "管道 4 · 强关核电与电网令 (~12%)" },
+            "title": { "en": "Closed Plants + PJM Capacity Shock", "zh": "关核电 + PJM 容量暴涨 9 倍" },
+            "line1": { "en": "• Indian Point nuclear shut (25% NYC power)", "zh": "• 强关 Indian Point 核电（原占纽约 25%）" },
+            "line2": { "en": "• PJM capacity prices jumped >800%", "zh": "• PJM 电力容量拍卖暴涨超 800%" },
+            "stat": { "en": "▶ Less Supply + More Demand = Spike", "zh": "▶ 砍供给 + 强加负荷 = 电费必然失控" }
+          },
+          "views": {
+            "coned": {
+              "nums": {
+                "en": [
+                  "Closing Indian Point Nuclear Plant (2021): Shutting NY’s 2,000 MW carbon-free baseload plant wiped out ~25% of NYC’s reliable electricity—immediately forcing higher natural-gas burn and steeper prices.",
+                  "CLCPA & Clean-Energy Standard Charges: State green-mandate surcharges (Zero-Emission Credits, Offshore Wind RECs, Tier-4 transmission) add billions onto NY electric bills.",
+                  "Blocked Pipelines Keep Northeast Gas Expensive: Blocking interstate pipelines from nearby Pennsylvania shale forces New York & New England to pay winter LNG premiums."
+                ],
+                "zh": [
+                  "强关 Indian Point 核电站（2021）：关闭装机 2,000 兆瓦的零碳基荷核电直接砍掉纽约市约 25% 稳定电力，立刻推高电价与化石燃料依赖。",
+                  "CLCPA 绿色强制附加费：海上风电补贴、零排放积分与跨区输电线投资通过强制条款层层加进纽约家庭电费。",
+                  "卡死跨州天然气管道：明明隔壁宾州页岩气便宜充沛，却因审批封堵管道，逼得东北部冬天买高价液化气。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Politicians shut down reliable nuclear plants and block interstate gas pipelines.",
+                  "2. Simultaneously, mandates force buildings and vehicles onto the electric grid while subsidizing expensive offshore wind.",
+                  "3. Shrinking reliable baseload + mandatory clean-energy riders lock in permanent rate hikes."
+                ],
+                "zh": [
+                  "1. 政客强关可靠核电站并封堵来自宾州的廉价天然气管道。",
+                  "2. 同时强制建筑与车辆全面电气化，并用高额补贴上马昂贵海上风电。",
+                  "3. 稳定供给萎缩叠加绿色附加费，把纽约电价永久焊死在高位。"
+                ]
+              },
+              "sourceIds": ["eia_electricity_prices", "nys_dps_coned_rates"]
+            },
+            "pseg": {
+              "nums": {
+                "en": [
+                  "PJM Capacity Auction Exploded >800% (2025/26): Capacity prices across NJ’s PJM grid jumped from ~$28.92/MW-day to ~$269.92/MW-day—adding +17%–20% straight onto NJ electric bills!",
+                  "Retiring Baseload Ahead of AI/Data-Center Demand: Shutting coal/gas plants before replacement generation was built created an instant reliability crunch.",
+                  "Clean Energy Program (CEP) Riders: Stacked on top of the PJM supply shock every month."
+                ],
+                "zh": [
+                  "PJM 电网容量拍卖暴涨超 800%：新泽西所在 PJM 电网容量价从 $28.92/兆瓦日一夜飙到 $269.92/兆瓦日，直接推高新泽西家庭电费 +17%–20%！",
+                  "先拆老电厂再遇 AI 数据中心暴涨：在替代基荷建好之前急着关停传统电厂，瞬间引爆供电缺口。",
+                  "清洁能源附加（CEP）层层叠加在每月的容量涨价之上。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Early plant retirements collide with surging data-center and electrification demand across PJM.",
+                  "2. The annual PJM capacity auction clears 9x higher to prevent blackouts.",
+                  "3. NJ families open their summer PSE&G bill to a sudden +17%–20% jump."
+                ],
+                "zh": [
+                  "1. 过早关停基荷电厂，撞上 AI 数据中心与电气化用电高峰。",
+                  "2. PJM 年度容量拍卖价格飙升 9 倍以防停电。",
+                  "3. 新泽西家庭夏季打开 PSE&G 账单直接遭遇 +17%–20% 暴击。"
+                ]
+              },
+              "sourceIds": ["pjm_capacity_auction", "nj_bpu_pseg_rates", "eia_electricity_prices"]
+            }
+          }
+        },
+        "water_sewer": {
+          "stage": "RAY 5 · MUNICIPAL WATER & SEWER HIKES (~8%)",
+          "title": {
+            "en": "NYC & NJ Water/Sewer Bills: Non-Stop Rate Hikes & City Rental Transfers",
+            "zh": "纽约与新泽西水费及排污费：年年暴涨的市政隐形提款机"
+          },
+          "svgLabel": {
+            "tag": { "en": "RAY 5 · WATER & SEWER (~8%)", "zh": "管道 5 · 市政水费排污 (~8%)" },
+            "title": { "en": "Water Rates +8.5% & Sewer 159%", "zh": "水费猛涨 +8.5% · 排污费是水费 1.59 倍" },
+            "line1": { "en": "• NYC water hiked +8.5% in FY25 alone", "zh": "• 纽约 FY25 单年水费猛涨 +8.5%" },
+            "line2": { "en": "• Sewer surcharge = 159% of water bill", "zh": "• 排污费高达用水费的 159%" },
+            "stat": { "en": "▶ $1,100–$1,800/Yr Family Water Tab", "zh": "▶ 家庭年水务账单冲上 $1,100–$1,800" }
+          },
+          "views": {
+            "coned": {
+              "nums": {
+                "en": [
+                  "+8.5% NYC Water Rate Hike (Biggest in 15 Yrs): The NYC Water Board enacted an 8.5% hike in FY25 followed by further increases—plus reinstated City Hall 'rental payments' siphoning hundreds of millions from water ratepayers into the city general fund.",
+                  "Sewer Charge = 159% of Water Bill: Every $1 of tap water automatically triggers $1.59 in sewer charges.",
+                  "Unpaid Multi-Family Water Liens: Delinquent water accounts push compliance burdens onto taxpaying 1–2 family homeowners."
+                ],
+                "zh": [
+                  "单年猛涨 +8.5%（15 年最大涨幅）：纽约水务局在 FY25 实施 8.5% 涨价并恢复向市府一般预算上缴数亿美元“租金”，把水表变成财政提款机。",
+                  "排污费高达水费的 159%：你每用 $1 自来水，账单自动加收 $1.59 排污费！",
+                  "欠费转嫁压力：大量逾期水费与市政管网债务全部压在按时交费的自住房东头上。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. City Hall taps water-system revenues via 'rental transfers' to plug municipal budget holes.",
+                  "2. Water Board approves steep multi-year rate increases plus 159% sewer add-ons.",
+                  "3. Homeowners pay $1,100–$1,800+/yr (and renters pay it inside higher monthly rent)."
+                ],
+                "zh": [
+                  "1. 市政府以“基础设施租金”名义从水务费里抽血填补财政窟窿。",
+                  "2. 水务局批准大幅涨价并维持 159% 排污费附加。",
+                  "3. 房东每年掏 $1,100–$1,800+（租客则通过房租间接买单）。"
+                ]
+              },
+              "sourceIds": ["nyc_water_board"]
+            },
+            "pseg": {
+              "nums": {
+                "en": [
+                  "Private/Municipal Water Consolidation Hikes: NJ American Water and municipal sewer authorities raised water & sewer bills +20%–35% over recent cycles.",
+                  "Aging Pipe Surcharges (DSIC): Distribution System Improvement Charges stack automatically on top of base water consumption.",
+                  "Combined Utility Squeeze: Electric + Gas + Water now runs $4,500–$6,000/yr for a typical NJ suburban family."
+                ],
+                "zh": [
+                  "新泽西水务与排污连环涨价：NJ American Water 与各地排污局近年累计涨价 +20%–35%。",
+                  "老旧管网附加费（DSIC）：自动叠加在基础用水账单之上。",
+                  "水电气三座大山：新泽西普通郊区家庭电+气+水年总账单已冲上 $4,500–$6,000。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Decades of deferred pipe maintenance plus regulatory mandates drive steep infrastructure riders.",
+                  "2. Water and sewer authorities pass 100% of financing costs to homeowners.",
+                  "3. Every household monthly baseline climbs relentlessly alongside property taxes."
+                ],
+                "zh": [
+                  "1. 几十年管网维护欠账叠加新合规标准催生高额基建附加费。",
+                  "2. 水务与排污机构将全部融资成本 100% 转嫁给居民。",
+                  "3. 水费与房产税、电费一起把家庭每月硬支出越推越高。"
+                ]
+              },
+              "sourceIds": ["nj_bpu_pseg_rates"]
+            }
+          }
+        },
+        "energy_supply": {
+          "stage": "RAY 6 · ACTUAL ELECTRICITY & GAS COMMODITY SUPPLY (~36%)",
+          "title": {
+            "en": "Actual Electricity & Natural Gas Used by Your Home (Only ~36% of What You Pay!)",
+            "zh": "你家真正烧掉的电与天然气成本（竟然只占总账单的约 36%！）"
+          },
+          "svgLabel": {
+            "tag": { "en": "RAY 6 · ACTUAL ENERGY (~36%)", "zh": "管道 6 · 真实发电/气源 (~36%)" },
+            "title": { "en": "Only ~36% Is Actual Power/Gas", "zh": "仅约 36% 是真正的电与气" },
+            "line1": { "en": "• US natural gas is abundant & cheap", "zh": "• 美国本土页岩气充沛且批发价低廉" },
+            "line2": { "en": "• ~64% is taxes, SBC, arrears & delivery", "zh": "• 约 64% 是暗税、福利转嫁与输配费" },
+            "stat": { "en": "▶ You Pay 2x U.S. Average Power Rate", "zh": "▶ 纽约/新泽西电价高达全美均值 2 倍" }
+          },
+          "views": {
+            "coned": {
+              "nums": {
+                "en": [
+                  "Actual Commodity Power Is ~10¢–12¢/kWh: Yet NYC residents pay ~30¢–34¢/kWh all-in—meaning nearly two-thirds of the bill is delivery, city taxes, SBC welfare credits, and mandates.",
+                  "Contrast With Energy-Abundant States: States that permit nuclear, natural gas, and pipelines pay 11¢–14¢/kWh all-in."
+                ],
+                "zh": [
+                  "实际发电批发价仅约 10¢–12¢/度：但纽约居民综合到手电价高达 30¢–34¢/度——近三分之二全是输配、市府暗税、SBC 福利与政策附加！",
+                  "对比能源友好州：允许核电、天然气与管道建设的州，到手电价仅 11¢–14¢/度。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. America sits atop the world’s largest affordable natural gas reserves (right next door in Pennsylvania).",
+                  "2. Policy-driven taxes, SBC transfers, closed nuclear plants, and blocked pipelines double your monthly bill.",
+                  "3. Restoring baseload energy and stripping stealth taxes off meters would immediately cut family bills by $1,500+/yr."
+                ],
+                "zh": [
+                  "1. 美国坐拥全球最丰富的廉价天然气资源（就在隔壁宾州）。",
+                  "2. 政策暗税、SBC 福利转嫁、强关核电与封堵管道把你的账单活生生翻倍。",
+                  "3. 恢复基荷电力并剥离水电表里的隐形税费，每个家庭每年可立刻省回 $1,500+。"
+                ]
+              },
+              "sourceIds": ["eia_electricity_prices", "nys_dps_coned_rates"]
+            },
+            "pseg": {
+              "nums": {
+                "en": [
+                  "Wholesale Energy Is Cheap; Policy Bottlenecks Are Expensive: NJ sits miles from Marcellus Shale gas yet suffers PJM capacity spikes and stacked SBC/delivery riders.",
+                  "Transparent Billing Reform Needed: Separating welfare transfers out of electric meters exposes the true cost of state policies."
+                ],
+                "zh": [
+                  "批发能源并不贵，贵的是人为政策瓶颈：新泽西离宾州页岩气近在咫尺，却被迫承受 PJM 容量暴涨与层层 SBC 附加。",
+                  "亟需账单透明化改革：把福利转移支付彻底清出电表气表，公众才能看清真实能源成本。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Building reliable gas & nuclear baseload collapses PJM capacity spikes.",
+                  "2. Ending utility-bill welfare cross-subsidies puts social spending back under transparent legislative vote.",
+                  "3. Lower power bills directly revive both household budgets and domestic manufacturing."
+                ],
+                "zh": [
+                  "1. 扩建可靠天然气与核电基荷即可平抑 PJM 容量飙升。",
+                  "2. 叫停水电账单暗藏福利补贴，让所有社会开支回归议会公开表决。",
+                  "3. 压低电价不仅解救家庭钱包，更是制造业回流的硬前提。"
+                ]
+              },
+              "sourceIds": ["eia_electricity_prices", "pjm_capacity_auction", "nj_bpu_pseg_rates"]
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "pipeline-tabs",
+      "badge": {
+        "en": "THE UTILITY STEALTH TAX // HOW YOUR METER BECAME AN ATM",
+        "zh": "水电表隐形收税机制 // 你的电表怎么变成了提款机"
+      },
+      "title": {
+        "en": "Two Reasons Your Power & Water Bills Keep Climbing Even When Wholesale Gas Is Cheap",
+        "zh": "批发气价并不贵，为什么你家的水电气账单却年年创新高？"
+      },
+      "tabs": [
+        {
+          "id": "stealth_tax",
+          "tone": "rose",
+          "label": {
+            "en": "⚡ Pipeline A: Stealth Taxes, SBC Welfare & Deadbeat Arrears",
+            "zh": "⚡ 管道 A：市府暗税、SBC 福利减免与老赖坏账转嫁"
+          },
+          "bannerBadge": {
+            "en": "UTILITY BILL AS STEALTH TAX COLLECTOR // ZERO VOTER CONSENT",
+            "zh": "绕过选民的隐形加税 // 把福利、房产税与坏账全塞进输配费"
+          },
+          "summary": {
+            "en": "Politicians hate voting for visible income tax hikes—so they load $3B+/yr in municipal property taxes, $200/mo EAP welfare credits, and unpaid arrears straight onto your monthly ConEd/PSE&G delivery bill.",
+            "zh": "政客最怕公开加个税挨骂——于是把 $30 亿+市政房产税、每月 $200 福利折扣与数十亿欠费坏账全塞进你每月的 ConEd / PSE&G 输配费里。"
+          },
+          "steps": [
+            {
+              "num": "01",
+              "title": { "en": "City Hall Taxes Utility Pipes ($3B+/Yr in NYC)", "zh": "第一步：向电网管线征收天价房产税（纽约超 $30 亿/年）" },
+              "desc": {
+                "en": "Con Edison is NYC’s single largest property taxpayer—and every penny is billed straight back to residential and small-business customers inside Delivery charges.",
+                "zh": "Con Edison 是纽约市头号房产税大户——每一分钱都合法写进居民与小商铺的输配电费里。"
+              },
+              "stat": { "en": "Up to ~20%–25% of NYC electric bills is embedded municipal tax", "zh": "纽约电费单中约 20%–25% 实质是市政隐形税" }
+            },
+            {
+              "num": "02",
+              "title": { "en": "SBC & EAP Welfare Credits Shifted to Working Homes", "zh": "第二步：SBC 与 EAP 福利减免全由全价家庭补齐" },
+              "desc": {
+                "en": "Up to $200.81/mo in EAP gas discounts plus electric credits are recouped via SBC riders from working families earning just above the welfare cliff.",
+                "zh": "高达 $200.81/月的燃气减免与电费折扣，全部通过 SBC 附加费从刚过福利线的工薪家庭身上扣回。"
+              },
+              "stat": { "en": "Regressive stealth tax: hits $55k workers at same per-kWh rate as billionaires", "zh": "高度累退暗税：$5.5万打工人每度电交的和亿万富翁一样多" }
+            },
+            {
+              "num": "03",
+              "title": { "en": "Shutoff Moratoriums Pile Up $1.5B+ in Unpaid Arrears", "zh": "第三步：禁止断电令积压超 $15 亿水电欠费坏账" },
+              "desc": {
+                "en": "Freezing disconnections invites chronic non-payment, and utilities legally roll uncollectible bad debt into the base rates paid by punctual families.",
+                "zh": "冻结欠费断电助长赖账，电力公司随即将呆坏账合法计入按时缴费者的基础电价。"
+              },
+              "stat": { "en": "Punctual ratepayers absorb deadbeat write-offs every rate cycle", "zh": "按时缴费的良民每个调价周期都要替赖账者填窟窿" }
+            },
+            {
+              "num": "04",
+              "title": { "en": "NYC Water Board Hikes +8.5% & Siphons 'Rent' to City Hall", "zh": "第四步：纽约水费单年猛涨 +8.5%，排污费高达 159%" },
+              "desc": {
+                "en": "Even tap water gets tapped: NYC reinstated municipal rental transfers from water ratepayers while keeping sewer charges at 159% of water usage.",
+                "zh": "连自来水都不放过：纽约恢复向市府上缴水务“租金”，且每用 $1 水强制收 $1.59 排污费。"
+              },
+              "stat": { "en": "Electric + Gas + Water now drains $5,100+/yr from NY/NJ families", "zh": "电+气+水三项合计每年抽走 NY/NJ 家庭 $5,100+" }
+            }
+          ]
+        },
+        {
+          "id": "grid_shock",
+          "tone": "amber",
+          "label": {
+            "en": "🔥 Pipeline B: Closed Nuclear Plants, Blocked Pipelines & PJM Shock",
+            "zh": "🔥 管道 B：强关核电、卡死管道与 PJM 容量暴涨 800%"
+          },
+          "bannerBadge": {
+            "en": "SELF-INFLICTED ENERGY SCARCITY // HOW POLICY CREATED 34¢/KWH POWER",
+            "zh": "人为制造的能源短缺 // 坐拥宾州页岩气却交出 34¢/度天价电费"
+          },
+          "summary": {
+            "en": "NY & NJ sit right next to America’s cheapest natural gas basin—yet shutting reliable nuclear/baseload plants and blocking pipelines engineered a permanent electricity shortage.",
+            "zh": "纽约和新泽西紧挨全美最便宜的宾州天然气田，却靠强关核电与封堵管道硬生生造出永久性高电价。"
+          },
+          "steps": [
+            {
+              "num": "01",
+              "title": { "en": "Shut Down Indian Point (25% of NYC Clean Baseload)", "zh": "第一步：2021 年强关 Indian Point 核电站（原占纽约 25% 供电）" },
+              "desc": {
+                "en": "Closing a paid-off 2,000 MW carbon-free nuclear plant removed NYC’s cheapest 24/7 power source overnight.",
+                "zh": "强行关闭已还清折旧的 2,000 兆瓦零碳核电站，一夜砍掉纽约最便宜稳定的基荷电力。"
+              },
+              "stat": { "en": "NYC electricity immediately became pricier and more volatile", "zh": "纽约电价与化石燃料依赖度立刻同步跳涨" }
+            },
+            {
+              "num": "02",
+              "title": { "en": "Block Interstate Gas Pipelines From Neighboring Pennsylvania", "zh": "第二步：封堵来自隔壁宾州的廉价天然气管道" },
+              "desc": {
+                "en": "Denying pipeline permits created winter bottlenecks that force Northeast utilities to import costly LNG shipments.",
+                "zh": "卡死跨州管道审批制造冬季瓶颈，逼得东北部高价进口液化天然气。"
+              },
+              "stat": { "en": "Northeast pays 2x–3x Texas/PA winter heating prices", "zh": "东北部冬季取暖气价高达德州与宾州的 2–3 倍" }
+            },
+            {
+              "num": "03",
+              "title": { "en": "PJM Capacity Auction Explodes >800% on Grid Crunch", "zh": "第三步：PJM 电网容量拍卖一夜飙涨超 800%" },
+              "desc": {
+                "en": "Retiring baseload plants right as AI data centers and EV mandates surge drove NJ’s PJM capacity clearing price up 9x—hitting PSE&G customers with a +17%–20% shock.",
+                "zh": "老电厂提前退役撞上 AI 数据中心与电气化需求爆发，PJM 容量价狂涨 9 倍，PSE&G 电费瞬间暴涨 +17%–20%。"
+              },
+              "stat": { "en": "PJM clearing price jumped $28.92 ➔ $269.92/MW-day", "zh": "PJM 容量价从 $28.92 飙升至 $269.92/兆瓦日" }
+            },
+            {
+              "num": "04",
+              "title": { "en": "Result: Families Squeezed & Factories Refuse to Reshore", "zh": "第四步：结果——家庭苦不堪言，制造业拒绝回流" },
+              "desc": {
+                "en": "No chip plant or factory can compete paying 30¢+/kWh—so high utility bills drain middle-class families AND kill high-wage industrial jobs.",
+                "zh": "没有任何芯片厂或制造工厂能在 30¢+/度的电价下竞争——高电价既割干家庭钱包，又扼杀本土高薪实业。"
+              },
+              "stat": { "en": "Cheap, reliable nuclear + gas baseload is the foundation of prosperity", "zh": "廉价可靠的核电与天然气基荷才是国家繁荣的真正底座" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "badge": {
+        "en": "UTILITY BILL REALITY CHECK // 4-QUESTION AUDIT",
+        "zh": "水电气账单防忽悠测试 // 4 题核验"
+      },
+      "title": {
+        "en": "Do You Know What You Are Actually Paying Inside Your Electric, Gas & Water Bills?",
+        "zh": "你能看穿你每月电费、燃气费与水费单里真正藏着的猫腻吗？"
+      },
+      "restartLabel": {
+        "en": "Restart Quiz",
+        "zh": "重新测试"
+      },
+      "completeSummary": {
+        "en": "Your electric meter shouldn't be a stealth tax collector. Strip welfare cross-subsidies and municipal taxes out of utility tariffs and rebuild cheap, reliable nuclear & gas baseload.",
+        "zh": "水电表不该沦为绕过议会的隐形收税机。把福利转嫁与暗税清出输配费、重建廉价可靠的核电与天然气基荷，家庭账单才能真正降下来。"
+      },
+      "items": [
+        {
+          "question": {
+            "en": "1. Roughly what share of a typical NYC Con Edison bill goes to actual electricity generation versus delivery, city taxes, SBC welfare credits, and policy riders?",
+            "zh": "1. 在一张典型纽约 Con Edison 电费单里，真正用于发电的钱大约占多少，其余输配、市政暗税与 SBC 附加又占多少？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Only ~36%–42% is actual power supply; ~58%–64% is delivery, ~$3B/yr NYC property taxes, SBC credits, and mandates",
+                "zh": "仅约 36%–42% 是真实发电成本；约 58%–64% 是输配费、$30亿/年市府房产税、SBC 福利与政策附加"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "95% goes directly to fuel and power plants",
+                "zh": "95% 都直接付给了发电厂买燃料"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Spot on! Delivery, embedded city property taxes, and policy surcharges make up well over half of a typical NYC power bill.",
+            "zh": "✅ 精准！输配、隐形房产税与政策附加占了纽约家庭电费单的一大半。"
+          }
+        },
+        {
+          "question": {
+            "en": "2. Why did New Jersey electric bills jump +17%–20% following the PJM grid capacity auction?",
+            "zh": "2. 为什么新泽西（PSE&G）家庭电费在 PJM 电网容量拍卖后一夜暴涨 +17%–20%？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Retiring reliable baseload plants before replacement capacity was built collided with surging AI/electrification demand, spiking PJM capacity prices >800%",
+                "zh": "过早关停可靠基荷电厂撞上 AI 与电气化用电激增，导致 PJM 容量拍卖价暴涨超 800%"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Because Pennsylvania ran out of natural gas",
+                "zh": "因为隔壁宾州的天然气彻底挖光了"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Correct! PJM capacity cleared nearly 9x higher ($28.92 ➔ $269.92/MW-day) due to self-inflicted baseload retirements meeting rising load.",
+            "zh": "✅ 完全正确！人为提前拆老电厂撞上用电需求上升，令 PJM 容量价飙升近 9 倍。"
+          }
+        },
+        {
+          "question": {
+            "en": "3. On NYC water bills, how much is the mandatory sewer surcharge relative to your tap water usage charge?",
+            "zh": "3. 在纽约市水费单上，强制加收的排污费（Sewer Charge）相当于你自来水费的多大比例？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "159% of your water charge (every $1 of water adds $1.59 in sewer fees)",
+                "zh": "高达水费的 159%（每用 $1 自来水，自动加收 $1.59 排污费）"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "10% flat administrative fee",
+                "zh": "仅 10% 的固定管理费"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Verified! NYC pairs a 159% sewer surcharge with steep water hikes (+8.5% in FY25) and municipal 'rental' transfers to City Hall.",
+            "zh": "✅ 核验无误！159% 排污费叠加 FY25 的 +8.5% 涨价和市府“租金”抽血，令水费成了隐藏重税。"
+          }
+        },
+        {
+          "question": {
+            "en": "4. Who actually pays for Con Edison’s up-to-$200.81/month EAP utility discounts and $1B+ in unpaid customer arrears?",
+            "zh": "4. Con Edison 高达 $200.81/月的 EAP 福利减免与超十亿美元的逾期欠费坏账，最终由谁买单？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Non-subsidized, punctual working households and small businesses through mandatory SBC and delivery rate recovery",
+                "zh": "未享补贴、按时缴费的工薪家庭与小商铺通过强制 SBC 与输配电费全额分摊"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Con Edison executives pay it out of their personal bonuses",
+                "zh": "电力公司高管从自己个人奖金里掏腰包"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Bullseye! Utilities recover 100% of mandated discounts and bad debt directly from compliant ratepayers.",
+            "zh": "✅ 命中真相！电力公司依法把全部福利折扣与呆坏账 100% 转嫁给老实缴费的用户。"
+          }
+        }
+      ]
+    },
+    {
+      "type": "causal-bridge",
+      "targetReportId": "commute-njtransit-mta-xray",
+      "accent": "emerald",
+      "badge": {
+        "en": "NEXT COST DRILL-DOWN · COMMUTE BLEED #4",
+        "zh": "下一份账单解剖 · 打工人每天最扎心的通勤黑洞"
+      },
+      "headline": {
+        "en": "Now X-Ray the Daily Commute Torture: NJ Transit (Worst Rail Service Ever), MTA Fare Evasion & Tolls",
+        "zh": "水电气扒完，再拆开打工人每天最崩溃的通勤账单：NJ Transit（全美最烂通勤铁路）、MTA 逃票与天价过桥费！"
+      },
+      "desc": {
+        "en": "Pay $4,200–$5,500+/yr just to stand in broken trains, endure century-old Portal Bridge & catenary meltdowns, swallow a +15% NJ Transit hike (plus 3% every year forever), and subsidize $750M/yr in MTA fare evasion + $2B/mile subway bloat:",
+        "zh": "每年交 $4,200–$5,500+ 通勤费，换来的却是百年电网断裂瘫痪、晚高峰无预警取消、NJ Transit 一口涨价 15%（以后每年自动再涨 3%），还要替每年 $7.5 亿 MTA 逃票与每英里 $20 亿基建天价买单："
+      },
+      "ctaLabel": {
+        "en": "Commute & Transit Cost X-Ray: NJ Transit, MTA & Tolls",
+        "zh": "继续解剖：NJ Transit · MTA · 过桥费通勤账单 X 光"
+      }
+    }
+  ],
+  "shareCard": {
+    "title": {
+      "en": "Power (Electric & Gas) & Water Bill X-Ray: Why Half Your Bill Isn't Energy",
+      "zh": "电费、燃气费与水费账单解剖：为什么一半以上根本不是电钱？"
+    },
+    "bullets": [
+      {
+        "label": { "en": "Delivery & Municipal Taxes (>55% of Bill)", "zh": "输配垄断与市府暗税（占账单 55% 以上）" },
+        "text": {
+          "en": "Con Edison collects $3B+/yr in NYC property taxes straight off your meter—pushing NYC power to 30¢–34¢/kWh (2x US average).",
+          "zh": "ConEd 每年通过电表代收超 $30 亿纽约房产税，把综合电价推到 30¢–34¢/度（全美均价两倍）。"
+        }
+      },
+      {
+        "label": { "en": "SBC Welfare Credits & $1.5B+ Unpaid Arrears", "zh": "SBC 福利暗扣与超 $15 亿欠费坏账" },
+        "text": {
+          "en": "Up to $200.81/mo EAP discounts and shutoff-moratorium deadbeat balances are rolled straight into full-rate working families’ bills.",
+          "zh": "高达 $200.81/月的 EAP 折扣与禁断电令积压的欠费坏账，全数转嫁给按时缴费的工薪家庭。"
+        }
+      },
+      {
+        "label": { "en": "Closed Nuclear + PJM Capacity Shock (+800%)", "zh": "强关核电 + PJM 容量暴涨超 800%" },
+        "text": {
+          "en": "Shutting Indian Point (25% of NYC power) and retiring PJM baseload drove a +17%–20% NJ electric shock alongside +8.5% NYC water hikes (159% sewer add-on).",
+          "zh": "强关 Indian Point 核电与提前退役 PJM 基荷电厂引爆新泽西 +17%–20% 电费暴击，叠加纽约 +8.5% 水费涨价与 159% 排污附加。"
+        }
+      }
+    ]
+  }
+}

@@ -5,7 +5,10 @@ A zero-build, data-driven bilingual (`EN / 中文`) static web app with Light/Da
 - **Live Hub:** https://colorblindusa.github.io/saveusa/
 - **Unified Social & Moral Causal Loop:** https://colorblindusa.github.io/saveusa/unified-social-moral-causal-loop/
 - **How You Funded the Murdering of Jackie Liang in NYC From Florida:** https://colorblindusa.github.io/saveusa/jackie-liang-funded-from-florida/
-- **NYC & LA Healthcare Cost X-Ray:** https://colorblindusa.github.io/saveusa/nyc-la-healthcare-cost-xray/
+- **NYC & LA Healthcare & ObamaCare Cost X-Ray:** https://colorblindusa.github.io/saveusa/nyc-la-healthcare-cost-xray/
+- **Auto, Home & Shop Insurance Cost X-Ray:** https://colorblindusa.github.io/saveusa/insurance-cost-xray/
+- **Power (Electric & Gas) & Water Bill X-Ray:** https://colorblindusa.github.io/saveusa/power-water-bill-xray/
+- **Commute & Transit Cost X-Ray (NJ Transit & MTA):** https://colorblindusa.github.io/saveusa/commute-njtransit-mta-xray/
 - **Exposing the "Fair Share" & Collective Responsibility Lie:** https://colorblindusa.github.io/saveusa/fair-share-unconstitutional/
 
 ## Architecture (Code & Data Separated)
@@ -14,7 +17,7 @@ A zero-build, data-driven bilingual (`EN / 中文`) static web app with Light/Da
   - `data/registry.json` — Master report index driving the hub page and top navigation switcher.
   - `data/shared/sources.json` — Canonical registry of primary government/audit citation URLs referenced by `sourceIds`.
   - `data/shared/ui.json`, `causal-nodes.json`, `causal-roles.json` — Reusable shared UI copy, causal graph nodes, and role models.
-  - `data/reports/<slug>.json` — Declarative report manifests composed of reusable typed sections (`hero`, `trend-ledger`, `causal-graph`, `radial-xray`, `comparison-tracks`, `pipeline-tabs`, `slogan-auditor`, `role-voter-sim`, `healthcare-calc`, `multi-round-voter`, `fair-share-calc`, `quiz`).
+  - `data/reports/<slug>.json` — Declarative report manifests composed of reusable typed sections (`hero`, `trend-ledger`, `causal-graph`, `radial-xray`, `comparison-tracks`, `pipeline-tabs`, `slogan-auditor`, `role-voter-sim`, `funding-share`, `healthcare-calc`, `multi-round-voter`, `fair-share-calc`, `quiz`, `causal-bridge`).
 - **`src/`** — Zero-build native ES Modules:
   - `src/core/` — Universal `{ en, zh }` i18n, Light/Dark theme tokens (`prefers-color-scheme` + `localStorage`), and data loader resolving `extends` and `sourceIds`.
   - `src/components/`, `src/visualizers/`, `src/calculators/` — Reusable UI components, SVG visualizers, and pure calculation models.

@@ -274,5 +274,77 @@
   "scotus_sffa_v_harvard_2023": {
     "label": "SCOTUS SFFA v. Harvard (2023)",
     "url": "https://www.supremecourt.gov/opinions/22pdf/20-1199_hgdj.pdf"
+  },
+  "kff_aca_subsidies": {
+    "label": "KFF ACA Marketplace Premiums & Subsidy Cliff",
+    "url": "https://www.kff.org/affordable-care-act/"
+  },
+  "cms_mlr_data": {
+    "label": "CMS Medical Loss Ratio (80/20 MLR) Rule Data",
+    "url": "https://www.cms.gov/marketplace/private-health-plans/medical-loss-ratio"
+  },
+  "cbo_health_subsidies": {
+    "label": "CBO Federal Subsidies for Health Insurance",
+    "url": "https://www.cbo.gov/topics/health-care"
+  },
+  "iii_auto_home_rates": {
+    "label": "Insurance Information Institute (III) Auto & Home Trends",
+    "url": "https://www.iii.org/facts-statistics"
+  },
+  "us_chamber_nuclear_verdicts": {
+    "label": "U.S. Chamber ILR Tort Costs & Nuclear Verdicts Report",
+    "url": "https://instituteforlegalreform.com/research/"
+  },
+  "naic_auto_insurance": {
+    "label": "NAIC Auto & Homeowners Insurance Market Data",
+    "url": "https://content.naic.org/research-and-data"
+  },
+  "fl_oir_property": {
+    "label": "Florida OIR Property Insurance Stability Report",
+    "url": "https://floir.com/property-casualty/property-insurance-stability-report"
+  },
+  "ca_doi_home_insurance": {
+    "label": "CA Dept. of Insurance Homeowners Market Reports",
+    "url": "https://www.insurance.ca.gov/"
+  },
+  "nys_dps_coned_rates": {
+    "label": "NYS Dept. of Public Service — Con Edison Rate Cases",
+    "url": "https://dps.ny.gov/"
+  },
+  "nj_bpu_pseg_rates": {
+    "label": "NJ Board of Public Utilities — PSE&G & Grid Filings",
+    "url": "https://www.nj.gov/bpu/"
+  },
+  "eia_electricity_prices": {
+    "label": "U.S. EIA State Electricity & Natural Gas Price Data",
+    "url": "https://www.eia.gov/electricity/monthly/"
+  },
+  "nyc_water_board": {
+    "label": "NYC Water Board Annual Rate Schedule",
+    "url": "https://www.nyc.gov/site/nycwaterboard/index.page"
+  },
+  "pjm_capacity_auction": {
+    "label": "PJM Interconnection Capacity Auction Results",
+    "url": "https://www.pjm.com/markets-and-operations/rpm"
+  },
+  "nj_transit_performance": {
+    "label": "NJ Transit On-Time Performance & Fare Adjustment Reports",
+    "url": "https://www.njtransit.com/our-agency/nj-transit-performance"
+  },
+  "amtrak_nec_reports": {
+    "label": "Northeast Corridor Commission (Amtrak / NJT) Infrastructure Reports",
+    "url": "https://nec-commission.com/reports/"
+  },
+  "mta_capital_dashboard": {
+    "label": "MTA Capital Program & Financial Plan Dashboard",
+    "url": "https://new.mta.info/transparency/financial-information"
+  },
+  "nyu_marron_transit_costs": {
+    "label": "NYU Marron Institute — Transit Costs Project ($1B+/mi Audit)",
+    "url": "https://transitcosts.com/"
+  },
+  "panynj_tolls": {
+    "label": "Port Authority NY & NJ Bridge/Tunnel Toll Schedules",
+    "url": "https://www.panynj.gov/bridges-tunnels/en/tolls.html"
   }
 }

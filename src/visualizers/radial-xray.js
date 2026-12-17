@@ -37,7 +37,7 @@ export function renderRadialXray(sec, secIdx, ctx) {
   }).join('');
 
   const activeRay = sec.rays[selectedId] || Object.values(sec.rays)[0];
-  const viewData = activeRay?.views?.[activeView] || activeRay?.views?.nyc;
+  const viewData = activeRay?.views?.[activeView] || (activeRay?.views ? Object.values(activeRay.views)[0] : null);
 
   return `
     <section class="rounded-2xl p-3.5 sm:p-5 bg-slate-900 dark:bg-slate-950 border border-slate-700/80 shadow-lg space-y-3">

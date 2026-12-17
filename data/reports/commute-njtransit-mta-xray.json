@@ -1,0 +1,801 @@
+{
+  "id": "commute-njtransit-mta-xray",
+  "meta": {
+    "version": "2026.1",
+    "updatedAt": "2026-12-17",
+    "llmSources": "NJ Transit On-Time Performance & Fare Adjustment Reports, Northeast Corridor Commission (Amtrak/NJT), MTA Financial Plan & Fare Evasion Audits, NYU Marron Transit Costs Project, PANYNJ Toll Schedules"
+  },
+  "theme": {
+    "accent": "emerald",
+    "icon": "🚆"
+  },
+  "badge": {
+    "en": "COMMUTE & TRANSIT COST X-RAY",
+    "zh": "通勤与交通账单解剖 · NJ TRANSIT & MTA"
+  },
+  "title": {
+    "en": "COMMUTE COST X-RAY: NJ TRANSIT (WORST RAIL SERVICE EVER), MTA FARE EVASION & TOLLS",
+    "zh": "通勤账单解剖室：NJ Transit（全美最烂通勤铁路）、MTA 逃票黑洞与天价过桥费"
+  },
+  "footerNote": {
+    "en": "Primary Sources: NJ Transit Performance Reports · Northeast Corridor Commission · MTA Financial & Fare Evasion Audits · NYU Transit Costs Project · Port Authority NY/NJ",
+    "zh": "官方权威数据源：NJ Transit 准点与票价报告 · 东北走廊委员会 · MTA 财务与逃票审计 · 纽约大学基建成本项目 · 纽新港务局(PANYNJ)"
+  },
+  "views": {
+    "default": "njt",
+    "options": [
+      {
+        "id": "njt",
+        "label": {
+          "en": "🚆 NJ Transit Rail (Worst in US)",
+          "zh": "🚆 NJ Transit 铁路（全美最烂）"
+        }
+      },
+      {
+        "id": "mta",
+        "label": {
+          "en": "🚇 NYC MTA & Bridge Tolls",
+          "zh": "🚇 纽约 MTA 地铁与过桥拥堵费"
+        }
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "showViewSwitcher": true,
+      "headline": {
+        "en": "Pay $4,500+/Yr to Get Stranded in 100-Year-Old Tunnels: Why Does America's Richest Corridor Have the Developed World's Worst Transit?",
+        "zh": "年交 $4,500+ 通勤费却被困在百年老隧道里：为什么全美最富走廊的铁路与地铁，却有着发达国家最烂的服务？"
+      },
+      "sub": {
+        "en": "Ask any New Jersey or New York commuter: NJ Transit delivers chronic catenary snap-offs, vanished rush-hour trains, and a +15% fare hike (plus 3% every year forever), while the MTA loses $750M+/yr to unpunished fare evasion and burns $1B–$2.5B per mile on subway extensions (5x–10x Tokyo or Paris). Inspect the 6 parallel drains below.",
+        "zh": "问问任何一个新泽西或纽约打工人：NJ Transit 动辄接触网断裂、晚高峰无预警取消列车，还一口气暴涨 15%（以后每年自动再涨 3%）；纽约 MTA 每年白白流失 $7.5 亿+逃票，修一英里地铁烧掉 $10亿–$25亿（东京与巴黎的 5–10 倍）。点击下方六大管道拆解你的通勤费去了哪里。"
+      }
+    },
+    {
+      "type": "radial-xray",
+      "defaultRayId": "njt_delays",
+      "hint": {
+        "en": "CLICK ANY TRANSIT DRAIN BELOW TO INSPECT NJ TRANSIT MELTDOWNS, MTA EVASION & $2B/MILE BLOAT 👇",
+        "zh": "点击下方任意通勤管道，拆解 NJ Transit 晚点瘫痪、MTA 逃票与每英里 $20 亿基建黑洞 👇"
+      },
+      "resetLabel": {
+        "en": "Show All 6 Commute Drains",
+        "zh": "显示全部 6 条通勤管道"
+      },
+      "hub": {
+        "top": {
+          "en": "100% COMMUTER WALLET",
+          "zh": "100% 通勤族血汗钱包"
+        },
+        "mid": {
+          "en": "$4,600+ / Yr",
+          "zh": "$4,600+ / 年"
+        },
+        "sub": {
+          "en": "Rail + Subway + Tolls",
+          "zh": "铁路月票 + 地铁 + 过桥费"
+        },
+        "bot": {
+          "en": "6 PARALLEL DRAINS",
+          "zh": "六大并行通勤抽血"
+        }
+      },
+      "geometry": [
+        { "id": "njt_delays", "stroke": "#ef4444", "fill": "#2b1117", "tagFill": "#fca5a5", "bodyFill": "#fecaca", "statFill": "#f87171", "line": [550, 310, 215, 125, 5], "rect": [25, 42, 330, 122], "pct": 22 },
+        { "id": "fare_hikes", "stroke": "#ec4899", "fill": "#2a1226", "tagFill": "#f9a8d4", "bodyFill": "#fbcfe8", "statFill": "#f472b6", "line": [550, 310, 885, 125, 5], "rect": [745, 42, 330, 122], "pct": 16 },
+        { "id": "mta_evasion", "stroke": "#f59e0b", "fill": "#291d0e", "tagFill": "#fde68a", "bodyFill": "#fef3c7", "statFill": "#fbbf24", "line": [550, 310, 885, 495, 5], "rect": [745, 456, 330, 122], "pct": 14 },
+        { "id": "construction_bloat", "stroke": "#a855f7", "fill": "#1e1530", "tagFill": "#d8b4fe", "bodyFill": "#e9d5ff", "statFill": "#c084fc", "line": [550, 310, 215, 495, 5], "rect": [25, 456, 330, 122], "pct": 20 },
+        { "id": "tolls_congestion", "stroke": "#f97316", "fill": "#2a160c", "tagFill": "#fdba74", "bodyFill": "#ffedd5", "statFill": "#fb923c", "line": [550, 225, 550, 145, 4.5], "rect": [390, 18, 320, 114], "pct": 13 },
+        { "id": "actual_service", "stroke": "#10b981", "fill": "#0c261d", "tagFill": "#6ee7b7", "bodyFill": "#d1fae5", "statFill": "#34d399", "line": [550, 395, 550, 475, 6], "rect": [390, 486, 320, 114], "pct": 15 }
+      ],
+      "rays": {
+        "njt_delays": {
+          "stage": "RAY 1 · NJ TRANSIT — WORST RAIL SERVICE IN AMERICA (~22%)",
+          "title": {
+            "en": "NJ Transit Meltdowns: Century-Old Catenary, Stuck Portal Bridge & Vanished Trains",
+            "zh": "NJ Transit 全美最烂通勤铁路：百年供电线断裂、破桥卡死与无预警取消列车"
+          },
+          "svgLabel": {
+            "tag": { "en": "RAY 1 · NJ TRANSIT CHAOS (~22%)", "zh": "管道 1 · NJ TRANSIT 瘫痪 (~22%)" },
+            "title": { "en": "Worst Rail Service Ever", "zh": "全美最烂通勤铁路体验" },
+            "line1": { "en": "• 1930s overhead wires snap in summer heat", "zh": "• 1930 年代老电线一热就断、全线停摆" },
+            "line2": { "en": "• Penn Station trapped 1–3 hrs + lost time", "zh": "• 宾州车站动辄滞留 1–3 小时无退费" },
+            "stat": { "en": "▶ Pay $400+/Mo for 3rd-World Reliability", "zh": "▶ 月交 $400+ 换来第三世界准点率" }
+          },
+          "views": {
+            "njt": {
+              "nums": {
+                "en": [
+                  "Summer 2024–2026 Catastrophic Meltdowns: Repeated Amtrak/NJT overhead catenary failures and substation outages stranded tens of thousands of commuters in Penn Station and un-air-conditioned tunnels for 2–4 hours.",
+                  "115-Year-Old Hudson Tunnels & Portal Bridge Bottleneck: Every Northeast Corridor train funnels through 2 decaying 1910 tubes; one stuck switch or broken wire collapses the entire NJ Transit network.",
+                  "Hidden Time Tax ($2,000–$4,000+/Yr Value): Delayed parents pay $1–$5/minute late-pickup daycare fines and miss family dinners while NJ Transit offers zero automatic delay refunds."
+                ],
+                "zh": [
+                  "2024–2026 接连全线崩溃：Amtrak 与 NJ Transit 共用的 1930 年代老旧接触网与变电站频繁故障，酷暑下把数万通勤族困在宾州车站与断电闷热隧道里 2–4 小时。",
+                  "115 年老哈德逊隧道与 Portal 破桥死结：全线列车挤在 1910 年建的两条老隧道里，一根电线断了或桥卡住了，整个新泽西铁路全线瘫痪。",
+                  "隐形时间重税：晚点父母还要交托儿所每分钟 $1–$5 迟到罚款，而 NJ Transit 从不自动退还一分钱车费。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Decades of diverted transit capital and Amtrak/NJT finger-pointing left 1930s overhead wires unrepaired.",
+                  "2. A single heatwave or pantograph snag halts rush-hour departures out of New York Penn Station.",
+                  "3. Commuters pay $350–$500+/mo in passes plus surge-priced Ubers ($90–$160) just to get home to their kids."
+                ],
+                "zh": [
+                  "1. 几十年资金挪用叠加 Amtrak 与 NJ Transit 互相甩锅，1930 年代老接触网拖到频繁断裂。",
+                  "2. 一场高温或受电弓挂线就能让纽约宾州车站晚高峰全线停摆。",
+                  "3. 打工人交着 $350–$500+/月通票，还得自掏 $90–$160 高价 Uber 才能赶回家接娃。"
+                ]
+              },
+              "sourceIds": ["nj_transit_performance", "amtrak_nec_reports"]
+            },
+            "mta": {
+              "nums": {
+                "en": [
+                  "Century-Old Signal Failures: Much of the NYC subway still relies on pre-WWII fixed-block mechanical signals—causing chronic 'train traffic ahead of us' crawl-ups.",
+                  "Subway Disorder & Safety Anxiety: Repeat offenders with dozens of prior arrests roam platforms and trains, forcing night-shift workers into costly Ubers or cars.",
+                  "Zero Accountability for Lost Hours: Billions in capital funding vanish while riders endure dirty stations, broken elevators, and stalled express tracks."
+                ],
+                "zh": [
+                  "二战前老式机械信号故障频发：纽约地铁大量线路仍依赖上世纪老信号系统，天天播报“前方列车拥堵”。",
+                  "地铁治安焦虑：背负几十次案底的惯犯与精神失常者在站台游荡，逼得夜班打工人被迫打高价网约车。",
+                  "服务烂却零问责：数百亿基建款砸下去，乘客面对的依然是脏乱站台、坏电梯与随时停摆的快车。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Decades of deferred signal upgrades and bloated contracting leave core subway lines fragile.",
+                  "2. Soft-on-crime platform enforcement turns daily commutes into a high-stress safety gamble.",
+                  "3. Working riders lose hundreds of hours a year while funding the highest transit taxes in America."
+                ],
+                "zh": [
+                  "1. 信号升级长期拖延与工程腐败低效令核心线路极其脆弱。",
+                  "2. 站台治安放水把每日通勤变成高风险心理煎熬。",
+                  "3. 守法乘客交着全美最高交通税，却每年白白消耗数百小时在延误里。"
+                ]
+              },
+              "sourceIds": ["mta_capital_dashboard", "mta_blue_ribbon_fare_evasion_report"]
+            }
+          }
+        },
+        "fare_hikes": {
+          "stage": "RAY 2 · PERMANENT FARE HIKES & ZERO REFUNDS (~16%)",
+          "title": {
+            "en": "NJ Transit +15% Hike + Automatic +3%/Yr Forever (While Paying $440M HQ Lease!)",
+            "zh": "NJ Transit 暴涨 15% + 以后每年自动再涨 3%（自己却豪掷 $4.4 亿租豪华总部！）"
+          },
+          "svgLabel": {
+            "tag": { "en": "RAY 2 · FARE HIKES (~16%)", "zh": "管道 2 · 永久自动涨票价 (~16%)" },
+            "title": { "en": "+15% Now + 3%/Yr Forever", "zh": "先涨 15%，再每年自动涨 3%" },
+            "line1": { "en": "• $440M+ luxury Newark HQ lease deal", "zh": "• 豪签 $4.4 亿纽瓦克豪华总部租约" },
+            "line2": { "en": "• Monthly rail pass: $340–$520+/mo", "zh": "• 通勤月票高达 $340–$520+/月" },
+            "stat": { "en": "▶ Worse Service, Guaranteed Higher Price", "zh": "▶ 服务越来越烂，票价却锁死年年涨" }
+          },
+          "views": {
+            "njt": {
+              "nums": {
+                "en": [
+                  "+15% Fare Hike + Permanent +3% Annual Escalator: Effective July 2024, NJ Transit hiked fares 15% AND locked in automatic 3% hikes every single July indefinitely—right during its worst summer meltdown in memory.",
+                  "$440 Million Luxury HQ Lease Scandal: While crying poverty to commuters, NJ Transit signed a 25-year, $440M+ lease for gleaming new Newark headquarters offices.",
+                  "Zero Compensation for Commuters: Monthly rail passes ($340–$520/mo) + station parking ($80–$150/mo) cost NJ families $5,000–$7,500/yr before even entering the NYC subway."
+                ],
+                "zh": [
+                  "暴涨 15% + 永久每年自动涨 3%：NJ Transit 2024 年 7 月一口气把票价拉高 15%，还立法锁定此后每年 7 月自动再涨 3%——恰恰就在它创纪录大瘫痪的那个夏天！",
+                  "$4.4 亿豪华总部丑闻：一边向通勤族哭穷涨价，一边豪签 25 年超 $4.4 亿美元纽瓦克崭新豪华办公楼租约！",
+                  "零退费零补偿：铁路月票（$340–$520/月）加车站停车费（$80–$150/月），新泽西家庭还没进纽约地铁先花掉 $5,000–$7,500/年。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. NJ Transit faces a structural ~$1B/yr operating cliff fueled by bloat and executive overhead.",
+                  "2. Rather than auditing HQ leases and work rules, leadership imposes +15% + permanent 3%/yr commuter hikes.",
+                  "3. Captive suburban commuters have no rail competitor and must pay more for worse delays."
+                ],
+                "zh": [
+                  "1. 机构臃肿与行政挥霍让 NJ Transit 面临每年近 $10 亿运营赤字。",
+                  "2. 管理层不砍豪华总部与低效开支，直接向无处可逃的通勤族砸下 15% + 永久 3%/年涨价。",
+                  "3. 没有竞争对手的垄断通勤铁路，把最惨的服务卖出了最高的价格。"
+                ]
+              },
+              "sourceIds": ["nj_transit_performance"]
+            },
+            "mta": {
+              "nums": {
+                "en": [
+                  "Subway, Bus & LIRR/Metro-North Hikes Every 2 Years: Base MTA fares rose from $2.75 to $2.90 and are slated for $3.00+, while LIRR/Metro-North monthly passes hit $300–$500/mo.",
+                  "Payroll Mobility Tax (PMT) & Sales Tax Surcharges: Even NYC/suburban residents who never ride the subway pay 0.375% extra sales tax and up to 0.60% payroll tax to bail out the MTA."
+                ],
+                "zh": [
+                  "地铁与通勤铁路每两年涨一次：MTA 票价从 $2.75 涨至 $2.90 并迈向 $3.00+，LIRR/Metro-North 月票达 $300–$500/月。",
+                  "工资移动税与消费税全员买单：哪怕你一天没坐过地铁，纽约都会区所有打工人都要交 0.375% 消费税附加与最高 0.60% 工资移动税替 MTA 填坑。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. MTA operating expenses outpace inflation regardless of ridership recovery.",
+                  "2. Albany layers payroll taxes, sales-tax surcharges, and biennial fare hikes onto workers.",
+                  "3. Honest paying riders subsidize both fare beaters and runaway operating costs."
+                ],
+                "zh": [
+                  "1. 无论客流恢复与否，MTA 运营开支永远跑赢通胀。",
+                  "2. 州府不断把工资税、消费税附加与周期涨票价压在打工人头上。",
+                  "3. 老实刷卡的乘客同时供养逃票者与臃肿官僚。"
+                ]
+              },
+              "sourceIds": ["mta_capital_dashboard", "mta_blue_ribbon_fare_evasion_report"]
+            }
+          }
+        },
+        "mta_evasion": {
+          "stage": "RAY 3 · $750M+/YR FARE EVASION & ZERO ENFORCEMENT (~14%)",
+          "title": {
+            "en": "Half of NYC Bus Riders Don't Pay — Honest Commuters Cover the $750M+/Yr Hole",
+            "zh": "纽约近半公交乘客不买票——老实刷卡的打工人替 $7.5 亿+/年逃票填窟窿"
+          },
+          "svgLabel": {
+            "tag": { "en": "RAY 3 · $750M+ EVASION (~14%)", "zh": "管道 3 · $7.5亿+逃票 (~14%)" },
+            "title": { "en": "Honest Riders Pay for Jumpers", "zh": "刷卡良民供养跳闸逃票者" },
+            "line1": { "en": "• ~45%+ NYC bus riders skip the fare", "zh": "• 纽约超 45% 公交乘客直接不刷卡" },
+            "line2": { "en": "• Zero prosecution ➔ $750M–$800M/yr leak", "zh": "• 零起诉纵容 ➔ 年亏 $7.5亿–$8亿" },
+            "stat": { "en": "▶ Reward Lawbreakers, Tax Workers", "zh": "▶ 逃票零惩罚，刷卡者交附加税补账" }
+          },
+          "views": {
+            "njt": {
+              "nums": {
+                "en": [
+                  "Inconsistent Ticket Collection on Crowded Trains: Packed rush-hour NJ Transit cars leave conductors unable to scan half the train—forcing honest monthly pass holders ($400+/mo) to subsidize free riders.",
+                  "NJ Commuters Also Pay NY MTA Payroll/Sales Taxes: Hundreds of thousands of NJ residents working in NYC pay NY income/sales taxes that bail out the MTA's $750M+ fare-evasion hole."
+                ],
+                "zh": [
+                  "拥挤车厢查票漏洞：NJ Transit 高峰期人满为患导致列车员根本查不过来，老实买 $400+/月通票的通勤族替逃票者买单。",
+                  "新泽西人进城工作照样替纽约 MTA 填坑：数十万在纽约上班的新泽西通勤族通过纽约税费间接供养 MTA 每年 $7.5 亿+逃票窟窿。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Uncollected fares and regional tax transfers shift transit deficits onto compliant suburban commuters.",
+                  "2. NJ residents pay both high NJ Transit passes AND NYC transit-funding taxes.",
+                  "3. Zero fare-enforcement discipline guarantees endless fare hikes."
+                ],
+                "zh": [
+                  "1. 逃票漏洞与跨州税费不断把交通赤字转嫁给老实通勤的郊区居民。",
+                  "2. 新泽西打工人既掏高价 NJ Transit 月票，又交纽约交通附加税。",
+                  "3. 不恢复基本买票纪律，票价就永远停不下涨势。"
+                ]
+              },
+              "sourceIds": ["mta_blue_ribbon_fare_evasion_report", "nj_transit_performance"]
+            },
+            "mta": {
+              "nums": {
+                "en": [
+                  "$750M–$800M+/Yr Lost to Fare Evasion: Official MTA audits confirm ~45%+ of NYC bus riders and ~13%–15% of subway riders jump turnstiles or walk through emergency doors without paying.",
+                  "Same Pool That Fuels Subway Crime: NYPD data repeatedly shows violent subway offenders overwhelmingly enter the system by jumping turnstiles.",
+                  "Politics of 'Free Buses': Instead of enforcing $2.90 fares, politicians propose making buses 'free'—permanently shifting $700M–$1B+/yr onto working families' taxes."
+                ],
+                "zh": [
+                  "每年白白流失 $7.5亿–$8亿+ 逃票：MTA 官方审计确认，纽约约 45%+ 公交乘客与 13%–15% 地铁乘客直接跳闸或走应急门逃票。",
+                  "逃票与地铁暴力高度重叠：NYPD 数据反复证实，绝大多数地铁暴力施暴者都是跳闸逃票进站。",
+                  "“免费公交”政治话术：政客不愿执行 $2.90 买票规则，反喊“干脆免费”，把每年 $7亿–$10亿 永久压进纳税人税单！"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. District attorneys stop prosecuting turnstile jumping; emergency gates stay propped open.",
+                  "2. Fare evasion balloons past $750M/yr—wrecking both revenue and basic station order.",
+                  "3. Albany fills the gap with payroll taxes, congestion tolls, and higher fares on honest riders."
+                ],
+                "zh": [
+                  "1. 检方停止起诉跳闸逃票，应急门形同虚设。",
+                  "2. 逃票黑洞滚雪球破 $7.5 亿/年，既掏空收入又摧毁站台秩序。",
+                  "3. 州府立刻用工资税、拥堵费与涨票价找老实刷卡的人平账。"
+                ]
+              },
+              "sourceIds": ["mta_blue_ribbon_fare_evasion_report", "mta_capital_dashboard"]
+            }
+          }
+        },
+        "construction_bloat": {
+          "stage": "RAY 4 · $1B–$2.5B/MILE CONSTRUCTION BLOAT & OVERTIME (~20%)",
+          "title": {
+            "en": "5x–10x World Transit Costs: Why East Side Access Cost $11.1B and 2nd Ave Subway Hit $2.5B/Mile",
+            "zh": "全球造价的 5–10 倍：为什么纽约修 1 英里地铁要烧 $25 亿（东京巴黎的 10 倍）？"
+          },
+          "svgLabel": {
+            "tag": { "en": "RAY 4 · $2B/MILE BLOAT (~20%)", "zh": "管道 4 · $20亿/英里基建黑洞 (~20%)" },
+            "title": { "en": "5x–10x Paris/Tokyo Build Cost", "zh": "造价是巴黎东京的 5–10 倍" },
+            "line1": { "en": "• East Side Access: $11.1B (15 yrs late)", "zh": "• East Side Access 烧 $111 亿（晚 15 年）" },
+            "line2": { "en": "• Featherbedding, consultants & overtime", "zh": "• 冗员、天价顾问与 $1.4B/年加班费" },
+            "stat": { "en": "▶ World's Priciest Concrete & Payroll", "zh": "▶ 全球最贵地铁水泥与体制内加班费" }
+          },
+          "views": {
+            "njt": {
+              "nums": {
+                "en": [
+                  "Gateway Hudson Tunnel Price Tag Swelled to $16B+: Building 2 rail miles under the Hudson costs over $16 Billion—more than entire high-speed rail networks in Europe or Asia.",
+                  "Portal North Bridge ($1.8B+): Took decades of political delay to replace a single 1910 swing bridge that routinely got stuck open.",
+                  "Consultant & Change-Order Machine: Fragmented NY/NJ/Amtrak governance multiplies engineering, legal, and union labor overhead."
+                ],
+                "zh": [
+                  "Gateway 哈德逊新隧道飙至 $160 亿+：修区区 2 英里跨河铁路隧道预算超 $160 亿美元，够欧洲或亚洲修一整条高铁干线！",
+                  "Portal 新桥耗时数十年（$18 亿+）：换一座动辄卡死的 1910 年旧转桥就拖了整整一代人。",
+                  "多头官僚与天价顾问：NY、NJ 与 Amtrak 三方扯皮令工程顾问费、合规成本与工期无限膨胀。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Multi-agency bureaucracy, environmental litigation, and restrictive work rules inflate every project 5x.",
+                  "2. Billions go to consultants, change orders, and debt service instead of new tracks and trains.",
+                  "3. Commuters wait 20 years for basic bridges and tunnels while paying higher fares today."
+                ],
+                "zh": [
+                  "1. 多头官僚、环评诉讼与工会死板工时规定把每项工程造价抬高 5 倍。",
+                  "2. 数十亿美元流进顾问公司、变更单和发债利息，而不是新车新轨道。",
+                  "3. 打工人等一座新桥要等 20 年，今天却先交天价车票。"
+                ]
+              },
+              "sourceIds": ["nyu_marron_transit_costs", "amtrak_nec_reports"]
+            },
+            "mta": {
+              "nums": {
+                "en": [
+                  "$2.5 Billion Per Mile (Second Ave Subway): NYU’s Transit Costs Project proved NYC subway construction costs 5x–10x Paris ($250M–$400M/mi), Madrid, or Tokyo!",
+                  "$11.1 Billion for Grand Central Madison (East Side Access): Originally budgeted at $4.3B—ballooned nearly 3x and finished 15 years late.",
+                  "$1.3B–$1.4B+/Yr in MTA Overtime: Audits repeatedly uncovered massive overtime spikes and duplicate staffing rules eating billions every capital cycle."
+                ],
+                "zh": [
+                  "每英里烧掉 $25 亿（第二大道地铁）：纽约大学基建成本项目实锤，纽约修地铁造价是巴黎（$2.5亿–$4亿/英里）、马德里和东京的 5–10 倍！",
+                  "Grand Central Madison 豪烧 $111 亿：原预算仅 $43 亿，最终超支近 3 倍、延期 15 年才通车。",
+                  "每年 $13亿–$14亿+ 惊人加班费：审计反复曝出巨额加班漏洞与冗员规则，每个周期吞噬数十亿美元。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Over-designed cavernous stations, NY Scaffold Law liability, and union staffing rules inflate build costs 5x–10x.",
+                  "2. MTA issues $45B+ in municipal bonds whose interest payments eat a massive share of fares and tolls.",
+                  "3. Working taxpayers fund world-record concrete costs while riding 1950s infrastructure."
+                ],
+                "zh": [
+                  "1. 过度设计巨型站厅、脚手架法保险与死板冗员条款把造价推高 5–10 倍。",
+                  "2. MTA 背负超 $450 亿美元巨债，光还债利息就吃掉大笔票款与过桥费。",
+                  "3. 纳税人掏着世界第一天价造价，坐的却是上世纪 50 年代的破基础设施。"
+                ]
+              },
+              "sourceIds": ["nyu_marron_transit_costs", "mta_capital_dashboard"]
+            }
+          }
+        },
+        "tolls_congestion": {
+          "stage": "RAY 5 · $16–$25+ BRIDGE, TUNNEL & CONGESTION TOLLS (~13%)",
+          "title": {
+            "en": "Escape Broken Trains by Driving? Pay $16+ Bridge/Tunnel Tolls + Congestion Pricing!",
+            "zh": "受不了破铁路改开车？迎接 $16+ 过桥隧道费 + 曼哈顿拥堵费双重暴击！"
+          },
+          "svgLabel": {
+            "tag": { "en": "RAY 5 · TOLLS & CONGESTION (~13%)", "zh": "管道 5 · 过桥与拥堵费 (~13%)" },
+            "title": { "en": "Trapped Between Rail & Tolls", "zh": "铁路瘫痪 · 开车被扒两层皮" },
+            "line1": { "en": "• GW Bridge / Lincoln Tunnel: $16+ peak", "zh": "• 华盛顿桥/林肯隧道高峰 $16+ 一次" },
+            "line2": { "en": "• + Manhattan congestion toll + $40 park", "zh": "• 叠加拥堵费与天价停车费" },
+            "stat": { "en": "▶ $5,000–$8,000+/Yr Driving Commute", "zh": "▶ 开车通勤光过路停车就超 $5千–$8千/年" }
+          },
+          "views": {
+            "njt": {
+              "nums": {
+                "en": [
+                  "No Escape for NJ Commuters: When NJ Transit cancels trains, driving across the George Washington Bridge or Lincoln/Holland Tunnel costs $16+ peak E-ZPass (rising annually) PLUS Manhattan congestion tolls.",
+                  "Taxation Without Representation Across the Hudson: NJ drivers pay hundreds of millions in Manhattan congestion tolls directly to bail out NY’s MTA—while getting $0 to fix NJ Transit’s broken wires!"
+                ],
+                "zh": [
+                  "新泽西通勤族无处可逃：NJ Transit 一瘫痪改开车，过华盛顿桥或林肯/荷兰隧道高峰 E-ZPass 收费 $16+（还年年涨），进曼哈顿再叠加拥堵费！",
+                  "跨河“无代表却纳税”：新泽西司机交的数亿美元拥堵费全被纽约 MTA 拿去填债，一分钱没拿去修 NJ Transit 断掉的破电线！"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. NJ Transit fails to deliver reliable rail service across the Hudson.",
+                  "2. Drivers who try to escape delays get slammed by Port Authority bridge tolls + NY congestion pricing.",
+                  "3. Commuters are trapped in a captive toll-and-fare vise with zero competitive exit."
+                ],
+                "zh": [
+                  "1. NJ Transit 无法提供基本可靠的跨河铁路服务。",
+                  "2. 被逼改开车的打工人立刻遭遇港务局过桥费 + 纽约拥堵费双重截杀。",
+                  "3. 通勤族被死死夹在破铁路与天价过路费的钳子里动弹不得。"
+                ]
+              },
+              "sourceIds": ["panynj_tolls", "mta_capital_dashboard"]
+            },
+            "mta": {
+              "nums": {
+                "en": [
+                  "Outer-Borough Workers Hit Hardest: Nurses, plumbers, teachers, and delivery drivers commuting from Queens, Brooklyn, Staten Island, and NJ pay $11+ MTA bridge tolls + congestion fees.",
+                  "Tolls Backstop MTA Debt Bonds: Congestion tolls were explicitly securitized to borrow another $15 Billion for MTA’s bloated capital plan—without fixing $2.5B/mile build costs first."
+                ],
+                "zh": [
+                  "外区刚需打工人最受伤：从皇后区、布鲁克林、史泰登岛与新泽西进城的护士、电工、老师和送货司机被迫承担 $11+ MTA 过桥费叠加拥堵费。",
+                  "拥堵费直接拿去发债填坑：拥堵费收入被抵押再借 $150 亿美元投入 MTA 臃肿基建盘子——丝毫没先解决每英里 $25 亿的离谱造价！"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Instead of cutting $2B/mile construction bloat and $750M/yr fare evasion, Albany adds new tolls.",
+                  "2. Toll revenue is bonded out immediately to fund more over-budget contracts.",
+                  "3. Delivery surcharges raise Manhattan grocery and restaurant prices for everyone."
+                ],
+                "zh": [
+                  "1. 州府不先砍每英里 $20 亿基建水分和 $7.5 亿逃票，反手加征新过路费。",
+                  "2. 过路费立刻抵押发债继续喂给超支承包商。",
+                  "3. 货运过桥与拥堵费转嫁到每一车生鲜外卖里，全市物价齐涨。"
+                ]
+              },
+              "sourceIds": ["panynj_tolls", "mta_capital_dashboard", "nyu_marron_transit_costs"]
+            }
+          }
+        },
+        "actual_service": {
+          "stage": "RAY 6 · ACTUAL RELIABLE RAIL & SUBWAY OPERATIONS (~15%)",
+          "title": {
+            "en": "What You Actually Wanted: Clean, Safe, On-Time Trains Like Tokyo, Zurich or Seoul",
+            "zh": "打工人真正想要的东西：像东京、苏黎世或首尔那样干净、安全、准点的火车与地铁"
+          },
+          "svgLabel": {
+            "tag": { "en": "RAY 6 · ACTUAL SERVICE (~15%)", "zh": "管道 6 · 真实可靠运力 (~15%)" },
+            "title": { "en": "World's Highest Spend, Worst Ride", "zh": "花全球最多的钱，坐最烂的车" },
+            "line1": { "en": "• Tokyo/Zurich: 99% on-time, spotless", "zh": "• 东京/苏黎世：99% 准点、一尘不染" },
+            "line2": { "en": "• Same cost could modernize every line", "zh": "• 同样预算早该把全线彻底翻新" },
+            "stat": { "en": "▶ Not a Funding Problem — Accountability!", "zh": "▶ 根本不是缺钱 —— 是彻底缺乏问责！" }
+          },
+          "views": {
+            "njt": {
+              "nums": {
+                "en": [
+                  "It Is NOT a Money Shortage: The NY/NJ corridor spends more per rail mile and per rider than Tokyo, Paris, or Zurich—yet ranks near the bottom of the developed world in reliability.",
+                  "Accountability Fixes Transit: Independent cost audits, competitive international contracting, automatic delay refunds, and unified NEC wire ownership can actually fix NJ Transit."
+                ],
+                "zh": [
+                  "根本不是缺钱：纽约/新泽西走廊每英里与每人次投入远超东京、巴黎与苏黎世，准点率却在发达国家垫底！",
+                  "只有硬问责才能救铁路：独立造价审计、开放国际竞标、晚点自动退费与理顺东北走廊接触网权责，才能真正治好 NJ Transit。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Stop giving blank checks (+15% & +3%/yr automatic hikes) without enforceable on-time KPIs.",
+                  "2. Benchmark construction and maintenance costs against international peers (Paris/Tokyo/Madrid).",
+                  "3. Put working commuters—not agency leases and consultants—first."
+                ],
+                "zh": [
+                  "1. 叫停无条件自动涨价（+15% 与永久 +3%/年），把管理层薪酬与准点率硬挂钩。",
+                  "2. 对标巴黎、东京与马德里造价，彻底挤干工程水分。",
+                  "3. 让每天起早贪黑的通勤族——而不是豪华总部与顾问——成为交通系统的主人。"
+                ]
+              },
+              "sourceIds": ["nj_transit_performance", "nyu_marron_transit_costs"]
+            },
+            "mta": {
+              "nums": {
+                "en": [
+                  "Fixing Evasion + Build Costs Unlocks Billions: Simply cutting MTA fare evasion in half and bringing build costs halfway to Paris/Madrid frees $2B–$4B/yr WITHOUT a single new tax or toll.",
+                  "Safe, Clean Stations Bring Back Riders: Restoring turnstile enforcement immediately raises both farebox revenue and commuter safety."
+                ],
+                "zh": [
+                  "堵住逃票 + 砍半造价水分 = 每年凭空省出 $20亿–$40亿：无需多收一分税或拥堵费，就能彻底翻新信号与车厢。",
+                  "安全干净才能挽回乘客：恢复闸机执法，既立刻增加票款收入，又直接净化地铁治安。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Enforce $2.90 fares with physical high-barrier gates and real prosecution for repeat jumpers.",
+                  "2. Adopt standardized international subway station designs and open competitive bidding.",
+                  "3. Deliver clean, safe, 98%-on-time transit without bleeding working families dry."
+                ],
+                "zh": [
+                  "1. 更换防跳高门闸机并恢复对惯犯逃票者的实质处罚。",
+                  "2. 推行标准化车站设计与开放国际招标，砍掉每英里 $25 亿水分。",
+                  "3. 不必再扒打工人的皮，就能建成安全、干净、98% 准点的世界级地铁。"
+                ]
+              },
+              "sourceIds": ["nyu_marron_transit_costs", "mta_blue_ribbon_fare_evasion_report"]
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "pipeline-tabs",
+      "badge": {
+        "en": "THE COMMUTE TORTURE AUDIT // NJ TRANSIT VS. NYC MTA",
+        "zh": "通勤酷刑深度拆解 // NJ TRANSIT 与 MTA 双重黑洞"
+      },
+      "title": {
+        "en": "Why You Pay World-Record Commute Costs for Third-World Rail & Subway Reliability",
+        "zh": "为什么你交着世界第一的通勤费与交通税，却天天忍受晚点、瘫痪与逃票？"
+      },
+      "tabs": [
+        {
+          "id": "njt_disaster",
+          "tone": "rose",
+          "label": {
+            "en": "🚆 Audit A: Why NJ Transit Is America's Worst Commuter Rail",
+            "zh": "🚆 拆解 A：为什么 NJ Transit 堪称全美最烂通勤铁路"
+          },
+          "bannerBadge": {
+            "en": "NJ TRANSIT FAILURE CHAIN // 1930s WIRES + $440M HQ + +15% HIKE",
+            "zh": "NJ TRANSIT 崩坏链条 // 1930 年代老电线 + $4.4 亿豪华总部 + 永久自动涨价"
+          },
+          "summary": {
+            "en": "Every NJ commuter knows the dread of checking the NJ Transit app at 5:15 PM: cancelled trains, 90-minute Penn Station crowds, broken AC, and a management board that rewarded itself with a $440M HQ and automatic yearly fare hikes.",
+            "zh": "每个新泽西打工人最怕下午 5 点打开 NJ Transit App：无预警取消、宾州车站滞留 90 分钟、闷热无空调，而管理层竟然给自己签了 $4.4 亿豪华总部，还给乘客锁死了永久年年涨价！"
+          },
+          "steps": [
+            {
+              "num": "01",
+              "title": { "en": "1930s Catenary Wires & 1910 Tunnels Snap Every Summer", "zh": "第一环：1930 年代接触网与 1910 隧道一热就瘫" },
+              "desc": {
+                "en": "Overhead power wires sag and rip off train pantographs in summer heat, knocking out the entire Northeast Corridor between NJ and NYC Penn Station.",
+                "zh": "百年前老接触网夏天一热就下垂挂断受电弓，直接切断整个新泽西到纽约宾州车站的主干线。"
+              },
+              "stat": { "en": "Single wire snag strands 50,000+ evening commuters", "zh": "一根老电线断裂即可令 5 万+晚高峰通勤族瞬间滞留" }
+            },
+            {
+              "num": "02",
+              "title": { "en": "Amtrak & NJ Transit Endless Finger-Pointing", "zh": "第二环：Amtrak 与 NJ Transit 永无止境互相甩锅" },
+              "desc": {
+                "en": "Amtrak owns the Northeast Corridor tracks while NJ Transit runs the commuter trains—so every meltdown turns into a press-release blame game with zero accountability.",
+                "zh": "Amtrak 握着铁轨产权，NJ Transit 跑通勤列车——每次大瘫痪双方就发声明互甩锅，谁也不负责。"
+              },
+              "stat": { "en": "Zero automatic delay refunds or executive performance penalties", "zh": "晚点 3 小时照样零退费，高管零扣薪" }
+            },
+            {
+              "num": "03",
+              "title": { "en": "+15% Fare Hike + Permanent +3%/Yr + $440M HQ Lease", "zh": "第三环：涨价 15% + 每年自动再涨 3% + $4.4 亿新总部" },
+              "desc": {
+                "en": "In 2024 NJ Transit hiked fares 15%, locked in automatic 3% hikes every July forever, AND committed $440M+ to gleaming new Newark headquarters offices.",
+                "zh": "2024 年一口气涨 15% 并锁死每年自动涨 3%，同时豪掷 $4.4 亿+租下纽瓦克豪华新总部！"
+              },
+              "stat": { "en": "Monthly rail + parking now $450–$650+/mo per commuter", "zh": "单人月票加停车费已冲上 $450–$650+/月" }
+            },
+            {
+              "num": "04",
+              "title": { "en": "No Escape: Bridge Tolls ($16+) + NY Congestion Fees Block Cars", "zh": "第四环：想改开车逃离破铁路？过桥费 + 拥堵费迎头痛击" },
+              "desc": {
+                "en": "Try driving instead and you pay $16+ GW Bridge/Tunnel tolls + NY congestion pricing (which funds NY's MTA, not NJ Transit!) + $40/day parking.",
+                "zh": "改开车立刻交 $16+ 过桥隧道费 + 纽约拥堵费（全给 MTA，一分不修 NJ Transit！）+ $40/天停车费。"
+              },
+              "stat": { "en": "Captive commuters pay $4,600–$8,000/yr with zero exit", "zh": "被锁死的通勤族每年掏 $4,600–$8,000 却无处可逃" }
+            }
+          ]
+        },
+        {
+          "id": "mta_bloat",
+          "tone": "amber",
+          "label": {
+            "en": "🚇 Audit B: MTA's $750M Fare-Evasion Leak & $2.5B/Mile Bloat",
+            "zh": "🚇 拆解 B：MTA 每年 $7.5 亿逃票与每英里 $25 亿基建天价"
+          },
+          "bannerBadge": {
+            "en": "MTA FINANCIAL AUTOPSY // WORLD-RECORD SPEND, BROKEN ACCOUNTABILITY",
+            "zh": "MTA 财务解剖 // 全球第一烧钱速度，全靠纳税人与过桥费兜底"
+          },
+          "summary": {
+            "en": "The MTA doesn't have a revenue problem—it has a $750M/yr fare-evasion problem, a $1.4B/yr overtime problem, and a 5x–10x world-record construction cost problem.",
+            "zh": "MTA 从来不是缺收入——它的问题是每年 $7.5 亿逃票不管、$14 亿加班费不砍、每英里修地铁烧全球 5–10 倍天价！"
+          },
+          "steps": [
+            {
+              "num": "01",
+              "title": { "en": "$750M–$800M+/Yr Lost to Unpunished Fare Evasion", "zh": "第一环：每年放任 $7.5亿–$8亿+ 逃票白白流失" },
+              "desc": {
+                "en": "~45%+ of bus riders and ~14% of subway riders skip paying with near-zero consequence, while politicians float 'free buses' funded by working families' taxes.",
+                "zh": "超 45% 公交乘客与约 14% 地铁乘客公然逃票零处罚，政客竟还喊“干脆免费”让纳税人买单。"
+              },
+              "stat": { "en": "Honest riders + payroll taxes subsidize nearly half of bus riders", "zh": "老实刷卡者与工资税被迫替近一半公交逃票者付费" }
+            },
+            {
+              "num": "02",
+              "title": { "en": "$2.5 Billion/Mile Subway Builds (5x–10x Paris & Tokyo)", "zh": "第二环：每英里 $25 亿地铁造价（巴黎东京的 5–10 倍）" },
+              "desc": {
+                "en": "NYU’s Transit Costs Project documented how over-designed stations, consultant sprawl, and staffing rules make NYC the costliest transit builder on Earth.",
+                "zh": "纽约大学研究实锤：过度设计、顾问叠床架屋与死板冗员条款令纽约造价稳居地球第一贵。"
+              },
+              "stat": { "en": "East Side Access: $11.1B final tab (nearly 3x original $4.3B budget)", "zh": "East Side Access 最终豪烧 $111 亿（原预算 $43 亿，晚 15 年）" }
+            },
+            {
+              "num": "03",
+              "title": { "en": "$1.3B–$1.4B/Yr Overtime & $45B+ Debt Interest Burden", "zh": "第三环：每年 $13亿–$14亿加班费 + $450亿+债务利息" },
+              "desc": {
+                "en": "Massive debt service and runaway overtime eat billions before a single rusty signal or broken escalator gets fixed.",
+                "zh": "还没修好老旧信号与坏电梯，巨额发债利息与天价加班费就已经吞掉了数十亿美元。"
+              },
+              "stat": { "en": "Debt service alone consumes a huge slice of every fare & toll", "zh": "单单还债利息就吞掉你每张车票与过桥费的一大截" }
+            },
+            {
+              "num": "04",
+              "title": { "en": "Fix: Enforce Gates + Open Global Contracting + Audit Overtime", "zh": "第四环：解药——严抓逃票 + 国际竞标砍水分 + 审计加班" },
+              "desc": {
+                "en": "High-barrier fare gates, standardized station designs, and strict overtime audits free $2B–$4B/yr immediately—without bleeding commuters with endless new tolls.",
+                "zh": "装防跳高门闸机、推行国际标准造价与严查加班漏洞，每年立省 $20亿–$40亿，根本无需再割通勤族！"
+              },
+              "stat": { "en": "End blank-check taxes; demand Tokyo/Zurich accountability", "zh": "拒绝空白支票加税，要求东京/苏黎世级准点与造价问责" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "badge": {
+        "en": "COMMUTE & TRANSIT REALITY CHECK // 4-QUESTION AUDIT",
+        "zh": "通勤与交通真相测试 // 4 题核验"
+      },
+      "title": {
+        "en": "Can You Spot Why NY & NJ Commuters Pay World-Record Prices for Broken Rail & Subways?",
+        "zh": "你能一眼看穿 NY/NJ 通勤族花最多钱却坐最烂火车的真正原因吗？"
+      },
+      "restartLabel": {
+        "en": "Restart Quiz",
+        "zh": "重新测试"
+      },
+      "completeSummary": {
+        "en": "NY/NJ transit doesn't suffer from underfunding—it suffers from zero accountability: $440M HQ leases, $750M/yr unpunished fare evasion, and $2.5B/mile construction bloat.",
+        "zh": "纽约与新泽西交通根本不是缺钱，而是零问责：$4.4 亿豪华总部、每年 $7.5 亿放任逃票与每英里 $25 亿离谱造价，全都压在老实通勤族身上。"
+      },
+      "items": [
+        {
+          "question": {
+            "en": "1. Alongside its worst summer meltdowns, what fare structure did NJ Transit enact starting July 2024?",
+            "zh": "1. 在创纪录夏季大瘫痪期间，NJ Transit 从 2024 年 7 月起实施了什么票价政策？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "A +15% immediate fare hike PLUS an automatic +3% fare hike every July indefinitely—with zero delay refunds",
+                "zh": "立刻暴涨 15%，并锁死此后每年 7 月永久自动再涨 3%——且晚点零退费"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Automatic 50% fare rebates whenever trains are more than 15 minutes late",
+                "zh": "只要火车晚点超 15 分钟自动退还 50% 车费"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Correct! NJ Transit locked in +15% plus automatic 3%/yr hikes forever while committing $440M+ to a luxury Newark HQ lease.",
+            "zh": "✅ 精准！一边锁死永久自动涨价，一边豪掷 $4.4 亿+租豪华新总部，完全没有准点问责。"
+          }
+        },
+        {
+          "question": {
+            "en": "2. According to NYU's Transit Costs Project, how does NYC subway construction cost per mile compare to Paris, Madrid, or Tokyo?",
+            "zh": "2. 根据纽约大学基建成本项目审计，纽约每英里地铁造价与巴黎、马德里或东京相比如何？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "5x to 10x higher ($1B–$2.5B/mile in NYC vs. ~$250M–$400M/mile in Paris/Madrid/Tokyo)",
+                "zh": "高出整整 5 倍至 10 倍（纽约 $10亿–$25亿/英里 vs 巴黎/马德里/东京 $2.5亿–$4亿/英里）"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Roughly 20% cheaper due to NYC's economies of scale",
+                "zh": "因规模效应反而便宜 20%"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Spot on! Over-designed stations, consultant layers, and union staffing rules make NYC the most expensive subway builder on Earth.",
+            "zh": "✅ 完全正确！过度设计、顾问叠层与冗员条款把纽约地铁造价推到全球第一贵。"
+          }
+        },
+        {
+          "question": {
+            "en": "3. Roughly how much revenue does the NYC MTA lose every year to fare evasion (with ~45%+ of bus riders not paying)?",
+            "zh": "3. 纽约 MTA 每年因逃票（约 45%+ 公交乘客不刷卡）白白流失多少收入？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "$750M–$800M+/year—passed onto honest riders via payroll taxes, sales taxes, and tolls",
+                "zh": "每年流失 $7.5 亿–$8 亿+——全数通过工资税、消费税与过桥费转嫁给老实通勤族"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Under $5 million per year",
+                "zh": "每年不到 500 万美元"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Verified! Enforcing basic $2.90 fares both recovers hundreds of millions and improves subway safety.",
+            "zh": "✅ 核验无误！恢复基本闸机执法既能追回数亿美元收入，又能大幅改善地铁治安。"
+          }
+        },
+        {
+          "question": {
+            "en": "4. When NJ commuters get stranded by NJ Transit and drive into Manhattan instead, where do their Manhattan congestion tolls go?",
+            "zh": "4. 新泽西通勤族被 NJ Transit 困住被迫改开车进曼哈顿，他们交的曼哈顿拥堵费流向了哪里？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "To bail out New York’s MTA capital debt—not to fix NJ Transit’s broken 1930s wires",
+                "zh": "全流向纽约 MTA 替其填基建巨债——一分钱没拿去修 NJ Transit 断掉的老电线"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "100% into replacing NJ Transit's Northeast Corridor overhead wires",
+                "zh": "100% 专项用于翻新 NJ Transit 东北走廊接触网"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Bullseye! NJ commuters get hit from both sides: broken, pricier NJ Transit rails AND Manhattan tolls funding NY's MTA.",
+            "zh": "✅ 命中要害！新泽西打工人两头挨宰：既忍受昂贵瘫痪的 NJ Transit，开车还要交拥堵费替纽约 MTA 还债。"
+          }
+        }
+      ]
+    },
+    {
+      "type": "causal-bridge",
+      "targetReportId": "fair-share-unconstitutional",
+      "accent": "red",
+      "badge": {
+        "en": "FINAL AUDIT · THE POLITICAL LIE BEHIND ALL OF THESE BILLS",
+        "zh": "终极审计 · 支撑上述全部高账单的底层洗脑话术"
+      },
+      "headline": {
+        "en": "After Paying Taxes, $28k Healthcare, $10k Insurance, $5k Utilities & $5k Commute—Politicians Still Say You Didn't Pay Your 'Fair Share'!",
+        "zh": "交完重税、$2.8万医保、$1万三险、$5千水电气与 $5千烂通勤——政客竟然还骂你没交够“Fair Share”！"
+      },
+      "desc": {
+        "en": "Complete the full loop with our Constitutional & Common Law Audit exposing how 'Fair Share' and 'Collective Responsibility' violate the 5th, 10th, and 14th Amendments—and where the confiscated money actually launders:",
+        "zh": "进入最终宪政与常识审计，彻底扒皮政客嘴里“Fair Share（公平份额）”与“集体责任”如何违背常识、海洋法系与宪法第 5/10/14 修正案："
+      },
+      "ctaLabel": {
+        "en": "Exposing the \"Fair Share\" & Collective Responsibility Lie",
+        "zh": "进入终章：拆穿“公平份额”与集体责任的违宪谎言"
+      }
+    }
+  ],
+  "shareCard": {
+    "title": {
+      "en": "Commute Cost X-Ray: NJ Transit (Worst Rail Ever), MTA Evasion & Tolls",
+      "zh": "通勤账单解剖：NJ Transit（全美最烂铁路）、MTA 逃票与过桥费"
+    },
+    "bullets": [
+      {
+        "label": { "en": "NJ Transit: +15% Now + 3%/Yr Forever + $440M HQ", "zh": "NJ Transit：暴涨 15% + 永久年涨 3% + $4.4 亿豪华总部" },
+        "text": {
+          "en": "Commuters pay $340–$520+/mo for 1930s overhead wires that snap in summer heat, zero delay refunds, and a $440M luxury Newark HQ lease.",
+          "zh": "通勤族月交 $340–$520+，换来 1930 年代老电线一热就断、晚点零退费，机构却豪签 $4.4 亿纽瓦克豪华总部。"
+        }
+      },
+      {
+        "label": { "en": "MTA $750M+/Yr Fare Evasion & $2.5B/Mile Subway Bloat", "zh": "MTA 年亏 $7.5 亿+逃票 & 每英里 $25 亿基建天价" },
+        "text": {
+          "en": "~45%+ of NYC bus riders don't pay while subway builds cost 5x–10x Paris or Tokyo (East Side Access hit $11.1B, 15 yrs late).",
+          "zh": "纽约超 45% 公交乘客不买票，修地铁造价却是巴黎东京的 5–10 倍（East Side Access 豪烧 $111 亿、晚 15 年）。"
+        }
+      },
+      {
+        "label": { "en": "Trapped by $16+ Bridge Tolls & Manhattan Congestion Fees", "zh": "想开车逃离？遭遇 $16+ 过桥费与曼哈顿拥堵费截杀" },
+        "text": {
+          "en": "NJ commuters who escape broken trains by driving pay $16+ tunnel tolls plus congestion fees that bail out NY’s MTA—not NJ Transit.",
+          "zh": "被破铁路逼得改开车的新泽西通勤族，交的 $16+ 过桥费与拥堵费全去替纽约 MTA 还债，一分不修 NJ Transit。"
+        }
+      }
+    ]
+  }
+}

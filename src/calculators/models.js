@@ -4,7 +4,16 @@
 
 export function computeRoleSnapshot(income, calcParams) {
   const inc = Number(income);
-  const tax = Math.round(inc * calcParams.taxRate);
+  const isExempt = calcParams.exemptBelow != null && inc <= calcParams.exemptBelow;
+
+  const fedRate = calcParams.fedTaxRate ?? calcParams.taxRate ?? 0;
+  const stateRate = !isExempt && calcParams.aboveCliffStateTaxRate != null
+    ? calcParams.aboveCliffStateTaxRate
+    : (calcParams.stateLocalTaxRate ?? 0);
+
+  const fedTax = Math.round(inc * fedRate);
+  const stateTax = Math.round(inc * stateRate);
+  const tax = fedTax + stateTax;
 
   let sub = 0;
   const sr = calcParams.subsidyRule;
@@ -16,20 +25,52 @@ export function computeRoleSnapshot(income, calcParams) {
     else sub = 0;
   }
 
-  let hidden = 0;
-  const hr = calcParams.hiddenRule;
-  if (hr) {
-    if (hr.exemptBelow != null && inc <= hr.exemptBelow) {
-      hidden = 0;
-    } else {
-      hidden = (hr.base || 0) + (hr.rate ? Math.round(inc * hr.rate) : 0);
-    }
+  let insurance;
+  let bills;
+  if (isExempt && calcParams.lowIncomeBills) {
+    const lb = calcParams.lowIncomeBills;
+    insurance = {
+      medical: lb.medical || 0,
+      home: lb.home || 0,
+      auto: lb.auto || 0
+    };
+    bills = {
+      electric: lb.electric || 0,
+      gas: lb.gas || 0,
+      water: lb.water || 0,
+      commute: lb.commute || 0,
+      daycare: lb.daycare || 0
+    };
+  } else {
+    const ins = calcParams.insurance || {};
+    const bl = calcParams.bills || {};
+    const homeDrag = ins.homeRevenueRate ? Math.round(inc * ins.homeRevenueRate) : 0;
+    insurance = {
+      medical: ins.medical || 0,
+      home: (ins.home || 0) + homeDrag,
+      auto: ins.auto || 0
+    };
+    bills = {
+      electric: bl.electric || 0,
+      gas: bl.gas || 0,
+      water: bl.water || 0,
+      commute: bl.commute || 0,
+      daycare: bl.daycare || 0
+    };
   }
+
+  insurance.total = insurance.medical + insurance.home + insurance.auto;
+  bills.total = bills.electric + bills.gas + bills.water + bills.commute + bills.daycare;
+  const hidden = insurance.total + bills.total;
 
   return {
     income: inc,
+    fedTax,
+    stateTax,
     tax,
     sub,
+    insurance,
+    bills,
     hidden,
     net: inc - tax + sub - hidden
   };

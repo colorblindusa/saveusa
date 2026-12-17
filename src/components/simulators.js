@@ -24,6 +24,7 @@ export function renderRoleVoterSim(sec, secIdx, ctx) {
   const accent = getAccent(report.theme.accent);
   const rs = ui.roleSim;
   const yr = t(ui.yrSuffix, lang);
+  const mo = t(ui.moSuffix, lang);
   const roles = sec.resolvedRoles;
   const st = sectionState[secIdx] || {};
   const activeRole = roles.find(r => r.id === st.roleId) || roles[0];
@@ -36,6 +37,24 @@ export function renderRoleVoterSim(sec, secIdx, ctx) {
     ? activeRole.cliffAlert.below
     : activeRole.cliffAlert.above;
   const cliffText = interpolate(t(cliffRaw, lang), vars);
+
+  const notes = activeRole.calcParams.notes || {};
+  const fmtAmt = (val) => {
+    const m = Math.round(val / 12);
+    if (val <= 0) {
+      return `<div class="text-right font-mono shrink-0"><div class="text-sm font-black text-emerald-700 dark:text-emerald-400">$0</div><div class="text-[11px] text-slate-500 dark:text-slate-400">$0/${escapeHtml(mo)}</div></div>`;
+    }
+    return `<div class="text-right font-mono shrink-0"><div class="text-sm font-black text-rose-700 dark:text-rose-400">-$${val.toLocaleString()}/${escapeHtml(yr)}</div><div class="text-[11px] text-slate-600 dark:text-slate-400">-$${m.toLocaleString()}/${escapeHtml(mo)}</div></div>`;
+  };
+  const renderLine = (icon, label, note, val) => `
+    <div class="flex items-start justify-between gap-3 py-2.5 border-b border-slate-100 dark:border-slate-800/80 last:border-b-0">
+      <div class="min-w-0">
+        <div class="text-xs sm:text-sm font-bold text-slate-900 dark:text-slate-100 leading-snug">${icon} ${escapeHtml(label)}</div>
+        ${note ? `<div class="text-xs text-slate-600 dark:text-slate-400 leading-snug mt-0.5">${escapeHtml(note)}</div>` : ''}
+      </div>
+      ${fmtAmt(val)}
+    </div>
+  `;
 
   const choices = [activeRole.optA, activeRole.optB];
   let verdictHtml = '';
@@ -107,11 +126,11 @@ export function renderRoleVoterSim(sec, secIdx, ctx) {
         }).join('')}
       </div>
 
-      <div class="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-950/75 border border-slate-200 dark:border-slate-700/80 space-y-4">
+      <div class="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-950/75 border border-slate-200 dark:border-slate-700/80 space-y-5">
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div class="font-bold text-sm sm:text-base text-slate-900 dark:text-slate-100">${escapeHtml(activeRole.icon)} ${escapeHtml(t(activeRole.name, lang))}</div>
           <span class="px-3.5 py-1.5 rounded-xl bg-slate-950 dark:bg-amber-600 text-amber-300 dark:text-white font-mono text-sm sm:text-base font-black">
-            $${income.toLocaleString()} / ${escapeHtml(yr)}
+            $${income.toLocaleString()} / ${escapeHtml(yr)} ($${Math.round(income / 12).toLocaleString()}/${escapeHtml(mo)})
           </span>
         </div>
 
@@ -121,26 +140,92 @@ export function renderRoleVoterSim(sec, secIdx, ctx) {
           ${renderSliderTicks(sec.slider.ticks, lang)}
         </div>
 
+        <!-- Top-Line Financial Summary Strip -->
         <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 font-mono text-xs">
           <div class="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700/80">
             <div class="text-[11px] text-slate-600 dark:text-slate-400">${escapeHtml(t(rs.grossLabel, lang))}</div>
             <div class="text-sm sm:text-base font-black text-slate-950 dark:text-white mt-1">$${metrics.income.toLocaleString()}</div>
+            <div class="text-[11px] text-slate-500 dark:text-slate-400">$${Math.round(metrics.income / 12).toLocaleString()}/${escapeHtml(mo)}</div>
           </div>
           <div class="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700/80">
             <div class="text-[11px] text-slate-600 dark:text-slate-400">${escapeHtml(t(rs.taxLabel, lang))}</div>
             <div class="text-sm sm:text-base font-black text-red-600 dark:text-rose-400 mt-1">-$${metrics.tax.toLocaleString()}</div>
+            <div class="text-[11px] text-slate-500 dark:text-slate-400">-$${Math.round(metrics.tax / 12).toLocaleString()}/${escapeHtml(mo)}</div>
           </div>
           <div class="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700/80">
             <div class="text-[11px] text-slate-600 dark:text-slate-400">${escapeHtml(t(rs.subLabel, lang))}</div>
             <div class="text-sm sm:text-base font-black text-emerald-700 dark:text-emerald-400 mt-1">${metrics.sub > 0 ? `+$${metrics.sub.toLocaleString()}` : '$0'}</div>
+            <div class="text-[11px] text-slate-500 dark:text-slate-400">${metrics.sub > 0 ? `+$${Math.round(metrics.sub / 12).toLocaleString()}/${escapeHtml(mo)}` : `$0/${escapeHtml(mo)}`}</div>
           </div>
           <div class="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700/80">
             <div class="text-[11px] text-slate-600 dark:text-slate-400">${escapeHtml(t(rs.hiddenLabel, lang))}</div>
             <div class="text-sm sm:text-base font-black text-rose-700 dark:text-rose-400 mt-1">${metrics.hidden > 0 ? `-$${metrics.hidden.toLocaleString()}` : '$0'}</div>
+            <div class="text-[11px] text-slate-500 dark:text-slate-400">${metrics.hidden > 0 ? `-$${Math.round(metrics.hidden / 12).toLocaleString()}/${escapeHtml(mo)}` : `$0/${escapeHtml(mo)}`}</div>
           </div>
-          <div class="p-3.5 rounded-xl bg-slate-950 dark:bg-slate-800 border border-slate-800 dark:border-slate-600 text-white col-span-2 sm:col-span-1">
+          <div class="p-3.5 rounded-xl bg-slate-950 dark:bg-slate-800 border border-slate-800 dark:border-amber-500/60 text-white col-span-2 sm:col-span-1">
             <div class="text-[11px] text-amber-300">${escapeHtml(t(rs.netLabel, lang))}</div>
-            <div class="text-sm sm:text-base font-black text-white mt-1">$${metrics.net.toLocaleString()}/${escapeHtml(yr)}</div>
+            <div class="text-sm sm:text-base font-black ${metrics.net < 60000 ? 'text-amber-300' : 'text-emerald-400'} mt-1">$${metrics.net.toLocaleString()}/${escapeHtml(yr)}</div>
+            <div class="text-[11px] text-slate-300">$${Math.round(metrics.net / 12).toLocaleString()}/${escapeHtml(mo)}</div>
+          </div>
+        </div>
+
+        <!-- Itemized 3-Column Paycheck Autopsy -->
+        <div class="space-y-3">
+          <div class="font-mono text-xs font-extrabold uppercase tracking-wide text-slate-700 dark:text-slate-300">
+            🔪 ${escapeHtml(t(rs.breakdownHeader, lang))}
+          </div>
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+            <!-- Col 1: Taxes Split -->
+            <div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700/80 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2 pb-2.5 mb-1 border-b border-slate-200 dark:border-slate-700">
+                  <span class="font-mono text-xs font-extrabold text-red-700 dark:text-rose-400">${escapeHtml(t(rs.colTaxes, lang))}</span>
+                  <span class="font-mono text-xs font-black text-red-700 dark:text-rose-400">-$${metrics.tax.toLocaleString()}</span>
+                </div>
+                ${renderLine('🇺🇸', t(rs.rowFedTax, lang), lang === 'zh' ? 'IRS 联邦个税 + 社保/医保税' : 'IRS federal income + Social Security & Medicare', metrics.fedTax)}
+                ${renderLine('🏛️', t(activeRole.calcParams.stateTaxLabel, lang), metrics.stateTax === 0 ? (lang === 'zh' ? '免州个税或低于起征点，但仍被联邦税抽血' : '$0 state tax here — Washington still takes Federal IRS') : (lang === 'zh' ? '州个人所得税 + 纽约市/地方税' : 'State + municipal income withholding'), metrics.stateTax)}
+              </div>
+              <div class="mt-3 pt-2.5 border-t border-dashed border-slate-200 dark:border-slate-700 flex justify-between font-mono text-xs font-extrabold text-slate-700 dark:text-slate-300">
+                <span>${lang === 'zh' ? '综合有效税率' : 'Effective Tax Bite'}</span>
+                <span class="text-red-600 dark:text-rose-400">${Math.round((metrics.tax / Math.max(1, metrics.income)) * 1000) / 10}%</span>
+              </div>
+            </div>
+
+            <!-- Col 2: Insurance Bleed -->
+            <div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700/80 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2 pb-2.5 mb-1 border-b border-slate-200 dark:border-slate-700">
+                  <span class="font-mono text-xs font-extrabold text-rose-700 dark:text-rose-400">${escapeHtml(t(rs.colInsurance, lang))}</span>
+                  <span class="font-mono text-xs font-black text-rose-700 dark:text-rose-400">-$${metrics.insurance.total.toLocaleString()}</span>
+                </div>
+                ${renderLine('🏥', t(rs.rowMedIns, lang), t(notes.medical, lang), metrics.insurance.medical)}
+                ${renderLine('🏠', t(rs.rowHomeIns, lang), t(notes.home, lang), metrics.insurance.home)}
+                ${renderLine('🚗', t(rs.rowAutoIns, lang), t(notes.auto, lang), metrics.insurance.auto)}
+              </div>
+              <div class="mt-3 pt-2.5 border-t border-dashed border-slate-200 dark:border-slate-700 flex justify-between font-mono text-xs font-extrabold text-slate-700 dark:text-slate-300">
+                <span>${lang === 'zh' ? '三险月均失血' : 'Monthly Insurance Drain'}</span>
+                <span class="text-rose-600 dark:text-rose-400">-$${Math.round(metrics.insurance.total / 12).toLocaleString()}/${escapeHtml(mo)}</span>
+              </div>
+            </div>
+
+            <!-- Col 3: Utilities, Commute & Daycare -->
+            <div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700/80 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2 pb-2.5 mb-1 border-b border-slate-200 dark:border-slate-700">
+                  <span class="font-mono text-xs font-extrabold text-amber-800 dark:text-amber-400">${escapeHtml(t(rs.colBills, lang))}</span>
+                  <span class="font-mono text-xs font-black text-amber-800 dark:text-amber-400">-$${metrics.bills.total.toLocaleString()}</span>
+                </div>
+                ${renderLine('⚡', t(rs.rowElectric, lang), t(notes.electric, lang), metrics.bills.electric)}
+                ${renderLine('🔥', t(rs.rowGas, lang), t(notes.gas, lang), metrics.bills.gas)}
+                ${renderLine('💧', t(rs.rowWater, lang), t(notes.water, lang), metrics.bills.water)}
+                ${renderLine('🚆', t(rs.rowCommute, lang), t(notes.commute, lang), metrics.bills.commute)}
+                ${metrics.bills.daycare > 0 ? renderLine('👶', t(rs.rowDaycare, lang), t(notes.daycare, lang), metrics.bills.daycare) : ''}
+              </div>
+              <div class="mt-3 pt-2.5 border-t border-dashed border-slate-200 dark:border-slate-700 flex justify-between font-mono text-xs font-extrabold text-slate-700 dark:text-slate-300">
+                <span>${lang === 'zh' ? '刚性账单月均' : 'Monthly Bills & Commute'}</span>
+                <span class="text-amber-700 dark:text-amber-400">-$${Math.round(metrics.bills.total / 12).toLocaleString()}/${escapeHtml(mo)}</span>
+              </div>
+            </div>
           </div>
         </div>
 

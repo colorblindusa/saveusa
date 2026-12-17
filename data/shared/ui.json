@@ -89,20 +89,20 @@
       "zh": "税前年收入"
     },
     "taxLabel": {
-      "en": "Taxes Withheld",
-      "zh": "综合税负扣除"
+      "en": "Total Taxes (Fed + State)",
+      "zh": "综合重税 (联邦 + 州/市)"
     },
     "subLabel": {
       "en": "Public Subsidies",
       "zh": "政府补贴/退税"
     },
     "hiddenLabel": {
-      "en": "Daycare & Hidden Bills",
-      "zh": "托儿与隐形账单"
+      "en": "Insurance, Bills & Daycare",
+      "zh": "保险 · 水电通勤 · 托儿"
     },
     "netLabel": {
-      "en": "Usable Net Resources",
-      "zh": "实际可用净资源"
+      "en": "Left Before Housing & Food",
+      "zh": "扣完仅剩 (含房贷伙食前)"
     },
     "noVote": {
       "en": "NO VOTE",
@@ -159,6 +159,62 @@
     "hFuture": {
       "en": "3. LONG-TERM HORIZON (10–20 YRS)",
       "zh": "3. 长期终局 (10–20 年)"
+    },
+    "breakdownHeader": {
+      "en": "PAYCHECK AUTOPSY — WHERE EVERY DOLLAR BLEEDS (ANNUAL / MONTHLY)",
+      "zh": "工资单解剖室 — 看看每一块钱到底被谁扒皮（年账单 / 月账单）"
+    },
+    "colTaxes": {
+      "en": "🏛️ TAXES SPLIT (FED vs. STATE)",
+      "zh": "🏛️ 税单拆解（联邦 vs. 州/市）"
+    },
+    "colInsurance": {
+      "en": "🛡️ INSURANCE BLEED (MED · HOME · AUTO)",
+      "zh": "🛡️ 三大保费抽血（医保 · 房险 · 车险）"
+    },
+    "colBills": {
+      "en": "⚡ UTILITIES, COMMUTE & DAYCARE",
+      "zh": "⚡ 水电气 · 通勤 · 托儿账单"
+    },
+    "rowFedTax": {
+      "en": "Federal Tax (IRS + FICA)",
+      "zh": "联邦个税 + 社保医保税 (IRS/FICA)"
+    },
+    "rowMedIns": {
+      "en": "Medical / Health Insurance",
+      "zh": "医疗 / 商业医保"
+    },
+    "rowHomeIns": {
+      "en": "Home / Shop Property Insurance",
+      "zh": "房屋 / 商业财产险"
+    },
+    "rowAutoIns": {
+      "en": "Auto / Vehicle Insurance",
+      "zh": "汽车 / 商用车险"
+    },
+    "rowElectric": {
+      "en": "Power — Electric",
+      "zh": "电费 (Electric)"
+    },
+    "rowGas": {
+      "en": "Power — Gas / Heating",
+      "zh": "燃气 / 取暖 (Gas)"
+    },
+    "rowWater": {
+      "en": "Water & Sewer",
+      "zh": "水费与排污 (Water)"
+    },
+    "rowCommute": {
+      "en": "Commute (Rail / MTA / Tolls)",
+      "zh": "通勤 (铁路 / 地铁 / 过桥油费)"
+    },
+    "rowDaycare": {
+      "en": "Market Daycare / Childcare",
+      "zh": "自费市场托儿费"
     }
+  },
+  "moSuffix": {
+    "en": "mo",
+    "zh": "月"
   }
 }

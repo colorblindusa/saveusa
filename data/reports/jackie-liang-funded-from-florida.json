@@ -824,14 +824,62 @@
           "defaultIncome": 120000,
           "hasVote": true,
           "calcParams": {
-            "taxRate": 0.217,
+            "fedTaxRate": 0.149,
+            "stateLocalTaxRate": 0.068,
+            "stateTaxLabel": {
+              "en": "State + NYC/Local Tax",
+              "zh": "州税 + 市/地方个税"
+            },
             "subsidyRule": {
               "type": "linear-below",
               "threshold": 28000,
               "rate": 0.6
             },
-            "hiddenRule": {
-              "base": 29700
+            "insurance": {
+              "medical": 6800,
+              "home": 3300,
+              "auto": 3600
+            },
+            "bills": {
+              "electric": 2400,
+              "gas": 1600,
+              "water": 1100,
+              "commute": 4600,
+              "daycare": 24000
+            },
+            "notes": {
+              "medical": {
+                "en": "Payroll premiums + $49 glucose copay & ER markups",
+                "zh": "工资代扣保费 + 2.5 倍医院加价与免赔额"
+              },
+              "home": {
+                "en": "ZIP-code theft & liability pool hikes",
+                "zh": "同邮编盗窃与责任池暴涨"
+              },
+              "auto": {
+                "en": "2 cars · uninsured drivers & billboard tort hikes",
+                "zh": "两台车 · 无保险撞车与天价律师诉讼"
+              },
+              "electric": {
+                "en": "ConEd / PSE&G delivery + SBC policy surcharges",
+                "zh": "ConEd / PSE&G 输配费 + SBC 政策暗扣"
+              },
+              "gas": {
+                "en": "Winter heating delivery rate hikes",
+                "zh": "冬季取暖燃气费暴涨"
+              },
+              "water": {
+                "en": "Municipal water & sewer rate hikes",
+                "zh": "市政供水与排污费连年上调"
+              },
+              "commute": {
+                "en": "NJ Transit (worst rail service ever — delays + 15% fare hikes), MTA & tolls",
+                "zh": "NJ Transit（全美最烂通勤铁路：天天晚点还狂涨 15%）+ MTA / 过桥费"
+              },
+              "daycare": {
+                "en": "2 kids full market daycare ($0 public voucher)",
+                "zh": "两娃全价自费托儿（$0 补贴券）"
+              }
             }
           },
           "cliffAlert": {
@@ -900,10 +948,58 @@
           "defaultIncome": 110000,
           "hasVote": true,
           "calcParams": {
-            "taxRate": 0.21,
+            "fedTaxRate": 0.21,
+            "stateLocalTaxRate": 0,
+            "stateTaxLabel": {
+              "en": "FL/TX State Income Tax ($0)",
+              "zh": "佛州/德州所得税 ($0)"
+            },
             "subsidyRule": null,
-            "hiddenRule": {
-              "base": 4800
+            "insurance": {
+              "medical": 6400,
+              "home": 5200,
+              "auto": 3400
+            },
+            "bills": {
+              "electric": 2600,
+              "gas": 600,
+              "water": 950,
+              "commute": 3200,
+              "daycare": 0
+            },
+            "notes": {
+              "medical": {
+                "en": "National health inflation + commercial cost-shift",
+                "zh": "全国医保通胀与商业转嫁"
+              },
+              "home": {
+                "en": "Florida property / reinsurance crisis spike",
+                "zh": "佛州房屋险与再保险危机暴涨"
+              },
+              "auto": {
+                "en": "Florida auto premiums (reinsurance & tort spillover)",
+                "zh": "佛州车险（通胀与诉讼溢出）"
+              },
+              "electric": {
+                "en": "Year-round AC electric bills",
+                "zh": "全年空调电费"
+              },
+              "gas": {
+                "en": "Natural gas / cooking utility",
+                "zh": "日常燃气费"
+              },
+              "water": {
+                "en": "Municipal water & sewer",
+                "zh": "市政水务与排污费"
+              },
+              "commute": {
+                "en": "SunPass tolls, fuel & national inflation spillover (escaped NJ Transit!)",
+                "zh": "SunPass 过路费与油价通胀（虽逃离 NJ Transit 仍被联邦税抽血）"
+              },
+              "daycare": {
+                "en": "Not applied in this profile",
+                "zh": "本身份未计入托儿费"
+              }
             }
           },
           "cliffAlert": {

@@ -10,14 +10,62 @@
       "defaultIncome": 120000,
       "hasVote": true,
       "calcParams": {
-        "taxRate": 0.217,
+        "fedTaxRate": 0.149,
+        "stateLocalTaxRate": 0.068,
+        "stateTaxLabel": {
+          "en": "State + NYC/Local Tax",
+          "zh": "州税 + 市/地方个税"
+        },
         "subsidyRule": {
           "type": "linear-below",
           "threshold": 28000,
           "rate": 0.6
         },
-        "hiddenRule": {
-          "base": 29700
+        "insurance": {
+          "medical": 6800,
+          "home": 3300,
+          "auto": 3600
+        },
+        "bills": {
+          "electric": 2400,
+          "gas": 1600,
+          "water": 1100,
+          "commute": 4600,
+          "daycare": 24000
+        },
+        "notes": {
+          "medical": {
+            "en": "Payroll premiums + $49 glucose copay & ER markups",
+            "zh": "工资代扣保费 + 2.5 倍医院加价与免赔额"
+          },
+          "home": {
+            "en": "ZIP-code theft & liability pool hikes",
+            "zh": "同邮编盗窃与责任池暴涨"
+          },
+          "auto": {
+            "en": "2 cars · uninsured drivers & billboard tort hikes",
+            "zh": "两台车 · 无保险撞车与天价律师诉讼"
+          },
+          "electric": {
+            "en": "ConEd / PSE&G delivery + SBC policy surcharges",
+            "zh": "ConEd / PSE&G 输配费 + SBC 政策暗扣"
+          },
+          "gas": {
+            "en": "Winter heating delivery rate hikes",
+            "zh": "冬季取暖燃气费暴涨"
+          },
+          "water": {
+            "en": "Municipal water & sewer rate hikes",
+            "zh": "市政供水与排污费连年上调"
+          },
+          "commute": {
+            "en": "NJ Transit (worst rail service ever — delays + 15% fare hikes), MTA & tolls",
+            "zh": "NJ Transit（全美最烂通勤铁路：天天晚点还狂涨 15%）+ MTA / 过桥费"
+          },
+          "daycare": {
+            "en": "2 kids full market daycare ($0 public voucher)",
+            "zh": "两娃全价自费托儿（$0 补贴券）"
+          }
         }
       },
       "cliffAlert": {
@@ -86,11 +134,59 @@
       "defaultIncome": 95000,
       "hasVote": true,
       "calcParams": {
-        "taxRate": 0.25,
+        "fedTaxRate": 0.175,
+        "stateLocalTaxRate": 0.075,
+        "stateTaxLabel": {
+          "en": "State + City Business/Income Tax",
+          "zh": "州税 + 市政个税/商业税"
+        },
         "subsidyRule": null,
-        "hiddenRule": {
-          "base": 6200,
-          "rate": 0.08
+        "insurance": {
+          "medical": 8400,
+          "home": 6500,
+          "homeRevenueRate": 0.04,
+          "auto": 3400
+        },
+        "bills": {
+          "electric": 3600,
+          "gas": 2200,
+          "water": 1400,
+          "commute": 3800,
+          "daycare": 0
+        },
+        "notes": {
+          "medical": {
+            "en": "Unsubsidized ACA / individual market plan",
+            "zh": "无补贴自购个人/家庭医保"
+          },
+          "home": {
+            "en": "Shop BOP + home insurance + shoplifting/lawsuit drag",
+            "zh": "门店商业险(BOP) + 房屋险 + 零元购与滥诉"
+          },
+          "auto": {
+            "en": "Delivery van + family auto premiums",
+            "zh": "送货车 + 家用商业车险"
+          },
+          "electric": {
+            "en": "Storefront + home ConEd / PSE&G bills",
+            "zh": "门店 + 家庭电费与 SBC 附加费"
+          },
+          "gas": {
+            "en": "Commercial kitchen / heating gas",
+            "zh": "商用燃气与冬季取暖"
+          },
+          "water": {
+            "en": "Shop + home municipal water & sewer",
+            "zh": "门店 + 家庭水务排污费"
+          },
+          "commute": {
+            "en": "Bridge tolls, congestion pricing, fuel & NJ Transit / MTA",
+            "zh": "过桥费、拥堵费、油费与 NJ Transit / MTA"
+          },
+          "daycare": {
+            "en": "Not applied in this profile",
+            "zh": "本身份未计入托儿费"
+          }
         }
       },
       "cliffAlert": {
@@ -154,10 +250,58 @@
       "defaultIncome": 155000,
       "hasVote": false,
       "calcParams": {
-        "taxRate": 0.285,
+        "fedTaxRate": 0.205,
+        "stateLocalTaxRate": 0.08,
+        "stateTaxLabel": {
+          "en": "State + NYC/NJ Tax (0 Votes)",
+          "zh": "州税 + 地方税（无投票权）"
+        },
         "subsidyRule": null,
-        "hiddenRule": {
-          "base": 5400
+        "insurance": {
+          "medical": 4800,
+          "home": 1800,
+          "auto": 2900
+        },
+        "bills": {
+          "electric": 1800,
+          "gas": 1100,
+          "water": 700,
+          "commute": 4200,
+          "daycare": 0
+        },
+        "notes": {
+          "medical": {
+            "en": "Employer plan payroll share + high deductible",
+            "zh": "雇主医保个人扣除 + 高免赔额"
+          },
+          "home": {
+            "en": "Renters / condo ZIP-pool insurance",
+            "zh": "公寓/自住房邮编风险保费"
+          },
+          "auto": {
+            "en": "Metro auto insurance with zero claims",
+            "zh": "大都会区零出险高额车险"
+          },
+          "electric": {
+            "en": "ConEd / PSE&G + SBC welfare surcharge",
+            "zh": "ConEd / PSE&G 电费与福利附加"
+          },
+          "gas": {
+            "en": "Heating gas & delivery fees",
+            "zh": "取暖燃气与输配费"
+          },
+          "water": {
+            "en": "Water & sewer assessment",
+            "zh": "水务与排污分摊"
+          },
+          "commute": {
+            "en": "NJ Transit (worst rail service ever — chronic delays) + PATH / MTA",
+            "zh": "NJ Transit（全美最烂通勤铁路：日常晚点停运）+ PATH / MTA"
+          },
+          "daycare": {
+            "en": "Not applied in this profile",
+            "zh": "本身份未计入托儿费"
+          }
         }
       },
       "cliffAlert": {
@@ -221,10 +365,58 @@
       "defaultIncome": 85000,
       "hasVote": true,
       "calcParams": {
-        "taxRate": 0.19,
+        "fedTaxRate": 0.15,
+        "stateLocalTaxRate": 0.04,
+        "stateTaxLabel": {
+          "en": "State Income Tax",
+          "zh": "州个人所得税"
+        },
         "subsidyRule": null,
-        "hiddenRule": {
-          "base": 4600
+        "insurance": {
+          "medical": 6200,
+          "home": 2400,
+          "auto": 6800
+        },
+        "bills": {
+          "electric": 2100,
+          "gas": 1400,
+          "water": 900,
+          "commute": 5400,
+          "daycare": 0
+        },
+        "notes": {
+          "medical": {
+            "en": "Family health plan + high rural deductible",
+            "zh": "家庭医保 + 高额免赔额"
+          },
+          "home": {
+            "en": "Home & farm property insurance",
+            "zh": "住房与农场财产险"
+          },
+          "auto": {
+            "en": "Commercial truck liability (billboard tort verdicts)",
+            "zh": "商用卡车险（受天价车祸滥诉推高）"
+          },
+          "electric": {
+            "en": "Home & shop electricity",
+            "zh": "家庭与车库电费"
+          },
+          "gas": {
+            "en": "Heating gas / propane",
+            "zh": "取暖燃气/丙烷"
+          },
+          "water": {
+            "en": "Water & utility fees",
+            "zh": "水务与公用费"
+          },
+          "commute": {
+            "en": "Diesel spikes ($6.59/gal) & highway freight tolls",
+            "zh": "柴油暴涨 ($6.59/加仑) 与高速过路费"
+          },
+          "daycare": {
+            "en": "Not applied in this profile",
+            "zh": "本身份未计入托儿费"
+          }
         }
       },
       "cliffAlert": {
@@ -288,7 +480,13 @@
       "defaultIncome": 15000,
       "hasVote": true,
       "calcParams": {
-        "taxRate": 0.0765,
+        "fedTaxRate": 0.0765,
+        "stateLocalTaxRate": 0,
+        "aboveCliffStateTaxRate": 0.05,
+        "stateTaxLabel": {
+          "en": "State + Local Tax ($0 below $25k)",
+          "zh": "州与地方税（$2.5万以下 $0）"
+        },
         "subsidyRule": {
           "type": "cliff-taper",
           "fullMax": 20000,
@@ -296,9 +494,62 @@
           "taperEnd": 45000,
           "taperSlope": 3.1
         },
-        "hiddenRule": {
-          "base": 14000,
-          "exemptBelow": 25000
+        "exemptBelow": 25000,
+        "lowIncomeBills": {
+          "medical": 0,
+          "home": 0,
+          "auto": 0,
+          "electric": 400,
+          "gas": 300,
+          "water": 0,
+          "commute": 600,
+          "daycare": 0
+        },
+        "insurance": {
+          "medical": 4200,
+          "home": 900,
+          "auto": 2400
+        },
+        "bills": {
+          "electric": 1800,
+          "gas": 1200,
+          "water": 600,
+          "commute": 2900,
+          "daycare": 12000
+        },
+        "notes": {
+          "medical": {
+            "en": "$0 Medicaid below $25k ➔ ACA/employer premiums above cliff",
+            "zh": "$2.5万以下白卡 $0 ➔ 过悬崖立刻自付医保"
+          },
+          "home": {
+            "en": "Rent voucher covers housing below cliff",
+            "zh": "悬崖下租金券托底，过线自付"
+          },
+          "auto": {
+            "en": "Auto insurance once commuting full-time",
+            "zh": "全职通勤后需自付车险"
+          },
+          "electric": {
+            "en": "ConEd EAP -$200/mo credit below cliff ➔ full bill above",
+            "zh": "悬崖下享 EAP 电费减免 ➔ 过线全价"
+          },
+          "gas": {
+            "en": "EAP heating credit below cliff ➔ full rate above",
+            "zh": "悬崖下享取暖减免 ➔ 过线全价"
+          },
+          "water": {
+            "en": "Included below cliff ➔ billed above",
+            "zh": "过悬崖后自付水务分摊"
+          },
+          "commute": {
+            "en": "Fair Fares below cliff ➔ full NJ Transit / MTA delays & fares above",
+            "zh": "悬崖下享半价票 ➔ 过线全价忍受 NJ Transit / MTA 延误"
+          },
+          "daycare": {
+            "en": "$0 free voucher below $25k ➔ $12k+/yr cliff hit above!",
+            "zh": "$2.5万以下免费托儿券 ➔ 过悬崖瞬间暴涨 $1.2万+/年！"
+          }
         }
       },
       "cliffAlert": {

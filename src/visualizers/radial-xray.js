@@ -40,14 +40,14 @@ export function renderRadialXray(sec, secIdx, ctx) {
   const viewData = activeRay?.views?.[activeView] || activeRay?.views?.nyc;
 
   return `
-    <section class="rounded-2xl p-3 sm:p-5 bg-slate-950 border border-slate-800 shadow-lg space-y-3">
+    <section class="rounded-2xl p-3.5 sm:p-5 bg-slate-900 dark:bg-slate-950 border border-slate-700/80 shadow-lg space-y-3">
       <div class="flex flex-wrap items-center justify-between gap-2 px-1">
         <div class="flex items-center gap-2">
-          <span class="w-2.5 h-2.5 rounded-full bg-rose-500 animate-pulse"></span>
-          <span class="font-mono text-[11px] font-bold text-slate-300">${escapeHtml(t(sec.hint, lang))}</span>
+          <span class="w-2.5 h-2.5 rounded-full bg-rose-500 animate-pulse shrink-0"></span>
+          <span class="font-mono text-xs font-bold text-slate-200">${escapeHtml(t(sec.hint, lang))}</span>
         </div>
         <button data-action="reset-node-focus" data-sec="${secIdx}"
-                class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-amber-400 font-mono text-[11px] font-bold transition">
+                class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-amber-300 font-mono text-xs font-bold transition">
           ${escapeHtml(t(sec.resetLabel, lang))}
         </button>
       </div>
@@ -66,8 +66,8 @@ export function renderRadialXray(sec, secIdx, ctx) {
             <circle cx="550" cy="310" r="84" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
             <text x="550" y="274" text-anchor="middle" fill="#fda4af" font-family="JetBrains Mono, monospace" font-size="10" font-weight="800">${escapeHtml(t(sec.hub.top, lang))}</text>
             <text x="550" y="302" text-anchor="middle" fill="#ffffff" font-size="17" font-weight="900">${escapeHtml(t(sec.hub.mid, lang))}</text>
-            <text x="550" y="324" text-anchor="middle" fill="#cbd5e1" font-size="11" font-weight="700">${escapeHtml(t(sec.hub.sub, lang))}</text>
-            <text x="550" y="346" text-anchor="middle" fill="#fb7185" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="800">${escapeHtml(t(sec.hub.bot, lang))}</text>
+            <text x="550" y="324" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="700">${escapeHtml(t(sec.hub.sub, lang))}</text>
+            <text x="550" y="346" text-anchor="middle" fill="#fb7185" font-family="JetBrains Mono, monospace" font-size="10" font-weight="800">${escapeHtml(t(sec.hub.bot, lang))}</text>
           </g>
         </svg>
       </div>

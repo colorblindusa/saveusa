@@ -26,23 +26,23 @@ export async function mountHub(rootEl) {
       return `
         <a href="${escapeHtml(href)}" class="su-card su-card-hover rounded-2xl p-6 border-t-4 ${accent.borderTop} flex flex-col justify-between gap-5 group no-underline">
           <div class="space-y-3">
-            <div class="flex items-center justify-between gap-2">
-              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full border font-mono text-[11px] font-extrabold ${accent.badge}">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 whitespace-nowrap px-2.5 py-1 rounded-full border font-mono text-[11px] font-extrabold ${accent.badge}">
                 <span>${escapeHtml(r.icon)}</span>
                 <span>${escapeHtml(t(r.badge, lang))}</span>
               </span>
-              <span class="font-mono text-[11px] text-slate-400 dark:text-slate-500 truncate">${escapeHtml(t(r.dataTag, lang))}</span>
+              <span class="font-mono text-xs text-slate-600 dark:text-slate-400">${escapeHtml(t(r.dataTag, lang))}</span>
             </div>
             <h3 class="text-lg sm:text-xl font-black text-slate-950 dark:text-white leading-snug group-hover:text-slate-700 dark:group-hover:text-slate-200 transition">
               ${escapeHtml(t(r.title, lang))}
             </h3>
-            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            <p class="text-sm sm:text-[15px] text-slate-700 dark:text-slate-300 leading-relaxed">
               ${escapeHtml(t(r.desc, lang))}
             </p>
           </div>
-          <div class="flex items-center justify-between pt-3 border-t border-slate-100 dark:border-slate-800">
-            <code class="text-[11px] font-mono text-slate-500 dark:text-slate-400">./${escapeHtml(r.path)}</code>
-            <span class="px-3.5 py-2 rounded-xl ${accent.btn} text-xs font-extrabold shadow-sm transition">
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-3.5 border-t border-slate-100 dark:border-slate-800">
+            <code class="text-xs font-mono text-slate-600 dark:text-slate-400 break-all">./${escapeHtml(r.path)}</code>
+            <span class="whitespace-nowrap px-4 py-2 rounded-xl ${accent.btn} text-xs sm:text-sm font-extrabold shadow-sm transition">
               ${escapeHtml(t(ui.openReport, lang))}
             </span>
           </div>
@@ -53,14 +53,14 @@ export async function mountHub(rootEl) {
     rootEl.innerHTML = `
       ${renderHeader(state, { mode: 'hub' })}
       <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 space-y-8">
-        <section class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-slate-950 dark:border-t-slate-300 space-y-3">
-          <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 font-mono text-[11px] font-bold">
+        <section class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-slate-950 dark:border-t-slate-400 space-y-3.5">
+          <div class="inline-block px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 font-mono text-xs font-bold leading-snug">
             ${escapeHtml(t(registry.hero.pill, lang))}
           </div>
           <h2 class="text-2xl sm:text-3xl font-black text-slate-950 dark:text-white leading-tight max-w-4xl">
             ${escapeHtml(t(registry.hero.title, lang))}
           </h2>
-          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed max-w-3xl">
+          <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed max-w-3xl">
             ${escapeHtml(t(registry.hero.sub, lang))}
           </p>
         </section>

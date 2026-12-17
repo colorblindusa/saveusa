@@ -1,28 +1,28 @@
 {
   "columns": [
     {
-      "x": 145,
+      "x": 161,
       "label": {
         "en": "STAGE 1: YOUR WALLET DRAINED",
         "zh": "第一阶段：你的钱袋子被抽血"
       }
     },
     {
-      "x": 440,
+      "x": 479,
       "label": {
         "en": "STAGE 2: DETERRENCE COLLAPSE",
         "zh": "第二阶段：威慑崩塌与天价黑洞"
       }
     },
     {
-      "x": 732,
+      "x": 800,
       "label": {
         "en": "STAGE 3: CONSTITUTION & TRUST",
         "zh": "第三阶段：违宪司法与信任破产"
       }
     },
     {
-      "x": 1022,
+      "x": 1120,
       "label": {
         "en": "STAGE 4: ALL-CLASS FALLOUT",
         "zh": "第四阶段：全阶层反噬与国安危机"
@@ -54,9 +54,9 @@
       "id": "n_tax",
       "col": 1,
       "x": 20,
-      "y": 75,
-      "w": 250,
-      "h": 130,
+      "y": 98,
+      "w": 282,
+      "h": 134,
       "fill": "#172033",
       "stroke": "#f59e0b",
       "tagFill": "#fbbf24",
@@ -66,9 +66,9 @@
       "id": "n_bills",
       "col": 1,
       "x": 20,
-      "y": 220,
-      "w": 250,
-      "h": 130,
+      "y": 248,
+      "w": 282,
+      "h": 134,
       "fill": "#172033",
       "stroke": "#ef4444",
       "tagFill": "#fca5a5",
@@ -78,9 +78,9 @@
       "id": "n_friction",
       "col": 1,
       "x": 20,
-      "y": 375,
-      "w": 250,
-      "h": 135,
+      "y": 400,
+      "w": 282,
+      "h": 138,
       "fill": "#172033",
       "stroke": "#38bdf8",
       "tagFill": "#7dd3fc",
@@ -89,10 +89,10 @@
     {
       "id": "n_crime",
       "col": 2,
-      "x": 315,
-      "y": 75,
-      "w": 250,
-      "h": 130,
+      "x": 338,
+      "y": 98,
+      "w": 282,
+      "h": 134,
       "fill": "#1f1622",
       "stroke": "#ef4444",
       "tagFill": "#fca5a5",
@@ -101,10 +101,10 @@
     {
       "id": "n_prison",
       "col": 2,
-      "x": 315,
-      "y": 220,
-      "w": 250,
-      "h": 130,
+      "x": 338,
+      "y": 248,
+      "w": 282,
+      "h": 134,
       "fill": "#1f1622",
       "stroke": "#f97316",
       "tagFill": "#fdba74",
@@ -113,58 +113,58 @@
     {
       "id": "n_family",
       "col": 2,
-      "x": 315,
-      "y": 375,
-      "w": 250,
-      "h": 135,
+      "x": 338,
+      "y": 400,
+      "w": 282,
+      "h": 138,
       "fill": "#1f1622",
       "stroke": "#e879f9",
       "tagFill": "#f5d0fe",
-      "statFill": "#e879f9"
+      "statFill": "#f0abfc"
     },
     {
       "id": "n_dei",
       "col": 3,
-      "x": 600,
-      "y": 75,
-      "w": 265,
-      "h": 130,
+      "x": 656,
+      "y": 98,
+      "w": 288,
+      "h": 134,
       "fill": "#1e1b2e",
-      "stroke": "#818cf8",
+      "stroke": "#a5b4fc",
       "tagFill": "#c7d2fe",
-      "statFill": "#818cf8"
+      "statFill": "#a5b4fc"
     },
     {
       "id": "n_constitution",
       "col": 3,
-      "x": 600,
-      "y": 220,
-      "w": 265,
-      "h": 130,
+      "x": 656,
+      "y": 248,
+      "w": 288,
+      "h": 134,
       "fill": "#1e1b2e",
-      "stroke": "#a855f7",
-      "tagFill": "#d8b4fe",
-      "statFill": "#c084fc"
+      "stroke": "#c084fc",
+      "tagFill": "#e9d5ff",
+      "statFill": "#d8b4fe"
     },
     {
       "id": "n_lawfare",
       "col": 3,
-      "x": 600,
-      "y": 375,
-      "w": 265,
-      "h": 135,
+      "x": 656,
+      "y": 400,
+      "w": 288,
+      "h": 138,
       "fill": "#1e1b2e",
       "stroke": "#2dd4bf",
       "tagFill": "#99f6e4",
-      "statFill": "#2dd4bf"
+      "statFill": "#5eead4"
     },
     {
       "id": "n_middle",
       "col": 4,
-      "x": 905,
-      "y": 75,
-      "w": 235,
-      "h": 130,
+      "x": 980,
+      "y": 98,
+      "w": 280,
+      "h": 134,
       "fill": "#0f172a",
       "stroke": "#fbbf24",
       "tagFill": "#fde68a",
@@ -173,26 +173,26 @@
     {
       "id": "n_elite",
       "col": 4,
-      "x": 905,
-      "y": 220,
-      "w": 235,
-      "h": 130,
+      "x": 980,
+      "y": 248,
+      "w": 280,
+      "h": 134,
       "fill": "#0f172a",
       "stroke": "#38bdf8",
       "tagFill": "#bae6fd",
-      "statFill": "#38bdf8"
+      "statFill": "#7dd3fc"
     },
     {
       "id": "n_poor",
       "col": 4,
-      "x": 905,
-      "y": 375,
-      "w": 235,
-      "h": 135,
+      "x": 980,
+      "y": 400,
+      "w": 280,
+      "h": 138,
       "fill": "#0f172a",
       "stroke": "#ef4444",
       "tagFill": "#fca5a5",
-      "statFill": "#f87171"
+      "statFill": "#fca5a5"
     }
   ],
   "svgLabels": {

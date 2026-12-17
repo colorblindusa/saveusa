@@ -936,6 +936,16 @@
               "en": "Over 10–20 years, Equal Protection under the Constitution is restored, public safety prevents tragedies like Jackie Liang's, schools rebuild STEM rigor, and your 401(k) grows in a sound-money economy.",
               "zh": "10–20 年后，宪法“法律平等保护”重新稳固，可靠法治避免梁杰财式悲剧重演，学校重建数理硬实力，你的 401(k) 养老金在低通胀、高生产率经济中实现真实增值。"
             }
+          },
+          "fundingParams": {
+            "fedSiphonShare": 0.0392,
+            "fedDebtWelfareShare": 0.185,
+            "localPipelineShare": 0.38,
+            "commercialShiftAnnual": 3400,
+            "locationTag": {
+              "en": "NY / NJ Metro Taxpayer",
+              "zh": "纽约 / 新泽西大都会纳税人"
+            }
           }
         },
         "trucker": {
@@ -1051,20 +1061,30 @@
               "en": "Over 10–20 years, spendthrift states are forced to reform crime and welfare to survive, protecting sound money and true constitutional liberty across all 50 states.",
               "zh": "10–20 年后，高福利败家子州被迫在市场与选民压力下整顿治安与福利，全美 50 个州重获健全货币与真正的宪政自由。"
             }
+          },
+          "fundingParams": {
+            "fedSiphonShare": 0.0392,
+            "fedDebtWelfareShare": 0.185,
+            "localPipelineShare": 0,
+            "commercialShiftAnnual": 1850,
+            "locationTag": {
+              "en": "Florida / Texas Taxpayer (0% State Income Tax)",
+              "zh": "佛州 / 德州纳税人（0% 州个税 · 仍被联邦抽血）"
+            }
           }
         }
       },
       "badge": {
-        "en": "ROLE & INCOME VOTER SIMULATOR",
-        "zh": "角色与年收入选票推演模拟"
+        "en": "MULTI-DECADE FUNDING-SHARE CALCULATOR (2006–2026)",
+        "zh": "跨年代供养账单测算器（2006–2026 二十年累计）"
       },
       "title": {
-        "en": "Put Yourself in the Ledger: Select Your Role & Annual Income",
-        "zh": "代入你的真实处境：选择身份角色与估计年收入"
+        "en": "How Much Did YOU Pay Over 20 Years to Fund This Broken Pipeline—Even From Florida?",
+        "zh": "算一算这 20 年来，你一个人掏了多少钱供养这套催生街头恶魔的体制？"
       },
       "subtitle": {
-        "en": "Choose a real-world role, drag the annual income slider to match your household, and cast your vote (or use your voice if disenfranchised) to see exact short-term, long-term, and 20-year consequences.",
-        "zh": "选择你的社会角色、拖动年收入滑块匹配家庭情况，投出你的选票（或以无投票权纳税人身份发声），立即查看短期、长期与未来 20 年的连锁后果。"
+        "en": "Select your role and annual income to calculate your exact 1-year, 10-year, and 20-year share funding uncapped NY/CA federal transfers, $850k/yr juvenile detention, $556k/yr Rikers inmates, $35k/yr no-discipline schools, and trauma ICU cost-shifts—then cast your vote.",
+        "zh": "选择你的身份并拖动年收入滑块，立即算出你 1 年、10 年与 20 年累计为跨州白卡抽血、$85万/年少年矫正中心、$55.6万/年雷克岛监禁、$3.5万/年去纪律化学校及急诊创伤转嫁买单的真实金额——再投出你的选票。"
       },
       "slider": {
         "min": 15000,
@@ -1092,6 +1112,14 @@
             "zh": "$450k+ (前1%税基)"
           }
         ]
+      },
+      "mode": "funding-share",
+      "defaultRoleId": "trucker",
+      "benchmarks": {
+        "juvenileDetentionYr": 850000,
+        "adultInmateYr": 556000,
+        "schoolPupilYr": 35000,
+        "breakupSubsidyYr": 85000
       }
     }
   ],

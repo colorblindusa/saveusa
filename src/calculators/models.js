@@ -76,6 +76,60 @@ export function computeRoleSnapshot(income, calcParams) {
   };
 }
 
+export function computeFundingShare(income, calcParams, fundingParams, benchmarks) {
+  const snap = computeRoleSnapshot(income, calcParams);
+  const inc = snap.income;
+  const fp = fundingParams || {};
+  const isExempt = fp.exemptBelow != null && inc <= fp.exemptBelow;
+
+  const nyCaSiphonYr = Math.round(snap.fedTax * (fp.fedSiphonShare ?? 0.0392));
+  const fedDebtWelfareYr = Math.round(snap.fedTax * (fp.fedDebtWelfareShare ?? 0.185));
+  const fedTotalYr = nyCaSiphonYr + fedDebtWelfareYr;
+
+  const localPipeYr = isExempt ? 0 : Math.round(snap.stateTax * (fp.localPipelineShare ?? 0));
+  const commercialShiftYr = isExempt ? 0 : (fp.commercialShiftAnnual ?? 0);
+  const localTotalYr = localPipeYr + commercialShiftYr;
+
+  const totalYr = fedTotalYr + localTotalYr;
+  const total10Yr = totalYr * 10;
+  const total20Yr = totalYr * 20;
+
+  const taxDivertedPct = snap.tax > 0
+    ? Math.round(((fedTotalYr + localPipeYr) / snap.tax) * 1000) / 10
+    : 0;
+
+  const bm = benchmarks || {
+    juvenileDetentionYr: 850000,
+    adultInmateYr: 556000,
+    schoolPupilYr: 35000,
+    breakupSubsidyYr: 85000
+  };
+
+  return {
+    income: inc,
+    fedTax: snap.fedTax,
+    stateTax: snap.stateTax,
+    tax: snap.tax,
+    sub: snap.sub,
+    nyCaSiphonYr,
+    fedDebtWelfareYr,
+    fedTotalYr,
+    localPipeYr,
+    commercialShiftYr,
+    localTotalYr,
+    totalYr,
+    total10Yr,
+    total20Yr,
+    taxDivertedPct,
+    equivalencies: {
+      juvenileMonths: (total20Yr / (bm.juvenileDetentionYr / 12)).toFixed(1),
+      adultMonths: (total20Yr / (bm.adultInmateYr / 12)).toFixed(1),
+      schoolYears: (total20Yr / bm.schoolPupilYr).toFixed(1),
+      breakupYears: (total20Yr / bm.breakupSubsidyYr).toFixed(1)
+    }
+  };
+}
+
 export function computeHealthcarePlan(income, plan, city = 'nyc') {
   const inc = Number(income);
   const totalPkg = plan.totalPkg[city] ?? plan.totalPkg.nyc;

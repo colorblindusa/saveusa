@@ -1,6 +1,6 @@
 import { t, interpolate, escapeHtml } from '../core/i18n.js';
 import { getAccent } from '../core/theme.js';
-import { computeRoleSnapshot, computeHealthcarePlan, computeFairShareCliff } from '../calculators/models.js';
+import { computeRoleSnapshot, computeFundingShare, computeHealthcarePlan, computeFairShareCliff } from '../calculators/models.js';
 
 function renderSliderTicks(ticks, lang) {
   return `
@@ -23,15 +23,21 @@ export function renderRoleVoterSim(sec, secIdx, ctx) {
   const { lang, ui, report, sectionState } = ctx;
   const accent = getAccent(report.theme.accent);
   const rs = ui.roleSim;
+  const fs = ui.fundingSim;
   const yr = t(ui.yrSuffix, lang);
   const mo = t(ui.moSuffix, lang);
   const roles = sec.resolvedRoles;
   const st = sectionState[secIdx] || {};
-  const activeRole = roles.find(r => r.id === st.roleId) || roles[0];
+  const defaultRole = roles.find(r => r.id === sec.defaultRoleId) || roles[0];
+  const activeRole = roles.find(r => r.id === st.roleId) || defaultRole;
   const income = st.income ?? activeRole.defaultIncome;
   const choiceIdx = st.choiceIdx ?? null;
+  const isFundingMode = sec.mode === 'funding-share';
 
   const metrics = computeRoleSnapshot(income, activeRole.calcParams);
+  const funding = isFundingMode
+    ? computeFundingShare(income, activeRole.calcParams, activeRole.fundingParams, sec.benchmarks)
+    : null;
   const vars = { income: income.toLocaleString(), tax: metrics.tax.toLocaleString() };
   const cliffRaw = activeRole.cliffAlert.threshold != null && income <= activeRole.cliffAlert.threshold
     ? activeRole.cliffAlert.below
@@ -46,13 +52,20 @@ export function renderRoleVoterSim(sec, secIdx, ctx) {
     }
     return `<div class="text-right font-mono shrink-0"><div class="text-sm font-black text-rose-700 dark:text-rose-400">-$${val.toLocaleString()}/${escapeHtml(yr)}</div><div class="text-[11px] text-slate-600 dark:text-slate-400">-$${m.toLocaleString()}/${escapeHtml(mo)}</div></div>`;
   };
-  const renderLine = (icon, label, note, val) => `
+  const fmtDecadeAmt = (valYr) => {
+    const v20 = valYr * 20;
+    if (valYr <= 0) {
+      return `<div class="text-right font-mono shrink-0"><div class="text-sm font-black text-emerald-700 dark:text-emerald-400">$0/${escapeHtml(yr)}</div><div class="text-[11px] text-slate-500 dark:text-slate-400">$0 (20y)</div></div>`;
+    }
+    return `<div class="text-right font-mono shrink-0"><div class="text-sm font-black text-rose-700 dark:text-rose-400">-$${valYr.toLocaleString()}/${escapeHtml(yr)}</div><div class="text-[11px] font-bold text-amber-700 dark:text-amber-300">-$${v20.toLocaleString()} (20y)</div></div>`;
+  };
+  const renderLine = (icon, label, note, val, formatter = fmtAmt) => `
     <div class="flex items-start justify-between gap-3 py-2.5 border-b border-slate-100 dark:border-slate-800/80 last:border-b-0">
       <div class="min-w-0">
         <div class="text-xs sm:text-sm font-bold text-slate-900 dark:text-slate-100 leading-snug">${icon} ${escapeHtml(label)}</div>
         ${note ? `<div class="text-xs text-slate-600 dark:text-slate-400 leading-snug mt-0.5">${escapeHtml(note)}</div>` : ''}
       </div>
-      ${fmtAmt(val)}
+      ${formatter(val)}
     </div>
   `;
 
@@ -96,50 +109,106 @@ export function renderRoleVoterSim(sec, secIdx, ctx) {
     `;
   }
 
-  return `
-    <section class="su-card rounded-2xl p-5 sm:p-7 border-t-4 border-t-amber-500 space-y-6">
-      <div class="space-y-2 border-b border-slate-200 dark:border-slate-700/80 pb-4">
-        <span class="inline-block px-2.5 py-1 rounded-md bg-amber-100 dark:bg-amber-950 text-amber-900 dark:text-amber-200 font-mono text-xs font-extrabold uppercase leading-snug">
-          ${escapeHtml(t(sec.badge, lang))}
-        </span>
-        <h3 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white leading-snug">${escapeHtml(t(sec.title, lang))}</h3>
-        <p class="text-sm sm:text-[15px] text-slate-700 dark:text-slate-300 leading-relaxed max-w-4xl">${escapeHtml(t(sec.subtitle, lang))}</p>
-      </div>
+  const ledgerBodyHtml = isFundingMode ? `
+        <!-- Multi-Decade Funding-Share KPI Strip -->
+        <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 font-mono text-xs">
+          <div class="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700/80">
+            <div class="text-[11px] text-slate-600 dark:text-slate-400">${escapeHtml(t(fs.kpi1Yr, lang))}</div>
+            <div class="text-sm sm:text-base font-black text-rose-700 dark:text-rose-400 mt-1">-$${funding.totalYr.toLocaleString()}/${escapeHtml(yr)}</div>
+            <div class="text-[11px] text-slate-500 dark:text-slate-400">-$${Math.round(funding.totalYr / 12).toLocaleString()}/${escapeHtml(mo)}</div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700/80">
+            <div class="text-[11px] text-slate-600 dark:text-slate-400">${escapeHtml(t(fs.kpi10Yr, lang))}</div>
+            <div class="text-sm sm:text-base font-black text-red-600 dark:text-rose-400 mt-1">-$${funding.total10Yr.toLocaleString()}</div>
+            <div class="text-[11px] text-slate-500 dark:text-slate-400">10 ${lang === 'zh' ? '年累计' : 'yrs cumulative'}</div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-red-950 dark:bg-red-950/90 border-2 border-red-600 text-white col-span-2 sm:col-span-1 shadow">
+            <div class="text-[11px] text-rose-200 font-bold">${escapeHtml(t(fs.kpi20Yr, lang))}</div>
+            <div class="text-base sm:text-lg font-black text-amber-300 mt-1">-$${funding.total20Yr.toLocaleString()}</div>
+            <div class="text-[11px] text-rose-200">2006–2026</div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700/80">
+            <div class="text-[11px] text-slate-600 dark:text-slate-400">${escapeHtml(t(fs.kpiShareOfTax, lang))}</div>
+            <div class="text-sm sm:text-base font-black text-amber-700 dark:text-amber-400 mt-1">${funding.taxDivertedPct}%</div>
+            <div class="text-[11px] text-slate-500 dark:text-slate-400">IRS: -$${funding.fedTax.toLocaleString()}/${escapeHtml(yr)}</div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700/80 col-span-2 sm:col-span-1">
+            <div class="text-[11px] text-slate-600 dark:text-slate-400">${escapeHtml(t(fs.kpiSubReceived, lang))}</div>
+            <div class="text-sm sm:text-base font-black ${funding.sub > 0 ? 'text-emerald-700 dark:text-emerald-400' : 'text-slate-900 dark:text-slate-200'} mt-1">${funding.sub > 0 ? `+$${funding.sub.toLocaleString()}/${escapeHtml(yr)}` : '$0'}</div>
+            <div class="text-[11px] text-slate-500 dark:text-slate-400">${funding.sub > 0 ? `+$${(funding.sub * 20).toLocaleString()} (20y)` : (lang === 'zh' ? '纯输血净贡献者' : '100% Net Donor')}</div>
+          </div>
+        </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
-        ${roles.map(r => {
-          const active = r.id === activeRole.id;
-          return `
-            <button data-action="select-role" data-sec="${secIdx}" data-role="${escapeHtml(r.id)}"
-                    class="p-3.5 rounded-xl text-left transition flex flex-col justify-between gap-2 ${
-                      active
-                        ? 'bg-slate-950 dark:bg-slate-800 text-white border-2 border-slate-950 dark:border-amber-400 shadow-md ring-1 ring-amber-400/30'
-                        : 'bg-slate-50 hover:bg-white dark:bg-slate-950/70 dark:hover:bg-slate-800 text-slate-900 dark:text-slate-100 border border-slate-300 dark:border-slate-700'
-                    }">
-              <div class="flex items-center justify-between gap-2">
-                <span class="text-xl">${escapeHtml(r.icon)}</span>
-                ${!r.hasVote ? `<span class="px-2 py-0.5 rounded bg-red-600 text-white font-mono text-[10px] font-extrabold">${escapeHtml(t(rs.noVote, lang))}</span>` : ''}
+        <!-- 3-Column Decades-Long Funding Trail -->
+        <div class="space-y-3">
+          <div class="font-mono text-xs font-extrabold uppercase tracking-wide text-slate-700 dark:text-slate-300">
+            🩸 ${escapeHtml(t(fs.autopsyHeader, lang))}
+          </div>
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+            <!-- Col 1: Federal IRS Siphon -->
+            <div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700/80 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2 pb-2.5 mb-1 border-b border-slate-200 dark:border-slate-700">
+                  <span class="font-mono text-xs font-extrabold text-red-700 dark:text-rose-400">${escapeHtml(t(fs.colFed, lang))}</span>
+                  <span class="font-mono text-xs font-black text-red-700 dark:text-rose-400">-$${(funding.fedTotalYr * 20).toLocaleString()}</span>
+                </div>
+                ${renderLine('🩸', t(fs.rowNyCaSiphon, lang), t(fs.noteNyCaSiphon, lang), funding.nyCaSiphonYr, fmtDecadeAmt)}
+                ${renderLine('💸', t(fs.rowFedDebt, lang), t(fs.noteFedDebt, lang), funding.fedDebtWelfareYr, fmtDecadeAmt)}
               </div>
-              <div class="text-xs sm:text-[13px] font-extrabold leading-snug">${escapeHtml(t(r.name, lang))}</div>
-            </button>
-          `;
-        }).join('')}
-      </div>
+              <div class="mt-3 pt-2.5 border-t border-dashed border-slate-200 dark:border-slate-700 flex justify-between font-mono text-xs font-extrabold text-slate-700 dark:text-slate-300">
+                <span>${lang === 'zh' ? '20 年联邦抽血合计' : '20-Yr Federal Siphon'}</span>
+                <span class="text-red-600 dark:text-rose-400">-$${(funding.fedTotalYr * 20).toLocaleString()}</span>
+              </div>
+            </div>
 
-      <div class="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-950/75 border border-slate-200 dark:border-slate-700/80 space-y-5">
-        <div class="flex flex-wrap items-center justify-between gap-2">
-          <div class="font-bold text-sm sm:text-base text-slate-900 dark:text-slate-100">${escapeHtml(activeRole.icon)} ${escapeHtml(t(activeRole.name, lang))}</div>
-          <span class="px-3.5 py-1.5 rounded-xl bg-slate-950 dark:bg-amber-600 text-amber-300 dark:text-white font-mono text-sm sm:text-base font-black">
-            $${income.toLocaleString()} / ${escapeHtml(yr)} ($${Math.round(income / 12).toLocaleString()}/${escapeHtml(mo)})
-          </span>
+            <!-- Col 2: State/City & Commercial Spillover -->
+            <div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700/80 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2 pb-2.5 mb-1 border-b border-slate-200 dark:border-slate-700">
+                  <span class="font-mono text-xs font-extrabold text-amber-800 dark:text-amber-400">${escapeHtml(t(fs.colLocal, lang))}</span>
+                  <span class="font-mono text-xs font-black text-amber-800 dark:text-amber-400">-$${(funding.localTotalYr * 20).toLocaleString()}</span>
+                </div>
+                ${renderLine('🏛️', t(fs.rowLocalPipe, lang), funding.localPipeYr === 0 ? t(fs.noteLocalZero, lang) : t(fs.noteLocalActive, lang), funding.localPipeYr, fmtDecadeAmt)}
+                ${renderLine('🏥', t(fs.rowShift, lang), t(fs.noteShift, lang), funding.commercialShiftYr, fmtDecadeAmt)}
+              </div>
+              <div class="mt-3 pt-2.5 border-t border-dashed border-slate-200 dark:border-slate-700 flex justify-between font-mono text-xs font-extrabold text-slate-700 dark:text-slate-300">
+                <span>${lang === 'zh' ? '20 年地方与保费转嫁' : '20-Yr Local & Bill Shift'}</span>
+                <span class="text-amber-700 dark:text-amber-400">-$${(funding.localTotalYr * 20).toLocaleString()}</span>
+              </div>
+            </div>
+
+            <!-- Col 3: What YOUR 20-Year Bill Actually Funded -->
+            <div class="p-4 rounded-xl bg-slate-950 dark:bg-slate-900 border-2 border-red-600/80 text-white flex flex-col justify-between">
+              <div class="space-y-2.5">
+                <div class="flex items-center justify-between gap-2 pb-2 border-b border-slate-800">
+                  <span class="font-mono text-xs font-extrabold text-amber-400">${escapeHtml(t(fs.colEquiv, lang))}</span>
+                </div>
+                <div class="grid grid-cols-2 gap-2.5 font-mono">
+                  <div class="p-2.5 rounded-lg bg-red-950/60 border border-red-800/70">
+                    <div class="text-lg font-black text-amber-300">${funding.equivalencies.juvenileMonths}</div>
+                    <div class="text-[11px] font-sans text-rose-100 leading-snug mt-0.5">${escapeHtml(t(fs.eqJuvenile, lang))}</div>
+                  </div>
+                  <div class="p-2.5 rounded-lg bg-red-950/60 border border-red-800/70">
+                    <div class="text-lg font-black text-rose-300">${funding.equivalencies.adultMonths}</div>
+                    <div class="text-[11px] font-sans text-rose-100 leading-snug mt-0.5">${escapeHtml(t(fs.eqAdult, lang))}</div>
+                  </div>
+                  <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-700">
+                    <div class="text-lg font-black text-cyan-300">${funding.equivalencies.schoolYears}</div>
+                    <div class="text-[11px] font-sans text-slate-200 leading-snug mt-0.5">${escapeHtml(t(fs.eqSchool, lang))}</div>
+                  </div>
+                  <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-700">
+                    <div class="text-lg font-black text-amber-300">${funding.equivalencies.breakupYears}</div>
+                    <div class="text-[11px] font-sans text-slate-200 leading-snug mt-0.5">${escapeHtml(t(fs.eqBreakup, lang))}</div>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-3 pt-2.5 border-t border-slate-800 text-xs text-rose-200 font-medium leading-snug">
+                ${escapeHtml(t(fs.eqFooter, lang))}
+              </div>
+            </div>
+          </div>
         </div>
-
-        <div class="space-y-2.5">
-          <input type="range" data-action="role-income" data-sec="${secIdx}"
-                 min="${sec.slider.min}" max="${sec.slider.max}" step="${sec.slider.step}" value="${income}" class="w-full" />
-          ${renderSliderTicks(sec.slider.ticks, lang)}
-        </div>
-
+  ` : `
         <!-- Top-Line Financial Summary Strip -->
         <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 font-mono text-xs">
           <div class="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700/80">
@@ -228,6 +297,53 @@ export function renderRoleVoterSim(sec, secIdx, ctx) {
             </div>
           </div>
         </div>
+  `;
+
+  return `
+    <section class="su-card rounded-2xl p-5 sm:p-7 border-t-4 border-t-amber-500 space-y-6">
+      <div class="space-y-2 border-b border-slate-200 dark:border-slate-700/80 pb-4">
+        <span class="inline-block px-2.5 py-1 rounded-md bg-amber-100 dark:bg-amber-950 text-amber-900 dark:text-amber-200 font-mono text-xs font-extrabold uppercase leading-snug">
+          ${escapeHtml(t(sec.badge, lang))}
+        </span>
+        <h3 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white leading-snug">${escapeHtml(t(sec.title, lang))}</h3>
+        <p class="text-sm sm:text-[15px] text-slate-700 dark:text-slate-300 leading-relaxed max-w-4xl">${escapeHtml(t(sec.subtitle, lang))}</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+        ${roles.map(r => {
+          const active = r.id === activeRole.id;
+          return `
+            <button data-action="select-role" data-sec="${secIdx}" data-role="${escapeHtml(r.id)}"
+                    class="p-3.5 rounded-xl text-left transition flex flex-col justify-between gap-2 ${
+                      active
+                        ? 'bg-slate-950 dark:bg-slate-800 text-white border-2 border-slate-950 dark:border-amber-400 shadow-md ring-1 ring-amber-400/30'
+                        : 'bg-slate-50 hover:bg-white dark:bg-slate-950/70 dark:hover:bg-slate-800 text-slate-900 dark:text-slate-100 border border-slate-300 dark:border-slate-700'
+                    }">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xl">${escapeHtml(r.icon)}</span>
+                ${!r.hasVote ? `<span class="px-2 py-0.5 rounded bg-red-600 text-white font-mono text-[10px] font-extrabold">${escapeHtml(t(rs.noVote, lang))}</span>` : ''}
+              </div>
+              <div class="text-xs sm:text-[13px] font-extrabold leading-snug">${escapeHtml(t(r.name, lang))}</div>
+            </button>
+          `;
+        }).join('')}
+      </div>
+
+      <div class="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-950/75 border border-slate-200 dark:border-slate-700/80 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="font-bold text-sm sm:text-base text-slate-900 dark:text-slate-100">${escapeHtml(activeRole.icon)} ${escapeHtml(t(activeRole.name, lang))}</div>
+          <span class="px-3.5 py-1.5 rounded-xl bg-slate-950 dark:bg-amber-600 text-amber-300 dark:text-white font-mono text-sm sm:text-base font-black">
+            $${income.toLocaleString()} / ${escapeHtml(yr)} ($${Math.round(income / 12).toLocaleString()}/${escapeHtml(mo)})
+          </span>
+        </div>
+
+        <div class="space-y-2.5">
+          <input type="range" data-action="role-income" data-sec="${secIdx}"
+                 min="${sec.slider.min}" max="${sec.slider.max}" step="${sec.slider.step}" value="${income}" class="w-full" />
+          ${renderSliderTicks(sec.slider.ticks, lang)}
+        </div>
+
+        ${ledgerBodyHtml}
 
         <div class="p-3.5 rounded-xl bg-amber-50 dark:bg-amber-950/45 border border-amber-200 dark:border-amber-800/80 text-sm text-slate-800 dark:text-amber-100 font-medium leading-relaxed">
           ${escapeHtml(cliffText)}

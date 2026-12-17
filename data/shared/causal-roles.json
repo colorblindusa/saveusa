@@ -122,6 +122,16 @@
           "en": "Over 10–20 years, Equal Protection under the Constitution is restored, public safety prevents vigilantism, schools rebuild STEM rigor, and your 401(k) grows in a sound-money economy.",
           "zh": "10–20 年后，宪法“法律平等保护”重新稳固，可靠法治消弭私力救济风险，学校重建数理硬实力，你的 401(k) 养老金在低通胀、高生产率经济中实现真实增值。"
         }
+      },
+      "fundingParams": {
+        "fedSiphonShare": 0.0392,
+        "fedDebtWelfareShare": 0.185,
+        "localPipelineShare": 0.38,
+        "commercialShiftAnnual": 3400,
+        "locationTag": {
+          "en": "NY / NJ Metro Taxpayer",
+          "zh": "纽约 / 新泽西大都会纳税人"
+        }
       }
     },
     {
@@ -238,6 +248,16 @@
           "en": "Over 10–20 years, thriving Main Streets create local jobs, build generational family equity, and anchor safe neighborhoods.",
           "zh": "10–20 年后，繁荣的社区商业街创造本地就业、积累家族资产，成为安全社区的压舱石。"
         }
+      },
+      "fundingParams": {
+        "fedSiphonShare": 0.0392,
+        "fedDebtWelfareShare": 0.185,
+        "localPipelineShare": 0.4,
+        "commercialShiftAnnual": 5200,
+        "locationTag": {
+          "en": "Metro Small Business Taxpayer",
+          "zh": "实体小企业主纳税人"
+        }
       }
     },
     {
@@ -353,6 +373,16 @@
           "en": "Over 10–20 years, America restores its founding meritocratic magnet—rewarding builders who grasp objective laws and create real value.",
           "zh": "10–20 年后，美国重建“唯才是举、依法保护创造者”的立国磁铁效应，让真正理解客观规律、靠双手创造价值的人赢得尊严与公民权利。"
         }
+      },
+      "fundingParams": {
+        "fedSiphonShare": 0.0392,
+        "fedDebtWelfareShare": 0.185,
+        "localPipelineShare": 0.38,
+        "commercialShiftAnnual": 2800,
+        "locationTag": {
+          "en": "Disenfranchised High-Tax Earner (0 Votes)",
+          "zh": "无投票权高税负创造者（0 选票）"
+        }
       }
     },
     {
@@ -467,6 +497,16 @@
         "future": {
           "en": "Over 10–20 years, revived domestic energy and manufacturing keep freight corridors booming and protect sound-money savings.",
           "zh": "10–20 年后，本土能源与实体制造业复苏带来持续货运订单，守住辛勤劳动攒下的真金白银。"
+        }
+      },
+      "fundingParams": {
+        "fedSiphonShare": 0.0392,
+        "fedDebtWelfareShare": 0.185,
+        "localPipelineShare": 0.18,
+        "commercialShiftAnnual": 2600,
+        "locationTag": {
+          "en": "Swing-State Federal Taxpayer",
+          "zh": "摇摆州联邦纳税人"
         }
       }
     },
@@ -605,6 +645,17 @@
         "future": {
           "en": "Over 10–20 years, children experience the dignity of creating value, breaking generational dependency and achieving true upward mobility.",
           "zh": "10–20 年后，下一代在“认识规律、努力创造、赢得尊重”的健康闭环中成长，彻底打破代际依赖，实现真正的阶层跃迁。"
+        }
+      },
+      "fundingParams": {
+        "fedSiphonShare": 0.0392,
+        "fedDebtWelfareShare": 0.185,
+        "localPipelineShare": 0.15,
+        "commercialShiftAnnual": 1600,
+        "exemptBelow": 25000,
+        "locationTag": {
+          "en": "Benefit-Cliff Household",
+          "zh": "福利悬崖测试家庭"
         }
       }
     }

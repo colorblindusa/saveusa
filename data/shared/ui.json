@@ -216,5 +216,99 @@
   "moSuffix": {
     "en": "mo",
     "zh": "月"
+  },
+  "fundingSim": {
+    "kpi1Yr": {
+      "en": "Your 1-Year Pipeline Tab",
+      "zh": "你每年供养这套体制"
+    },
+    "kpi10Yr": {
+      "en": "10-Year Cumulative (1 Decade)",
+      "zh": "10 年累计供养（十年）"
+    },
+    "kpi20Yr": {
+      "en": "20-Year Cumulative (2006–2026)",
+      "zh": "20 年累计供养（整整一代）"
+    },
+    "kpiShareOfTax": {
+      "en": "Share of Your Taxes Diverted",
+      "zh": "你税款中被抽走比例"
+    },
+    "kpiSubReceived": {
+      "en": "Public Subsidies You Receive",
+      "zh": "你实际拿回的政府补贴"
+    },
+    "autopsyHeader": {
+      "en": "YOUR DECADES-LONG FUNDING TRAIL — HOW YOUR MONEY FEEDS THE PIPELINE",
+      "zh": "二十年资金溯源 — 看看你的血汗钱如何一步步养出街头恶魔"
+    },
+    "colFed": {
+      "en": "🇺🇸 FEDERAL IRS SIPHON (ALL 50 STATES)",
+      "zh": "🇺🇸 联邦税跨州吸血（全美 50 州通杀）"
+    },
+    "colLocal": {
+      "en": "🏛️ STATE/CITY & BILL COST-SHIFT",
+      "zh": "🏛️ 州/市财政与商业账单暗扣"
+    },
+    "colEquiv": {
+      "en": "⏳ WHAT YOUR 20-YEAR BILL FUNDED",
+      "zh": "⏳ 你这 20 年一个人养出了多少黑洞"
+    },
+    "rowNyCaSiphon": {
+      "en": "NY + CA Uncapped FMAP & Shelter Pull",
+      "zh": "NY + CA 无上限白卡与庇护所抽血"
+    },
+    "noteNyCaSiphon": {
+      "en": "3.92% of every IRS dollar ($192B/yr NY+CA federal pull / $4.9T US receipts)",
+      "zh": "每交 $1 联邦税就有 3.92% 流向 NY+CA $1,920 亿无上限配套"
+    },
+    "rowFedDebt": {
+      "en": "Federal Welfare & $36T Debt Interest Burden",
+      "zh": "联邦福利扩张与 $36 万亿美债利息"
+    },
+    "noteFedDebt": {
+      "en": "18.5% of IRS tax underwriting $1.05T+/yr debt interest & open-ended transfers",
+      "zh": "18.5% 联邦税用于供养超 $1.05 万亿/年国债利息与无封顶转移支付"
+    },
+    "rowLocalPipe": {
+      "en": "State/City Detention, Shelters & No-Discipline Schools",
+      "zh": "州/市监禁、游民局与去纪律化学校份额"
+    },
+    "noteLocalZero": {
+      "en": "$0 state income tax here — yet Washington still siphons your IRS paycheck above!",
+      "zh": "此处免州个税 ($0) —— 但华盛顿依然通过左侧联邦税远程扒你的皮！"
+    },
+    "noteLocalActive": {
+      "en": "Funds $556k/yr Rikers inmates, $850k/yr juvenile holds & $4.2B/yr DHS shelters",
+      "zh": "直接供养 $55.6万/年雷克岛囚犯、$85万/年少年拘留与 $42亿游民局"
+    },
+    "rowShift": {
+      "en": "Commercial Trauma ICU, Theft & Inflation Spillover",
+      "zh": "急诊创伤 ICU、盗窃保费与通胀溢出转嫁"
+    },
+    "noteShift": {
+      "en": "2.5x commercial ER trauma markups, ZIP theft insurance pools & SBC surcharges",
+      "zh": "医院 2.5 倍商业医保转嫁、盗窃车房险涨价与全国通胀稀释"
+    },
+    "eqJuvenile": {
+      "en": "Months of $850k/yr NYC Juvenile Detention",
+      "zh": "个月 $85万/年 纽约青少年拘留供养"
+    },
+    "eqAdult": {
+      "en": "Months of $556k/yr Rikers Adult Inmate Care",
+      "zh": "个月 $55.6万/年 雷克岛成年囚犯供养"
+    },
+    "eqSchool": {
+      "en": "Years of $35k/yr No-Discipline Schooling",
+      "zh": "年 $3.5万/年 去纪律化学校支出"
+    },
+    "eqBreakup": {
+      "en": "Years of $85k/yr Fatherless Breakup Subsidies",
+      "zh": "年 $8.5万/年 单亲拆家补贴包"
+    },
+    "eqFooter": {
+      "en": "Paid by ONE household over 20 years — while victims get $0 restitution.",
+      "zh": "仅你一户家庭 20 年掏出的真金白银 —— 而受害者遗属一分钱赔偿拿不到。"
+    }
   }
 }

@@ -1,40 +1,59 @@
 {
   "id": "fair-share-unconstitutional",
   "meta": {
-    "version": "2026.1",
-    "updatedAt": "2026-12-16",
-    "llmSources": "U.S. Constitution (5th, 10th, 14th Amendments), Federalist No. 10 & No. 51, IRS SOI Tax Shares, NYC IBO & Comptroller, KFF Medicaid FMAP, Con Edison EAP, SCOTUS SFFA v. Harvard, AAMC"
+    "version": "2026.2",
+    "updatedAt": "2026-12-17",
+    "llmSources": "U.S. Constitution (5th, 10th, 14th Amendments), IRS SOI Tax Shares, CMS Medicaid Managed Care, USDA SNAP Expenditures, HUD Section 8 Budget, California State Auditor $24B Audit, NYC IBO & Comptroller, OpenSecrets Lobbying & PAC Data, KFF Medicaid FMAP, Con Edison EAP, SCOTUS SFFA v. Harvard"
   },
   "theme": {
     "accent": "red",
     "icon": "⚖️"
   },
   "badge": {
-    "en": "COMMON SENSE & COMMON LAW AUDIT",
-    "zh": "COMMON SENSE & COMMON LAW // 常识与海洋法系粉碎机"
+    "en": "COMMON SENSE & FOLLOW THE MONEY AUDIT",
+    "zh": "常识底线 & 终极受益人追踪审计"
   },
   "title": {
-    "en": "EXPOSING THE ANTI-COMMON-SENSE \"FAIR SHARE\" & COLLECTIVE RESPONSIBILITY LIE",
-    "zh": "拆穿“公平份额(Fair Share)”与“集体责任”的反常识谎言：连海洋法系老祖宗的规矩都喂狗了！"
+    "en": "EXPOSING WHO ACTUALLY PROFITS FROM \"FAIR SHARE\" & \"COLLECTIVE RESPONSIBILITY\"",
+    "zh": "扒皮整套系统的设计与受益人：“公平份额”只是入口，钱最终流进了谁的口袋？"
   },
   "footerNote": {
-    "en": "Constitutional & Empirical Sources: U.S. Constitution (5th, 10th & 14th Amendments) · Federalist No. 10 & No. 51 · IRS SOI Tax Shares · NYC IBO & Comptroller · KFF Medicaid FMAP",
-    "zh": "宪政与实证数据源：美国宪法第 5/10/14 修正案 · 联邦党人文集第 10/51 篇 · IRS SOI 税负分布 · NYC IBO 与主计长 · KFF Medicaid FMAP"
+    "en": "Primary Audit Sources: U.S. Constitution (5th/10th/14th) · IRS SOI · CMS Medicaid Managed Care · USDA SNAP · HUD Section 8 · CA Auditor ($24B) · NYC Comptroller · OpenSecrets",
+    "zh": "官方审计数据源：美国宪法(第5/10/14修正案) · IRS SOI · CMS 白卡管理医疗 · USDA 粮票 · HUD 住房券 · 加州 $240亿审计 · NYC 主计长 · OpenSecrets"
+  },
+  "views": {
+    "default": "spend_machine",
+    "options": [
+      {
+        "id": "spend_machine",
+        "label": {
+          "en": "💸 Tool #1: Spend & Launder the Money",
+          "zh": "💸 工具一：借“穷人”之手花光万亿"
+        }
+      },
+      {
+        "id": "keep_system",
+        "label": {
+          "en": "⚙️ Tool #2: Keep the System Running",
+          "zh": "⚙️ 工具二：把“穷人”当耗材维持机器"
+        }
+      }
+    ]
   },
   "sections": [
     {
       "type": "comparison-tracks",
       "pill": {
         "en": "HUMAN COMMON SENSE & COMMON LAW // PLAIN TRUTH, NO LEGAL JARGON",
-        "zh": "HUMAN COMMON SENSE & COMMON LAW // 别咬文嚼字，讲人话与天理！"
+        "zh": "HUMAN COMMON SENSE & COMMON LAW // 别咬文嚼字，讲人话、看账本、查受益人！"
       },
       "headline": {
-        "en": "\"No Father, No Discipline — Far From Civilization.\" \"Pay Your Debts. A Life for a Life.\" — Politicians Threw Common Law to the Dogs!",
-        "zh": "“子不教父之过，这群败家子连爹都没有，距离文明太远！”“杀人偿命、欠债还钱”——政客把常识与海洋法系都喂狗了！"
+        "en": "\"Fair Share\" & \"Collective Responsibility\" Are Just the Entry Door — Follow the Trillions to Who Built & Profits From This Machine!",
+        "zh": "“公平份额”与“集体责任”只是用数字戳破骗局的入口：所谓“穷人”只是花钱与维持机器的受害工具，钱到底流进了谁的口袋？"
       },
       "sub": {
-        "en": "Forget dry legal jargon—look at basic human common sense and Anglo-American Common Law: 1) \"Pay your debts & earn your bread\": The top 10% already pay >70% of federal income taxes yet are smeared as not paying their \"Fair Share\"; 2) \"No father, no discipline — far from civilization\": Subsidizing fatherless homes and blaming \"society\" destroys civilized order; 3) \"A life for a life & self-defense is a right\": Releasing repeat felons, capping 12-year-old killers at 18 months, and cuffing self-defending shopkeepers throws centuries of Common Law to the dogs!",
-        "zh": "别跟普通人扯那些咬文嚼字的法律黑话，直接看最朴素的人类社会常识与英美海洋法系（Common Law）底线：① “欠债还钱，不劳不得食”：前 10% 已经交了 70%+ 联邦个税，还被骂没交够“Fair Share”，这是明抢；② “子不教父之过，这群败家子连爹都没有，距离文明太远”：用福利把父亲逼走、纵容逃学打人、出事反怪“社会系统”，彻底拆毁家庭与文明底线；③ “杀人偿命，冤有头债有主”：英美海洋法系几百年立下的规矩是“个体罪责自负、正当防卫无罪”，如今重罪零保释、12岁杀人关18个月、自卫店主反被铐——把海洋法系老祖宗的常识都喂狗了！"
+        "en": "Forget dry legal jargon—start with the easiest numerical proof: top 10% earners already pay >70% of federal income taxes while working families get bled by hidden bills, fatherless subsidies, and zero-bail chaos. Now ask the real question: WHO designed, constructed, operates, and profits from this $1.2T+/yr machine? Not \"the poor\"—they are victims and pass-through tools used for two jobs only: (1) spend the money straight into 6 entrenched beneficiary groups within 30 days, and (2) keep the crisis system permanently running!",
+        "zh": "别扯咬文嚼字的法律黑话，“Fair Share（公平份额）”与“集体责任”是拿数字拆穿整套机器最容易的入口：前 10% 纳税人已交 70%+ 联邦个税，勤劳家庭被重税、账单与零保释治安压垮，连“子不教父之过、杀人偿命、欠债还钱”的海洋法系常识都被喂了狗。但真正要追查的是：这套系统是谁设计、搭建、运转并维护的？钱最终流进了哪 6 大终极受益人的口袋？所谓“穷人”根本不是受益者，只是被系统利用的受害者与工具——只负责干两件事：① 把万亿税金替幕后大鳄花出去；② 让整套危机机器永远转下去！"
       },
       "tracks": {
         "topTitle": {
@@ -188,22 +207,621 @@
       }
     },
     {
-      "type": "pipeline-tabs",
+      "type": "radial-xray",
+      "showViewSwitcher": true,
+      "defaultRayId": "medicaid_cartels",
       "badge": {
-        "en": "THE DUAL PIPELINE // WHERE THE CONFISCATED MONEY ACTUALLY GOES",
-        "zh": "THE DUAL PIPELINE // 钱流向哪两个最肮脏的出口？"
+        "en": "FOLLOW THE TRILLIONS // WHO ACTUALLY GETS RICH IN THE NAME OF \"THE POOR\"?",
+        "zh": "追查终极受益人 // 打着“扶助穷人”旗号花掉的万亿税金，到底流进了哪 6 大口袋？"
       },
       "title": {
-        "en": "How Taxes Systematically Breed Street Violence & Launder Into Opportunistic Politicians' Pockets",
-        "zh": "钱是如何系统性地“培养街头暴力恶魔”并“流入投机政客腰包”的？"
+        "en": "Poor People Don't Keep the $1.2T+/Yr — They Are Pass-Through Conduits Used to (1) Spend the Money & (2) Keep the Machine On",
+        "zh": "所谓“穷人”根本留不住这每年 $1.2万亿+——他们只是被用来 ① 花光税金 ② 维持机器永动的受害者与过手工具！"
+      },
+      "subtitle": {
+        "en": "Toggle between Job #1 (how every welfare dollar clears into 6 institutional bank accounts within 30 days) and Job #2 (how those same 6 beneficiaries use captive dependency to keep crisis budgets expanding forever). Click any beneficiary below:",
+        "zh": "点击切换“工具一（税金如何在 30 天内经穷人之手瞬间流进 6 大机构金库）”与“工具二（这 6 大受益人如何反过来锁死依赖、让危机预算永远膨胀）”，点击下方任意受益人查看官方审计账本："
+      },
+      "hint": {
+        "en": "CLICK ANY ULTIMATE BENEFICIARY BELOW TO TRACE WHERE THE MONEY ACTUALLY LANDS 👇",
+        "zh": "点击下方任意终极受益人，追踪万亿“扶贫与公平税款”的真实终点站 👇"
+      },
+      "resetLabel": {
+        "en": "Show All 6 Beneficiaries",
+        "zh": "显示全部 6 大受益人"
+      },
+      "hub": {
+        "top": {
+          "en": "SPENT \"FOR THE POOR\"",
+          "zh": "打着“扶贫”旗号花费"
+        },
+        "mid": {
+          "en": "$1.2T+ / Yr",
+          "zh": "$1.2万亿+ / 年"
+        },
+        "sub": {
+          "en": "Victims = Pass-Through",
+          "zh": "穷人仅是过手工具"
+        },
+        "bot": {
+          "en": "6 TRUE BENEFICIARIES",
+          "zh": "6 大终极受益人"
+        }
+      },
+      "geometry": [
+        { "id": "medicaid_cartels", "stroke": "#ef4444", "fill": "#2b1117", "tagFill": "#fca5a5", "bodyFill": "#fecaca", "statFill": "#f87171", "line": [550, 310, 215, 125, 5], "rect": [25, 42, 330, 122], "pct": 38 },
+        { "id": "poverty_ngo_complex", "stroke": "#ec4899", "fill": "#2a1226", "tagFill": "#f9a8d4", "bodyFill": "#fbcfe8", "statFill": "#f472b6", "line": [550, 310, 885, 125, 5], "rect": [745, 42, 330, 122], "pct": 14 },
+        { "id": "retail_landlord_giants", "stroke": "#f59e0b", "fill": "#291d0e", "tagFill": "#fde68a", "bodyFill": "#fef3c7", "statFill": "#fbbf24", "line": [550, 310, 885, 495, 5], "rect": [745, 456, 330, 122], "pct": 16 },
+        { "id": "tort_detention_mills", "stroke": "#a855f7", "fill": "#1e1530", "tagFill": "#d8b4fe", "bodyFill": "#e9d5ff", "statFill": "#c084fc", "line": [550, 310, 215, 495, 5], "rect": [25, 456, 330, 122], "pct": 10 },
+        { "id": "union_bureaucracy", "stroke": "#f97316", "fill": "#2a160c", "tagFill": "#fdba74", "bodyFill": "#ffedd5", "statFill": "#fb923c", "line": [550, 225, 550, 145, 4.5], "rect": [390, 18, 320, 114], "pct": 12 },
+        { "id": "career_politicians", "stroke": "#10b981", "fill": "#0c261d", "tagFill": "#6ee7b7", "bodyFill": "#d1fae5", "statFill": "#34d399", "line": [550, 395, 550, 475, 6], "rect": [390, 486, 320, 114], "pct": 10 }
+      ],
+      "rays": {
+        "medicaid_cartels": {
+          "stage": "BENEFICIARY 1 · CORPORATE INSURERS, HOSPITALS & PBMs (~$1T+/YR)",
+          "title": {
+            "en": "Managed-Care Insurers, Hospital Monopolies & PBMs: The #1 Cash Destination",
+            "zh": "受益人 1：大型医保财团、医院垄断集团与 PBM 药房中间商（头号吸金黑洞）"
+          },
+          "svgLabel": {
+            "tag": { "en": "1 · INSURERS & HOSPITALS (~$1T+)", "zh": "1 · 医保财团与医院垄断 (~$1万亿+)" },
+            "title": { "en": "Medicaid & ACA Mega-Profits", "zh": "白卡与奥巴马医保暴利收割" },
+            "line1": { "en": "• $900B+ Medicaid + $120B ACA wires", "zh": "• $9千亿白卡 + $1.2千亿ACA直汇巨头" },
+            "line2": { "en": "• 0% cash kept by poor families", "zh": "• 穷人手里留不下 $1 现金，全归财团" },
+            "stat": { "en": "▶ Poor = Enrollment Headcount Tool", "zh": "▶ 穷人只是用来领按头拨款的“人头”" }
+          },
+          "views": {
+            "spend_machine": {
+              "nums": {
+                "en": [
+                  "$900B+/Yr Medicaid + $120B+/Yr ACA Subsidies: Treasury never sends cash to low-income families—it wires capitation payments ($9k–$14k/yr per head) straight to Managed Care Insurers (UnitedHealth, Centene, Elevance, Molina), hospital networks, and PBMs.",
+                  "The 80/20 MLR Profit Escalator: Under ObamaCare's 80/20 rule, insurers earn MORE absolute profit every time total healthcare billing inflates—turning taxpayer subsidies into Wall Street earnings growth.",
+                  "Zero Wealth Built by Recipients: After $1 Trillion/year is spent 'on poor people's healthcare,' low-income families own $0 in assets while corporate healthcare stocks multiplied 5x–10x since 2010."
+                ],
+                "zh": [
+                  "每年 $9,000亿+ 白卡 + $1,200亿+ ACA 补贴：国库从不发给穷人现金，而是按人头（每人每年 $9千–$1.4万）直接电汇进大型管理医疗险企（UnitedHealth、Centene、Elevance 等）、医院巨头与 PBM 账上。",
+                  "80/20 MLR 利润放大器：在奥巴马医保 80/20 规则下，总医疗账单越膨胀，财团绝对利润越高——把纳税人补贴直接洗成华尔街财报暴涨。",
+                  "穷人资产为零：每年打着穷人旗号花掉上万亿美元，低收入家庭净资产依然是 $0，大型医疗财团股价却自 2010 年以来暴涨 5–10 倍。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Politicians invoke 'healthcare for the poor' to pull uncapped 90% federal FMAP & ACA tax subsidies.",
+                  "2. Enrollees serve purely as headcount credentials triggering automatic monthly Treasury wires to insurers & hospitals.",
+                  "3. Insurers, PBMs, and hospital executives bank record profits while working families pay $28k/yr premiums."
+                ],
+                "zh": [
+                  "1. 政客高喊“穷人看病”，开启无上限 90% 联邦 FMAP 与 ACA 税收补贴阀门。",
+                  "2. 受助者仅作为“参保人头凭证”，每月自动触发国库向保险巨头和医院巨头的巨额汇款。",
+                  "3. 财团与高管赚得盆满钵满，而勤劳家庭被迫承担 $2.8万/年 天价保费。"
+                ]
+              },
+              "sourceIds": [
+                "cms_medicaid_managed_care",
+                "cms_mlr_data",
+                "kff_federal_state_medicaid_fmap_share"
+              ]
+            },
+            "keep_system": {
+              "nums": {
+                "en": [
+                  "#1 Lobbying Spender in Washington (OpenSecrets): Healthcare, pharma, and insurance lobbies spend $700M+/yr defending open-ended Medicaid FMAP and ACA subsidies from any spending cap or audit.",
+                  "Fighting Work Requirements & Eligibility Audits: Every time a state tries to verify eligibility or graduate able-bodied adults off Medicaid, managed-care lobbies fund campaigns warning of 'cruelty to the poor'—because losing enrollees cuts their capitation revenue.",
+                  "Permanent Headcount Incentive: The system actively needs millions stuck on Medicaid rolls so monthly federal wires never shrink."
+                ],
+                "zh": [
+                  "华盛顿头号游说金主（OpenSecrets）：医疗、医药与保险游说集团每年狂砸 $7亿+，誓死捍卫无上限白卡配套与 ACA 补贴不被封顶或审计。",
+                  "拼死阻挠工作要求与资格核查：每当有州想核查骗保或帮壮年人就业脱离白卡，管理医疗财团就立刻资助舆论大骂“冷血欺负穷人”——因为少一个人头就少一笔月度稳赚汇款。",
+                  "锁定庞大“人头池”：财团需要数千万人长期留在白卡名单里，联邦印钞机才不会停转。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Managed-care insurers & hospital groups recycle a fraction of Medicaid billions into lobbying & PACs.",
+                  "2. Lobbyists block Medicaid block grants, eligibility verification, and price transparency laws.",
+                  "3. Dependent enrollment rolls stay permanently swollen—guaranteeing perpetual taxpayer cash flow."
+                ],
+                "zh": [
+                  "1. 医保财团与医院集团从白卡百亿营收中抽出零头砸进游说与政治献金（PAC）。",
+                  "2. 游说集团联手封杀白卡预算封顶、资格清查与价格透明法案。",
+                  "3. 依赖参保名单永久膨胀——确保纳税人血汗钱源源不断流进财团金库。"
+                ]
+              },
+              "sourceIds": [
+                "opensecrets_lobbying_pacs",
+                "cms_medicaid_managed_care",
+                "kff_aca_subsidies"
+              ]
+            }
+          }
+        },
+        "poverty_ngo_complex": {
+          "stage": "BENEFICIARY 2 · POVERTY-INDUSTRIAL COMPLEX (CRONY NGOs & HOTELS)",
+          "title": {
+            "en": "The Poverty-Industrial Complex: Crony NGOs, Shelter Hotels & Consultants Who Profit From Unsolved Crises",
+            "zh": "受益人 2：“扶贫产业链”——靠绝不解决问题年赚百亿的政治盟友 NGO、庇护酒店与顾问"
+          },
+          "svgLabel": {
+            "tag": { "en": "2 · CRONY NGOs & HOTELS ($30B+)", "zh": "2 · 政治盟友 NGO 与酒店 ($300亿+)" },
+            "title": { "en": "Paid to Manage, Never Solve", "zh": "只负责“管理贫困”，绝不能解决" },
+            "line1": { "en": "• CA spent $24B → homelessness UP", "zh": "• 加州狂烧 $240亿，游民反而更多" },
+            "line2": { "en": "• NGO execs: $250k–$650k+ pay", "zh": "• NGO 高管年薪 $25万–$65万+" },
+            "stat": { "en": "▶ Solving Poverty Kills Their Job", "zh": "▶ 真把穷人治好了，他们明天就失业" }
+          },
+          "views": {
+            "spend_machine": {
+              "nums": {
+                "en": [
+                  "California's $24 Billion Audit Shock (2024): The California State Auditor found $24B spent on homelessness over 5 years with zero tracking of outcomes—while street homelessness ROSE by tens of thousands.",
+                  "NYC DHS $4.2B+/Yr Shelter Machine: NYC pays $70k–$90k+/yr per sheltered family ($350–$400/night for no-bid migrant/homeless hotel rooms)—money that goes to hotel owners and politically connected nonprofit operators, NOT to poor families.",
+                  "$250k–$650k+ Nonprofit Executive Salaries: Thousands of taxpayer-funded NGO directors, DEI/equity consultants, and 'violence interrupter' contractors build upper-class careers managing permanent misery."
+                ],
+                "zh": [
+                  "加州 $240 亿官方审计丑闻（2024）：加州州审计署实锤，5 年砸下 $240 亿治游民竟毫无效果追踪——钱全花光，街头游民人数反而暴涨数万。",
+                  "NYC 游民局每年 $42 亿+ 无招标合同：纽约每户庇护家庭年耗 $7万–$9万+（酒店每晚 $350–$400），这笔钱一分没落进穷人口袋，全进了酒店老板和关系户 NGO 账上。",
+                  "年薪 $25万–$65万+ 的“职业扶贫高管”：数以千计吃财政饭的 NGO 总裁、平权顾问与外包商，靠永久管理底层苦难过上了中上层奢华生活。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Politicians declare a 'humanitarian emergency' to waive competitive bidding and normal audits.",
+                  "2. Billions flow to allied NGOs, shelter hotel landlords, and consulting firms at $350–$400/night.",
+                  "3. The poor stay stuck in shelters with $0 wealth while NGO payrolls and hotel profits boom."
+                ],
+                "zh": [
+                  "1. 政客宣布“人道紧急状态”，合法绕开公开招标与正常财务审计。",
+                  "2. 数十亿美元以每晚 $350–$400 的天价直接划拨给关系户 NGO、庇护酒店与顾问公司。",
+                  "3. 穷人依然困在收容所里身无分文，NGO 工资单与酒店利润却年年创新高。"
+                ]
+              },
+              "sourceIds": [
+                "ca_auditor_homelessness_24b",
+                "nyc_dss_dhs_shelter_cash_aid_data",
+                "nyc_ibo_fy27_budget_breakdown"
+              ]
+            },
+            "keep_system": {
+              "nums": {
+                "en": [
+                  "Fatal Conflict of Interest: If an NGO actually got 100% of its clients sober, employed, and independent, its $50M/yr government contract would be terminated next fiscal year.",
+                  "Weaponizing 'No Criticism' & 'Harm Reduction': NGO coalitions loudly attack sober requirements, work mandates, and policing as 'cruel'—preserving the exact crisis conditions that justify next year's bigger grant.",
+                  "Political Ground-Game Army: Taxpayer-funded nonprofits double as voter-registration and protest machines defending the very politicians who sign their checks."
+                ],
+                "zh": [
+                  "致命的利益冲突：如果一家 NGO 真的帮 100% 受助者戒毒、就业、彻底独立，它明年那份 $5,000 万政府合同就会被立刻砍掉。",
+                  "把“禁止批评”与“减害”当护身符：NGO 联盟拼命攻击戒毒要求、工作门槛和治安执法，只为保住让明年预算继续暴涨的危机土壤。",
+                  "财政养出的政治打手：拿纳税人拨款的 NGO 在选举季化身扫街催票和抗议机器，死保给他们签支票的政客连任。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. NGO contracts pay per bed occupied and per crisis headcount—never for permanent independence.",
+                  "2. NGOs lobby fiercely against sobriety rules, work requirements, and strict performance audits.",
+                  "3. Every worsened street crisis becomes proof that the NGO needs an even bigger budget next year."
+                ],
+                "zh": [
+                  "1. NGO 合同按“入住床位”和“危机人头”结账——从不按“成功独立人数”考核。",
+                  "2. NGO 动用游说与舆论全力封杀戒毒门槛、工作要求和绩效审计。",
+                  "3. 街头危机每恶化一分，就成了 NGO 明年继续要更高预算的绝佳理由。"
+                ]
+              },
+              "sourceIds": [
+                "ca_auditor_homelessness_24b",
+                "nyc_dss_dhs_shelter_cash_aid_data",
+                "aei_work_dignity_dependency"
+              ]
+            }
+          }
+        },
+        "retail_landlord_giants": {
+          "stage": "BENEFICIARY 3 · BIG-BOX RETAIL, FOOD & SECTION-8 LANDLORDS ($175B+/YR)",
+          "title": {
+            "en": "Giant Retail, Processed-Food Conglomerates & Subsidized Landlords: Guaranteed Treasury Revenue",
+            "zh": "受益人 3：大型零售、食品巨头与政府补贴房东（每年 $1,750 亿+ 旱涝保收营收）"
+          },
+          "svgLabel": {
+            "tag": { "en": "3 · BIG RETAIL & LANDLORDS ($175B+)", "zh": "3 · 零售巨头与补贴房东 ($1,750亿+)" },
+            "title": { "en": "EBT & Vouchers → Corporate Cash", "zh": "粮票与房券 30 天变巨头财报" },
+            "line1": { "en": "• $113B+ SNAP → giant food/retail", "zh": "• $1,130亿粮票直冲零售与食品巨头" },
+            "line2": { "en": "• $60B+ Sec 8 → guaranteed rent", "zh": "• $600亿房券保底超额政府房租" },
+            "stat": { "en": "▶ Recipients Spend, Giants Bank", "zh": "▶ 穷人只负责刷卡，巨头稳拿利润" }
+          },
+          "views": {
+            "spend_machine": {
+              "nums": {
+                "en": [
+                  "$113B+/Yr SNAP (Food Stamps) Pass-Through: Within days of EBT cards loading each month, billions clear straight into giant big-box chains (Walmart alone captures ~25%+ of all U.S. SNAP dollars) and ultra-processed soda/snack conglomerates.",
+                  "$60B+/Yr HUD Section 8 & Subsidized Housing: Government vouchers wire guaranteed, often above-market rent directly to large corporate landlords and politically connected 'affordable housing' developers (who also harvest LIHTC tax credits).",
+                  "30-Day Money Velocity Back to the Top: Recipients never build equity—their EBT cards and housing vouchers function as an instant conveyor belt converting middle-class taxes into corporate revenue."
+                ],
+                "zh": [
+                  "每年 $1,130 亿+ SNAP 粮票秒变巨头营收：每月 EBT 卡一到账，几十亿美元立刻刷进大型连锁零售巨头（仅沃尔玛一家就吃下全美约 25%+ 的粮票份额）与高糖高脂加工食品财团账上。",
+                  "每年 $600 亿+ HUD Section 8 房券保底：政府按月把常常高于市场价的保底房租直接打给大型机构房东和关系户开发商（外加 LIHTC 巨额税收抵免）。",
+                  "30 天完成“穷人过手 → 巨头入账”：穷人攒不下任何产权，EBT 卡和房券本质上是一条把中产税款瞬间输送给大企业财报的高速传送带。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Treasury taxes working families and loads $175B+/yr onto EBT cards and housing vouchers.",
+                  "2. Poor families spend 100% of those credits within 30 days on corporate groceries, soda, and subsidized rent.",
+                  "3. Retail giants, food conglomerates, and voucher landlords book risk-free Treasury-backed earnings."
+                ],
+                "zh": [
+                  "1. 国库向勤劳家庭抽税，每年往 EBT 卡与房券里灌入 $1,750 亿+ 额度。",
+                  "2. 低收入家庭在 30 天内把 100% 额度刷完，买下巨头超市商品与政府定价房租。",
+                  "3. 零售、食品与地产巨头旱涝保收吃下财政担保的稳定营收，穷人月底账户再次归零。"
+                ]
+              },
+              "sourceIds": [
+                "usda_snap_expenditures",
+                "hud_section8_budget",
+                "u_s_gao_improper_payments_report"
+              ]
+            },
+            "keep_system": {
+              "nums": {
+                "en": [
+                  "Corporate Lobbies Defend Uncapped SNAP & Junk-Food Eligibility: Retail and beverage lobbies spend millions opposing even basic nutrition limits (like removing soda/candy from SNAP) or stricter work rules—because every dollar cut reduces store sales.",
+                  "Subsidized Developers Need Permanent Rent-Burdened Tenants: Tax-credit housing developers profit from building $800k–$1M/unit taxpayer-subsidized apartments while opposing broad zoning reforms that would make market housing affordable.",
+                  "Low-Wage Subsidy Trap: Some giant employers also benefit when taxpayers top up part-time workers via Medicaid and SNAP—shifting labor costs onto the middle class."
+                ],
+                "zh": [
+                  "巨头游说死保无限制粮票：零售与含糖饮料游说集团砸重金反对哪怕最基本的健康限制（如禁止粮票买汽水糖果）或工作门槛——因为每砍一美元补贴，巨头营收就少一美元。",
+                  "补贴开发商需要永久租客：拿 LIHTC 抵免盖出每套造价 $80万–$100万 “保障房”的开发商，靠政府高额补贴赚钱，反倒不希望市场自由建房拉低房价。",
+                  "把企业人力成本甩给中产：部分大雇主只给兼职低薪，剩下的白卡和粮票全由纳税人兜底补齐。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Big retail, food, and subsidized housing lobbies form a quiet bipartisan alliance with welfare advocates.",
+                  "2. Together they block nutrition rules, eligibility checks, and market housing supply reforms.",
+                  "3. Taxpayer-funded consumer spending flows reliably into corporate earnings every single month."
+                ],
+                "zh": [
+                  "1. 大型零售、食品与补贴地产游说集团和福利鼓吹者结成隐秘利益同盟。",
+                  "2. 双方联手封杀营养限制、资格清查与真正降低房价的市场供给改革。",
+                  "3. 由中产税款支撑的消费现金流，月月准时稳稳流进巨头财报。"
+                ]
+              },
+              "sourceIds": [
+                "usda_snap_expenditures",
+                "hud_section8_budget",
+                "opensecrets_lobbying_pacs"
+              ]
+            }
+          }
+        },
+        "tort_detention_mills": {
+          "stage": "BENEFICIARY 4 · TRIAL LAWYERS, PIP MILLS & DETENTION BUREAUCRATS",
+          "title": {
+            "en": "Trial Lawyers, Litigation Mills & $556k–$1M/Yr Detention Bureaucracies",
+            "zh": "受益人 4：诉讼律所、碰瓷医疗链与每年烧 $55.6万–$100万/人的司法羁押官僚"
+          },
+          "svgLabel": {
+            "tag": { "en": "4 · LAWYERS & DETENTION MILLS", "zh": "4 · 诉讼律所与羁押官僚" },
+            "title": { "en": "Chaos & Lawsuits = Billable Gold", "zh": "治安越乱、诉讼越多，赚得越狠" },
+            "line1": { "en": "• $1.5B+/yr NYC legal claims payout", "zh": "• 纽约市政年赔 $15亿+ 诉讼账单" },
+            "line2": { "en": "• $556k–$1M/yr per inmate/youth", "zh": "• 关押一人年耗 $55.6万–$100万" },
+            "stat": { "en": "▶ Disorder Feeds the Legal Industry", "zh": "▶ 社会失序直接养肥诉讼与官僚" }
+          },
+          "views": {
+            "spend_machine": {
+              "nums": {
+                "en": [
+                  "$1.5B+/Yr in NYC Comptroller Legal Claims + $529B/Yr U.S. Tort Tax: Trial lawyers take 33%–40% contingency cuts from municipal payouts, staged PIP auto rings, and nuclear verdicts—costs passed directly onto every driver's and homeowner's insurance bill.",
+                  "$556,000/Yr Adult Inmate & $700k–$1M/Yr Juvenile Detention: When zero-deterrence policies inevitably produce violent tragedies, billions pour into bloated detention bureaucracies, overtime, and publicly funded legal-aid contractors.",
+                  "Crime Victims Get $0: While lawyers, consultants, and agencies bill millions per case, innocent victims like Chef Jackie Liang's family receive zero restitution and rely on community charity."
+                ],
+                "zh": [
+                  "纽约年赔 $15 亿+ 市政索赔 + 全美 $5,290 亿/年诉讼隐形税：诉讼律师从市政赔款、车险碰瓷链和天价判决中直接抽走 33%–40% 佣金，账单全打进每个老实人的保费和地税里。",
+                  "成年囚犯 $55.6万/年、青少年矫正 $70万–$100万/年：零威慑养出暴力悲剧后，纳税人再掏几十亿养肥臃肿的羁押行政、天价加班费和外包法律机构。",
+                  "无辜受害者颗粒无收：律所与机构按案子赚得盆满钵满，像梁杰财厨师遗属这样的守法受害者一分赔偿拿不到，全靠民间捐款托底。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Zero-deterrence laws, no-fault PIP loopholes, and weak standards generate massive street chaos and claims.",
+                  "2. Trial lawyers take 33%–40% cuts while detention & legal-aid bureaucracies bill $556k–$1M per offender.",
+                  "3. Honest families pay 2x–3x insurance rates and higher taxes while crime victims are left abandoned."
+                ],
+                "zh": [
+                  "1. 零威慑司法、无过错车险漏洞与放任失序不断制造天量案件与索赔。",
+                  "2. 诉讼律师抽走 33%–40% 提成，羁押与公辩官僚按人头烧掉 $55.6万–$100万/年。",
+                  "3. 守法家庭被迫承担 2–3 倍保费与重税，真正受害者却被系统彻底抛弃。"
+                ]
+              },
+              "sourceIds": [
+                "nyc_comptroller_annual_claims_report",
+                "us_chamber_nuclear_verdicts",
+                "nyc_comptroller_doc_cost_per_inmate_audi"
+              ]
+            },
+            "keep_system": {
+              "nums": {
+                "en": [
+                  "Trial Lawyer Bar = Top Statehouse Campaign Donor: Personal-injury and trial-lawyer PACs bankroll legislators who block tort reform, PIP fraud crackdowns, and loser-pays rules.",
+                  "Revolving-Door Legal-Aid Activism: Publicly funded defense and advocacy networks lobby for Raise-the-Age loopholes and cashless bail—maximizing repeat caseloads that keep agency budgets growing.",
+                  "Zero-Accountability Incentive: A safe, orderly, low-litigation city shrinks billable hours; perpetual disorder guarantees endless fees."
+                ],
+                "zh": [
+                  "诉讼律师协会 = 州议会头号政治金主：人身伤害与诉讼律师 PAC 疯狂资助议员，死死封杀诉讼改革、打击车险碰瓷和“败诉方付费”立法。",
+                  "靠案件数量续命的旋转门：拿政府拨款的维权与法律游说网络力推无保释与低刑责漏洞——惯犯反复进出，直接保住机构案源与预算连年涨。",
+                  "秩序越差生意越旺：安全守法的城市会让诉讼业务萎缩，持续失序才能保证律师费和预算永不枯竭。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Trial-lawyer PACs fund state lawmakers who preserve nuclear-verdict and no-fault loopholes.",
+                  "2. Repeat-offender policies ensure a constant pipeline of arrest-release-litigate billings.",
+                  "3. Reformers are smeared as 'anti-rights' whenever they try to cap legal extraction."
+                ],
+                "zh": [
+                  "1. 诉讼律师 PAC 精准砸钱给州议员，保住天价索赔与车险碰瓷漏洞。",
+                  "2. 抓了放、放了再抓的旋转门确保案件账单源源不断。",
+                  "3. 只要有人想推进司法与诉讼改革，立刻被扣上“剥夺弱势权利”的帽子。"
+                ]
+              },
+              "sourceIds": [
+                "opensecrets_lobbying_pacs",
+                "us_chamber_nuclear_verdicts",
+                "nyc_comptroller_annual_claims_report"
+              ]
+            }
+          }
+        },
+        "union_bureaucracy": {
+          "stage": "BENEFICIARY 5 · PUBLIC-SECTOR UNION MACHINES & AGENCY BLOAT",
+          "title": {
+            "en": "Public-Sector Union Machines & Bloated Agencies: Record Budgets, Failing Outcomes, Guaranteed Dues",
+            "zh": "受益人 5：公共部门工会机器与臃肿官僚机构（天价预算 + 垫底绩效 + 稳定会费）"
+          },
+          "svgLabel": {
+            "tag": { "en": "5 · UNION & AGENCY BLOAT", "zh": "5 · 公共工会与官僚膨胀" },
+            "title": { "en": "Record Budgets, Zero Metrics", "zh": "预算屡创新高，绩效全面垫底" },
+            "line1": { "en": "• NYC DOE $32.2B → <25% proficient", "zh": "• 纽约教委 $322亿，达标不足 25%" },
+            "line2": { "en": "• MTA $1.4B OT + $2.5B/mi builds", "zh": "• MTA $14亿加班 + $25亿/英里" },
+            "stat": { "en": "▶ Dues Recycle Straight Into PACs", "zh": "▶ 强制会费直接回流成竞选金库" }
+          },
+          "views": {
+            "spend_machine": {
+              "nums": {
+                "en": [
+                  "NYC DOE $32.2B/Yr ($35,000+/Student): America's highest per-pupil spend funds layers of central bureaucrats, protected payrolls, and pensions—while fewer than 25% of low-income students reach math/reading proficiency.",
+                  "MTA $1.4B/Yr Overtime & $2.5B/Mile Builds: Transit agency payrolls, overtime spikes, and featherbedding staffing rules push NYC subway construction to 5x–10x Tokyo or Paris costs.",
+                  "Administrative Capture of Welfare Budgets: Across housing, welfare, and health departments, billions are consumed by agency overhead and lifetime benefits before a dime reaches a struggling family."
+                ],
+                "zh": [
+                  "纽约教育局年烧 $322 亿（生均超 $3.5 万）：全美第一教育经费养出层层叠叠的行政官僚、铁饭碗与优厚退休金——穷人家孩子读写数学达标率却不足 25%。",
+                  "MTA 年烧 $14 亿加班费与 $25 亿/英里天价工程：死板冗员条款与加班黑洞把纽约地铁造价推到东京巴黎的 5–10 倍。",
+                  "福利还没发出去先被行政吃掉一大块：住房、社保与卫生部门的庞大行政编制与终身福利，在钱碰到穷人之前就先截留了数十亿。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Politicians demand 'more funding for poor kids and transit' to hike taxes and tolls.",
+                  "2. The bulk of new revenue flows into agency headcount, administrative layers, overtime, and pension liabilities.",
+                  "3. Poor families stay stuck in failing schools and broken trains while agency payrolls expand."
+                ],
+                "zh": [
+                  "1. 政客高喊“为了穷孩子和公共交通必须加税涨过桥费”。",
+                  "2. 新增预算大头迅速流进机关扩编、行政冗员、加班费与终身退休金池。",
+                  "3. 穷人家孩子继续困在烂学校、烂地铁里，机关工资单却旱涝保收连年涨。"
+                ]
+              },
+              "sourceIds": [
+                "nyc_ibo_fy27_budget_breakdown",
+                "naep_national_report_card_math_reading",
+                "nyu_marron_transit_costs"
+              ]
+            },
+            "keep_system": {
+              "nums": {
+                "en": [
+                  "Closed-Loop Self-Negotiation: Public-sector unions take mandatory/auto-deducted dues from taxpayer-funded paychecks, donate millions to elect sympathetic politicians, and then sit across the table from the politicians THEY elected to negotiate higher pay and zero performance accountability.",
+                  "Blocking School Choice & Merit Standards: Education bureaucracies fiercely block school vouchers, charter schools, and objective testing—trapping low-income kids inside failing zip-code monopolies.",
+                  "Guaranteed Election Turnout Machine: Millions of union members and agency dependents form an organized voting machine that crushes budget reformers in low-turnout primaries."
+                ],
+                "zh": [
+                  "自己选老板给自己涨薪的死循环：公共部门工会从纳税人发的工资里扣取会费，砸钱把听话的政客选上台，转头坐到谈判桌对面跟“自己选出来的老板”谈加薪与零绩效考核。",
+                  "拼死封杀择校权与真考核：教育官僚集团全力扼杀择校券、特许学校与客观统考——把寒门子弟死死锁在烂学区垄断里。",
+                  "初选收割机：庞大机关与工会动员网络在低投票率初选中轻松碾压任何想削减预算、搞绩效审计的改革者。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Taxpayer dollars pay agency salaries → union dues flow into political PACs.",
+                  "2. PACs elect compliant officials who approve bigger budgets and block performance audits or school choice.",
+                  "3. Failing outcomes are always blamed on 'underfunding'—triggering the next tax hike."
+                ],
+                "zh": [
+                  "1. 纳税人税款发机关工资 → 工会会费流进政治献金池。",
+                  "2. 献金选出听话政客 → 批更多预算、封杀绩效审计与择校自由。",
+                  "3. 绩效越烂越喊“经费不够”——完美开启下一轮加税循环。"
+                ]
+              },
+              "sourceIds": [
+                "opensecrets_lobbying_pacs",
+                "nyc_ibo_fy27_budget_breakdown",
+                "mta_capital_dashboard"
+              ]
+            }
+          }
+        },
+        "career_politicians": {
+          "stage": "BENEFICIARY 6 · CAREER POLITICIANS, LOBBYISTS & CONSULTING DYNASTIES",
+          "title": {
+            "en": "Career Politicians & Political Consultants: The Valve Operators Who Own Power & Cash Out",
+            "zh": "受益人 6：职业投机政客、政治公关与旋转门权贵（掌控闸门的终极赢家）"
+          },
+          "svgLabel": {
+            "tag": { "en": "6 · POLITICIANS & CONSULTANTS", "zh": "6 · 投机政客与旋转门权贵" },
+            "title": { "en": "Power Now, Cash-Out Later", "zh": "在任握权收割票仓，卸任套现" },
+            "line1": { "en": "• Trade tax contracts for PAC cash", "zh": "• 拿财政合同换献金与媒体护航" },
+            "line2": { "en": "• Captive voters lock in re-election", "zh": "• 依赖票仓保送铁打江山连任" },
+            "stat": { "en": "▶ Crisis = Their Permanent ATM", "zh": "▶ 永不解决的危机 = 他们的提款机" }
+          },
+          "views": {
+            "spend_machine": {
+              "nums": {
+                "en": [
+                  "The Legal Laundering Valve: Politicians don't steal directly from the Treasury—they steer $1.2T+/yr to Beneficiaries 1–5 (insurers, NGOs, retail/landlords, trial lawyers, unions) who legally recycle tens of millions into campaign war chests, media buys, and political consulting firms.",
+                  "Post-Office Wealth Explosion: Politicians who leave office on $174k–$250k government salaries routinely become multi-millionaires via lobbying shops, corporate healthcare/real-estate boards, speaking fees, and family-linked nonprofits.",
+                  "Political Consultants Take 10%–15% Off Every Campaign Cycle: An entire multi-billion-dollar election-consulting industry thrives on keeping voters polarized around 'Fair Share' and 'Collective Responsibility' slogans."
+                ],
+                "zh": [
+                  "完全合法的权力变现闸门：政客从不傻到直接偷国库——他们把每年 $1.2万亿+ 批给受益人 1–5（医保财团、关系户 NGO、零售房东、律所、工会），后者再合法回流数千万竞选献金、媒体投放与公关费。",
+                  "卸任后身家暴涨的秘密：拿着 $17.4万–$25万 官薪的政客，卸任后轻轻松松靠游说公司、医疗/地产巨头董事席位、天价演讲费和家族关联基金会成为千万富翁。",
+                  "万亿选举咨询产业链：靠不断煽动“Fair Share”和“集体责任”制造撕裂，政治公关与媒体顾问每两年稳抽 10%–15% 竞选佣金。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Politicians chant 'Fair Share' to extract taxes from working families and businesses.",
+                  "2. They route contracts and subsidies to Rays 1–5 in exchange for PAC money, union turnout, and friendly press.",
+                  "3. After office, they cash out via consulting firms, boards, and family foundations—getting richer while cities decay."
+                ],
+                "zh": [
+                  "1. 政客高喊“Fair Share”向勤劳家庭和企业开刀抽税。",
+                  "2. 把巨额合同与补贴批给受益人 1–5，换取 PAC 献金、工会催票与舆论护航。",
+                  "3. 卸任后通过公关公司、巨头董事会与家族基金会完成个人套现——城市越烂，权贵越富！"
+                ]
+              },
+              "sourceIds": [
+                "opensecrets_lobbying_pacs",
+                "federalist_no_10_madison",
+                "nyc_ibo_fy27_budget_breakdown"
+              ]
+            },
+            "keep_system": {
+              "nums": {
+                "en": [
+                  "Poor People = Job #2 (Captive Voting Fuel): If working-class families actually escaped poverty, owned homes, and paid income taxes, they would stop voting for bigger welfare machines and start demanding lower taxes and safe streets.",
+                  "Fiscal Illusion (Nobel Laureate James Buchanan): Concentrated beneficiaries (Rays 1–6 plus dependent voting blocs) organize aggressively at every election, while dispersed working families are too busy grinding 55-hour weeks to audit the budget.",
+                  "Why the System Can Never Self-Correct: Every single operator in Rays 1–6 makes MORE money and holds MORE power when dependency grows—unless taxpayers expose the whole machine and cut the cash valve."
+                ],
+                "zh": [
+                  "穷人承担的“工具二”角色（永恒政治燃料）：一旦穷人真的靠劳动脱贫、买房、开始交税，他们就会立刻要求减税、反犯罪、砍官僚——再也不投大福利政客的票了！",
+                  "诺奖得主布坎南“财政幻觉”定律：高度集中的既得利益者（受益人 1–6 + 依赖票仓）每次选举都死忠动员，而高度分散的中产忙着每周干 55 小时根本没空查账。",
+                  "为什么体制永远不会自我纠错：受益人 1–6 每一个人都在依赖扩大时赚更多钱、握更大权——除非纳税人彻底看穿整套机器并切断无上限资金闸门！"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Independent, asset-owning citizens vote for low taxes, law and order, and accountability—threatening the machine.",
+                  "2. Therefore, the system structurally preserves benefit cliffs, zero criticism, and permanent dependency.",
+                  "3. Exposing all 6 beneficiaries breaks the spell: stop arguing with slogans, cut the cash valve!"
+                ],
+                "zh": [
+                  "1. 真正独立、有房产、交税的公民必然支持减税、严打犯罪与预算问责——这会直接终结整套吸血机器。",
+                  "2. 因此，这套系统在结构上必须维持福利悬崖、零批评溺爱与永久依赖。",
+                  "3. 曝光全部 6 大终极受益人才能彻底破除洗脑：别再跟政客辩话术，直接掐断资金闸门！"
+                ]
+              },
+              "sourceIds": [
+                "federalist_no_10_madison",
+                "opensecrets_lobbying_pacs",
+                "atlanta_fed_benefit_cliffs"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "pipeline-tabs",
+      "badge": {
+        "en": "SYSTEM ARCHITECTURE // DESIGNED · CONSTRUCTED · OPERATED · MAINTAINED",
+        "zh": "整套机器生命周期 // 如何设计 · 搭建 · 运转 · 永续维护"
+      },
+      "title": {
+        "en": "How the Machine Works From Entry Slogan to Beneficiary Cash-Out (And Why \"The Poor\" Are Used as Tools)",
+        "zh": "从“公平份额”入口到终极受益人套现：整套系统是如何设计、搭建、运转并死死锁住的？"
       },
       "tabs": [
+        {
+          "id": "system_lifecycle",
+          "tone": "amber",
+          "label": {
+            "en": "🏗️ System Lifecycle: Designed → Maintained",
+            "zh": "🏗️ 系统全周期：设计→搭建→运转→维护"
+          },
+          "bannerBadge": {
+            "en": "SYSTEM BLUEPRINT // HOW IT IS DESIGNED, CONSTRUCTED, OPERATED & MAINTAINED",
+            "zh": "SYSTEM BLUEPRINT // 拆解整套吸血机器的设计、搭建、运转与永续维护四步法"
+          },
+          "summary": {
+            "en": "\"Fair Share\" & \"Collective Responsibility\" are only the moral doorway. Once inside, the machine uses struggling recipients purely as victims/tools for two exact jobs: (1) pass-through spenders who clear $1.2T+/yr into 6 beneficiary vaults, and (2) permanent political fuel keeping the machine switched ON:",
+            "zh": "“公平份额”与“集体责任”只是用来敲开纳税人钱包的道德前门。进门之后，整套系统把所谓“穷人”当成受害者与工具，只让他们干两件事：① 当过手通道把每年 $1.2万亿+ 迅速花进 6 大终极受益人金库；② 当永恒政治燃料让整套机器永远停不下来："
+          },
+          "steps": [
+            {
+              "num": "01",
+              "title": {
+                "en": "DESIGNED: \"Fair Share\" & Guilt Entry Door",
+                "zh": "第一阶段·设计：用“Fair Share”与集体负罪感打开抽血闸门"
+              },
+              "desc": {
+                "en": "Architects start with the easiest emotional entry: claim builders haven't paid their \"Fair Share\" (even though the top 10% pay >70% of federal income taxes) and rebrand personal failure as \"Collective Responsibility\"—disarming moral resistance before seizing taxes, surcharges, and debt.",
+                "zh": "设计者先用最容易煽动情绪的入口开局：无视前 10% 已交 70%+ 联邦个税的铁证，天天喊勤劳者没交够“Fair Share”，再把个人罪责包装成“集体责任”，先在道德上缴械守法中产，再大举抽税、加暗扣与发国债。"
+              },
+              "stat": {
+                "en": "Entry Hook: Moral guilt unlocks $1.2T+/yr in federal/state/bill extraction",
+                "zh": "入口套路：用道德绑架撬开每年 $1.2万亿+ 税金、保费与水电暗扣"
+              }
+            },
+            {
+              "num": "02",
+              "title": {
+                "en": "CONSTRUCTED: Job #1 — Use \"The Poor\" to Spend the Money",
+                "zh": "第二阶段·搭建：工具一——借“穷人”之手把万亿花进 6 大金库"
+              },
+              "desc": {
+                "en": "Never give recipients assets or real independence—issue restricted vouchers and headcount credentials (Medicaid, SNAP, Section 8, NGO shelter beds) that automatically wire 100% of funds within 30 days into Insurers/Hospitals, Crony NGOs/Hotels, Big Retail/Landlords, Trial Lawyers, and Agency Payrolls.",
+                "zh": "绝不让受助者真正拥有资产与谋生本事——而是发放定向票券与按人头资质（白卡、粮票、房券、NGO 床位），确保每一块钱都在 30 天内自动清零、悉数汇入医保财团、关系户 NGO、零售房东、律所与机关工资单。"
+              },
+              "stat": {
+                "en": "Poor families keep $0 equity; 6 institutional beneficiaries bank the trillions",
+                "zh": "穷人月底净资产仍为 $0；6 大终极受益人稳稳收割万亿真金白银"
+              }
+            },
+            {
+              "num": "03",
+              "title": {
+                "en": "OPERATED: Job #2 — Use \"The Poor\" to Keep the System On",
+                "zh": "第三阶段·运转：工具二——把“穷人”锁死为维持机器的永久燃料"
+              },
+              "desc": {
+                "en": "Install 80%–120% benefit cliffs, $10k–$18k marriage penalties, zero-standard schools, and 'zero-criticism' coddling so recipients are trapped without skills or choices—guaranteeing a permanently swollen crisis headcount and captive voting bloc that votes to keep the budget expanding.",
+                "zh": "配套安装 80%–120% 福利悬崖、每年 $1万–$1.8万 婚姻惩罚、去标准公校与“零批评溺爱”，把受助者死死锁在没有技能与出路的牢笼里——保证“危机人头”与依赖票仓永远壮大，源源不断为加税背书。"
+              },
+              "stat": {
+                "en": "If recipients actually graduated into independence, the machine would starve",
+                "zh": "一旦受助者真的靠勤劳独立脱贫，整套万亿吸血机器立刻断粮熄火"
+              }
+            },
+            {
+              "num": "04",
+              "title": {
+                "en": "MAINTAINED: Self-Funding PAC, Union & Revolving-Door Lock-In",
+                "zh": "第四阶段·维护：献金、工会、媒体与旋转门构成的永动护城河"
+              },
+              "desc": {
+                "en": "The 6 beneficiaries recycle a tiny slice of taxpayer billions back into Washington/statehouse lobbying ($700M+/yr healthcare alone), union ground games, friendly media narratives, and post-office consulting/board jobs for compliant politicians—crushing any reformer who tries to audit the valve.",
+                "zh": "6 大受益人只需从万亿进账里抽出极小零头，回流进游说（仅医疗财团就 $7亿+/年）、工会催票、舆论定调与卸任政客的高薪顾问/董事席位，就能彻底锁死议会——任何敢提审计或改革的人都会立刻被围剿。"
+              },
+              "stat": {
+                "en": "Only way to break it: Expose the 6 beneficiaries & cap the federal/state cash valve!",
+                "zh": "唯一破局法：彻底曝光 6 大幕后受益人，立法封顶联邦与各州的无上限资金闸门！"
+              }
+            }
+          ]
+        },
         {
           "id": "violence",
           "tone": "rose",
           "label": {
-            "en": "🔪 Pipeline A: Breeding Street Violence",
-            "zh": "🔪 管道 A：如何批量培养街头暴力恶魔"
+            "en": "🔪 Street Fallout: Zero-Deterrence Pipeline",
+            "zh": "🔪 街头恶果：零威慑培养流水线"
           },
           "bannerBadge": {
             "en": "PIPELINE A // 4-STAGE ASSEMBLY LINE BREEDING REMORSELESS STREET VIOLENCE",
@@ -712,44 +1330,70 @@
             "en": "✅ Ledger verified! In practice, \"Fair Share\" translates into a -$34,600/yr penalty against intact working families.",
             "zh": "✅ 彻底看清账本！政客嘴里的“Fair Share”，在现实税法与福利公式里变成了对完整家庭与勤劳纳税人的双重收割。"
           }
+        },
+        {
+          "question": {
+            "en": "5. Of the $1.2T+/yr spent in the name of \"helping the poor\" (Medicaid, SNAP, Section 8, NGO shelters), who actually ends up keeping the money—and what two roles are recipients forced to play?",
+            "zh": "5. 每年打着“扶助穷人”旗号花掉的 $1.2万亿+（白卡、粮票、房券、NGO 收容所），钱最终留在了谁手里？所谓“穷人”实际被当成了哪两种工具？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "6 institutional beneficiaries (insurers/hospitals, crony NGOs/hotels, big retail/landlords, trial lawyers, agency unions & politicians) pocket the trillions; recipients are victims/tools used to (1) spend the money and (2) keep the system running",
+                "zh": "钱全部流进 6 大终极受益人（医保财团、关系户 NGO/酒店、零售与补贴房东、诉讼律所、机关工会与投机政客）金库；穷人只是被利用的受害工具：① 替他们把钱花出去 ② 维持机器永动"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Low-income recipients deposit 100% of Medicaid and shelter budgets into personal savings accounts and quickly graduate off welfare",
+                "zh": "低收入受助者把 100% 白卡与收容所预算存进个人储蓄账户并迅速脱贫独立"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Exact diagnosis! Recipients own $0 in equity after trillions are spent—they are pass-through conduits used to clear Treasury money into 6 entrenched beneficiary vaults and justify ever-bigger budgets.",
+            "zh": "✅ 彻底抓住了本质！花掉数万亿后穷人净资产仍为 $0——他们只是过手工具，专门负责 ① 把财政资金在 30 天内花进 6 大终极受益人金库，② 维持危机人头与票仓让整套机器永不熄火。"
+          }
         }
       ]
     }
   ],
   "shareCard": {
     "title": {
-      "en": "What Are \"Fair Share\" & \"Collective Responsibility\"? An Unconstitutional Scam!",
-      "zh": "什么是“Fair Share（公平份额）”与“集体责任”？一套彻底违背美国宪法的骗局！"
+      "en": "Follow the Trillions: Who Actually Profits From \"Fair Share\" & \"Collective Responsibility\"?",
+      "zh": "追查万亿去向：谁才是“Fair Share”与“集体责任”机器的真正受益人？"
     },
     "bullets": [
       {
         "label": {
-          "en": "1. Common Sense #1 — \"Pay Your Debts & Earn Your Bread\"",
-          "zh": "1. 常识第一条“欠债还钱、不劳不得食”"
+          "en": "1. The Entry Door — \"Fair Share\" Numbers Expose the Scam",
+          "zh": "1. 入口数字戳穿骗局：“Fair Share”与海洋法系底线"
         },
         "text": {
-          "en": "IRS data shows the top 10% already pay >70% of all federal income taxes (NYC top 1% pay ~50% of city income tax), while ~45% pay $0 or get cash refunds. \"Fair Share\" is plain robbery of builders—leaving $120k married working parents with -$34,600/yr LESS than full-subsidy single-parent homes.",
-          "zh": "全美前 10% 纳税人已缴纳超 70% 联邦个税（纽约前 1% 缴纳近 50% 市个税），近 45% 家庭联邦个税为 $0 甚至倒拿退税。政客嘴里的“Fair Share”，就是懒汉向勤劳者伸手明抢——年薪 $12 万双职工完整家庭交税 -$2.6万 + 自费托儿 -$2.4万 + 账单暗扣 -$5,700，实际生活资源反被单亲补贴家庭反超 -$34,600/年！"
+          "en": "Top 10% earners already pay >70% of federal income taxes while $120k married working parents end up -$34,600/yr behind full-subsidy single-parent homes—violating basic Common Sense, Common Law, and the 5th/10th/14th Amendments.",
+          "zh": "前 10% 纳税人已交 70%+ 联邦个税，年薪 $12万 双职工家庭实际资源反倒挂 -$34,600/年——政客把“欠债还钱、子不教父之过、杀人偿命”的海洋法系常识全喂了狗。"
         }
       },
       {
         "label": {
-          "en": "2. Common Sense #2 — \"No Father, No Discipline — Far From Civilization. A Life for a Life!\"",
-          "zh": "2. 常识第二条“子不教父之过，这群败家子连爹都没有，距离文明太远！杀人偿命！”"
+          "en": "2. \"The Poor\" Are Victims & Tools for 2 Jobs Only",
+          "zh": "2. 所谓“穷人”只是被当成干两件事的受害工具"
         },
         "text": {
-          "en": "Centuries of Anglo-American Common Law rest on individual criminal guilt and the right of self-defense. Subsidizing fatherless breakups, banning school suspensions, capping 12-year-old killers at 18 months, freeing repeat felons without bail, and cuffing self-defending shopkeepers throws Common Law justice to the dogs.",
-          "zh": "英美海洋法系（Common Law）几百年的铁律是“个人罪责自负、正当防卫无罪”。如今用单亲补贴拆散家庭、学校禁止停学、12 岁围殴致死关 18 个月顶天、惯犯零保释上街、自卫店主反被铐走——把海洋法系老祖宗的常识都喂狗了！"
+          "en": "Recipients keep $0 in wealth after $1.2T+/yr is spent in their name. The machine uses them purely to (1) spend/launder Treasury funds within 30 days and (2) keep crisis headcounts & captive voting blocs permanently switched ON.",
+          "zh": "打着穷人旗号每年花掉 $1.2万亿+，穷人月底资产依然归零——系统只用他们干两件事：① 30 天内把钱花进大鳄金库；② 维持危机人头与铁票仓让机器永动。"
         }
       },
       {
         "label": {
-          "en": "3. Where the Money Actually Goes",
-          "zh": "3. 这笔钱流向哪两个最肮脏的出口"
+          "en": "3. The 6 Ultimate Beneficiaries Who Pocket the Trillions",
+          "zh": "3. 真正收割万亿税金的 6 大终极受益人"
         },
         "text": {
-          "en": "Confiscated taxes fund a 4-stage pipeline breeding remorseless street predators (burning $556k–$1M/yr detaining offenders while victims rely on $8M+ community charity) and launder into crony NGO contracts ($4.2B/yr NYC DHS), union/medical PAC kickbacks, and captive voter blocs.",
-          "zh": "一边用单亲补贴和去纪律化学校批量孵化冷血街头恶魔（出事后再烧 $55.6万–$100万/年税金供养嫌犯，受害者遗属靠民间捐款 $800 万托底）；另一边通过无招标危机合同养肥政治盟友 NGO（NYC 游民局年耗 $42 亿）、换取工会/医疗 PAC 献金并收买铁票仓，让投机政客越干越富！"
+          "en": "(1) Medicaid/ACA Insurers, Hospitals & PBMs ($1T+/yr); (2) Crony NGOs & Shelter Hotels (CA $24B, NYC $4.2B/yr); (3) Big Retail & Section-8 Landlords ($175B+/yr); (4) Trial Lawyers & Detention Mills; (5) Public Union Bureaucracies; (6) Career Politicians & Consultants who recycle PACs and cash out.",
+          "zh": "① 医保财团/医院/PBM($1万亿+/年)；② 关系户 NGO 与庇护酒店(加州 $240亿、NYC $42亿/年)；③ 零售食品巨头与补贴房东($1,750亿+/年)；④ 诉讼律所与羁押官僚；⑤ 公共工会膨胀机构；⑥ 靠 PAC 回流与旋转门套现的职业投机政客！"
         }
       }
     ]

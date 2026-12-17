@@ -38,9 +38,47 @@ export function renderRadialXray(sec, secIdx, ctx) {
 
   const activeRay = sec.rays[selectedId] || Object.values(sec.rays)[0];
   const viewData = activeRay?.views?.[activeView] || (activeRay?.views ? Object.values(activeRay.views)[0] : null);
+  const viewOptions = sec.showViewSwitcher && report.views?.options?.length > 1 ? report.views.options : null;
 
   return `
-    <section class="rounded-2xl p-3.5 sm:p-5 bg-slate-900 dark:bg-slate-950 border border-slate-700/80 shadow-lg space-y-3">
+    <section class="rounded-2xl p-4 sm:p-6 bg-slate-900 dark:bg-slate-950 border border-slate-700/80 shadow-lg space-y-4">
+      ${sec.title ? `
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 border-b border-slate-800 pb-4">
+          <div class="space-y-2 max-w-3xl">
+            ${sec.badge ? `
+              <span class="inline-block px-2.5 py-1 rounded-md bg-rose-600 text-white font-mono text-xs font-extrabold uppercase leading-snug">
+                ${escapeHtml(t(sec.badge, lang))}
+              </span>
+            ` : ''}
+            <h3 class="text-lg sm:text-2xl font-black text-white leading-tight">
+              ${escapeHtml(t(sec.title, lang))}
+            </h3>
+            ${sec.subtitle ? `
+              <p class="text-sm text-slate-300 leading-relaxed">
+                ${escapeHtml(t(sec.subtitle, lang))}
+              </p>
+            ` : ''}
+          </div>
+          ${viewOptions ? `
+            <div class="bg-slate-950 p-1.5 rounded-2xl border border-slate-700 flex flex-wrap gap-1.5 shrink-0">
+              ${viewOptions.map(opt => {
+                const active = opt.id === activeView;
+                return `
+                  <button data-action="set-view" data-view="${escapeHtml(opt.id)}"
+                          class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-extrabold transition ${
+                            active
+                              ? 'bg-rose-600 text-white shadow-sm'
+                              : 'bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700'
+                          }">
+                    ${escapeHtml(t(opt.label, lang))}
+                  </button>
+                `;
+              }).join('')}
+            </div>
+          ` : ''}
+        </div>
+      ` : ''}
+
       <div class="flex flex-wrap items-center justify-between gap-2 px-1">
         <div class="flex items-center gap-2">
           <span class="w-2.5 h-2.5 rounded-full bg-rose-500 animate-pulse shrink-0"></span>

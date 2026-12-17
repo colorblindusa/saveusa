@@ -374,5 +374,25 @@
   "aei_work_dignity_dependency": {
     "label": "AEI — Work, Earned Dignity & Safety-Net Reform Studies",
     "url": "https://www.aei.org/research-products/report/"
+  },
+  "cms_medicaid_managed_care": {
+    "label": "CMS — Medicaid Managed Care Enrollment & Capitation Spending",
+    "url": "https://www.medicaid.gov/medicaid/managed-care/index.html"
+  },
+  "usda_snap_expenditures": {
+    "label": "USDA FNS — SNAP Annual Participation & Retailer Redemption Data",
+    "url": "https://www.fns.usda.gov/pd/supplemental-nutrition-assistance-program-snap"
+  },
+  "hud_section8_budget": {
+    "label": "U.S. HUD — Housing Choice Voucher (Section 8) Program Data",
+    "url": "https://www.hud.gov/program_offices/public_indian_housing/programs/hcv"
+  },
+  "ca_auditor_homelessness_24b": {
+    "label": "California State Auditor — $24 Billion Homelessness Spending Audit",
+    "url": "https://www.auditor.ca.gov/reports/2023-102.1/"
+  },
+  "opensecrets_lobbying_pacs": {
+    "label": "OpenSecrets — Federal Lobbying, Industry & Union PAC Contributions",
+    "url": "https://www.opensecrets.org/federal-lobbying"
   }
 }

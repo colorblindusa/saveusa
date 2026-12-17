@@ -98,26 +98,26 @@ input[type="range"]::-moz-range-thumb {
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
 }
 
-/* SVG flow & radial animations */
+/* SVG flow & radial animations (all paths point start -> marker-end, so negative offset flows toward arrowheads) */
 @keyframes flowDash {
   to {
-    stroke-dashoffset: -36;
+    stroke-dashoffset: -26;
   }
 }
-@keyframes flowDashReverse {
+@keyframes flowDashBoomerang {
   to {
-    stroke-dashoffset: 36;
+    stroke-dashoffset: -30;
   }
 }
 .pipe-forward,
 .ray-pipe,
 .flow-line {
   stroke-dasharray: 8 5;
-  animation: flowDash 1.35s linear infinite;
+  animation: flowDash 1.1s linear infinite;
 }
 .pipe-boomerang {
   stroke-dasharray: 9 6;
-  animation: flowDashReverse 1.5s linear infinite;
+  animation: flowDashBoomerang 1.3s linear infinite;
 }
 
 .viz-node {

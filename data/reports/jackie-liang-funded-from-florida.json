@@ -1,0 +1,1050 @@
+{
+  "id": "jackie-liang-funded-from-florida",
+  "meta": {
+    "version": "2026.1",
+    "updatedAt": "2026-12-16",
+    "llmSources": "U.S. Treasury Fiscal Data, Rockefeller Inst., KFF Medicaid FMAP, NYC IBO, NYC/NYS Comptroller, NYS DFS, Con Edison EAP Schedule, MTA Fare Evasion Audits, U.S. EIA Diesel Prices, USCIS/DOJ EOIR"
+  },
+  "theme": {
+    "accent": "amber",
+    "icon": "🗽"
+  },
+  "badge": {
+    "en": "INTERSTATE VAMPIRE & CAUSAL AUDIT",
+    "zh": "跨州吸血与因果审计"
+  },
+  "title": {
+    "en": "HOW YOU FUNDED THE MURDERING OF JACKIE LIANG IN NYC FROM FLORIDA",
+    "zh": "佛州纳税人如何远程供养纽约地铁谋杀案（HOW YOU FUNDED THE MURDERING OF JACKIE LIANG IN NYC FROM FLORIDA）"
+  },
+  "footerNote": {
+    "en": "Primary Sources: Rockefeller Inst. · KFF Medicaid FMAP · U.S. Treasury · IRS SOI · NYC IBO & Comptroller · NYS DFS · Con Edison EAP",
+    "zh": "官方权威数据源：洛克菲勒研究所 · KFF Medicaid FMAP · 美国财政部 · IRS SOI · 纽约 IBO 与主计长 · NYS DFS · Con Edison EAP"
+  },
+  "views": {
+    "default": "macro",
+    "options": [
+      {
+        "id": "macro",
+        "label": {
+          "en": "📊 Statistical Macro Flow",
+          "zh": "📊 统计宏观流动图"
+        }
+      },
+      {
+        "id": "sample",
+        "label": {
+          "en": "🧬 Representative Individual Sample",
+          "zh": "🧬 代表性个人采样流动图"
+        }
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "trend-ledger",
+      "id": "interstate-bleeding",
+      "badge": {
+        "en": "20-YEAR INTERSTATE BLEEDING AUDIT (2006–2026)",
+        "zh": "近20年跨州支付与吸血趋势审计 (2006–2026)"
+      },
+      "subTag": {
+        "en": "FROM YOUR FLORIDA IRS PAYCHECK TO NYC'S BROKEN WELFARE & JUVENILE SYSTEM",
+        "zh": "佛州纳税人的联邦税单如何一步步供养出纽约 D 线地铁梁杰财谋杀案的体制闭环"
+      },
+      "title": {
+        "en": "How You Funded the Murdering of Jackie Liang in NYC From Florida: The $192B/Yr Interstate Siphon",
+        "zh": "佛州纳税人如何远程供养纽约地铁谋杀案（Jackie Liang）：每年 $1,920 亿的跨州吸血管道"
+      },
+      "desc": {
+        "en": "In Nov 2026, 42-year-old Cantonese chef Jackie (Jiecai) Liang—who worked 11 hours a day and paid taxes—was stomped to death on a Brooklyn D-train platform by three youths (ages 17, 15, and 12). Think moving to zero-income-tax Florida means you aren't paying for NYC's dysfunction? Because Congress left federal matching grants (50%–90% Medicaid FMAP, HUD/DHS grants & $36T+ debt monetization) uncapped, NY & CA pull ~$192B/yr out of Washington—forcing Florida and Texas taxpayers to subsidize the exact family-breakup, shelter, and million-dollar juvenile detention pipeline that failed Jackie Liang.",
+        "zh": "2026 年 11 月，每天工作 11 小时、老实纳税的 42 岁广东厨师梁杰财（Jackie Liang）在布鲁克林 D 线地铁站遭 17、15、12 岁三名青少年围殴踩踏致死。以为搬到免州税的佛罗里达就不用为纽约买单？由于国会长期对联邦 Medicaid 配套报销（50%–90% FMAP）、庇护所拨款与 $36 万亿+美债不设封顶，纽约与加州每年从华盛顿抽走约 $1,920 亿——迫使佛州和德州纳税人远程供养了这套酿成梁杰财悲剧的福利依赖与百万级青少年矫正黑洞。"
+      },
+      "tabs": {
+        "trend": {
+          "en": "📈 20-Yr Dollar Trend (2006–2026)",
+          "zh": "📈 近20年金额与趋势图 (2006–2026)"
+        },
+        "states": {
+          "en": "🗺️ FL / TX vs. NY / CA Ledger",
+          "zh": "🗺️ 佛州/德州 vs 纽约/加州对比总账"
+        }
+      },
+      "chart": {
+        "header": {
+          "en": "ANNUAL FEDERAL MEDICAID FMAP + GRANT SIPHON (NY + CA COMBINED) VS. FL/TX/NJ DONOR DRAIN ($B)",
+          "zh": "纽约 + 加州每年抽走的联邦白卡/补助总额（亿美元）vs 佛州/德州/新泽西净失血趋势"
+        },
+        "yLabels": [
+          {
+            "y": 34,
+            "label": "+$200B",
+            "color": "#94a3b8"
+          },
+          {
+            "y": 84,
+            "label": "+$130B",
+            "color": "#94a3b8"
+          },
+          {
+            "y": 134,
+            "label": "+$65B",
+            "color": "#94a3b8"
+          },
+          {
+            "y": 184,
+            "label": "$0",
+            "color": "#e2e8f0",
+            "bold": true
+          },
+          {
+            "y": 229,
+            "label": "-$65B",
+            "color": "#34d399"
+          }
+        ],
+        "xLabels": [
+          {
+            "x": 85,
+            "label": "2006"
+          },
+          {
+            "x": 205,
+            "label": "2010"
+          },
+          {
+            "x": 325,
+            "label": "2014 (ACA)"
+          },
+          {
+            "x": 445,
+            "label": "2018"
+          },
+          {
+            "x": 565,
+            "label": "2021 (ARPA)"
+          },
+          {
+            "x": 685,
+            "label": "2026",
+            "highlight": true
+          }
+        ],
+        "series": [
+          {
+            "id": "ny_ca",
+            "name": {
+              "en": "NY + CA Federal Pull",
+              "zh": "NY + CA 联邦抽取"
+            },
+            "color": "#fb7185",
+            "areaFill": "rgba(244, 63, 94, 0.16)",
+            "points": [
+              [
+                85,
+                134
+              ],
+              [
+                205,
+                118
+              ],
+              [
+                325,
+                92
+              ],
+              [
+                445,
+                74
+              ],
+              [
+                565,
+                44
+              ],
+              [
+                685,
+                32
+              ]
+            ],
+            "endLabel": {
+              "x": 678,
+              "y": 21,
+              "color": "#fda4af",
+              "text": "NY+CA: $192B/yr (+231%)"
+            }
+          },
+          {
+            "id": "debt_interest",
+            "name": {
+              "en": "U.S. Debt Interest ($B)",
+              "zh": "美债利息支出 ($B)"
+            },
+            "color": "#f59e0b",
+            "dashed": true,
+            "points": [
+              [
+                85,
+                162
+              ],
+              [
+                205,
+                164
+              ],
+              [
+                325,
+                162
+              ],
+              [
+                445,
+                152
+              ],
+              [
+                565,
+                148
+              ],
+              [
+                685,
+                96
+              ]
+            ],
+            "endLabel": {
+              "x": 678,
+              "y": 87,
+              "color": "#fde68a",
+              "text": "Fed Debt Interest: >$1.05T/yr"
+            }
+          },
+          {
+            "id": "donors",
+            "name": {
+              "en": "FL/TX/NJ Net Outflow",
+              "zh": "FL/TX/NJ 净流出"
+            },
+            "color": "#34d399",
+            "points": [
+              [
+                85,
+                196
+              ],
+              [
+                205,
+                202
+              ],
+              [
+                325,
+                208
+              ],
+              [
+                445,
+                214
+              ],
+              [
+                565,
+                222
+              ],
+              [
+                685,
+                228
+              ]
+            ],
+            "endLabel": {
+              "x": 678,
+              "y": 218,
+              "color": "#6ee7b7",
+              "text": "FL/TX/NJ Net Donor Drain: -$68B+/yr"
+            }
+          }
+        ]
+      },
+      "takeaways": [
+        {
+          "tone": "rose",
+          "title": {
+            "en": "1. Your Florida IRS Taxes Underwrite NYC's System",
+            "zh": "1. 佛州纳税人的 IRS 税单直接流向纽约"
+          },
+          "body": {
+            "en": "Florida has 0% state income tax, yet Floridians send $280B+/yr to the IRS. Washington routes ~$74B/yr in federal Medicaid FMAP & DHS/HUD grants to NY alone—subsidizing the exact welfare & no-consequence pipeline behind Jackie Liang's murder.",
+            "zh": "佛州虽然没有州所得税，但每年向华盛顿缴纳超 $2,800 亿联邦税；联邦每年仅向纽约州就拨付约 $740 亿白卡配套与庇护补助，直接供养了导致梁杰财遇害的免责与福利依赖体系。"
+          }
+        },
+        {
+          "tone": "amber",
+          "title": {
+            "en": "2. $1.05M–$1.5M Juvenile Hold Paid Via Debt",
+            "zh": "2. 嫌犯百万级羁押由全美债务买单"
+          },
+          "body": {
+            "en": "Detaining the 12-year-old suspect in NYC Family Court costs $700k–$1M/yr ($1.05M–$1.5M for 18 mos) while the 17-year-old costs $556k/yr—all backed by federal transfers and $36T+ national debt that inflates Florida groceries & insurance.",
+            "zh": "12 岁嫌犯留家庭法院仅 18 个月耗资 $105万–$150万（年均 $70万–$100万），17 岁嫌犯年均 $55.6万——全部依托联邦转移支付与破 $36 万亿国债印钞，直接推高佛州物价与保费。"
+          }
+        },
+        {
+          "tone": "dark",
+          "title": {
+            "en": "3. First Fix: Stop Cross-State Bleeding",
+            "zh": "3. 破局第一刀：先封顶跨州转移支付"
+          },
+          "body": {
+            "en": "Even in Florida, you are not free until Congress caps open-ended federal Medicaid matching with fixed per-capita Block Grants under the 10th Amendment.",
+            "zh": "就算搬到佛州也没有真自由——必须把无上限白卡配套改为固定人均整笔拨款（Block Grants），回归宪法第 10 修正案自负盈亏。"
+          }
+        }
+      ],
+      "tableHeaders": [
+        {
+          "en": "State / Role",
+          "zh": "州别 / 角色"
+        },
+        {
+          "en": "2006 Fed Medicaid/Aid",
+          "zh": "2006 联邦白卡/拨款"
+        },
+        {
+          "en": "2026 Fed Medicaid/Aid",
+          "zh": "2026 联邦白卡/拨款"
+        },
+        {
+          "en": "Net Federal Balance",
+          "zh": "联邦净收支差额"
+        },
+        {
+          "en": "Cross-State Bleeding Mechanism",
+          "zh": "跨州吸血传导机制"
+        }
+      ],
+      "tableRows": [
+        {
+          "tone": "taker",
+          "state": {
+            "en": "New York (NY) · Spendthrift Siphon",
+            "zh": "纽约州 (NY) · 跨州虹吸核心"
+          },
+          "y2006": "$26.8B / yr",
+          "y2026": "$74.0B / yr (+176%)",
+          "net": {
+            "en": "+$15B to +$35B Net Pull",
+            "zh": "+$150亿 至 +$350亿 净抽血"
+          },
+          "mechanism": {
+            "en": "Highest per-capita Medicaid spending in US + DHS shelter & ARPA grants offset Wall Street federal tax payments.",
+            "zh": "全美最高人均白卡支出叠加 DHS 游民庇护与 ARPA 联邦补助，抵消华尔街联邦个税后仍大幅抽取全美资金。"
+          }
+        },
+        {
+          "tone": "taker",
+          "state": {
+            "en": "California (CA) · Spendthrift Siphon",
+            "zh": "加州 (CA) · 跨州虹吸核心"
+          },
+          "y2006": "$21.4B / yr",
+          "y2026": "$118.0B / yr (+451%)",
+          "net": {
+            "en": "Net Taker in Deficit Yrs",
+            "zh": "财政赤字年份净抽血州"
+          },
+          "mechanism": {
+            "en": "Expands Medi-Cal to all low-income & undocumented residents, triggering 50%–90% federal FMAP reimbursement from all 50 states.",
+            "zh": "将 Medi-Cal 扩张至全部低收入及无证群体，自动触发全美 50 州联邦税 50%–90% FMAP 无上限配套报销。"
+          }
+        },
+        {
+          "tone": "donor",
+          "state": {
+            "en": "Florida & Texas (FL / TX) · Growth Donors",
+            "zh": "佛州与德州 (FL / TX) · 增长输血州"
+          },
+          "y2006": "$19.5B / yr",
+          "y2026": "$64.0B / yr",
+          "net": {
+            "en": "-$35B to -$55B / yr Outflow",
+            "zh": "-$350亿 至 -$550亿/年 净输血"
+          },
+          "mechanism": {
+            "en": "Taxpayers who fled NY/CA to Florida boost IRS collections in FL—which Washington immediately routes back to NY/CA via FMAP.",
+            "zh": "从纽约和加州搬去佛州的纳税人推高佛州 IRS 上缴额，华盛顿随即通过 FMAP 配套回流给纽约和加州。"
+          }
+        },
+        {
+          "tone": "donor",
+          "state": {
+            "en": "New Jersey (NJ) · #1 Per-Capita Donor",
+            "zh": "新泽西州 (NJ) · 人均第一输血州"
+          },
+          "y2006": "$4.6B / yr",
+          "y2026": "$14.2B / yr",
+          "net": {
+            "en": "-$20B to -$32B / yr Outflow",
+            "zh": "-$200亿 至 -$320亿/年 净输血"
+          },
+          "mechanism": {
+            "en": "High-earning NJ commuters pay top federal income/FICA taxes while getting the lowest per-capita federal return in America.",
+            "zh": "高收入通勤中产缴纳最高档联邦税与社保税，人均获得的联邦资金返还常年全美垫底。"
+          }
+        }
+      ],
+      "sourceIds": [
+        "rockefeller_inst_state_balance_of_paymen",
+        "kff_federal_state_medicaid_fmap_share",
+        "u_s_treasury_fiscal_data_debt_to_the_pen",
+        "irs_soi_tax_stats_migration_data"
+      ]
+    },
+    {
+      "type": "hero",
+      "showViewSwitcher": true,
+      "headline": {
+        "en": "One Connected Loop: From Your Monthly Bills & Federal Taxes to the Brooklyn D-Train Tragedy",
+        "zh": "一张图看清全社会闭环：从佛州与纽约的税单，到布鲁克林 D 线地铁悲剧"
+      },
+      "sub": {
+        "en": "No fragmented tabs—society is a single closed circuit. Follow how hidden taxes, insurance markups, and interstate transfers fund zero-penalty crime and benefit cliffs, erode constitutional Equal Protection, push victims toward unpredictable extra-judicial justice, and boomerang back onto every class from NYC to Florida.",
+        "zh": "不再割裂看问题——整个社会是一个连通的资金与契约闭环。看清你的联邦重税、保费和电费是如何通过跨州转移支付供养犯罪零成本与福利悬崖，进而撕毁宪法平等保护、逼出不可控的“司法之外公平”与国家安全危机，并无差别反噬从纽约到佛州的每一个阶层。"
+      }
+    },
+    {
+      "type": "causal-graph",
+      "extends": "shared/causal-nodes",
+      "defaultNodeId": "n_prison",
+      "hint": {
+        "en": "CLICK ANY CARD OR BOOMERANG LOOP BELOW TO INSPECT VERIFIED NUMBERS & TRACES 👇",
+        "zh": "点击下方任意方框或红色回环，立即拆解硬核数字、传导链与官方溯源链接 👇"
+      },
+      "resetLabel": {
+        "en": "Show All Nodes",
+        "zh": "显示全部节点"
+      },
+      "boomerangsOverride": {
+        "top": {
+          "targetNodeId": "n_boomerang_top",
+          "label": {
+            "en": "↺ ELECTORAL BOOMERANG: $2.90 Free Bus / 2-Wk Diesel Spike Votes ➔ $36T+ Debt & 401(k) Inflation Tax",
+            "zh": "↺ 选民短视回环：为 $2.90 免费公交 / 两周柴油涨价投票 ➔ 美债破 $36万亿 与 401(k) 通胀税"
+          }
+        },
+        "bottom": {
+          "targetNodeId": "n_constitution",
+          "label": {
+            "en": "↺ BEYOND MONEY: Unconstitutional Courts Breach Social Contract ➔ Extra-Judicial Justice & National Security Crisis",
+            "zh": "↺ 危害远不止于钱：司法不公违宪撕毁社会契约 ➔ 逼出“司法之外的公平”与国家安全危机"
+          }
+        }
+      },
+      "svgLabelOverrides": {
+        "macro": {
+          "n_prison": {
+            "tag": {
+              "en": "2B · DEFENSIVE FISCAL HOLE",
+              "zh": "2B · 后端天价“防卫性财政黑洞”"
+            },
+            "title": {
+              "en": "1 Inmate = 118 Taxpayers' Tax",
+              "zh": "1名囚犯 = 118名纳税人供养"
+            },
+            "line1": {
+              "en": "• NYC adult inmate: $556,000/yr",
+              "zh": "• NYC成人囚犯 $55.6万/年"
+            },
+            "line2": {
+              "en": "• Juvenile detention: $700k–$1M/yr",
+              "zh": "• 少年矫正 $70万-$100万/年"
+            },
+            "stat": {
+              "en": "▶ Funded via FL/TX Fed Transfers",
+              "zh": "▶ 依托佛州/德州联邦转移支付供养"
+            }
+          },
+          "n_elite": {
+            "tag": {
+              "en": "4B · ELITES & INDUSTRY",
+              "zh": "4B · 反噬精英与跨州逃无可逃"
+            },
+            "title": {
+              "en": "Tax Flight · Hollowed Plants",
+              "zh": "搬去佛州照样替纽约加州买单"
+            },
+            "line1": {
+              "en": "• Top 1% flee; narrow tax base cracks",
+              "zh": "• 佛州IRS税单供养纽约$740亿联邦拨款"
+            },
+            "line2": {
+              "en": "• FL/TX move can't escape $36T Fed debt",
+              "zh": "• 门禁豪宅也逃不过$36万亿主权债务"
+            },
+            "stat": {
+              "en": "▶ NY+CA Pull $192B/yr Fed Match",
+              "zh": "▶ NY+CA年抽联邦 $1,920 亿"
+            }
+          }
+        },
+        "sample": {
+          "n_prison": {
+            "tag": {
+              "en": "2B · SAMPLE: JACKIE LIANG CASE",
+              "zh": "2B · 采样：2026 D线梁杰财遇害案"
+            },
+            "title": {
+              "en": "11-Hr Chef Killed · Suspect Millions",
+              "zh": "日干11小时厨师遇害 · 嫌犯烧数百万"
+            },
+            "line1": {
+              "en": "• 12-yr-old 18-mo hold: $1.05M–$1.5M",
+              "zh": "• 12岁嫌犯关18个月耗$105万-$150万"
+            },
+            "line2": {
+              "en": "• 17-yr-old at $556k/yr + free PD",
+              "zh": "• 17岁按$55.6万/年羁押+免费公辩律师"
+            },
+            "stat": {
+              "en": "▶ Community Donated $8M+ to Family",
+              "zh": "▶ 遗属无赔偿，全靠同胞捐款$800万托底"
+            }
+          },
+          "n_elite": {
+            "tag": {
+              "en": "4B · SAMPLE: FLORIDA RELOCATOR",
+              "zh": "4B · 采样：搬到佛罗里达的中产与老板"
+            },
+            "title": {
+              "en": "Fled to FL · Still Funding NYC",
+              "zh": "躲开了纽约州税 · 躲不开联邦跨州吸血"
+            },
+            "line1": {
+              "en": "• FL IRS taxes fund NY $74B/yr FMAP",
+              "zh": "• 佛州IRS税单照样供养纽约$740亿白卡庇护"
+            },
+            "line2": {
+              "en": "• Chip execs reject reshoring trap",
+              "zh": "• 跨国制造算完5重摩擦税拒绝回流当冤大头"
+            },
+            "stat": {
+              "en": "▶ No True Freedom Without Fed Cap",
+              "zh": "▶ 不封顶跨州转移支付，搬家也没真自由"
+            }
+          }
+        }
+      },
+      "nodeOverrides": {
+        "n_tax": {
+          "stage": "STAGE 1A",
+          "title": {
+            "en": "Payroll Tax & Benefit Cliff: Penalizing Intact Families While Rewarding Breakup",
+            "zh": "工资单重税与福利悬崖：制度如何精准惩罚完整家庭、重奖家庭解体"
+          },
+          "views": {
+            "macro": {
+              "nums": {
+                "en": [
+                  "NYC FY2027 operating budget exceeds $1,150B, with over 80% ($89B–$92B) funded by local taxes and ~$74B/yr pulled from federal Medicaid/grant matching.",
+                  "A full-subsidy single-parent household (2 kids) draws $80,000–$100,000+/yr across federal/state/NYC EITC/CTC refunds ($8.5k–$11k cash), CCAP childcare vouchers ($18k–$24k), SNAP/WIC ($10k–$12k), CityFHEPS rent vouchers ($28k–$33k), and Medicaid.",
+                  "NYC DHS Family Shelter spending alone reaches $1.128B/yr ($70,000–$90,000/yr per sheltered family).",
+                  "Resulting 'Marriage Penalty': Merging two working incomes immediately triggers benefit cliffs, forcing intact families to pay full taxes and full market childcare."
+                ],
+                "zh": [
+                  "纽约市 2027 财年运营预算超 $1,150 亿美元，其中超 80%（约 $890 亿–$920 亿）依赖本地税收，另从华盛顿抽取约 $740 亿/年联邦白卡与补助配套。",
+                  "一户吃透补贴的单亲家庭（带 2 孩），每年消耗各级财政高达 $80,000–$100,000+（三级 EITC/CTC 现金退税 $8.5k–$11k + 免费托儿券 $18k–$24k + 食品券 $10k–$12k + 租金券 $28k–$33k + 家庭白卡医保）。",
+                  "纽约市仅游民服务局（DHS）单家庭庇护所年预算即达 $11.28 亿（单户年消耗 $7万–$9万）。",
+                  "税法“婚姻惩罚”效应：夫妻合法结婚并同时工作，合并收入立刻跨过所有福利线，补贴归零且承担全额税负。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Source Trigger: Tax code and welfare rules stack refundable tax credits and vouchers exclusively onto single-parent / low-reported-income households.",
+                  "2. Midstream Squeeze: Government buys up childcare slots at high rates ($18k–$24k/yr), crowding out market capacity and driving private daycare prices up for working parents.",
+                  "3. Terminal Outcome: Roughly 3.5 dual-income middle-class families' entire annual income taxes are required just to fund 1 full-subsidy household."
+                ],
+                "zh": [
+                  "1. 源头触发：税法与福利规则将负所得税退税、托儿券与租金券高度集中倾斜给“低收入单亲申报家庭”。",
+                  "2. 中游挤兑：政府高价采购托儿名额推高市场定价，迫使双职工家庭交完税后再掏全价自费托儿。",
+                  "3. 终端落地：大约 3.5 户年薪 $12 万双职工纳税家庭全年交的所有所得税，才刚好供养 1 户吃满全套补贴的家庭。"
+                ]
+              },
+              "sourceIds": [
+                "nyc_ibo_fy27_budget_breakdown",
+                "irs_eitc_refundable_credit_tables",
+                "nyc_dss_dhs_shelter_cash_aid_data"
+              ]
+            },
+            "sample": {
+              "nums": {
+                "en": [
+                  "Family B (Dual-Income Married Parents, 2 Kids, $120,000 gross): Pays -$26,000/yr in Fed/NYS/NYC income & FICA taxes + -$24,000/yr out-of-pocket daycare + -$5,700/yr in 4-bill surcharges ➔ Only $64,300/yr left before mortgage & food.",
+                  "Family A (Single Parent, 2 Kids, ~$15,000 part-time gross): Receives +$9,800 cash tax refund + $21,000 childcare vouchers + $53,100 rent/SNAP/Medicaid/EAP value ➔ ~$98,900/yr total living resources.",
+                  "Same-Block Inversion: Working married parents end up with -$34,600/yr LESS usable living resources than their non-working neighbor.",
+                  "Property Tax Shift: Tax-exempt NYCHA public housing & shelters force NYC to hike assessments on 2-family homeowners (+$650–$1,200/yr)."
+                ],
+                "zh": [
+                  "B 端样本（双职工完整家庭，带 2 孩，税前 $120,000）：工资单硬扣税 -$26,000/年 + 自费全价托儿 -$24,000/年 + 四张账单暗扣 -$5,700/年 ➔ 仅剩 $64,300/年（还需交房贷与伙食）。",
+                  "A 端样本（低收入单亲家庭，带 2 孩，零工 ~$15,000）：报税纯现金退税 +$9,800 + 免费托儿券 +$21,000 + 租金/食品/白卡/电费减免 +$53,100 ➔ 实际可用资源 ~$98,900/年。",
+                  "同街区倒挂：拼命工作并维持完整家庭的夫妻，实际可支配生活资源反而比隔壁少 $34,600/年。",
+                  "房产税转嫁：大量免税公屋与庇护酒店豁免房产税，财政局通过上调两家庭自住房评估值向华裔房东多收 $650–$1,200/年。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Direct Payroll Deduction: Every Friday, Fed, NYS, NYC (up to 3.88%), and FICA (7.65%) taxes are withheld before Family B sees a dime.",
+                  "2. Childcare Price Squeeze: Family B pays taxes to fund Family A's free CCAP voucher, then pays $2,000/mo out-of-pocket for the remaining private slots.",
+                  "3. Behavioral Signal: The system financially rewards breaking up intact households and capping reported earnings below the benefit cliff."
+                ],
+                "zh": [
+                  "1. 工资单直接划扣：B 端夫妻每个发薪日先被扣走联邦、州、市三级个税与 FICA 工资税，直接注入福利财政池。",
+                  "2. 托儿所双重付费：B 端交税替 A 端买了免费托儿券，转过身还要自己再掏 $2,000/月市场全价送娃上日托。",
+                  "3. 逆向行为信号：整套财务公式向全社会释放明确信号——维持完整家庭与努力工作在经济上极度吃亏。"
+                ]
+              },
+              "sourceIds": [
+                "nyc_dept_of_finance_property_tax_rolls",
+                "nyc_acs_child_care_voucher_guidelines"
+              ]
+            }
+          }
+        },
+        "n_prison": {
+          "stage": "STAGE 2B",
+          "title": {
+            "en": "Back-End Defensive Black Hole: 1 NYC Inmate Burns 118 Taxpayers' Taxes — Funded From Florida to NYC",
+            "zh": "后端天价“防卫性财政黑洞”：养 1 名纽约囚犯 = 烧掉 118 名高纳税市民全年市税（跨州联邦输血买单）"
+          },
+          "views": {
+            "macro": {
+              "nums": {
+                "en": [
+                  "NYC Adult Inmate Cost: NYC Comptroller audits confirm detaining 1 inmate at Rikers Island costs $556,000/year.",
+                  "Taxpayer Ratio: Since a compliant NYC working resident pays ~$4,650/yr in city local taxes, $556,000 ÷ $4,650 = 118.3 taxpayers working all year just to house 1 inmate.",
+                  "Juvenile Detention Cost: NYC ACS closed juvenile detention facilities cost $700,000–$1,000,000/year per youth—backed by federal transfers ($74B/yr to NY) paid by IRS taxpayers in Florida, Texas, and across all 50 states.",
+                  "Municipal Tort Payouts: NYC pays ~$740M/yr in civil tort settlements (including $230M–$270M in police-related payouts)."
+                ],
+                "zh": [
+                  "纽约市成年囚犯天价成本：市主计长办公室审计确认，雷克岛等市属监狱关押 1 名成年囚犯年均财政成本高达 $556,000。",
+                  "1 比 118 供养比例：按纽约市华裔等高纳税市民人均年缴市级地方税约 $4,650 计算，$556,000 ÷ $4,650 ≈ 118.3 人——需要 118 名守法打工人全年交的市税才能养活 1 名囚犯。",
+                  "青少年矫正天价支出：纽约市儿童服务局（ACS）封闭式青少年矫正中心单人年均财政供养成本高达 $70万–$100万美元——背后依赖华盛顿每年向纽约输血的 $740 亿联邦拨款（由佛州、德州等全美 50 州联邦纳税人共同供养）。",
+                  "市政侵权赔偿：纽约市府每年动用约 $7.4 亿美元财政资金平息民事诉讼与和解（其中警务相关赔付约 $2.3亿–$2.7亿）。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Abandoning Low-Cost Prevention: Refusing to enforce low-level disorder allows offenders to escalate into lethal felonies.",
+                  "2. Tenfold Back-End Explosion: Once serious violence occurs, taxpayers nationwide (even in Florida) fund million-dollar detention bills, public defenders, and trauma ICU care via federal transfers.",
+                  "3. Infrastructure & Tax Squeeze: Billions burned on defensive containment crowd out transit safety, schools, and tax relief."
+                ],
+                "zh": [
+                  "1. 放弃前端低成本威慑：纵容逃票、盗窃与轻罪，让施暴者在“零后果”反馈中一步步升级为恶性重罪。",
+                  "2. 后端防御支出十倍膨胀：一旦闹出人命，全美纳税人（哪怕远在佛罗里达）都通过联邦转移支付与国债替百万级监禁矫正、免费公辩律师与创伤抢救买单。",
+                  "3. 预算严重挤占：每年数十亿美元烧在“善后维稳”上，彻底挤占了地铁安全巡逻与减税空间。"
+                ]
+              },
+              "sourceIds": [
+                "nyc_comptroller_doc_cost_per_inmate_audi",
+                "nyc_ibo_fy27_budget_breakdown",
+                "kff_federal_state_medicaid_fmap_share"
+              ]
+            },
+            "sample": {
+              "nums": {
+                "en": [
+                  "Nov 2026 Brooklyn D-Train Murder of Jackie (Jiecai) Liang: 42-year-old Cantonese chef Jackie Liang worked 11 hours/day, paid taxes, and supported his 75-year-old mother, wife, and 11-year-old son before being fatally stomped on the platform by 3 juveniles (ages 17, 15, and 12).",
+                  "Millions Spent on Suspects (Funded Nationwide): The 12-year-old remained in Family Court where even an 18-month initial placement costs $1.05M–$1.5M (at $700k–$1M/yr); the 17-year-old faces $556k/yr adult detention + free Public Defenders—underwritten by NY's $74B/yr federal grant inflow from Florida and other donor states.",
+                  "9-Day Trauma ICU ($150k–$250k): Absorbed by public hospital subsidies and commercial insurance 2.5x markups.",
+                  "Community Self-Rescue ($8M+): Perpetrators had zero seizable assets; overseas and local Chinese donated $8M+ to save Jackie's family."
+                ],
+                "zh": [
+                  "2026 年 11 月布鲁克林 D 线地铁梁杰财（Jackie Liang）遇害案：42 岁广东恩平厨师梁杰财每天在粤菜馆后厨工作 11 小时养家交税，供养 75 岁老母、妻子和 11 岁儿子，下班乘 D 线地铁遭三名未成年人（17岁、15岁、差几天满13岁）围殴踩踏致死。",
+                  "施暴者消耗数百万税金（佛州等全美纳税人远程供养）：12 岁嫌犯留家庭法院，仅 18 个月初始羁押就烧掉 $105万–$150万（年均 $70万–$100万）；17 岁按成人羁押年均 $55.6万 + 全程免费公辩律师——背后正是纽约每年从佛州等净贡献州抽走的 $740 亿联邦拨款池。",
+                  "9 天重度颅脑创伤 ICU（$15万–$25万）：最终由公立医院财政补贴与商业医保 2.5 倍交叉补贴池消化。",
+                  "同胞二次征税自救（$800万+）：施暴者家庭无任何可赔付资产，全靠全球华人网友与社区自发捐款超 $800 万托住遗属后半生。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Taxpayers Pay Twice: Jackie Liang paid taxes daily to fund transit safety, while Florida & US taxpayers funded NYC's welfare/shelter bloat via IRS taxes; after his murder, public funds went to million-dollar detention and free defense lawyers for his killers.",
+                  "2. Post-Crisis Surge: State deployed National Guard overtime patrols after protests—funded by more commuter taxes.",
+                  "3. Private Charity Replaces State Justice: Citizens had to crowdsource $8M+ because the legal system offered zero restitution."
+                ],
+                "zh": [
+                  "1. 纳税人交两次钱：梁杰财生前每天交税购买安全，佛州等全美纳税人通过 IRS 税单供养纽约福利池；遇害后，税金又被拿去供养施暴者的百万级矫正与免费律师。",
+                  "2. 事后应急加码：游行发酵后州府增派国民警卫队与警力加班巡逻，每天数十万加班费继续由打工人税金支付。",
+                  "3. 民间善意替国家兜底：正规司法几乎不提供民事赔偿，迫使普通民众自己掏出 $800 万完成人道救济。"
+                ]
+              },
+              "sourceIds": [
+                "nyc_comptroller_correction_spending_repo",
+                "nys_office_of_victim_services_ovs"
+              ]
+            }
+          }
+        },
+        "n_family": {
+          "stage": "STAGE 2C",
+          "title": {
+            "en": "Intergenerational Socialization Breakdown: 60% Single-Parent Rate & 30–50 Years to Rebuild Norms",
+            "zh": "家庭解体与代际管教真空：60% 单亲率下的道德失范，需要两到三代人才能纠正"
+          },
+          "views": {
+            "macro": {
+              "nums": {
+                "en": [
+                  "Demographic Divergence: U.S. Census & NYC DOHMH data show single-parent rates among households with children reach 55%–65% in NYC's Black community vs. 10%–13% in NYC's Chinese community.",
+                  "Early Socialization Window (Ages 0–12): Empathy, impulse control, and respect for rules are forged in intact two-parent homes—not adult prison cells.",
+                  "School Discipline Removal: Public districts eliminated suspensions and zero-tolerance rules to equalize statistical charts, teaching troubled youth that rule-breaking has zero consequences.",
+                  "Multi-Generational Healing Horizon: Criminological history (e.g., NYC's 1970s–2000s turnaround) proves reversing generational norm collapse takes 2–3 generations (30–50 years)."
+                ],
+                "zh": [
+                  "家庭结构数据分化：美国人口普查局与纽约市卫生局数据显示，纽约市有孩家庭中，非裔单亲比例长期高达 55%–65%，而华裔家庭仅约 10%–13%。",
+                  "早期社会化窗口（0–12 岁）：同理心、延迟满足与对规则的敬畏是在完整双亲家庭中建立的，而非成年后的监狱说教。",
+                  "校园去纪律化：公立学区为压低报表上的“停学率差异”取消实质性纪律处分，让问题青少年在青春期固化“破坏规则零后果”的认知。",
+                  "跨代际修复周期：犯罪学与纽约 1970s–2000s 治安反转史表明，一旦三观与家庭契约断裂，至少需要两到三代人（30–50 年）才能纠正。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Welfare & Tax Subsidies Break Family Formation: Subsidizing single-parent status removes economic incentives for intact two-parent households.",
+                  "2. Fatherhood & Discipline Vacuum: Youth raised without structure or school accountability seek status through street gangs and unprovoked violence.",
+                  "3. Moral Collapse: Callous, remorseless street attacks reflect total loss of basic human conscience."
+                ],
+                "zh": [
+                  "1. 福利与税法补贴家庭解体：对单亲身份的高强度财政倾斜削弱了完整双亲家庭的经济纽带。",
+                  "2. 父爱与管教双重真空：缺乏家庭规则与校园纪律约束的青少年，转向街头帮派与无端暴力寻找存在感。",
+                  "3. 道德底线失控：恶性袭击中展现出的冷漠与毫无悔意，是早期道德社会化彻底断裂的直接体现。"
+                ]
+              },
+              "sourceIds": [
+                "u_s_census_bureau_family_structure_data",
+                "nyc_dohmh_community_health_profiles"
+              ]
+            },
+            "sample": {
+              "nums": {
+                "en": [
+                  "3 Juvenile Suspects in 2026 D-Train Killing of Jackie Liang: Ages 17, 15, and a 12-year-old boy days shy of 13—acting in concert without provocation or remorse.",
+                  "School & Street Impunity Loop: Prior truancy, fare jumping, and petty aggression went unpunished under raised criminal-age thresholds and school discipline bans.",
+                  "Contrast With Intact Immigrant Work Ethic: Victim Jackie Liang worked 11 hrs/day across an ocean to keep his 11-year-old son educated and his 75-year-old mother cared for."
+                ],
+                "zh": [
+                  "2026 D 线地铁梁杰财案三名未成年嫌犯：17 岁少年、15 岁少女及案发时差几天满 13 岁的男童，在公共车厢内无故挑衅并围殴踩踏致死，毫无悔意。",
+                  "校园与街头免责闭环：逃学、跳闸机与日常欺凌在提高刑事责任年龄与校园纪律松绑下未受任何纠偏，最终酿成致命暴行。",
+                  "鲜明对比：受害者梁杰财每天在后厨站立 11 小时跨洋寄钱，只为供养 75 岁老母与 11 岁儿子接受完整家庭教育。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Household Void: Missing dual-parent accountability leaves adolescents adrift.",
+                  "2. Legal Shielding: Youth learn that being under 13 or under 18 insulates them from adult consequences.",
+                  "3. Innocent Blood Paid: Hardworking taxpayers bear the lethal cost of society's failure to discipline its youth."
+                ],
+                "zh": [
+                  "1. 家庭管教真空：双亲陪伴与基本行为边界的缺失，让青少年在街头游荡中失去敬畏。",
+                  "2. 法律保护伞误导：青少年清楚知晓未满 13 岁或未成年身份可免于严厉刑罚。",
+                  "3. 无辜纳税人流血：老实拼命工作的普通人，最终用生命替社会管教失灵付出了代价。"
+                ]
+              },
+              "sourceIds": [
+                "nys_raise_the_age_law_overview",
+                "nyc_doe_school_discipline_code"
+              ]
+            }
+          }
+        },
+        "n_elite": {
+          "stage": "STAGE 4B",
+          "title": {
+            "en": "Boomerang on Elites, Industry & Relocators: Why Even Moving to Florida Doesn't Escape NYC's Bleeding",
+            "zh": "反噬精英与跨州逃无可逃：为什么就算搬到佛罗里达，依然逃不出纽约加州的跨州吸血"
+          },
+          "views": {
+            "macro": {
+              "nums": {
+                "en": [
+                  "Interstate Siphon ($192B/yr to NY+CA): Because Congress left federal Medicaid FMAP matching (50%–90%) and DHS/HUD grants uncapped, NY ($74B/yr) & CA ($118B/yr) pull $192B/yr from Washington—paid by IRS taxpayers in Florida ($280B+/yr sent to DC), Texas, and NJ.",
+                  "Fragile Narrow Tax Base: NYC's top 1% earners earn 37% of total income and pay nearly half of city income taxes; nationally, the top 10% pay over 70% of federal income taxes.",
+                  "U.S. National Debt > $36 Trillion (>120% of GDP): Annual federal interest payments now exceed $1 Trillion/yr—surpassing the entire U.S. defense budget.",
+                  "No Escape Behind Gates or State Lines: Moving to zero-state-tax Florida cannot shield your IRS tax bill or 401(k) from sovereign debt monetization and $192B/yr interstate transfers."
+                ],
+                "zh": [
+                  "跨州吸血总账（NY+CA 每年抽走 $1,920 亿）：由于国会长期对联邦 Medicaid 配套报销（50%–90%）与 DHS/HUD 拨款不设封顶，纽约（$740亿/年）与加州（$1,180亿/年）每年从华盛顿抽走 $1,920 亿——由免州税的佛州（每年向 IRS 上缴超 $2,800 亿）、德州与新泽西纳税人共同买单。",
+                  "高度脆弱的窄税基：纽约市收入最高 1% 人群拿走 37% 总收入并贡献近半数市个税；全美层面收入前 10% 群体缴纳了超 70% 联邦个税。",
+                  "美债突破 $36 万亿美元（占 GDP 超 120%）：联邦年度国债利息支出已突破 $1 万亿美元/年，超过美国全年国防预算。",
+                  "跨州搬家也无法免疫：哪怕逃离纽约搬到免州税的佛罗里达，你的联邦 IRS 税单和 401(k) 依然逃不过主权债务货币化与每年 $1,920 亿的跨州转移支付抽血。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. High taxes + urban disorder push mobile capital and top taxpayers from NY/CA to Florida and Texas.",
+                  "2. Uncapped federal matching grants route their Florida IRS tax dollars right back to fund NY/CA welfare, shelters, and million-dollar juvenile detention.",
+                  "3. Result: True freedom requires capping federal interstate transfers and restoring 10th Amendment fiscal self-reliance."
+                ],
+                "zh": [
+                  "1. 重税与治安恶化迫使高净值纳税人与资本从纽约、加州搬往佛罗里达和德州。",
+                  "2. 无上限联邦转移支付管道把他们在佛州交的 IRS 联邦税原路抽回纽约和加州，继续供养庇护酒店与百万级少年矫正。",
+                  "3. 结局：不先斩断跨州转移支付、回归宪法第 10 修正案自负盈亏，搬到哪个州都没有真自由。"
+                ]
+              },
+              "sourceIds": [
+                "rockefeller_inst_state_balance_of_paymen",
+                "u_s_treasury_fiscal_data_debt_to_the_pen",
+                "irs_soi_tax_stats_migration_data"
+              ]
+            },
+            "sample": {
+              "nums": {
+                "en": [
+                  "Florida Relocator Reality: A taxpayer who left NYC for Miami or Orlando escapes NYS/NYC income tax, yet still pays full IRS taxes that fund NY's $74B/yr federal FMAP & grant inflow—indirectly underwriting the broken system that failed Jackie Liang.",
+                  "Factory Executive Reshoring Calculation: Comparing China's 5M+ annual STEM grads & 50km supplier clusters against 3–5 yr US permitting, $550B tort risk, and technician shortages proves reshoring without domestic reform is a financial trap."
+                ],
+                "zh": [
+                  "搬到佛罗里达的纳税人现实：哪怕你离开纽约搬到迈阿密或奥兰多躲开了州税，每年向华盛顿交的 IRS 联邦税依然源源不断变成纽约的 $740 亿联邦配套资金——间接供养了导致梁杰财遇害的那套失灵体系。",
+                  "跨国制造高管回流算账：对比大洋对面每年 500 万+ STEM 毕业生与 50 公里完整供应链，美国本土 3–5 年建厂审批、天价诉讼与技工断层让企业拒绝回来当冤大头。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Flee NY for FL ➔ 2. Pay IRS taxes in FL ➔ 3. DC routes FMAP & debt inflation back to NY/CA."
+                ],
+                "zh": [
+                  "1. 逃离纽约搬去佛州 ➔ 2. 在佛州向华盛顿交全额联邦税 ➔ 3. 联邦配套拨款与美债通胀原路抽回纽约加州。"
+                ]
+              },
+              "sourceIds": [
+                "kff_federal_state_medicaid_fmap_share"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "role-voter-sim",
+      "extendsRoles": "shared/causal-roles",
+      "roleOverrides": {
+        "middle": {
+          "id": "middle",
+          "icon": "👨‍👩‍👧‍👦",
+          "name": {
+            "en": "Dual-Income Middle-Class Parents (2 Kids)",
+            "zh": "中产双职工父母 (带2娃 · 有房有车)"
+          },
+          "defaultIncome": 120000,
+          "hasVote": true,
+          "calcParams": {
+            "taxRate": 0.217,
+            "subsidyRule": {
+              "type": "linear-below",
+              "threshold": 28000,
+              "rate": 0.6
+            },
+            "hiddenRule": {
+              "base": 29700
+            }
+          },
+          "cliffAlert": {
+            "threshold": 30000,
+            "below": {
+              "en": "⚠️ Right on the Benefit Cliff: Earning $1 more here cancels thousands in childcare & tax credits.",
+              "zh": "⚠️ 正处于福利悬崖边缘：多赚一块钱就会触发数千美元托儿券与退税断崖取消。"
+            },
+            "above": {
+              "en": "📊 Above Benefit Cliffs: At ${{income}}/yr, you receive $0 in subsidies while paying full taxes, $24k market daycare, and ~$5,700/yr in hidden insurance & utility surcharges.",
+              "zh": "📊 已彻底跨过福利悬崖：年薪 ${{income}} 拿不到一分钱补贴，却要交全额重税、掏 $2.4万 市场全价托儿费，并承担 ~$5,700/年 四张账单隐形暗扣。"
+            }
+          },
+          "optA": {
+            "title": {
+              "en": "Vote for \"Free Buses, Expanded Single-Parent Handouts & Soft-on-Crime Bail\"",
+              "zh": "投给“免费公交、扩大无条件补贴与宽松保释”"
+            },
+            "desc": {
+              "en": "Feels compassionate and saves $2.90 on bus rides today without raising headline income tax rates.",
+              "zh": "口号听起来很有爱心，眼前坐公交省了 $2.90，且表面不加个人所得税率。"
+            },
+            "short": {
+              "en": "Save ~$50/mo on transit fares, but MTA's $750M+ deficit immediately flows into your 0.375% sales tax and payroll surcharges.",
+              "zh": "眼前每月省约 $50 公交费，但 MTA 每年 $7.5 亿+ 逃票与免费黑洞立刻通过 0.375% 消费税附加和工资移动税从你身上扣回。"
+            },
+            "long": {
+              "en": "Within 3–5 years, ZIP-code auto/home premiums, 2.5x ER health markups, and ConEd SBC surcharges drain an extra +$3,600 to +$5,400/yr out of your ${{income}} salary—while ALDI closes self-checkout and local schools drop math standards.",
+              "zh": "3–5 年内，同邮编车险/房屋险、医院 2.5 倍商业医保加价与电费 SBC 附加费每年从你 ${{income}} 年薪中额外抽走 +$3,600 至 +$5,400；ALDI 关闭自助结账，公立学校取消数学硬性考核。"
+            },
+            "future": {
+              "en": "Over 10–20 years, $36T+ debt monetization erodes your 401(k) purchasing power, unequal courts breed extra-judicial street retaliation, and your kids face both higher taxes and degraded career competitiveness.",
+              "zh": "10–20 年后，美债破 $36 万亿引发的通胀持续稀释你的 401(k) 养老金；违宪司法双标逼出不可控的街头私力救济；下一代既要背负天价国债，又面临教育放水带来的竞争力滑坡。"
+            }
+          },
+          "optB": {
+            "title": {
+              "en": "Vote to \"End Marriage Penalty, Enforce Broken-Windows Law & Cap Interstate Transfers\"",
+              "zh": "投给“消除税法婚姻惩罚、破窗严打犯罪与封顶跨州转移支付”"
+            },
+            "desc": {
+              "en": "Protects intact working families with childcare tax credits, restores street deterrence, and stops interstate fiscal bleeding.",
+              "zh": "用托儿税收抵免保护完整双职工家庭，恢复街头与地铁严厉执法，斩断跨州转移支付黑洞。"
+            },
+            "short": {
+              "en": "Stops fare evasion ($750M/yr leak) and blocks new utility SBC bad-debt pass-throughs, immediately stabilizing monthly bills.",
+              "zh": "堵住每年 $7.5 亿逃票黑洞并叫停水电 SBC 坏账新转嫁，月度刚性账单立刻止涨回稳。"
+            },
+            "long": {
+              "en": "Within 3–5 years, lower street theft and ER trauma cut your auto, home, and health premiums by -$2,400 to -$3,800/yr, while childcare tax credits restore thousands to your ${{income}} family budget.",
+              "zh": "3–5 年内，街头盗窃与急诊创伤大幅减少，让你的车险、房屋险与医保保费每年回落 -$2,400 至 -$3,800，托儿税收抵免为你 ${{income}} 的家庭预算抢回数千美元。"
+            },
+            "future": {
+              "en": "Over 10–20 years, Equal Protection under the Constitution is restored, public safety prevents tragedies like Jackie Liang's, schools rebuild STEM rigor, and your 401(k) grows in a sound-money economy.",
+              "zh": "10–20 年后，宪法“法律平等保护”重新稳固，可靠法治避免梁杰财式悲剧重演，学校重建数理硬实力，你的 401(k) 养老金在低通胀、高生产率经济中实现真实增值。"
+            }
+          }
+        },
+        "trucker": {
+          "id": "trucker",
+          "icon": "🌴",
+          "name": {
+            "en": "Florida / Texas Taxpayer & Relocator (Zero State Income Tax)",
+            "zh": "佛州 / 德州纳税人与跨州搬迁者 (免州所得税 · 依然被联邦抽血)"
+          },
+          "defaultIncome": 110000,
+          "hasVote": true,
+          "calcParams": {
+            "taxRate": 0.21,
+            "subsidyRule": null,
+            "hiddenRule": {
+              "base": 4800
+            }
+          },
+          "cliffAlert": {
+            "above": {
+              "en": "🌴 Florida Illusion Alert: Even with $0 state income tax in Florida, at ${{income}}/yr you send ~${{tax}}/yr to the IRS—and Washington routes $192B/yr in open-ended Medicaid FMAP & grants to NY & CA, funding the broken NYC system that killed Jackie Liang.",
+              "zh": "🌴 佛州自由幻觉警报：哪怕佛州 0% 州所得税，年薪 ${{income}} 每年仍向华盛顿缴纳 ~${{tax}} 联邦税——而联邦每年向纽约和加州拨付 $1,920 亿无上限白卡与庇护补助，直接供养了导致梁杰财遇害的那套失灵体制！"
+            }
+          },
+          "optA": {
+            "title": {
+              "en": "Ignore National Transfers (\"I Moved to Florida, NYC Is Not My Problem\")",
+              "zh": "认为“我已搬到佛州，纽约加州的事与我无关”"
+            },
+            "desc": {
+              "en": "Assumes state borders protect your wallet while Congress keeps open-ended federal matching grants and $36T+ borrowing wide open.",
+              "zh": "以为州界能隔绝低效，任由国会继续保持无上限联邦白卡配套与破 $36 万亿发债。"
+            },
+            "short": {
+              "en": "Your IRS withholding continues underwriting NY's $74B/yr federal grant inflow and million-dollar juvenile detention bills.",
+              "zh": "你的佛州 IRS 联邦税单继续源源不断输往纽约的 $740 亿联邦拨款池，替百万级少年矫正与庇护酒店买单。"
+            },
+            "long": {
+              "en": "Within 3–5 years, $36T+ federal debt monetization and national insurance/reinsurance pools drive up Florida groceries, property insurance, and interest rates against your ${{income}} income.",
+              "zh": "3–5 年内，突破 $36 万亿的美债印钞与全国再保险池推高佛州物价、房屋险与利率，持续侵蚀你 ${{income}} 的实际购买力。"
+            },
+            "future": {
+              "en": "Over 10–20 years, sovereign debt inflation erodes your 401(k) nationwide while unchecked interstate bleeding bankrupts the federal treasury.",
+              "zh": "10–20 年后，主权债务通胀无差别稀释全美每一份 401(k) 养老金，跨州吸血最终拖垮整个联邦资产负债表。"
+            }
+          },
+          "optB": {
+            "title": {
+              "en": "Demand Congress Cap Interstate Transfers & Restore 10th Amendment Federalism",
+              "zh": "要求国会封顶跨州转移支付、回归宪法第 10 修正案自负盈亏"
+            },
+            "desc": {
+              "en": "Replaces open-ended 50%–90% Medicaid FMAP matching with fixed per-capita Block Grants so spendthrift states pay their own bills.",
+              "zh": "废除 50%–90% 无上限白卡配套报销，改为固定人均整笔拨款（Block Grants），谁花钱谁自己买单。"
+            },
+            "short": {
+              "en": "Cuts off the federal blank check that lets NY & CA export their welfare, shelter, and juvenile justice deficits onto Florida taxpayers.",
+              "zh": "直接切断让纽约与加州把福利、庇护所与百万级少年矫正黑洞转嫁给佛州纳税人的联邦空白支票。"
+            },
+            "long": {
+              "en": "Within 3–5 years, reduced federal deficits cool inflation and interest rates, preserving +$3,500–$5,000/yr in real purchasing power on your ${{income}} Florida income.",
+              "zh": "3–5 年内，联邦赤字收窄显著压低全国通胀与利率，每年为你 ${{income}} 的佛州收入实打实留住 +$3,500–$5,000 真实购买力。"
+            },
+            "future": {
+              "en": "Over 10–20 years, spendthrift states are forced to reform crime and welfare to survive, protecting sound money and true constitutional liberty across all 50 states.",
+              "zh": "10–20 年后，高福利败家子州被迫在市场与选民压力下整顿治安与福利，全美 50 个州重获健全货币与真正的宪政自由。"
+            }
+          }
+        }
+      },
+      "badge": {
+        "en": "ROLE & INCOME VOTER SIMULATOR",
+        "zh": "角色与年收入选票推演模拟"
+      },
+      "title": {
+        "en": "Put Yourself in the Ledger: Select Your Role & Annual Income",
+        "zh": "代入你的真实处境：选择身份角色与估计年收入"
+      },
+      "subtitle": {
+        "en": "Choose a real-world role, drag the annual income slider to match your household, and cast your vote (or use your voice if disenfranchised) to see exact short-term, long-term, and 20-year consequences.",
+        "zh": "选择你的社会角色、拖动年收入滑块匹配家庭情况，投出你的选票（或以无投票权纳税人身份发声），立即查看短期、长期与未来 20 年的连锁后果。"
+      },
+      "slider": {
+        "min": 15000,
+        "max": 450000,
+        "step": 5000,
+        "ticks": [
+          {
+            "en": "$15k (Subsidy Zone)",
+            "zh": "$15k (补贴区)"
+          },
+          {
+            "en": "$45k (Benefit Cliff)",
+            "zh": "$45k (福利悬崖)"
+          },
+          {
+            "en": "$120k (Middle Class)",
+            "zh": "$120k (中产家庭)"
+          },
+          {
+            "en": "$250k (High Earner)",
+            "zh": "$250k (高薪专业)"
+          },
+          {
+            "en": "$450k+ (Top 1% Base)",
+            "zh": "$450k+ (前1%税基)"
+          }
+        ]
+      }
+    }
+  ],
+  "shareCard": {
+    "title": {
+      "en": "How You Funded the Murdering of Jackie Liang in NYC From Florida",
+      "zh": "佛州纳税人如何远程供养纽约地铁谋杀案（Jackie Liang）"
+    },
+    "bullets": [
+      {
+        "label": {
+          "en": "1. How Florida Taxpayers Fund NYC's System",
+          "zh": "1. 佛州纳税人如何远程供养纽约低效体制"
+        },
+        "text": {
+          "en": "Even if you fled to zero-state-tax Florida, Floridians send $280B+/yr to the IRS. Because Congress left federal Medicaid FMAP matching (50%–90%) and DHS/HUD grants uncapped, NY & CA siphon ~$192B/yr out of Washington—underwriting the welfare, shelter, and no-consequence pipeline behind the Nov 2026 Brooklyn D-train murder of 11-hr/day Cantonese chef Jackie (Jiecai) Liang.",
+          "zh": "即便你搬到免州税的佛罗里达，佛州人每年仍向华盛顿缴纳超 $2,800 亿联邦税。由于国会长期对联邦 Medicaid 配套报销（50%–90%）与 DHS/HUD 拨款不设封顶，纽约与加州每年从华盛顿抽走约 $1,920 亿——直接供养了导致日干 11 小时厨师梁杰财（Jackie Liang）在布鲁克林 D 线地铁遇害的福利依赖与犯罪零成本体制。"
+        }
+      },
+      {
+        "label": {
+          "en": "2. Millions Spent on Suspects vs. $0 for Victim",
+          "zh": "2. 嫌犯消耗数百万税金 vs 遗属零赔偿"
+        },
+        "text": {
+          "en": "Detaining the 12-year-old suspect in NYC Family Court costs $700k–$1M/yr ($1.05M–$1.5M for 18 mos) and the 17-year-old costs $556k/yr (118 compliant taxpayers' local taxes), plus free Public Defenders and $150k–$250k in trauma ICU costs shifted to commercial health plans—while the Chinese community had to donate $8M+ to save Jackie's mother, wife, and 11-year-old son.",
+          "zh": "12 岁嫌犯留家庭法院仅 18 个月耗资 $105万–$150万（年均 $70万–$100万），17 岁嫌犯年均 $55.6万（需 118 名高纳税市民全年市税供养），外加免费公辩律师与 $15万–$25万 创伤 ICU 转嫁商业医保；而受害者老母、妻子与 11 岁儿子却全靠同胞自发捐款 $800 万才得以活命。"
+        }
+      },
+      {
+        "label": {
+          "en": "3. Fallout Beyond Money — Constitutional Breach & National Security",
+          "zh": "3. 违宪司法逼出私力救济与国家安全危机"
+        },
+        "text": {
+          "en": "Selective courts violating the 14th Amendment's Equal Protection Clause breach the Lockean social contract—giving victims jurisprudential grounds for extra-judicial justice and unleashing vigilante and national security risks.",
+          "zh": "当司法背弃宪法第十四修正案“法律平等保护”、放纵施暴者却重罚合法自卫者，国家便单方面撕毁了洛克式社会契约，在法理上赋予受害者寻求“司法之外公平”的依据，带来不可控的私力救济与国家安全风险。"
+        }
+      },
+      {
+        "label": {
+          "en": "4. The Macro Boomerang Hits Every State",
+          "zh": "4. 宏观终局反噬全美每一个州"
+        },
+        "text": {
+          "en": "$2.3T–$2.9T/yr in US systemic bloat fuels $36T+ national debt and inflation that erodes everyone's 401(k) in Florida, Texas, and New York alike!",
+          "zh": "全美每年内耗烧掉 $2.3万亿–$2.9万亿，美债破 $36万亿，通胀稀释佛州、德州与纽约每一个人的 401(k) 养老金！"
+        }
+      }
+    ]
+  }
+}

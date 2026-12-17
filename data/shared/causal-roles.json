@@ -1,0 +1,361 @@
+{
+  "roles": [
+    {
+      "id": "middle",
+      "icon": "👨‍👩‍👧‍👦",
+      "name": {
+        "en": "Dual-Income Middle-Class Parents (2 Kids)",
+        "zh": "中产双职工父母 (带2娃 · 有房有车)"
+      },
+      "defaultIncome": 120000,
+      "hasVote": true,
+      "calcParams": {
+        "taxRate": 0.217,
+        "subsidyRule": {
+          "type": "linear-below",
+          "threshold": 28000,
+          "rate": 0.6
+        },
+        "hiddenRule": {
+          "base": 29700
+        }
+      },
+      "cliffAlert": {
+        "threshold": 30000,
+        "below": {
+          "en": "⚠️ Right on the Benefit Cliff: Earning $1 more here cancels thousands in childcare & tax credits.",
+          "zh": "⚠️ 正处于福利悬崖边缘：多赚一块钱就会触发数千美元托儿券与退税断崖取消。"
+        },
+        "above": {
+          "en": "📊 Above Benefit Cliffs: At ${{income}}/yr, you receive $0 in subsidies while paying full taxes, $24k market daycare, and ~$5,700/yr in hidden insurance & utility surcharges.",
+          "zh": "📊 已彻底跨过福利悬崖：年薪 ${{income}} 拿不到一分钱补贴，却要交全额重税、掏 $2.4万 市场全价托儿费，并承担 ~$5,700/年 四张账单隐形暗扣。"
+        }
+      },
+      "optA": {
+        "title": {
+          "en": "Vote for \"Free Buses, Expanded Single-Parent Handouts & Soft-on-Crime Bail\"",
+          "zh": "投给“免费公交、扩大无条件补贴与宽松保释”"
+        },
+        "desc": {
+          "en": "Feels compassionate and saves $2.90 on bus rides today without raising headline income tax rates.",
+          "zh": "口号听起来很有爱心，眼前坐公交省了 $2.90，且表面不加个人所得税率。"
+        },
+        "short": {
+          "en": "Save ~$50/mo on transit fares, but MTA's $750M+ deficit immediately flows into your 0.375% sales tax and payroll surcharges.",
+          "zh": "眼前每月省约 $50 公交费，但 MTA 每年 $7.5 亿+ 逃票与免费黑洞立刻通过 0.375% 消费税附加和工资移动税从你身上扣回。"
+        },
+        "long": {
+          "en": "Within 3–5 years, ZIP-code auto/home premiums, 2.5x ER health markups, and ConEd SBC surcharges drain an extra +$3,600 to +$5,400/yr out of your ${{income}} salary—while ALDI closes self-checkout and local schools drop math standards.",
+          "zh": "3–5 年内，同邮编车险/房屋险、医院 2.5 倍商业医保加价与电费 SBC 附加费每年从你 ${{income}} 年薪中额外抽走 +$3,600 至 +$5,400；ALDI 关闭自助结账，公立学校取消数学硬性考核。"
+        },
+        "future": {
+          "en": "Over 10–20 years, $36T+ debt monetization erodes your 401(k) purchasing power, unequal courts breed extra-judicial street retaliation, and your kids face both higher taxes and degraded career competitiveness.",
+          "zh": "10–20 年后，美债破 $36 万亿引发的通胀持续稀释你的 401(k) 养老金；违宪司法双标逼出不可控的街头私力救济；下一代既要背负天价国债，又面临教育放水带来的竞争力滑坡。"
+        }
+      },
+      "optB": {
+        "title": {
+          "en": "Vote to \"End Marriage Penalty, Enforce Broken-Windows Law & Audit Monopolies\"",
+          "zh": "投给“消除税法婚姻惩罚、破窗严打犯罪与审计垄断加价”"
+        },
+        "desc": {
+          "en": "Protects intact working families with childcare tax credits, restores street deterrence, and penalizes utility/hospital overcharges.",
+          "zh": "用托儿税收抵免保护完整双职工家庭，恢复街头与地铁严厉执法，重罚水电与医院黑箱转嫁。"
+        },
+        "short": {
+          "en": "Stops fare evasion ($750M/yr leak) and blocks new utility SBC bad-debt pass-throughs, immediately stabilizing monthly bills.",
+          "zh": "堵住每年 $7.5 亿逃票黑洞并叫停水电 SBC 坏账新转嫁，月度刚性账单立刻止涨回稳。"
+        },
+        "long": {
+          "en": "Within 3–5 years, lower street theft and ER trauma cut your auto, home, and health premiums by -$2,400 to -$3,800/yr, while childcare tax credits restore thousands to your ${{income}} family budget.",
+          "zh": "3–5 年内，街头盗窃与急诊创伤大幅减少，让你的车险、房屋险与医保保费每年回落 -$2,400 至 -$3,800，托儿税收抵免为你 ${{income}} 的家庭预算抢回数千美元。"
+        },
+        "future": {
+          "en": "Over 10–20 years, Equal Protection under the Constitution is restored, public safety prevents vigilantism, schools rebuild STEM rigor, and your 401(k) grows in a sound-money economy.",
+          "zh": "10–20 年后，宪法“法律平等保护”重新稳固，可靠法治消弭私力救济风险，学校重建数理硬实力，你的 401(k) 养老金在低通胀、高生产率经济中实现真实增值。"
+        }
+      }
+    },
+    {
+      "id": "smb",
+      "icon": "🍜",
+      "name": {
+        "en": "Small Business Owner (Restaurant / Salon / Retail)",
+        "zh": "Small Business Owner (餐馆 / 美甲店 / 实体零售老板)"
+      },
+      "defaultIncome": 95000,
+      "hasVote": true,
+      "calcParams": {
+        "taxRate": 0.25,
+        "subsidyRule": null,
+        "hiddenRule": {
+          "base": 6200,
+          "rate": 0.08
+        }
+      },
+      "cliffAlert": {
+        "above": {
+          "en": "🏪 Thin 5%–10% Margin Reality: At ${{income}}/yr net owner draw, a single $5 shoplifting brawl or slip-and-fall lawsuit ($20k–$30k defense) plus 20%+ BOP insurance hikes wipes out an entire year's profit.",
+          "zh": "🏪 5%–10% 微薄利润现实：在 ${{income}}/年 税前利润下，一桩 $5 逃单冲突或门店滑倒诉讼（律师费 $2万–$3万）叠加 20%+ 商业保费暴涨，就能抹平一整年辛苦利润。"
+        }
+      },
+      "optA": {
+        "title": {
+          "en": "Vote for \"High Felony Theft Thresholds, Lax Bail & Strict Employer Mandates\"",
+          "zh": "投给“抬高盗窃重罪线、宽松保释与层层合规加码”"
+        },
+        "desc": {
+          "en": "Ignores storefront crime while piling new administrative fees and litigation exposure onto small shops.",
+          "zh": "纵容沿街零元购与赖账，同时给小商户层层加码合规成本与诉讼风险。"
+        },
+        "short": {
+          "en": "Shoplifting and dine-and-dash become penalty-free; self-defending shopkeepers face arrest while instigators get free Public Defenders.",
+          "zh": "零元购与吃霸王餐零惩罚；店主若被迫自卫反面临优先逮捕，挑衅者却享受免费公辩律师。"
+        },
+        "long": {
+          "en": "Within 3–5 years, commercial BOP insurance, workers' comp, and security costs wipe out 40%–60% of your ${{income}} net income—just like the 2018 Brooklyn salon that lost $30k+ over a $5 dispute.",
+          "zh": "3–5 年内，商业综合险（BOP）、劳工险与安保律师费吞噬你 ${{income}} 净收入的 40%–60%——重演 2018 布鲁克林美甲店因 $5 逃单反亏 $3 万+ 的惨剧。"
+        },
+        "future": {
+          "en": "Over 10–20 years, commercial corridors hollow out into boarded-up storefronts, forcing honest entrepreneurs to shut down or flee.",
+          "zh": "10–20 年后，社区商业街沦为木板封窗的空心荒漠，守法小老板被迫关店离场。"
+        }
+      },
+      "optB": {
+        "title": {
+          "en": "Vote for \"Zero-Tolerance Retail Theft, Self-Defense Protection & Tort Reform\"",
+          "zh": "投给“零容忍打击零元购、保护正当防卫与遏制滥诉”"
+        },
+        "desc": {
+          "en": "Prosecutes repeat shoplifters, protects shopkeepers' property rights, and caps frivolous premises-liability lawsuits.",
+          "zh": "严惩惯犯盗窃与逃单，保护商户合法自卫与财产权，遏制天价侵权滥诉。"
+        },
+        "short": {
+          "en": "Immediate drop in storefront shoplifting and disorderly loitering; police protect taxpaying shops instead of cuffing owners.",
+          "zh": "沿街盗窃与恶意闹事显著减少，警方回归保护纳税商户本职，不再出现自卫店主反被铐的荒诞执法。"
+        },
+        "long": {
+          "en": "Within 3–5 years, commercial BOP insurance stabilizes, saving $3,500–$6,000/yr on your ${{income}} business and allowing safe late-evening operating hours.",
+          "zh": "3–5 年内，商业保费与诉讼风险大幅回落，每年为你 ${{income}} 的生意省下 $3,500–$6,000，晚间黄金营业时段安全恢复。"
+        },
+        "future": {
+          "en": "Over 10–20 years, thriving Main Streets create local jobs, build generational family equity, and anchor safe neighborhoods.",
+          "zh": "10–20 年后，繁荣的社区商业街创造本地就业、积累家族资产，成为安全社区的压舱石。"
+        }
+      }
+    },
+    {
+      "id": "immigrant",
+      "icon": "🎓",
+      "name": {
+        "en": "High-Skilled Immigrant / PhD & Engineer (H-1B / Green Card Backlog)",
+        "zh": "高技能移民 / 工程师与科研人员 (H-1B / 绿卡排期中 · 无投票权)"
+      },
+      "defaultIncome": 155000,
+      "hasVote": false,
+      "calcParams": {
+        "taxRate": 0.285,
+        "subsidyRule": null,
+        "hiddenRule": {
+          "base": 5400
+        }
+      },
+      "cliffAlert": {
+        "above": {
+          "en": "🇺🇸 TAXATION WITHOUT REPRESENTATION: At ${{income}}/yr, you pay ~${{tax}}/yr in full taxes to fund city shelters and welfare—with $0 benefit access and ZERO voting rights, while facing H-1B fraud and dogmatic ICE detentions.",
+          "zh": "🇺🇸 现代版“无代表不纳税”：年薪 ${{income}} 每年全额缴纳 ~${{tax}} 重税供养城市庇护所与福利池——却拿不到一分钱福利、没有一张选票，还要面对 H-1B 欺诈与教条执法风险。"
+        }
+      },
+      "optA": {
+        "title": {
+          "en": "Stay Silent & \"Just Sweep Your Own Doorstep\" (Do Not Share Your Ledger)",
+          "zh": "选择沉默、“各扫门前雪”（不向公民亲友揭示真相）"
+        },
+        "desc": {
+          "en": "Keep your head down, pay full taxes silently, and assume politics won't affect your lab or tech job.",
+          "zh": "埋头写代码做实验、默默交全税，以为政治与司法滞后不会落到自己头上。"
+        },
+        "short": {
+          "en": "You continue paying tens of thousands in taxes with zero representation while outsourcing firms game H-1B lotteries.",
+          "zh": "继续默默缴纳数万美元全税供养低效系统，眼睁睁看着外包公司用欺诈手段霸占 H-1B 抽签配额。"
+        },
+        "long": {
+          "en": "Within 3–5 years, 35-year-old visa backlogs keep your career frozen; dogmatic enforcement can detain even law-abiding MIT/Princeton PhDs over decade-old court backlogs while street crime hikes your rent and insurance.",
+          "zh": "3–5 年内，35 年未改的旧移民法与十年绿卡排期锁死职业发展；机械教条执法甚至能让 MIT/普林斯顿博士生因十年行政积压在机场被铐走，街头治安恶化继续推高你的房租与保费。"
+        },
+        "future": {
+          "en": "Over 10–20 years, top STEM talent is driven away while unvetted border inflows and debt inflation weaken the very country you came to build.",
+          "zh": "10–20 年后，顶尖理工科创造者被逆向淘汰逼走，而未受审查的边境涌入与债务通胀不断削弱你原本向往的创新沃土。"
+        }
+      },
+      "optB": {
+        "title": {
+          "en": "Use Your Voice & Data: Educate Citizen Friends, Colleagues & Lawmakers",
+          "zh": "用真实税单与数据发声：唤醒身边的公民亲友、同事与议员"
+        },
+        "desc": {
+          "en": "Share this forensic ledger with voting citizens—exposing Taxation Without Representation, H-1B fraud, and merit-based reform.",
+          "zh": "把你的真实税单与因果链条传递给有投票权的公民亲友与社区，推动废除抽签欺诈与保护合法创造者。"
+        },
+        "short": {
+          "en": "Turns your silent tax receipt into undeniable proof for citizen voters—breaking the illusion that immigrants are welfare takers.",
+          "zh": "把你沉默的税单变成摆在公民选民面前的铁证——彻底打破“移民都在吃福利”的刻板偏见。"
+        },
+        "long": {
+          "en": "Within 3–5 years, citizen voter pressure forces weighted wage-based H-1B selection, clears court backlogs so PhDs aren't cuffed at airports, and cuts the hidden bill taxes draining your ${{income}} paycheck.",
+          "zh": "3–5 年内，公民选民压力推动 H-1B 按薪资加权杜绝欺诈、清理法庭积压避免博士生遭教条羁押，同时削减你 ${{income}} 工资单上的隐性账单抽血。"
+        },
+        "future": {
+          "en": "Over 10–20 years, America restores its founding meritocratic magnet—rewarding builders who grasp objective laws and create real value.",
+          "zh": "10–20 年后，美国重建“唯才是举、依法保护创造者”的立国磁铁效应，让真正理解客观规律、靠双手创造价值的人赢得尊严与公民权利。"
+        }
+      }
+    },
+    {
+      "id": "trucker",
+      "icon": "🚛",
+      "name": {
+        "en": "Swing-State Trucker / Farmer (Diesel-Dependent)",
+        "zh": "摇摆州卡车司机 / 农场主 (柴油刚需族)"
+      },
+      "defaultIncome": 85000,
+      "hasVote": true,
+      "calcParams": {
+        "taxRate": 0.19,
+        "subsidyRule": null,
+        "hiddenRule": {
+          "base": 4600
+        }
+      },
+      "cliffAlert": {
+        "above": {
+          "en": "⛽ Salience Trap Alert: Seeing diesel spike to $6.59/gal right before an election hurts at the pump—but voting for debt-funded handouts triggers multi-year inflation and +$2,500/yr commercial truck insurance hikes.",
+          "zh": "⛽ 显著性偏差警报：选前看到柴油冲上 $6.59/加仑痛感极强——但如果因此情绪化投票支持举债印钞发补贴，选后油价自然回落，你却要背上数年高通胀与每年 +$2,500 商用车险暴涨。"
+        }
+      },
+      "optA": {
+        "title": {
+          "en": "Vote Emotionally for \"Debt-Funded Fuel Stimulus Checks & Price Controls\"",
+          "zh": "情绪化投票给“举债印钞发油价补贴支票与价格管制”"
+        },
+        "desc": {
+          "en": "Reacts to a 2-week pre-election diesel spike by opening the deficit printing floodgates.",
+          "zh": "盯着选前两周的柴油涨价屏幕，投出重新打开赤字印钞大闸的一票。"
+        },
+        "short": {
+          "en": "Crude oil cools naturally 2 weeks after Election Day anyway—while your stimulus vote injects fresh deficit money into the economy.",
+          "zh": "选后两周国际油价本就会自然回落，而你投出的印钞补贴支票却往市场里注入了新的赤字货币。"
+        },
+        "long": {
+          "en": "Within 3–5 years, sticky inflation and billboard tort lawsuits hike commercial truck insurance, parts, and health plans by +$4,500/yr against your ${{income}} haulage income.",
+          "zh": "3–5 年内，粘性通胀与天价车祸律师诉讼让你的商用卡车险、零配件与家庭医保每年多涨 +$4,500，严重侵蚀 ${{income}} 货运收入。"
+        },
+        "future": {
+          "en": "Over 10–20 years, $36T+ debt and hollowed domestic manufacturing shrink freight volumes and erode your retirement savings.",
+          "zh": "10–20 年后，美债破 $36 万亿与本土制造业萎缩导致货运需求下滑，退休储蓄购买力大幅缩水。"
+        }
+      },
+      "optB": {
+        "title": {
+          "en": "Vote for \"Domestic Energy Permitting, Tort Reform & Fiscal Discipline\"",
+          "zh": "投给“松绑本土能源审批、遏制车祸滥诉与财政纪律”"
+        },
+        "desc": {
+          "en": "Looks past 2-week pump noise to cut structural diesel costs, commercial insurance lawsuits, and deficit inflation.",
+          "zh": "不被两周的油价波动带节奏，从源头降低能源审批成本、遏制天价车祸诉讼与赤字通胀。"
+        },
+        "short": {
+          "en": "Expands domestic refining and pipeline supply without printing inflationary deficit checks.",
+          "zh": "在不印钞制造通胀的前提下扩大本土炼油与管道供给，稳定长期柴油成本。"
+        },
+        "long": {
+          "en": "Within 3–5 years, tort reform reins in nuclear truck verdicts and lowers commercial insurance & parts inflation, saving +$3,200/yr on your ${{income}} income.",
+          "zh": "3–5 年内，遏制天价车祸滥诉显著压低商用车险与零配件涨幅，每年为你 ${{income}} 的收入实打实留住 +$3,200。"
+        },
+        "future": {
+          "en": "Over 10–20 years, revived domestic energy and manufacturing keep freight corridors booming and protect sound-money savings.",
+          "zh": "10–20 年后，本土能源与实体制造业复苏带来持续货运订单，守住辛勤劳动攒下的真金白银。"
+        }
+      }
+    },
+    {
+      "id": "single",
+      "icon": "🧾",
+      "name": {
+        "en": "Low-Income Single Parent (2 Kids · Benefit Cliff Test)",
+        "zh": "低收入单亲家长 (带2娃 · 福利悬崖真实体验)"
+      },
+      "defaultIncome": 15000,
+      "hasVote": true,
+      "calcParams": {
+        "taxRate": 0.0765,
+        "subsidyRule": {
+          "type": "cliff-taper",
+          "fullMax": 20000,
+          "fullAmount": 85000,
+          "taperEnd": 45000,
+          "taperSlope": 3.1
+        },
+        "hiddenRule": {
+          "base": 14000,
+          "exemptBelow": 25000
+        }
+      },
+      "cliffAlert": {
+        "threshold": 22000,
+        "below": {
+          "en": "🔄 Inside the Subsidy Zone: At ${{income}}/yr, EITC refunds, free childcare vouchers, SNAP, rent vouchers, and Medicaid total ~$85,000/yr—try dragging the slider to $45,000 to see the Benefit Cliff!",
+          "zh": "🔄 处于全套补贴区：年收入 ${{income}} 时，EITC 退税、免费托儿券、食品券、租金券与白卡合计约 $85,000/年——试着把滑块向右拖到 $45,000，亲眼见证“福利悬崖”暴跌！"
+        },
+        "above": {
+          "en": "📉 Benefit Cliff Hit! At ${{income}}/yr, working harder stripped away your free childcare, rent, and tax credits—leaving you with LESS total resources than earning $15,000!",
+          "zh": "📉 触发福利悬崖！年收入涨到 ${{income}} 后，努力工作反而取消了免费托儿券、租金券与退税——实际可用总资源比只赚 $15,000 时还要少！"
+        }
+      },
+      "optA": {
+        "title": {
+          "en": "Vote to \"Keep Unconditional Handouts & Soft School/Street Discipline\"",
+          "zh": "投给“维持无条件福利悬崖与校园/街头宽松管教”"
+        },
+        "desc": {
+          "en": "Maximizes short-term benefit checks while trapping families below the $25k earnings ceiling.",
+          "zh": "保住眼前的最高补贴支票，但把家庭死死锁在 $2.5 万收入天花板之下。"
+        },
+        "short": {
+          "en": "Keeps maximum monthly vouchers intact today, discouraging full-time career advancement or marriage.",
+          "zh": "眼前保住全额月度补贴券，但一旦全职升职或合法结婚就会立刻触发断崖惩罚。"
+        },
+        "long": {
+          "en": "Within 3–5 years, shoplifting closes neighborhood pharmacies/grocers (creating food deserts), failing schools drop math/reading rigor, and kids grow up exposed to street gangs and violence.",
+          "zh": "3–5 年内，零元购逼关社区平价药店与超市（形成食物荒漠），公立学校取消数理阅读硬考，孩子在缺乏纪律与榜样的街区面临帮派与暴力风险。"
+        },
+        "future": {
+          "en": "Over 10–20 years, handout dependency robs the next generation of the healthy loop (Grasp Reality ➔ Create Value ➔ Earn Respect), perpetuating generational poverty and existential emptiness.",
+          "zh": "10–20 年后，福利依赖剥夺了下一代“认识客观规律 ➔ 努力创造价值 ➔ 赢得世界承认与尊重”的健康心理闭环，将家庭困在代际贫穷与精神空虚之中。"
+        }
+      },
+      "optB": {
+        "title": {
+          "en": "Vote to \"Smooth the Benefit Cliff, Reward Work & Restore School Rigor\"",
+          "zh": "投给“平滑福利悬崖、奖励劳动向上流动与重建学校纪律”"
+        },
+        "desc": {
+          "en": "Replaces abrupt benefit cliffs with gradual phase-outs so working more always increases family income, while restoring safe schools.",
+          "zh": "取消一刀切“福利悬崖”，让多劳多得永远增加家庭净收入，同时重建安全严谨的公立学校。"
+        },
+        "short": {
+          "en": "Eliminates the cliff penalty—taking a full-time raise or building an intact two-parent home no longer triggers sudden voucher loss.",
+          "zh": "消除断崖惩罚——全职加薪或组建完整双亲家庭不再触发补贴瞬间清零。"
+        },
+        "long": {
+          "en": "Within 3–5 years, safe neighborhood stores stay open, schools restore core math/reading standards, and parents build real career equity without fear of losing childcare.",
+          "zh": "3–5 年内，社区平价商店与药房安全营业，学校恢复数学与阅读硬实力，家长无需担心失去托儿支持而放心追求高薪职业。"
+        },
+        "future": {
+          "en": "Over 10–20 years, children experience the dignity of creating value, breaking generational dependency and achieving true upward mobility.",
+          "zh": "10–20 年后，下一代在“认识规律、努力创造、赢得尊重”的健康闭环中成长，彻底打破代际依赖，实现真正的阶层跃迁。"
+        }
+      }
+    }
+  ]
+}

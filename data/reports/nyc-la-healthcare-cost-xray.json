@@ -1,0 +1,1213 @@
+{
+  "id": "nyc-la-healthcare-cost-xray",
+  "meta": {
+    "version": "2026.1",
+    "updatedAt": "2026-12-16",
+    "llmSources": "NYS Comptroller Health Report, KFF Employer Health Benefits Survey, CMS National Health Expenditure, NYS DOH / CA DHCS Medi-Cal Birth Shares, RAND Hospital Price Transparency"
+  },
+  "theme": {
+    "accent": "rose",
+    "icon": "🏥"
+  },
+  "badge": {
+    "en": "STAR-SHAPE PARALLEL DRAIN X-RAY",
+    "zh": "星形并行医保抽血解剖"
+  },
+  "title": {
+    "en": "NYC & LA HEALTHCARE COST X-RAY: WHERE DID THE MONEY GO?",
+    "zh": "NYC & LA 医保账单解剖室：钱都去哪里了？"
+  },
+  "footerNote": {
+    "en": "Primary Sources: NYS Comptroller · KFF Employer Health Survey · CMS · RAND Hospital Pricing · NYS DOH · CA DHCS Medi-Cal",
+    "zh": "官方权威数据源：纽约州主计长 · KFF 雇主医保调查 · CMS · RAND 医院定价 · NYS DOH · 加州 DHCS Medi-Cal"
+  },
+  "views": {
+    "default": "nyc",
+    "options": [
+      {
+        "id": "nyc",
+        "label": {
+          "en": "🗽 New York City (NYC)",
+          "zh": "🗽 纽约市 (NYC)"
+        }
+      },
+      {
+        "id": "la",
+        "label": {
+          "en": "🌴 Los Angeles (LA)",
+          "zh": "🌴 洛杉矶 (LA)"
+        }
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "showViewSwitcher": true,
+      "headline": {
+        "en": "Why Do NYC & LA Families Pay $28,000/Yr in Health Premiums—Yet Still Pay $49 for a $5 Glucose Test?",
+        "zh": "为什么 NYC 和 LA 家庭每年交 $28,000 医保费，测个 $5 成本的血糖还要自付 $49？"
+      },
+      "sub": {
+        "en": "Healthcare drains do not happen one by one—they siphon your paycheck simultaneously in parallel. Inspect the Star-Shape Radial Diagram below to see how administrative coding, single-parent maternity/contraceptive tech, street-violence trauma ICU care, hospital monopolies, and PBM/vision traps leave only ~34% for frontline doctors.",
+        "zh": "医保抽血不是单线发生的，而是六大黑洞同时并行吸干你的工资单！点击下方星形放射图，看清行政编码、单亲孕产与避孕技术替代自律、高价创伤急救掩盖暴力死亡率、医院垄断以及 PBM/眼镜闭环如何吞噬 66% 资金，仅留约 34% 给一线医生。"
+      }
+    },
+    {
+      "type": "radial-xray",
+      "defaultRayId": "maternity",
+      "hint": {
+        "en": "CLICK ANY PARALLEL RAY CARD BELOW TO INSPECT VERIFIED NUMBERS & COST-SHIFTING TRACES 👇",
+        "zh": "点击下方任意一条放射管道，立即拆解硬核数据、成本转嫁链与官方出处 👇"
+      },
+      "resetLabel": {
+        "en": "Show All 6 Rays",
+        "zh": "显示全部 6 条管道"
+      },
+      "hub": {
+        "top": {
+          "en": "100% HEALTH DOLLAR POOL",
+          "zh": "100% 医保与住院资金池"
+        },
+        "mid": {
+          "en": "$28,000 / Yr",
+          "zh": "$28,000 / 年"
+        },
+        "sub": {
+          "en": "Family Plan + $60k Stay",
+          "zh": "家庭团险 + $6万住院"
+        },
+        "bot": {
+          "en": "6 PARALLEL DRAINS",
+          "zh": "六大并行吸金管道"
+        }
+      },
+      "geometry": [
+        {
+          "id": "admin",
+          "stroke": "#a855f7",
+          "fill": "#1e1530",
+          "tagFill": "#d8b4fe",
+          "bodyFill": "#e9d5ff",
+          "statFill": "#c084fc",
+          "line": [
+            550,
+            310,
+            215,
+            125,
+            5
+          ],
+          "rect": [
+            25,
+            42,
+            330,
+            122
+          ],
+          "pct": 25
+        },
+        {
+          "id": "maternity",
+          "stroke": "#ec4899",
+          "fill": "#2a1226",
+          "tagFill": "#f9a8d4",
+          "bodyFill": "#fbcfe8",
+          "statFill": "#f472b6",
+          "line": [
+            550,
+            310,
+            885,
+            125,
+            5
+          ],
+          "rect": [
+            745,
+            42,
+            330,
+            122
+          ],
+          "pct": 15
+        },
+        {
+          "id": "violence",
+          "stroke": "#ef4444",
+          "fill": "#2b1117",
+          "tagFill": "#fca5a5",
+          "bodyFill": "#fecaca",
+          "statFill": "#f87171",
+          "line": [
+            550,
+            310,
+            885,
+            495,
+            5
+          ],
+          "rect": [
+            745,
+            456,
+            330,
+            122
+          ],
+          "pct": 10
+        },
+        {
+          "id": "monopoly",
+          "stroke": "#f59e0b",
+          "fill": "#291d0e",
+          "tagFill": "#fde68a",
+          "bodyFill": "#fef3c7",
+          "statFill": "#fbbf24",
+          "line": [
+            550,
+            310,
+            215,
+            495,
+            5
+          ],
+          "rect": [
+            25,
+            456,
+            330,
+            122
+          ],
+          "pct": 10
+        },
+        {
+          "id": "pbm",
+          "stroke": "#f97316",
+          "fill": "#2a160c",
+          "tagFill": "#fdba74",
+          "bodyFill": "#ffedd5",
+          "statFill": "#fb923c",
+          "line": [
+            550,
+            225,
+            550,
+            145,
+            4.5
+          ],
+          "rect": [
+            390,
+            18,
+            320,
+            114
+          ],
+          "pct": 6
+        },
+        {
+          "id": "clinical",
+          "stroke": "#10b981",
+          "fill": "#0c261d",
+          "tagFill": "#6ee7b7",
+          "bodyFill": "#d1fae5",
+          "statFill": "#34d399",
+          "line": [
+            550,
+            395,
+            550,
+            475,
+            6
+          ],
+          "rect": [
+            390,
+            486,
+            320,
+            114
+          ],
+          "pct": 34
+        }
+      ],
+      "rays": {
+        "admin": {
+          "stage": "RAY 1 · CODING & ADMINISTRATIVE BUREAUCRACY (~25%)",
+          "title": {
+            "en": "Billing Bureaucracy & Coding Traps: Why a $5 Glucose Test Costs You $49 Out-of-Pocket",
+            "zh": "天价行政编码内耗：为什么公司和自己交了数千保费，测个血糖还要自付 $49？"
+          },
+          "svgLabel": {
+            "tag": {
+              "en": "RAY 1 · CODING & ADMIN (~25%)",
+              "zh": "黑洞 1 · 编码官僚与拒赔扯皮 (~25%)"
+            },
+            "title": {
+              "en": "Billing Bureaucracy & Denials",
+              "zh": "天价账单编码员与拒赔博弈"
+            },
+            "line1": {
+              "en": "• 25%–30% burned on CPT coders & audits",
+              "zh": "• 25%–30% 医保费烧在非医疗行政内耗"
+            },
+            "line2": {
+              "en": "• 1 'diagnostic' word = $49 glucose copay",
+              "zh": "• 病历多写一字 ➔ $5血糖自付 $49"
+            },
+            "stat": {
+              "en": "▶ ~$1 Trillion/Yr US Admin Overhead",
+              "zh": "▶ 全美每年纯行政浪费约 $1 万亿美元"
+            }
+          },
+          "views": {
+            "nyc": {
+              "nums": {
+                "en": [
+                  "25%–30% Pure Administrative Overhead: U.S. hospitals and insurers employ armies of CPT coders, prior-authorization reviewers, and compliance staff—burning ~$1 Trillion/yr nationwide.",
+                  "Preventive vs. Diagnostic Coding Trap: Under ACA rules, annual preventive bloodwork is $0—but if a doctor writes 'fatigue' or 'recheck' in the chart, the CPT code flips to 'diagnostic', triggering your $3,000–$6,000 deductible.",
+                  "Chargemaster Illusion: A lab with a $5 marginal reagent cost bills $180; insurance 'discounts' it to $49, which you pay 100% out-of-pocket.",
+                  "NYC #1 Highest Premiums: NYS Comptroller (Nov 2026) confirmed NYS individual premiums are +41% above US average, with 2026 rates hiked another +13%."
+                ],
+                "zh": [
+                  "25%–30% 纯行政编码内耗：医院和保险公司雇佣海量账单编码员（CPT Coders）与拒赔审核官僚，全美每年白白烧掉约 $1 万亿美元。",
+                  "预防性 vs. 诊断性编码陷阱：医生病历里只要多写一句“疲劳”或“复查”，账单编码立刻从免费体检变成“诊断性”，瞬间触发 $3,000–$6,000 免赔额。",
+                  "虚高标价魔术：实际试剂成本仅 $5 的血糖化验，实验室先开出 $180 虚高账单，保险公司假装砍价到 $49 让你全额自付。",
+                  "纽约全美第 1 贵：纽约州主计长 2026 年 11 月报告确认，纽约个人医保比全美高 41%，2026 年再核准上涨 13%。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Multi-payer billing complexity forces hospitals to maintain massive back-office coding departments.",
+                  "2. Insurers use automated prior-authorization and deductible rules to shift routine lab costs onto workers.",
+                  "3. Working families pay thousands in payroll deductions yet pay cash-like prices for basic tests."
+                ],
+                "zh": [
+                  "1. 繁杂的编码与合规条款迫使医院供养庞大的后台账单军团。",
+                  "2. 保险公司利用编码切换与高免赔额条款，把常规化验费甩回给员工。",
+                  "3. 打工人交了数千保费，测个血糖比自费现金平台（$12–$25）还贵一倍。"
+                ]
+              },
+              "sourceIds": [
+                "nys_comptroller_health_cost_report_2026",
+                "kff_employer_health_benefits_survey"
+              ]
+            },
+            "la": {
+              "nums": {
+                "en": [
+                  "25%–30% Admin & Regulatory Overhead: California DMHC compliance mandates and multi-plan HMO/PPO billing networks consume roughly a quarter of every LA healthcare dollar.",
+                  "LA Family Premiums >$27,000/yr: Employer family coverage in Los Angeles averages over $27,000/yr, with high-deductible plans still billing $45–$65 out-of-pocket for routine metabolic panels.",
+                  "Hospital Facility Fees: Consolidated LA hospital systems tack on outpatient 'facility fees' of $300–$900 for simple clinic visits."
+                ],
+                "zh": [
+                  "25%–30% 行政与合规内耗：加州监管合规与多层级 HMO/PPO 账单结算吞噬了洛杉矶每笔医疗支出的四分之一。",
+                  "洛杉矶家庭团险超 $27,000/年：高免赔额保单在常规验血时仍向员工收取 $45–$65 自付费用。",
+                  "门诊设施费（Facility Fees）：洛杉矶大型医疗集团收购社区诊所后，普通看诊额外加收 $300–$900 设施费。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Complex billing rules inflate administrative payrolls across LA health networks.",
+                  "2. Deductible and facility-fee rules pass routine outpatient costs onto insured workers.",
+                  "3. Middle-income LA families face steep premiums alongside high out-of-pocket copays."
+                ],
+                "zh": [
+                  "1. 繁琐结算规则推高洛杉矶医疗网络的后台行政开支。",
+                  "2. 免赔额与设施费规则将常规门诊成本转嫁给投保打工人。",
+                  "3. 洛杉矶中产家庭面临高保费与高自付的双重挤压。"
+                ]
+              },
+              "sourceIds": [
+                "california_dmhc_rate_review",
+                "chcf_california_health_care_almanac"
+              ]
+            }
+          }
+        },
+        "maternity": {
+          "stage": "RAY 2 · SINGLE-PARENT MATERNITY, CHILDHOOD & CONTRACEPTIVE ILLUSION (~15%)",
+          "title": {
+            "en": "Single-Parent Lifecycle & The Contraceptive Illusion: Medical Tech Replacing Family Discipline at Your Expense",
+            "zh": "单亲孕产全周期与“避孕技术假象”：高成本医疗技术替代家庭自律，全由你的商业保费买单"
+          },
+          "svgLabel": {
+            "tag": {
+              "en": "RAY 2 · SINGLE-PARENT LIFECYCLE (~15%)",
+              "zh": "黑洞 2 · 单亲孕产➔避孕替代自律 (~15%)"
+            },
+            "title": {
+              "en": "Pregnancy ➔ NICU ➔ Contraceptives",
+              "zh": "怀孕➔NICU➔免费避孕技术买单"
+            },
+            "line1": {
+              "en": "• 40%+ NY/CA births + teen birth-control subsidy",
+              "zh": "• NY/CA超40%新生儿+青少年免费避孕药械"
+            },
+            "line2": {
+              "en": "• Drop in teen pregnancy = Rx tech, not discipline",
+              "zh": "• 早孕下降靠医疗避孕技术，非家庭管教"
+            },
+            "stat": {
+              "en": "▶ Paid 30–40% by Gov ➔ 2.5x–3x Shift to You",
+              "zh": "▶ 政府仅赔 30–40% ➔ 商业险 2.5–3倍补窟窿"
+            }
+          },
+          "views": {
+            "nyc": {
+              "nums": {
+                "en": [
+                  "45%+ of All NYC Births Funded by Medicaid: Nearly half of all babies born in NYC are covered by Medicaid, where routine deliveries cost $15,000–$35,000 and premature/high-risk NICU stays routinely reach $80,000–$250,000+.",
+                  "The Contraceptive & Abortion Tech Illusion: Declining teen/unintended birth rates in high-dependency neighborhoods are NOT driven by restored two-parent discipline—they are driven by taxpayer- and insurer-funded LARCs (IUDs/implants costing $1,000–$1,800 per insertion), free contraceptives, and clinical abortions billed to Medicaid and commercial risk pools.",
+                  "18-Year Continuous Pediatric & Maternal Coverage: Under NY rules, Medicaid covers 12 months postpartum and continuous child healthcare through age 18 (~$15,000–$18,000/yr per single-parent family), while paying hospitals only 30%–40% of real care costs.",
+                  "2.5x–3x Commercial Cross-Subsidy: NYC hospitals recoup hundreds of millions in maternity/pediatric shortfalls by marking up commercial plans 2.5x–3x."
+                ],
+                "zh": [
+                  "纽约市超 45% 新生儿由白卡（Medicaid）买单：普通分娩成本 $1.5万–$3.5万，早产与高危新生儿重症监护（NICU）动辄 $8万–$25万+。",
+                  "“单亲早孕率下降”的技术假象：高福利依赖街区的青少年早孕率有所下降，根本不是因为家庭结构修复或个人自律（Discipline）回升，而是因为财政与医保池花巨资普及了长效避孕植入物（LARC/IUD，单次置入含诊疗费高达 $1,000–$1,800）、免费避孕药具及临床堕胎手术——用持续不断的医疗技术支出掩盖了道德与家庭真空！",
+                  "从怀孕到 18 岁全周期零自付：纽约州政策提供产后 12 个月及儿童直至 18 岁的连续白卡覆盖（单户年均消耗 ~$15,000–$18,000），但政府向医院支付的报销费率仅覆盖实际运营成本的 30%–40%。",
+                  "商业医保 2.5–3 倍补窟窿：公立与非营利医院在产科与儿科白卡上的巨额账面亏损，全部在年度谈判中加进商业医保公司的收费价目表里。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Policy & Tech Substitution: Instead of fixing tax 'marriage penalties' that erode two-parent discipline, the state subsidizes expensive contraceptive tech, prenatal care, NICU stays, and 18-year pediatric Medicaid.",
+                  "2. Below-Cost Public Rates: Medicaid pays hospitals roughly 35 cents on the dollar for maternity and pediatric wards.",
+                  "3. Commercial Premium Spike: Hospitals shift the unpaid 65% onto working couples' commercial plans—so married working parents pay $28,000/yr in premiums plus $5,000+ out-of-pocket to deliver their own baby."
+                ],
+                "zh": [
+                  "1. 医疗技术替代家庭自律：政策不去消除拆散双亲家庭的“婚姻惩罚”，而是持续投入天价长效避孕医疗技术、产检、NICU 抢救与 18 年免费儿科医疗来兜底。",
+                  "2. 政府白卡低费率结算：白卡对产科与儿科的打包报销通常仅覆盖医院实际成本的 30%–40%。",
+                  "3. 双职工商业保费买单：医院把剩余 60%–70% 的亏损转嫁给商业医保，导致双职工合法夫妻不仅每年交 $28,000 团险保费，自己生个孩子还要再自付 $5,000+ 免赔额。"
+                ]
+              },
+              "sourceIds": [
+                "nys_dept_of_health_medicaid_birth_data",
+                "nyc_health_hospitals_financial_statement"
+              ]
+            },
+            "la": {
+              "nums": {
+                "en": [
+                  "40%+ of All California Births & 4M+ in LA County on Medi-Cal: Over 40% of California deliveries are financed by Medi-Cal, plus full-scope expansion regardless of immigration status.",
+                  "Contraceptive Tech & Clinic Subsidies: CA mandates zero-cost contraceptive implants, pills, and reproductive clinics across Medi-Cal and commercial plans—substituting medical intervention for family stability while billing commercial pools.",
+                  "35%–45% Hospital Reimbursement Gap: Medi-Cal pays California hospitals less than half of actual obstetric and pediatric care costs.",
+                  "Commercial Rate Shift: LA employers and middle-class families absorb this shortfall through double-digit annual PPO/HMO premium hikes."
+                ],
+                "zh": [
+                  "加州超 40% 新生儿与洛杉矶县 400 万+ Medi-Cal 参保人：全州超四成分娩由 Medi-Cal 支付，且全面覆盖无身份限制。",
+                  "避孕医疗技术替代家庭管教：加州强制 Medi-Cal 与商业保险全额覆盖高价长效避孕器械、药物与门诊，用持续的医疗耗材支出压低早孕统计数字，成本全数计入保险池。",
+                  "医院产科报销缺口高达 55%–65%：Medi-Cal 向洛杉矶医院支付的产科与儿科报销远低于医护与病房实际成本。",
+                  "商业保费直接转嫁：洛杉矶企业与中产家庭通过每年双位数上涨的商业 PPO/HMO 保费替这笔巨额差额平账。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Medi-Cal maternity, contraceptive tech, and pediatric expansion outpaces state tax funding.",
+                  "2. LA hospitals face chronic operating losses on public obstetrics and NICU beds.",
+                  "3. Commercial insurers raise family premiums above $27,000/yr to keep hospital networks solvent."
+                ],
+                "zh": [
+                  "1. Medi-Cal 产科、避孕医疗技术与儿童全周期保障扩张远超州财政承受力。",
+                  "2. 洛杉矶医院产科与新生儿重症病房陷入结构性亏损。",
+                  "3. 商业保险公司将家庭年保费推高至 $27,000+，才能维持医院网络不破产。"
+                ]
+              },
+              "sourceIds": [
+                "ca_dhcs_medi_cal_enrollment_maternity_da"
+              ]
+            }
+          }
+        },
+        "violence": {
+          "stage": "RAY 3 · TRAUMA TECH ILLUSION, VIOLENCE & ER SECURITY (~10%)",
+          "title": {
+            "en": "The Trauma-Tech Illusion: Lower Homicide Rates Reflect Costly ER Medicine—Not Less Street Violence—And Your Health Plan Pays",
+            "zh": "“死亡率下降”的医疗技术假象：街区并未变安全，只是高成本急救硬把人从鬼门关拉回来，账单全算在你的医保上"
+          },
+          "svgLabel": {
+            "tag": {
+              "en": "RAY 3 · VIOLENCE & TRAUMA ER (~10%)",
+              "zh": "黑洞 3 · 医疗技术掩盖暴力死亡率 (~10%)"
+            },
+            "title": {
+              "en": "Trauma Tech Masks Crime · $250k ICU",
+              "zh": "高价抢救压低死亡率 · $25万ICU"
+            },
+            "line1": {
+              "en": "• Fewer deaths = costly ER tech, not less crime",
+              "zh": "• 死亡率降靠天价急救技术，非暴力减少"
+            },
+            "line2": {
+              "en": "• Uninsured ICU ($60k–$250k) + 24/7 ER guards",
+              "zh": "• 枪击/地铁重伤ICU($6万-$25万)+急诊保安"
+            },
+            "stat": {
+              "en": "▶ EMTALA Mandate = $0 Paid by Offenders",
+              "zh": "▶ 施暴者零赔付 ➔ 商业保费直接挨打"
+            }
+          },
+          "views": {
+            "nyc": {
+              "nums": {
+                "en": [
+                  "The Trauma-Tech Illusion: Criminological & medical studies confirm that urban homicide mortality drops are largely driven by rapid EMS transport, Level-1 trauma surgery, blood-clotting drugs, and multi-day Neuro-ICU care—turning fatal attacks into $100,000–$250,000+ non-fatal trauma survivors billed to taxpayers and commercial health plans.",
+                  "2026 Brooklyn D-Train Chef Tragedy ($150k–$250k ICU): 42-year-old chef Jiecai Liang endured emergency neuro-trauma surgery and 9 days in ICU after a subway assault—absorbed by public hospital subsidies and commercial insurance markups while offenders paid $0.",
+                  "NYC Health + Hospitals $1B+ Uncompensated Care Gap: Federal EMTALA forces ERs to stabilize every uninsured assault, gunshot, and fentanyl overdose victim free of charge.",
+                  "24/7 Hospital Security & Workplace Violence Costs: NYC hospital systems spend tens of millions annually on armed security guards, metal detectors, and nurse assault coverage."
+                ],
+                "zh": [
+                  "“暴力死亡率下降”的医疗技术假象：医学与犯罪学研究早已揭示，高暴力街区“谋杀死亡率”看似没有同步飙升，并不是因为暴力减少，而是因为现代创伤外科、快速救护车转运、止血药物与多日 ICU 抢救技术把原本必死的重伤员硬拉了回来——每一例“未死亡重伤”，都变成了一张 $10万–$25万+ 的天价抢救账单！",
+                  "2026 布鲁克林 D 线地铁梁杰财案（$15万–$25万 ICU）：42 岁厨师遭围殴踩踏头部后，在布鲁克林医院开颅抢救并维持 9 天 ICU，巨额亏空全由公立医院补贴与商业医保交叉补贴消化，施暴者零赔付。",
+                  "纽约公立医院每年超 $10 亿美元无偿救治黑洞：联邦 EMTALA 法案强制急诊室无条件免费抢救枪击、刀伤、街头殴打与芬太尼药物过量者。",
+                  "医院 24 小时安保与医护遇袭成本：纽约各大医院每年额外花费数千万美元雇佣全天候保安、安装金属探测门并支付医护人员遇袭工伤。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Cashless bail & zero-deterrence street laws keep violent assaults and overdoses high—while advanced trauma medicine keeps victims alive at $100k–$250k per ICU stay.",
+                  "2. Offenders and uninsured trauma cases pay $0; hospitals mark up commercial MRI, lab, and surgical rates 2.5x–3x to survive.",
+                  "3. Every paycheck deduction for commercial health insurance silently pays for modern trauma tech keeping violent streets from showing up as murder statistics."
+                ],
+                "zh": [
+                  "1. 宽松保释与去威慑让街头暴力与药物过量居高不下，而昂贵的现代创伤医疗硬把死亡率压了下去——代价比死亡本身更烧钱（单次 ICU $10万–$25万）。",
+                  "2. 施暴者与无保险重伤者实付 $0，医院只能把商业医保的核磁、化验与手术定价拉高 2.5–3 倍来填平急诊黑洞。",
+                  "3. 你每个月工资单里扣除的商业医保保费，本质上是在为“用天价急救技术掩盖治安恶化”支付巨额技术买单费。"
+                ]
+              },
+              "sourceIds": [
+                "cms_emtala_emergency_care_mandate",
+                "nyc_comptroller_doc_cost_per_inmate_audi"
+              ]
+            },
+            "la": {
+              "nums": {
+                "en": [
+                  "LA County Level-1 Trauma & Trauma-Tech Burden: LA General Medical Center and county trauma hospitals absorb massive uninsured gunshot, assault, and street-violence ICU bills ($80k–$250k+ per patient) where medical technology prevents death statistics at immense financial cost.",
+                  "Homelessness & Fentanyl ER Surge: Over 75,000 homeless residents in LA County drive tens of thousands of uncompensated psychiatric and overdose ambulance transports annually.",
+                  "ER Security & Staff Assault Costs: California hospitals spend hundreds of millions on 24/7 security guards and state-mandated workplace violence prevention programs.",
+                  "Commercial Rate Pass-Through: Private hospital networks in LA pass uncompensated trauma and Medi-Cal losses directly into employer PPO/HMO premiums."
+                ],
+                "zh": [
+                  "洛杉矶县一级创伤中心与急救技术重负：LA General 等公立创伤中心每年承担海量无保险枪击、袭击与街头暴力 ICU 账单（单人 $8万–$25万+），高成本急救技术压低了死亡统计，却制造了巨额财务窟窿。",
+                  "游民与芬太尼过量挤爆急诊室：洛杉矶县超 7.5 万名游民每年产生数万次无偿救护车出车、精神危机收容与药物过量抢救。",
+                  "急诊室保安与防暴力合规开支：加州医院每年耗费数亿美元雇佣 24 小时安保并执行州强制医护防暴力合规项目。",
+                  "商业保费全面承压：洛杉矶私立与非营利医院将无偿创伤与 Medi-Cal 亏损全数转嫁给企业团险与中产个人保单。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Street disorder, violent assaults, and open-air drug overdoses flood LA emergency rooms.",
+                  "2. Expensive trauma technology saves lives at $100k–$250k per case with near-zero patient recovery.",
+                  "3. Commercial insurers hike LA premiums 10%–15% annually to subsidize hospital trauma deficits."
+                ],
+                "zh": [
+                  "1. 街头暴力、帮派袭击与公开药物过量持续涌入洛杉矶各医院急诊室。",
+                  "2. 昂贵的现代创伤抢救技术以每例 $10万–$25万 的代价挽回生命，但几乎收不到任何患者自付费用。",
+                  "3. 商业保险公司每年将洛杉矶医保保费上调 10%–15%，替医院创伤急救亏损平账。"
+                ]
+              },
+              "sourceIds": [
+                "la_county_dept_of_health_services_dhs"
+              ]
+            }
+          }
+        },
+        "monopoly": {
+          "stage": "RAY 4 · HOSPITAL CONSOLIDATION & TORT LITIGATION (~10%)",
+          "title": {
+            "en": "Hospital Monopolies & Tort Friction: How a 3-Day Non-Surgical Stay Bills $60,000",
+            "zh": "医院寡头垄断与医疗滥诉：为什么 3 天非手术普通住院能开出 $60,000 天价账单？"
+          },
+          "svgLabel": {
+            "tag": {
+              "en": "RAY 4 · HOSPITAL MONOPOLY (~10%)",
+              "zh": "黑洞 4 · 医院寡头垄断与滥诉 (~10%)"
+            },
+            "title": {
+              "en": "Facility Fees & Tort Lawsuits",
+              "zh": "吞并诊所加收设施费 + 医疗滥诉"
+            },
+            "line1": {
+              "en": "• Hospital buyouts add 'facility fees'",
+              "zh": "• 大医院垄断议价权，3天非手术住出$6万"
+            },
+            "line2": {
+              "en": "• $740M/yr NYC tort payouts & defense",
+              "zh": "• NYC年均$7.4亿侵权赔偿与天价防御性检查"
+            },
+            "stat": {
+              "en": "▶ $60,000 for 3-Day Non-Surgical Stay",
+              "zh": "▶ 垄断定价让商业保费年年双位数跳涨"
+            }
+          },
+          "views": {
+            "nyc": {
+              "nums": {
+                "en": [
+                  "$60,000 for a 3-Day Non-Surgical Stay: Consolidated NYC hospital networks command monopoly pricing power—billing $15,000–$20,000/day for observation, scans, and facility charges even without surgery.",
+                  "$740M/Yr NYC Tort Settlements & Malpractice Premiums: Defensive medicine (ordering redundant CT/MRI scans to prevent lawsuits) and sky-high OB/GYN & surgical malpractice insurance inflate every bill.",
+                  "Out-of-Network Balance Billing & Facility Fees: Hospital-acquired clinics tack on hundreds in facility fees for routine visits."
+                ],
+                "zh": [
+                  "3 天非手术住院开价 $60,000：高度兼并垄断的纽约大型医疗集团拥有绝对定价权，哪怕不做手术，仅住院观察、影像检查与病房设施费三天即可高达 $6 万。",
+                  "NYC 年均 $7.4 亿民事侵权赔偿与防御性医疗：为防天价诉讼，医生被迫开具大量防御性重复 CT/MRI 检查，叠加全美最高的产科与外科医疗责任险。",
+                  "诊所吞并设施费：大医院收购独立诊所后，挂号看病额外加收数百美元设施费。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Hospital mergers eliminate price competition across NYC boroughs.",
+                  "2. Litigation risk forces defensive testing and high malpractice overhead.",
+                  "3. Commercial insurers pass monopoly hospital rates directly into employer renewals."
+                ],
+                "zh": [
+                  "1. 医院兼并消除了区域价格竞争，形成定价寡头。",
+                  "2. 滥诉风险推高防御性检查与医疗责任险成本。",
+                  "3. 商业医保在年度续保时将垄断高价全数转嫁给企业与员工。"
+                ]
+              },
+              "sourceIds": [
+                "nyc_comptroller_annual_claims_report"
+              ]
+            },
+            "la": {
+              "nums": {
+                "en": [
+                  "LA Hospital System Consolidation: Dominant Southern California hospital systems leverage market share to extract 250%–350% of Medicare rates from commercial PPOs.",
+                  "$60,000+ 3-Day Inpatient Bills: Routine 3-day inpatient admissions in Los Angeles regularly generate $55,000–$75,000 in gross facility and specialist charges.",
+                  "Seismic Retrofit & Regulatory Mandates: California hospital seismic mandates and staffing ratios add billions in fixed capital costs passed onto commercial plans."
+                ],
+                "zh": [
+                  "洛杉矶大型医院集团垄断定价：南加州大型医疗集团利用市场支配地位，向商业 PPO 收取高达 Medicare 基准价 250%–350% 的费用。",
+                  "3 天住院账单轻松破 $60,000：洛杉矶普通 3 天非手术住院总账单普遍在 $5.5万–$7.5万 之间。",
+                  "抗震改造与强制护患比成本：加州强制医院抗震改造与固定护患比增加数十亿美元固定成本，全数由商业保费消化。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Consolidated hospital networks dictate take-it-or-leave-it commercial rates.",
+                  "2. State capital mandates and litigation overhead inflate inpatient per-diem charges.",
+                  "3. LA employers and families pay higher monthly premiums and coinsurance."
+                ],
+                "zh": [
+                  "1. 垄断医院集团在商业医保谈判中掌握绝对话语权。",
+                  "2. 州强制合规改造成本推高每日住院床位与检查定价。",
+                  "3. 洛杉矶雇主与家庭承担更高的月度保费与共同保险自付比例。"
+                ]
+              },
+              "sourceIds": [
+                "california_hcai_hospital_financial_data"
+              ]
+            }
+          }
+        },
+        "pbm": {
+          "stage": "RAY 5 · PBM DRUG SPREADS & VISION/DENTAL VERTICAL TRAPS (~6%)",
+          "title": {
+            "en": "Pharmacy Benefit Managers (PBMs) & Vision Plan Traps: Vertical Monopolies Milking Compliant Workers",
+            "zh": "药价福利管理中间商（PBM）与眼镜保险闭环：垂直垄断如何收割守规矩的团险员工？"
+          },
+          "svgLabel": {
+            "tag": {
+              "en": "RAY 5 · PBM & VISION TRAPS (~6%)",
+              "zh": "黑洞 5 · PBM药价回扣与眼镜闭环 (~6%)"
+            },
+            "title": {
+              "en": "Drug Spread & $550 Eyeglasses",
+              "zh": "中间商吃回扣 + 眼镜险$550镜框"
+            },
+            "line1": {
+              "en": "• PBMs pocket rebates & inflate Rx prices",
+              "zh": "• PBM截留药企返点推高处方药自付价"
+            },
+            "line2": {
+              "en": "• Vision plans mark up $60 frames to $550",
+              "zh": "• 眼镜险把$60镜框标到$550，自付$300"
+            },
+            "stat": {
+              "en": "▶ Vertical Monopoly Traps Workers",
+              "zh": "▶ 垂直闭环专门收割守规矩的团险员工"
+            }
+          },
+          "views": {
+            "nyc": {
+              "nums": {
+                "en": [
+                  "PBM Spread Pricing & Rebate Retention: Three giant PBMs control ~80% of US prescriptions—pocketing manufacturer rebates while charging your deductible against inflated list prices.",
+                  "Vision Insurance Closed-Loop Markup: You pay $180–$240/yr in vision premiums only to visit an in-network store owned by the same conglomerate, where $60 frames/lenses are marked up to $550+—leaving you paying $250–$400 out-of-pocket.",
+                  "Out-of-Network Paperwork Maze: Buying affordable $60 glasses outside the network triggers tiny $45 caps and 6-week CPT-code claim rejections."
+                ],
+                "zh": [
+                  "PBM 药价回扣截留：三大 PBM 巨头掌控全美约 80% 处方药流转，暗中截留药企返点，却按虚高标价计算员工的免赔额自付金额。",
+                  "眼镜保险闭环宰客：每年交 $180–$240 眼镜险保费后，走进同一集团旗下的推荐门店，成本仅 $60 的镜框镜片标价 $550+，扣完额度仍要自付 $250–$400。",
+                  "网络外报销壁垒：去平价渠道买 $60 眼镜，报销上限被砍到 $45 且需繁琐医疗编码单据审核数周。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Insurers vertically integrate PBMs, specialty pharmacies, and optical retail chains.",
+                  "2. List prices are inflated so 'insurance discounts' still cost more than transparent cash prices.",
+                  "3. Compliant workers paying payroll premiums get trapped inside a closed profit loop."
+                ],
+                "zh": [
+                  "1. 保险巨头向上下游整合 PBM、特药药房与连锁眼镜店。",
+                  "2. 先抬高零售标价再假装给保险折扣，导致自付额依然比直接买平价全款更贵。",
+                  "3. 依赖公司团险的守法员工被锁死在垂直垄断闭环内。"
+                ]
+              },
+              "sourceIds": [
+                "ftc_pharmacy_benefit_managers_report"
+              ]
+            },
+            "la": {
+              "nums": {
+                "en": [
+                  "PBM & Specialty Drug Markups in CA: Insulin, biologics, and brand-name drugs carry massive PBM spread markups before workers clear annual deductibles.",
+                  "Vision & Dental Prepaid Traps: LA corporate benefit menus bundle low-cap dental ($1,500 max unchanged since the 1970s) and vertically integrated optical plans."
+                ],
+                "zh": [
+                  "加州 PBM 与处方药价差：胰岛素与品牌处方药在员工刷满免赔额前存在巨额 PBM 中间商加价。",
+                  "视力与牙科预付卡陷阱：洛杉矶企业团险里的牙科险（自 1970 年代起未变的 $1,500 上限）与眼镜险本质上是高溢价预付卡。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Vertical integration locks out transparent cash pharmacies and independent opticians.",
+                  "2. Workers pay twice—first via payroll premiums, second via inflated copays."
+                ],
+                "zh": [
+                  "1. 垂直垄断排挤透明平价药房与独立眼镜店。",
+                  "2. 打工人交两次钱：工资单扣保费交第一遍，门店高自付交第二遍。"
+                ]
+              },
+              "sourceIds": [
+                "california_dept_of_insurance"
+              ]
+            }
+          }
+        },
+        "clinical": {
+          "stage": "RAY 6 · ACTUAL FRONTLINE CLINICAL CARE (~34%)",
+          "title": {
+            "en": "Only ~34 Cents on the Dollar Reaches Frontline Care—And Physician Pay Is Just ~8%–10%",
+            "zh": "每一美元保费只有约 34 美分真正用于一线临床治疗——医生薪酬仅占总支出的 8%–10%"
+          },
+          "svgLabel": {
+            "tag": {
+              "en": "RAY 6 · FRONTLINE DOCTORS (~34%)",
+              "zh": "终点 6 · 真正用于一线医生与治疗 (~34%)"
+            },
+            "title": {
+              "en": "Actual Medical Care & Nurses",
+              "zh": "实际临床诊疗、护士与药品耗材"
+            },
+            "line1": {
+              "en": "• Physician pay is only ~8%–10% of total",
+              "zh": "• 一线医生薪酬仅占全美总医疗支出 8%–10%"
+            },
+            "line2": {
+              "en": "• Short-staffed ERs & rushed 10-min visits",
+              "zh": "• 钱全被前五大并行黑洞分流，看病反而排队"
+            },
+            "stat": {
+              "en": "▶ Highest Spend, Lowest Value Per Dollar",
+              "zh": "▶ 全球最贵保费，却换来最短 10 分钟问诊"
+            }
+          },
+          "views": {
+            "nyc": {
+              "nums": {
+                "en": [
+                  "66% Diverted Before Treatment: Once administrative coders (~25%), single-parent maternity/contraceptive cross-subsidies (~15%), trauma-tech ER/security (~10%), hospital monopolies (~10%), and PBM/vision traps (~6%) take their cut, only ~34% funds actual doctors, nurses, and bedside medicine.",
+                  "Physician Pay Is Only ~8%–10%: Despite paying the highest premiums in the world, doctor compensation accounts for less than a tenth of U.S. health spending.",
+                  "Rushed 10-Minute Visits & ER Boarding: Frontline NYC doctors and nurses suffer burnout while patients wait hours in overcrowded emergency rooms."
+                ],
+                "zh": [
+                  "66% 在进入诊室前已被五大并行黑洞分流：扣除编码官僚（~25%）、单亲孕产与避孕技术交叉补贴（~15%）、高价急救掩盖暴力与保安（~10%）、医院垄断与滥诉（~10%）以及 PBM/眼镜闭环（~6%）后，真正用于一线诊疗的仅剩约 34%。",
+                  "医生薪酬仅占 8%–10%：美国医疗支出全球第一，但一线医生收入不到总支出的十分之一。",
+                  "全球最贵保费换来最短 10 分钟问诊：一线医护疲于应付文书编码，患者却要忍受漫长排队与急诊拥堵。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Five parallel structural drains siphon two-thirds of every health insurance dollar.",
+                  "2. Frontline clinicians spend nearly half their shift fighting EHR billing codes rather than treating patients.",
+                  "3. Until upstream cross-subsidies, coding bloat, and zero-deterrence trauma costs are reformed, premiums will keep rising while care quality stagnates."
+                ],
+                "zh": [
+                  "1. 五大并行结构性黑洞抽走了三分之二的医疗资金。",
+                  "2. 一线医生近一半工作时间被迫消耗在电子病历编码与保险扯皮上。",
+                  "3. 不改革上游交叉补贴、编码内耗与治安急诊黑洞，保费就会年年暴涨而看病体验持续下滑。"
+                ]
+              },
+              "sourceIds": [
+                "cms_national_health_expenditure_data"
+              ]
+            },
+            "la": {
+              "nums": {
+                "en": [
+                  "~34% Clinical Share in Los Angeles: Nearly two-thirds of LA commercial premiums go to administrative overhead, Medi-Cal maternity/contraceptive shifts, uninsured trauma/homelessness ER care, hospital facility fees, and PBM spreads.",
+                  "Primary Care Shortage: LA County faces severe primary-care appointment backlogs despite some of the highest commercial insurance costs in the nation."
+                ],
+                "zh": [
+                  "洛杉矶临床诊疗占比同样仅约 34%：近三分之二的商业保费流向了行政内耗、Medi-Cal 产科与避孕技术转嫁、无保险创伤与游民急诊、医院设施费与 PBM 药价回扣。",
+                  "家庭医生预约漫长：尽管保费高昂，洛杉矶县普通门诊预约排队依然动辄数周。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Parallel structural drains starve frontline clinics of resources.",
+                  "2. Fixing LA healthcare requires auditing Medi-Cal cost-shifts, street trauma loads, and hospital monopolies."
+                ],
+                "zh": [
+                  "1. 五大并行吸金管道挤压了一线临床资源。",
+                  "2. 解决洛杉矶医疗贵问题，必须从源头审计 Medi-Cal 转嫁、街头创伤负荷与医院垄断。"
+                ]
+              },
+              "sourceIds": [
+                "rand_health_care_cost_research"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "healthcare-calc",
+      "badge": {
+        "en": "INTERACTIVE HOSPITAL & PREMIUM X-RAY",
+        "zh": "互动账单拆解器"
+      },
+      "title": {
+        "en": "Where Does Your $28,000 Annual Plan & $60,000 3-Day Hospital Stay Actually Go?",
+        "zh": "测算你的 $28,000 医保年费与 $60,000 住院三天账单究竟流向了哪里？"
+      },
+      "slider": {
+        "min": 20000,
+        "max": 350000,
+        "step": 5000,
+        "default": 110000
+      },
+      "plans": [
+        {
+          "id": "employer",
+          "label": {
+            "en": "🏢 Employer Family Plan",
+            "zh": "🏢 公司家庭团险"
+          },
+          "totalPkg": {
+            "nyc": 28200,
+            "la": 27100
+          },
+          "employeeDirect": {
+            "nyc": 7100,
+            "la": 6500
+          },
+          "stayOop": 4500,
+          "note": {
+            "en": "Employer pays ~75% out of your total compensation package; you pay payroll deductions + $4,500 deductible/coinsurance on a $60k hospital stay (plus $49 for a $5 glucose test).",
+            "zh": "雇主从你总薪酬包中代扣约 75% 保费，你工资单直接扣掉其余部分；遇 $6万 住院仍需自付 $4,500 免赔额（测 $5 血糖自付 $49）。"
+          }
+        },
+        {
+          "id": "individual",
+          "label": {
+            "en": "🧾 Individual / ACA Marketplace",
+            "zh": "🧾 个人 / ACA 市场医保"
+          },
+          "totalPkg": {
+            "nyc": 24500,
+            "la": 22800
+          },
+          "acaCliff": 62000,
+          "belowCliffRate": 0.085,
+          "stayOop": 7500,
+          "noteAbove": {
+            "en": "Above ACA subsidy cliff: You pay 100% of full unsubsidized premiums (+41% above US average in NY) plus up to $7,500 out-of-pocket on a $60k hospital stay.",
+            "zh": "跨过 ACA 补贴悬崖：全额自掏天价保费（纽约比全美高 41%），遇 $6万 住院还要再自付高达 $7,500 免赔额。"
+          },
+          "noteBelow": {
+            "en": "Below ACA subsidy threshold: Taxpayers subsidize the gap between your cap and the full unsubsidized sticker price.",
+            "zh": "处于 ACA 补贴线内：全价保费与你自付上限之间的差额由纳税人财政补贴。"
+          }
+        },
+        {
+          "id": "medicaid",
+          "label": {
+            "en": "🏥 Medicaid / Medi-Cal ($0)",
+            "zh": "🏥 白卡 / Medi-Cal ($0)"
+          },
+          "totalPkg": {
+            "nyc": 16500,
+            "la": 16500
+          },
+          "employeeDirect": {
+            "nyc": 0,
+            "la": 0
+          },
+          "stayOop": 0,
+          "note": {
+            "en": "Medicaid / Medi-Cal pays $0 premium and $0 copay—while reimbursing hospitals only 30%–40% of real cost, pushing the unpaid 60%–70% onto commercial plans.",
+            "zh": "白卡 / Medi-Cal 保费 $0、住院自付 $0——但政府仅按医院实际成本的 30%–40% 报销，剩余 60%–70% 亏损全数转嫁给商业医保。"
+          }
+        }
+      ],
+      "breakdownBars": [
+        {
+          "key": "admin",
+          "pct": 25,
+          "color": "bg-purple-500",
+          "label": {
+            "en": "25% Admin & Coding Bureaucracy",
+            "zh": "25% 行政编码与拒赔官僚"
+          }
+        },
+        {
+          "key": "maternity",
+          "pct": 15,
+          "color": "bg-pink-500",
+          "label": {
+            "en": "15% Single-Parent Maternity / NICU / Contraceptive Shift",
+            "zh": "15% 单亲孕产 / NICU / 避孕补贴转嫁"
+          }
+        },
+        {
+          "key": "violence",
+          "pct": 10,
+          "color": "bg-red-500",
+          "label": {
+            "en": "10% Street-Violence Trauma ICU & ER Security",
+            "zh": "10% 街头暴力创伤 ICU 与急诊安保"
+          }
+        },
+        {
+          "key": "monopoly",
+          "pct": 10,
+          "color": "bg-amber-500",
+          "label": {
+            "en": "10% Hospital Monopolies & Tort Defense",
+            "zh": "10% 医院并购垄断与诉讼成本"
+          }
+        },
+        {
+          "key": "pbm",
+          "pct": 6,
+          "color": "bg-orange-500",
+          "label": {
+            "en": "6% PBM Drug Spread & Vision Monopolies",
+            "zh": "6% PBM 药价回扣与眼镜寡头"
+          }
+        },
+        {
+          "key": "clinical",
+          "pct": 34,
+          "color": "bg-emerald-500",
+          "label": {
+            "en": "34% Actual Frontline Doctors, Nurses & Clinical Care",
+            "zh": "34% 真正到达一线医生与临床治疗"
+          }
+        }
+      ]
+    },
+    {
+      "type": "multi-round-voter",
+      "badge": {
+        "en": "BIPARTISAN HEALTHCARE CARTEL SIMULATOR",
+        "zh": "两党医保利益链实战模拟"
+      },
+      "title": {
+        "en": "Pick Your Role & Vote Across 4 Healthcare Showdowns — Can You Break the Cartel?",
+        "zh": "选择你的身份并连投 4 轮医保法案：你能打破天价保费闭环吗？"
+      },
+      "roles": [
+        {
+          "id": "corp_worker",
+          "icon": "🏢",
+          "name": {
+            "en": "Employer-Plan Worker (Family)",
+            "zh": "企业团险打工人 (家庭计划)"
+          },
+          "basePkg": 28200,
+          "baseOop": 4549,
+          "note": {
+            "en": "Locked into 2–3 company plan options; pays $49 for a $5 glucose test.",
+            "zh": "被死锁在公司两三个团险菜单里；测个 $5 成本血糖还要自付 $49。"
+          }
+        },
+        {
+          "id": "aca_self",
+          "icon": "🧾",
+          "name": {
+            "en": "Self-Employed / ACA Cliff Buyer",
+            "zh": "自雇 / 跨过 ACA 补贴悬崖家庭"
+          },
+          "basePkg": 24500,
+          "baseOop": 7549,
+          "note": {
+            "en": "Earning $1 over the ACA cliff triggers +41% NY unsubsidized sticker shock.",
+            "zh": "收入超补贴线 $1 立刻全额自掏天价保费（纽约比全美平均贵 41%）。"
+          }
+        },
+        {
+          "id": "smb_owner",
+          "icon": "🍜",
+          "name": {
+            "en": "Small Business Owner (10 Staff)",
+            "zh": "小企业主 (为10名员工买团险)"
+          },
+          "basePkg": 31000,
+          "baseOop": 5200,
+          "note": {
+            "en": "Double-digit annual group renewals crush thin 5%–10% restaurant/retail margins.",
+            "zh": "每年双位数跳涨的企业团险保费直接吃光餐馆与零售小店 5%–10% 微薄利润。"
+          }
+        },
+        {
+          "id": "er_doc",
+          "icon": "🩺",
+          "name": {
+            "en": "Frontline ER / Clinic Physician",
+            "zh": "一线急诊 / 临床医生"
+          },
+          "basePkg": 26000,
+          "baseOop": 3800,
+          "note": {
+            "en": "Only ~8%–10% of health spend reaches doctors while CPT coding & ER trauma surge.",
+            "zh": "全美医疗支出仅 8%–10% 是医生薪酬，一半时间耗在编码扯皮与无偿创伤抢救上。"
+          }
+        }
+      ],
+      "rounds": [
+        {
+          "tag": {
+            "en": "ROUND 1 // PUBLIC EXPANSION VS. REAL REIMBURSEMENT AUDIT",
+            "zh": "第 1 轮博弈 // 蓝州政治端：无限扩编免费医疗 vs. 按真实成本结账"
+          },
+          "question": {
+            "en": "Albany & Sacramento politicians propose expanding zero-copay Medicaid/Medi-Cal maternity, LARC contraceptive subsidies, and universal ER coverage—while keeping hospital reimbursement at 35% of actual cost. How do you vote?",
+            "zh": "纽约与加州政客提议继续扩大零自付白卡/Medi-Cal 产科、长效避孕技术补贴与无条件急诊覆盖——但给医院的政府报销依然压在实际成本的 35%。你把票投给谁？"
+          },
+          "choices": [
+            {
+              "title": {
+                "en": "Vote for \"Universal Free Care Promises\" (Let Hospitals Shift the 65% Loss)",
+                "zh": "投给“全民免费医疗口号”（让医院向商业医保加价 2.5–3 倍补窟窿）"
+              },
+              "desc": {
+                "en": "Sounds compassionate on TV; politicians avoid raising headline income taxes.",
+                "zh": "电视上听起来极具爱心，政客不用背“加税”骂名。"
+              },
+              "pkgDelta": 2600,
+              "oopDelta": 650,
+              "careDelta": -4,
+              "note": {
+                "en": "❌ CARTEL TRAP 1: Hospitals immediately hike commercial MRI, lab, and surgical rates 2.5x–3x to survive—adding +$2,600/yr to your plan and +$650 out-of-pocket.",
+                "zh": "❌ 掉入陷阱 1：医院为活命立刻把商业医保的核磁、化验与手术定价拉高 2.5–3 倍——你的年度保费涨了 +$2,600，自付额多出 +$650！"
+              }
+            },
+            {
+              "title": {
+                "en": "Vote to \"Require Full State Funding for Public Mandates & End Marriage Penalty\"",
+                "zh": "投给“政府请客必须财政全额买单 + 消除税法婚姻惩罚”"
+              },
+              "desc": {
+                "en": "Bans hidden 2.5x commercial cross-subsidies and restores intact family incentives.",
+                "zh": "禁止把白卡亏空暗中转嫁给商业保单，重建完整家庭自律激励。"
+              },
+              "pkgDelta": -1900,
+              "oopDelta": -450,
+              "careDelta": 5,
+              "note": {
+                "en": "✅ TRANSPARENCY WIN: Ending hidden hospital cost-shifting immediately relieves commercial rate pressure (-$1,900/yr) and frees more funds for clinical care (+5%).",
+                "zh": "✅ 透明改革见效：叫停医院暗中转嫁亏空后，商业保费应声回落（-$1,900/年），一线临床资源占比提升 +5%！"
+              }
+            }
+          ]
+        },
+        {
+          "tag": {
+            "en": "ROUND 2 // EMPLOYER TAX-LOCK & PBM MONOPOLIES",
+            "zh": "第 2 轮博弈 // 建制游说端：雇主团险税收绑定 & PBM 药价回扣"
+          },
+          "question": {
+            "en": "Insurance & pharma lobbyists defend the tax rule locking workers into 2–3 company plans and letting 3 giant PBMs pocket drug rebates while charging your deductible off inflated list prices. Your vote?",
+            "zh": "保险与药企游说集团死守“只有公司团险免税”的旧税法，把打工人锁死在两三个高免赔额菜单里，并允许三大 PBM 截留药企回扣。你怎么投票？"
+          },
+          "choices": [
+            {
+              "title": {
+                "en": "Keep the Status Quo (\"Don’t Disrupt Employer Benefits & PBM Rebates\")",
+                "zh": "维持现状（“不要动雇主团险免税规则与 PBM 中间商”）"
+              },
+              "desc": {
+                "en": "Protects big insurers and PBMs; workers stay trapped in $49 glucose test copays.",
+                "zh": "保护保险寡头与 PBM 暴利，打工人继续忍受测 $5 血糖自付 $49。"
+              },
+              "pkgDelta": 2100,
+              "oopDelta": 500,
+              "careDelta": -3,
+              "note": {
+                "en": "❌ CARTEL TRAP 2: Locked inside 2–3 oligopoly plans with zero cash-price competition, your annual package rises +$2,100/yr while $5 labs still bill $49.",
+                "zh": "❌ 掉入陷阱 2：继续被锁在寡头封闭菜单里缺乏平价现金竞争，年度保单再涨 +$2,100，测个血糖依然自付 $49！"
+              }
+            },
+            {
+              "title": {
+                "en": "Pass Portable HSA Tax Parity, Ban PBM Spread Pricing & Mandate Cash Price Transparency",
+                "zh": "推行“个人便携式医保免税平权 + 禁止 PBM 吃回扣 + 强制透明现金定价”"
+              },
+              "desc": {
+                "en": "Lets workers shop transparent cash prices ($12 labs, $60 glasses) tax-free.",
+                "zh": "让打工人能用免税账户自由购买 $12 透明验血与 $60 平价眼镜。"
+              },
+              "pkgDelta": -2400,
+              "oopDelta": -950,
+              "careDelta": 6,
+              "note": {
+                "en": "✅ MONOPOLY BROKEN: Portable tax-free accounts and transparent cash pricing force hospitals, labs, and vision chains to compete—cutting -$2,400/yr off premiums!",
+                "zh": "✅ 打破垄断：便携免税账户与透明现金定价逼迫医院、化验室与眼镜店降价竞争——年保费立减 -$2,400，自付直降 -$950！"
+              }
+            }
+          ]
+        },
+        {
+          "tag": {
+            "en": "ROUND 3 // STREET VIOLENCE TRAUMA TECH & ER SECURITY",
+            "zh": "第 3 轮博弈 // 治安与急诊黑洞：用天价 ICU 掩盖暴力 vs. 恢复街头威慑"
+          },
+          "question": {
+            "en": "Repeat violent offenders walk out on cashless bail, driving $100k–$250k trauma ICU stays and tens of millions in 24/7 hospital security guards—all billed to health plans. How do you vote?",
+            "zh": "暴力惯犯零保释金屡抓屡放，制造大量单次 $10万–$25万 的重伤 ICU 抢救与数千万急诊保安开支——全算在商业医保里。你怎么选？"
+          },
+          "choices": [
+            {
+              "title": {
+                "en": "Keep Zero-Bail Street Policies (\"Medical Trauma Tech Will Keep Death Stats Low\")",
+                "zh": "维持宽松街头执法（“靠现代创伤急救技术硬拉回来压低死亡率就行”）"
+              },
+              "desc": {
+                "en": "Hides murder statistics behind $250k ICU bills paid by your health insurance.",
+                "zh": "用单次 $25 万的天价 ICU 抢救账单掩盖治安恶化，全由商业保费买单。"
+              },
+              "pkgDelta": 1800,
+              "oopDelta": 400,
+              "careDelta": -3,
+              "note": {
+                "en": "❌ TRAUMA-TECH ILLUSION: Every violent assault saved by costly Neuro-ICU adds $150k–$250k in uncompensated ER deficits directly onto your commercial health renewal.",
+                "zh": "❌ 急救技术假象：每一例靠天价神经重症监护硬拉回来的街头重伤，都给商业医保新增 $15万–$25万 亏空，保费再涨 +$1,800/年！"
+              }
+            },
+            {
+              "title": {
+                "en": "Restore Strict Detention for Violent Offenders & Fund Public Trauma Separately",
+                "zh": "恢复对暴力惯犯严厉羁押 + 公共治安创伤由司法/财政专项兜底"
+              },
+              "desc": {
+                "en": "Stops preventable street assaults at the source and removes crime surcharges from health plans.",
+                "zh": "从源头遏制街头暴力袭击，不再让守法打工人的医保替暴徒平账。"
+              },
+              "pkgDelta": -1500,
+              "oopDelta": -350,
+              "careDelta": 4,
+              "note": {
+                "en": "✅ ER RELIEF: Fewer gunshot/assault ICU admissions free up ER beds for ordinary families and shave -$1,500/yr off regional health premiums.",
+                "zh": "✅ 急诊减负：枪击与地铁重伤大幅减少，普通家庭看急诊不再漫长排队，商业保费回落 -$1,500/年！"
+              }
+            }
+          ]
+        },
+        {
+          "tag": {
+            "en": "ROUND 4 // THE $1 TRILLION CODING & TORT LITIGATION SWAMP",
+            "zh": "第 4 轮终极博弈 // 全美每年 $1 万亿行政编码与医疗滥诉沼泽"
+          },
+          "question": {
+            "en": "Both parties take campaign donations from insurers, hospital giants, and trial lawyers—preserving 25%–30% CPT coding bloat and $60,000 3-day hospital bills. Final ballot:",
+            "zh": "两党分别收受保险巨头、医疗集团与审判律师协会的政治献金——共同默许 25%–30% 编码官僚内耗与 3 天住出 $60,000 的垄断定价。最后一票："
+          },
+          "choices": [
+            {
+              "title": {
+                "en": "Believe Partisan Slogans (\"My Party Will Fix It Without Touching Donors\")",
+                "zh": "轻信党派竞选口号（“只要投给本党，不碰金主也能降保费”）"
+              },
+              "desc": {
+                "en": "Leaves the bipartisan coding, facility-fee, and defensive-medicine cartel untouched.",
+                "zh": "两党金主利益毫发无损，行政编码与设施费继续年年膨胀。"
+              },
+              "pkgDelta": 1900,
+              "oopDelta": 550,
+              "careDelta": -3,
+              "note": {
+                "en": "❌ CARTEL WINS AGAIN: Without breaking the bipartisan donor shield, administrative coders and hospital monopolies raise your 3-day hospital stay bill past $65,000.",
+                "zh": "❌ 两党共谋闭环继续运转：不打破两党各自的金主保护伞，编码员与医院集团继续把 3 天住院账单推高至 $65,000+！"
+              }
+            },
+            {
+              "title": {
+                "en": "Demand Unified Flat-Rate Billing, Ban Facility Fees & Cap Frivolous Malpractice Tort",
+                "zh": "要求“统一极简一口价结算 + 禁止诊所设施费 + 遏制防御性医疗滥诉”"
+              },
+              "desc": {
+                "en": "Slashes the 25% coding bureaucracy and redirects dollars straight to doctors and patients.",
+                "zh": "砍掉 25% 编码扯皮官僚，把钱直接还给一线医生与看病患者。"
+              },
+              "pkgDelta": -2600,
+              "oopDelta": -1100,
+              "careDelta": 9,
+              "note": {
+                "en": "✅ CARTEL BROKEN: Slashing coding bureaucracy and hospital facility fees pushes frontline clinical care above 55% and saves your household thousands every year!",
+                "zh": "✅ 彻底击穿两党吸金黑箱：砍掉编码官僚与医院设施费后，一线临床诊疗占比跃升至 55% 以上，每年为家庭省下数千美元！"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shareCard": {
+    "title": {
+      "en": "NYC & LA Healthcare Cost X-Ray: Where Does $28,000/Yr Go?",
+      "zh": "NYC & LA 医保账单解剖室：每年 $28,000 保费到底去哪了？"
+    },
+    "bullets": [
+      {
+        "label": {
+          "en": "25% Admin & Coding Bureaucracy",
+          "zh": "25% 行政编码与拒赔内耗"
+        },
+        "text": {
+          "en": "~$1T/yr US overhead; one 'diagnostic' chart word flips a $5 glucose test into a $49 copay.",
+          "zh": "全美年烧约 $1 万亿，病历多写一字就让 $5 成本血糖触发免赔额自付 $49。"
+        }
+      },
+      {
+        "label": {
+          "en": "15% Single-Parent Maternity, NICU & Contraceptive Tech",
+          "zh": "15% 单亲孕产全周期与“避孕技术假象”"
+        },
+        "text": {
+          "en": "40%+ of NY/CA births + $1,000–$1,800 IUD/contraceptive subsidies replace family discipline at public/commercial expense; hospitals mark up commercial plans 2.5x–3x to cover 30%–40% Medicaid rates.",
+          "zh": "NY/CA 超 40% 新生儿由白卡买单，早孕下降靠高价长效避孕药械替代家庭自律；政府仅按 30%–40% 报销，医院向商业医保加价 2.5–3 倍补窟窿。"
+        }
+      },
+      {
+        "label": {
+          "en": "10% Trauma-Tech Illusion & ER Security",
+          "zh": "10% 创伤急救技术假象与急诊安保"
+        },
+        "text": {
+          "en": "Lower homicide rates reflect costly $100k–$250k ICU trauma medicine—not less street violence—billed to your health plan.",
+          "zh": "谋杀率下降靠的是 $10万–$25万 天价创伤 ICU 抢救技术，而非街头暴力减少，账单全数转嫁商业医保。"
+        }
+      },
+      {
+        "label": {
+          "en": "16% Hospital Monopolies, Tort Lawsuits & PBM/Vision Traps",
+          "zh": "16% 医院垄断、天价诉讼与 PBM/眼镜闭环"
+        },
+        "text": {
+          "en": "$60,000 3-day non-surgical stays and $550 vision-plan frames worth $60.",
+          "zh": "非手术住院三天账单 $60,000，成本 $60 的眼镜在视力保险体系内卖到 $550。"
+        }
+      },
+      {
+        "label": {
+          "en": "Only ~34% Reaches Frontline Clinical Care",
+          "zh": "仅约 34% 真正到达一线医生与临床治疗"
+        },
+        "text": {
+          "en": "Physician pay itself is only ~8%–10% of total U.S. health spending.",
+          "zh": "其中医生薪酬本身仅占全美医疗总支出的约 8%–10%。"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "nyc_ibo_fy27_budget_breakdown": {
+    "label": "NYC IBO FY27 Budget Breakdown",
+    "url": "https://www.ibo.nyc.ny.us/"
+  },
+  "irs_eitc_refundable_credit_tables": {
+    "label": "IRS EITC & Refundable Credit Tables",
+    "url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc"
+  },
+  "nyc_dss_dhs_shelter_cash_aid_data": {
+    "label": "NYC DSS / DHS Shelter & Cash Aid Data",
+    "url": "https://www.nyc.gov/site/dhs/index.page"
+  },
+  "nyc_dept_of_finance_property_tax_rolls": {
+    "label": "NYC Dept. of Finance Property Tax Rolls",
+    "url": "https://www.nyc.gov/site/finance/taxes/property.page"
+  },
+  "nyc_acs_child_care_voucher_guidelines": {
+    "label": "NYC ACS Child Care Voucher Guidelines",
+    "url": "https://www.nyc.gov/site/acs/early-care/child-care-vouchers.page"
+  },
+  "nys_comptroller_health_cost_report_2026": {
+    "label": "NYS Comptroller Health Cost Report (2026)",
+    "url": "https://www.osc.ny.gov/reports"
+  },
+  "nys_dfs_auto_insurance_fraud_data": {
+    "label": "NYS DFS Auto Insurance & Fraud Data",
+    "url": "https://www.dfs.ny.gov/consumers/auto_insurance"
+  },
+  "con_edison_eap_rate_schedule_dec_2026": {
+    "label": "Con Edison EAP Rate Schedule (Dec 2026)",
+    "url": "https://www.coned.com/en/accounts-billing/payment-plans-assistance/help-paying-your-bill"
+  },
+  "kff_employer_health_benefits_survey": {
+    "label": "KFF Employer Health Benefits Survey",
+    "url": "https://www.kff.org/health-costs/"
+  },
+  "naic_auto_insurance_database_report": {
+    "label": "NAIC Auto Insurance Database Report",
+    "url": "https://content.naic.org/cipr-topics/auto-insurance"
+  },
+  "cfpb_junk_fees_subscription_traps_report": {
+    "label": "CFPB Junk Fees & Subscription Traps Report",
+    "url": "https://www.consumerfinance.gov/rules-policy/junk-fees/"
+  },
+  "nj_board_of_public_utilities_njbpu": {
+    "label": "NJ Board of Public Utilities (NJBPU)",
+    "url": "https://www.nj.gov/bpu/"
+  },
+  "njbpu_consumer_complaint_portal": {
+    "label": "NJBPU Consumer Complaint Portal",
+    "url": "https://www.nj.gov/bpu/assistance/complaints/"
+  },
+  "nrf_retail_shrink_security_survey": {
+    "label": "NRF Retail Shrink & Security Survey",
+    "url": "https://nrf.com/research"
+  },
+  "mta_blue_ribbon_fare_evasion_report": {
+    "label": "MTA Blue-Ribbon Fare Evasion Report",
+    "url": "https://new.mta.info/"
+  },
+  "nypd_compstat_citywide_crime_data": {
+    "label": "NYPD CompStat Citywide Crime Data",
+    "url": "https://www.nyc.gov/site/nypd/stats/crime-statistics/citywide-crime-stats.page"
+  },
+  "nyc_comptroller_annual_claims_report": {
+    "label": "NYC Comptroller Annual Claims Report",
+    "url": "https://comptroller.nyc.gov/reports/annual-claims-report/"
+  },
+  "brooklyn_district_attorney_case_archives": {
+    "label": "Brooklyn District Attorney Case Archives",
+    "url": "https://www.brooklynda.org/"
+  },
+  "nyc_comptroller_doc_cost_per_inmate_audi": {
+    "label": "NYC Comptroller DOC Cost Per Inmate Audit",
+    "url": "https://comptroller.nyc.gov/reports/"
+  },
+  "nyc_comptroller_correction_spending_repo": {
+    "label": "NYC Comptroller Correction Spending Report",
+    "url": "https://comptroller.nyc.gov/"
+  },
+  "nys_office_of_victim_services_ovs": {
+    "label": "NYS Office of Victim Services (OVS)",
+    "url": "https://ovs.ny.gov/"
+  },
+  "u_s_census_bureau_family_structure_data": {
+    "label": "U.S. Census Bureau Family Structure Data",
+    "url": "https://www.census.gov/topics/families/families-and-households.html"
+  },
+  "nyc_dohmh_community_health_profiles": {
+    "label": "NYC DOHMH Community Health Profiles",
+    "url": "https://www.nyc.gov/site/doh/data/data-publications/profiles.page"
+  },
+  "nys_raise_the_age_law_overview": {
+    "label": "NYS Raise the Age Law Overview",
+    "url": "https://www.ny.gov/programs/raise-age-0"
+  },
+  "nyc_doe_school_discipline_code": {
+    "label": "NYC DOE School Discipline Code",
+    "url": "https://www.schools.nyc.gov/"
+  },
+  "aamc_medical_school_admissions_data": {
+    "label": "AAMC Medical School Admissions Data",
+    "url": "https://www.aamc.org/data-reports/students-residents/data/facts-applicants-and-matriculants"
+  },
+  "georgetown_cset_global_stem_workforce_re": {
+    "label": "Georgetown CSET Global STEM Workforce Report",
+    "url": "https://cset.georgetown.edu/"
+  },
+  "u_s_chamber_tort_costs_study": {
+    "label": "U.S. Chamber Tort Costs Study",
+    "url": "https://instituteforlegalreform.com/"
+  },
+  "naep_national_report_card_math_reading": {
+    "label": "NAEP National Report Card (Math/Reading)",
+    "url": "https://www.nationsreportcard.gov/"
+  },
+  "u_s_constitution_14th_amendment": {
+    "label": "U.S. Constitution · 14th Amendment",
+    "url": "https://constitution.congress.gov/constitution/amendment-14/"
+  },
+  "dhs_homeland_threat_assessment": {
+    "label": "DHS Homeland Threat Assessment",
+    "url": "https://www.dhs.gov/homeland-threat-assessment"
+  },
+  "u_s_constitution_equal_protection_clause": {
+    "label": "U.S. Constitution · Equal Protection Clause",
+    "url": "https://constitution.congress.gov/browse/amendment-14/section-1/"
+  },
+  "u_s_house_select_committee_on_strategic_": {
+    "label": "U.S. House Select Committee on Strategic Competition",
+    "url": "https://selectcommitteeontheccp.house.gov/"
+  },
+  "uscis_h_1b_weighted_selection_rule": {
+    "label": "USCIS H-1B Weighted Selection Rule",
+    "url": "https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations"
+  },
+  "cbp_section_321_de_minimis_guidance": {
+    "label": "CBP Section 321 De Minimis Guidance",
+    "url": "https://www.cbp.gov/trade/trade-enforcement/tftea/section-321-programs"
+  },
+  "doj_eoir_immigration_court_backlog_stats": {
+    "label": "DOJ EOIR Immigration Court Backlog Stats",
+    "url": "https://www.justice.gov/eoir/workload-and-adjudication-statistics"
+  },
+  "u_s_district_court_eastern_district_of_v": {
+    "label": "U.S. District Court Eastern District of Virginia",
+    "url": "https://www.vaed.uscourts.gov/"
+  },
+  "u_s_gao_improper_payments_report": {
+    "label": "U.S. GAO Improper Payments Report",
+    "url": "https://www.gao.gov/improper-payments"
+  },
+  "bls_consumer_price_index_cpi_weights": {
+    "label": "BLS Consumer Price Index (CPI) Weights",
+    "url": "https://www.bls.gov/cpi/"
+  },
+  "nfib_small_business_economic_trends": {
+    "label": "NFIB Small Business Economic Trends",
+    "url": "https://www.nfib.com/surveys/small-business-economic-trends/"
+  },
+  "u_s_treasury_fiscal_data_debt_to_the_pen": {
+    "label": "U.S. Treasury Fiscal Data (Debt to the Penny)",
+    "url": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/"
+  },
+  "cbo_budget_and_economic_outlook": {
+    "label": "CBO Budget and Economic Outlook",
+    "url": "https://www.cbo.gov/topics/budget"
+  },
+  "irs_soi_tax_stats_migration_data": {
+    "label": "IRS SOI Tax Stats Migration Data",
+    "url": "https://www.irs.gov/statistics/soi-tax-stats-migration-data"
+  },
+  "federal_reserve_financial_accounts_z_1": {
+    "label": "Federal Reserve Financial Accounts (Z.1)",
+    "url": "https://www.federalreserve.gov/releases/z1/"
+  },
+  "usda_food_access_research_atlas": {
+    "label": "USDA Food Access Research Atlas",
+    "url": "https://www.ers.usda.gov/data-products/food-access-research-atlas/"
+  },
+  "dhs_national_terrorism_security_advisori": {
+    "label": "DHS National Terrorism & Security Advisories",
+    "url": "https://www.dhs.gov/ntas/"
+  },
+  "u_s_customs_and_border_protection_cbp_st": {
+    "label": "U.S. Customs and Border Protection (CBP) Stats",
+    "url": "https://www.cbp.gov/newsroom/stats"
+  },
+  "u_s_eia_weekly_retail_gasoline_diesel_pr": {
+    "label": "U.S. EIA Weekly Retail Gasoline & Diesel Prices",
+    "url": "https://www.eia.gov/petroleum/gasdiesel/"
+  },
+  "federal_reserve_economic_data_fred_cpi": {
+    "label": "Federal Reserve Economic Data (FRED CPI)",
+    "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
+  },
+  "eia_on_highway_diesel_fuel_prices": {
+    "label": "EIA On-Highway Diesel Fuel Prices",
+    "url": "https://www.eia.gov/dnav/pet/pet_pri_gnd_dcus_nus_w.htm"
+  },
+  "kff_federal_state_medicaid_fmap_share": {
+    "label": "KFF Federal/State Medicaid FMAP Share",
+    "url": "https://www.kff.org/medicaid/state-indicator/federalstate-share-of-spending/"
+  },
+  "rockefeller_inst_state_balance_of_paymen": {
+    "label": "Rockefeller Inst. State Balance of Payments",
+    "url": "https://rockinst.org/issue-areas/fiscal-analysis/balance-of-payments-portal/"
+  },
+  "california_dmhc_rate_review": {
+    "label": "California DMHC Rate Review",
+    "url": "https://www.dmhc.ca.gov/"
+  },
+  "chcf_california_health_care_almanac": {
+    "label": "CHCF California Health Care Almanac",
+    "url": "https://www.chcf.org/"
+  },
+  "nys_dept_of_health_medicaid_birth_data": {
+    "label": "NYS Dept. of Health Medicaid Birth Data",
+    "url": "https://www.health.ny.gov/statistics/vital_statistics/"
+  },
+  "nyc_health_hospitals_financial_statement": {
+    "label": "NYC Health + Hospitals Financial Statements",
+    "url": "https://www.nychealthandhospitals.org/"
+  },
+  "ca_dhcs_medi_cal_enrollment_maternity_da": {
+    "label": "CA DHCS Medi-Cal Enrollment & Maternity Data",
+    "url": "https://www.dhcs.ca.gov/dataandstats/"
+  },
+  "cms_emtala_emergency_care_mandate": {
+    "label": "CMS EMTALA Emergency Care Mandate",
+    "url": "https://www.cms.gov/medicare/regulations-guidance/legislation/emergency-medical-treatment-labor-act"
+  },
+  "la_county_dept_of_health_services_dhs": {
+    "label": "LA County Dept. of Health Services (DHS)",
+    "url": "https://dhs.lacounty.gov/"
+  },
+  "california_hcai_hospital_financial_data": {
+    "label": "California HCAI Hospital Financial Data",
+    "url": "https://hcai.ca.gov/"
+  },
+  "ftc_pharmacy_benefit_managers_report": {
+    "label": "FTC Pharmacy Benefit Managers Report",
+    "url": "https://www.ftc.gov/reports"
+  },
+  "california_dept_of_insurance": {
+    "label": "California Dept. of Insurance",
+    "url": "https://www.insurance.ca.gov/"
+  },
+  "cms_national_health_expenditure_data": {
+    "label": "CMS National Health Expenditure Data",
+    "url": "https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data"
+  },
+  "rand_health_care_cost_research": {
+    "label": "RAND Health Care Cost Research",
+    "url": "https://www.rand.org/health-care.html"
+  },
+  "irs_soi_tax_shares_data": {
+    "label": "IRS SOI Tax Shares Data",
+    "url": "https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-rates-and-tax-shares"
+  },
+  "federalist_no_10_madison": {
+    "label": "Federalist No. 10 (Madison)",
+    "url": "https://guides.loc.gov/federalist-papers/text-1-10"
+  },
+  "u_s_constitution_5th_amendment": {
+    "label": "U.S. Constitution · 5th Amendment",
+    "url": "https://constitution.congress.gov/constitution/amendment-5/"
+  },
+  "u_s_constitution_10th_amendment": {
+    "label": "U.S. Constitution · 10th Amendment",
+    "url": "https://constitution.congress.gov/constitution/amendment-10/"
+  },
+  "scotus_sffa_v_harvard_2023": {
+    "label": "SCOTUS SFFA v. Harvard (2023)",
+    "url": "https://www.supremecourt.gov/opinions/22pdf/20-1199_hgdj.pdf"
+  }
+}

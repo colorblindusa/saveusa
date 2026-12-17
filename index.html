@@ -3,257 +3,42 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Save USA — Interactive Policy &amp; Causal Analysis Hub | 社会钱流与因果审计总览</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230f172a'/><text x='50' y='67' text-anchor='middle' fill='white' font-family='monospace' font-size='48' font-weight='900'>US</text></svg>" />
+  <title>Save USA — Interactive Policy &amp; Causal Analysis Hub</title>
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('saveusa_theme'); } catch (e) {}
+      var dark = saved ? saved === 'dark' : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      if (dark) document.documentElement.classList.add('dark');
+    })();
+  </script>
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
   <script>
     tailwind.config = {
+      darkMode: 'class',
       theme: {
         extend: {
           fontFamily: {
             sans: ['Inter', 'Noto Sans SC', 'system-ui', 'sans-serif'],
-            mono: ['JetBrains Mono', 'monospace'],
+            mono: ['JetBrains Mono', 'monospace']
           }
         }
       }
-    }
-  </script>
-  <style>
-    body {
-      background-color: #f8fafc;
-      color: #0f172a;
-      overflow-x: hidden;
-    }
-    .dot-grid {
-      background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
-      background-size: 20px 20px;
-    }
-    .card-panel {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.06), 0 4px 10px -2px rgba(15, 23, 42, 0.04);
-      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
-    }
-    .card-panel:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 16px 32px -8px rgba(15, 23, 42, 0.10), 0 6px 14px -4px rgba(15, 23, 42, 0.06);
-      border-color: #94a3b8;
-    }
-  </style>
-</head>
-<body class="dot-grid min-h-screen flex flex-col antialiased selection:bg-blue-200 selection:text-slate-950">
-
-  <!-- STICKY TOP BAR -->
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
-      <div class="flex items-center gap-3">
-        <div class="w-10 h-10 rounded-xl bg-slate-950 text-white flex items-center justify-center font-mono font-black text-base shadow-sm">
-          US
-        </div>
-        <div>
-          <div class="flex items-center gap-2">
-            <span id="hdr-badge" class="px-2 py-0.5 rounded bg-slate-900 text-white font-mono text-[10px] font-extrabold uppercase tracking-wider">
-              SAVE USA · INTERACTIVE LEDGER HUB
-            </span>
-            <span class="hidden sm:inline font-mono text-[10px] text-slate-500">4 INTERACTIVE REPORTS · 2026</span>
-          </div>
-          <h1 id="hdr-title" class="text-base sm:text-lg font-black tracking-tight text-slate-950">
-            Policy, Healthcare &amp; Causal-Loop Analysis
-          </h1>
-        </div>
-      </div>
-
-      <div class="flex items-center gap-2">
-        <a href="https://github.com/colorblindusa/saveusa" target="_blank" rel="noopener noreferrer"
-           class="px-3 py-2 rounded-xl bg-white hover:bg-slate-100 border border-slate-300 text-slate-800 font-mono text-xs font-bold transition">
-          GitHub ↗
-        </a>
-        <button onclick="toggleLang()" id="lang-btn"
-                class="px-3.5 py-2 rounded-xl bg-slate-950 hover:bg-slate-800 text-white font-mono text-xs font-extrabold transition">
-          中文 / EN
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <!-- MAIN CONTENT -->
-  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 space-y-8">
-
-    <!-- HERO -->
-    <section class="bg-white border border-slate-200 border-t-4 border-t-slate-950 rounded-2xl p-6 sm:p-8 shadow-sm space-y-3">
-      <div id="hero-pill" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-100 border border-slate-200 text-slate-700 font-mono text-[11px] font-bold">
-        BILINGUAL INTERACTIVE DATA &amp; CAUSAL AUDITS (EN / 中文)
-      </div>
-      <h2 id="hero-title" class="text-2xl sm:text-3xl font-black text-slate-950 leading-tight max-w-4xl">
-        Four Interactive Reports Tracing Taxes, Healthcare Costs, Deterrence &amp; Constitutional Principles
-      </h2>
-      <p id="hero-sub" class="text-sm text-slate-600 leading-relaxed max-w-3xl">
-        Select any interactive web app below to explore visual causal diagrams, macro-to-household breakdowns, primary government data citations, and bilingual fact cards.
-      </p>
-    </section>
-
-    <!-- REPORT CARDS GRID -->
-    <section id="apps-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6" aria-label="Interactive Reports">
-    </section>
-
-  </main>
-
-  <!-- FOOTER -->
-  <footer class="border-t border-slate-200 bg-white/80 backdrop-blur-sm">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-5 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-500 font-mono">
-      <span id="footer-left">Published on GitHub Pages · colorblindusa/saveusa</span>
-      <span id="footer-right">Static HTML + JSON · No tracking · Bilingual EN / 中文</span>
-    </div>
-  </footer>
-
-  <script>
-    let lang = 'en';
-
-    const APPS = [
-      {
-        href: './unified-social-moral-causal-loop/',
-        icon: '🔄',
-        accentBorder: 'border-t-blue-600',
-        badgeBg: 'bg-blue-50 text-blue-700 border-blue-200',
-        btnBg: 'bg-blue-600 hover:bg-blue-700',
-        dataTag: { en: 'Live JSON + Embedded Fallback', zh: '外部 JSON 数据 + 内置基准' },
-        badge: { en: 'UNIFIED CAUSAL LOOP', zh: '全社会统一因果闭环' },
-        title: {
-          en: 'The Unified Social & Moral Causal Loop',
-          zh: '社会钱流与因果闭环：账单、司法失公与国家安全'
-        },
-        desc: {
-          en: 'Follow how hidden taxes, insurance markups, and utility fees fund zero-penalty crime and benefit cliffs, erode constitutional Equal Protection, and boomerang back onto every class.',
-          zh: '一张图看清全社会闭环：从每月隐形暗扣、保费与电费，到威慑崩塌、违宪司法、私力救济与国家安全风险。'
-        }
-      },
-      {
-        href: './jackie-liang-funded-from-florida/',
-        icon: '🗽',
-        accentBorder: 'border-t-amber-600',
-        badgeBg: 'bg-amber-50 text-amber-800 border-amber-200',
-        btnBg: 'bg-amber-600 hover:bg-amber-700',
-        dataTag: { en: 'Live JSON + Embedded Fallback', zh: '外部 JSON 数据 + 内置基准' },
-        badge: { en: 'INTERSTATE TRANSFER AUDIT', zh: '跨州吸血与因果审计' },
-        title: {
-          en: 'How You Funded the Murdering of Jackie Liang in NYC From Florida',
-          zh: '佛州纳税人如何远程供养纽约地铁谋杀案'
-        },
-        desc: {
-          en: 'Trace interstate federal transfers, hidden bills, and deterrence collapse from monthly Florida & NYC taxes to the Brooklyn D-Train tragedy and all-class fallout.',
-          zh: '从佛州与纽约的联邦税单、保费和电费出发，追踪跨州转移支付如何传导至布鲁克林 D 线悲剧并反噬每一个阶层。'
-        }
-      },
-      {
-        href: './nyc-la-healthcare-cost-xray/',
-        icon: '🏥',
-        accentBorder: 'border-t-rose-600',
-        badgeBg: 'bg-rose-50 text-rose-700 border-rose-200',
-        btnBg: 'bg-rose-600 hover:bg-rose-700',
-        dataTag: { en: 'Interactive Radial X-Ray · NYC vs LA', zh: '星形放射解剖图 · NYC 对比 LA' },
-        badge: { en: 'HEALTHCARE COST X-RAY', zh: '医保账单解剖室' },
-        title: {
-          en: 'NYC & LA Healthcare Cost X-Ray: Where Did the Money Go?',
-          zh: 'NYC & LA 医保账单解剖室：每年 $28,000 保费去哪了？'
-        },
-        desc: {
-          en: 'Inspect the Star-Shape Radial Diagram comparing NYC & LA to see how six parallel drains consume ~66% of health premiums, leaving only ~34% for frontline clinical care.',
-          zh: '对比纽约与洛杉矶，通过六大并行吸金管道拆解行政编码、单亲孕产、创伤急救、医院垄断与 PBM 如何吞噬 66% 医保资金。'
-        }
-      },
-      {
-        href: './fair-share-unconstitutional/',
-        icon: '⚖️',
-        accentBorder: 'border-t-red-600',
-        badgeBg: 'bg-red-50 text-red-700 border-red-200',
-        btnBg: 'bg-red-600 hover:bg-red-700',
-        dataTag: { en: 'Common Law & 5th/10th/14th Amendments', zh: '海洋法系与宪法第 5/10/14 修正案' },
-        badge: { en: 'CONSTITUTIONAL AUDIT', zh: '违宪与常识审计' },
-        title: {
-          en: 'Exposing the "Fair Share" & Collective Responsibility Lie',
-          zh: '拆穿“公平份额(Fair Share)”与集体责任的反常识谎言'
-        },
-        desc: {
-          en: 'Examine tax burden data, household benefit cliffs, Anglo-American Common Law principles of individual culpability, and where confiscated tax dollars actually flow.',
-          zh: '用个税分布、双职工家庭福利悬崖、英美海洋法系个人罪责底线与资金流向对比，拆穿“公平份额”与集体责任话术。'
-        }
-      }
-    ];
-
-    const UI = {
-      en: {
-        langBtn: '中文 / EN',
-        hdrBadge: 'SAVE USA · INTERACTIVE LEDGER HUB',
-        hdrTitle: 'Policy, Healthcare & Causal-Loop Analysis',
-        heroPill: 'BILINGUAL INTERACTIVE DATA & CAUSAL AUDITS (EN / 中文)',
-        heroTitle: 'Four Interactive Reports Tracing Taxes, Healthcare Costs, Deterrence & Constitutional Principles',
-        heroSub: 'Select any interactive web app below to explore visual causal diagrams, macro-to-household breakdowns, primary government data citations, and bilingual fact cards.',
-        openBtn: 'Open Interactive App →',
-        footerLeft: 'Published on GitHub Pages · colorblindusa/saveusa',
-        footerRight: 'Static HTML + JSON · No tracking · Bilingual EN / 中文'
-      },
-      zh: {
-        langBtn: 'EN / 中文',
-        hdrBadge: 'SAVE USA · 交互式审计总览',
-        hdrTitle: '政策、医保与社会钱流因果分析',
-        heroPill: '中英双语交互式数据与因果审计平台 (EN / 中文)',
-        heroTitle: '四份交互式报告：追踪税收流向、医保账单、司法威慑与宪法底线',
-        heroSub: '点击下方任意交互式网页，浏览动态因果闭环图、宏观与个人账单拆解、官方原始数据溯源链接及中英双语事实卡。',
-        openBtn: '打开交互式报告 →',
-        footerLeft: '托管于 GitHub Pages · colorblindusa/saveusa',
-        footerRight: '纯静态 HTML + JSON · 零追踪 · 中英双语'
-      }
     };
-
-    function render() {
-      const t = UI[lang];
-      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
-      document.getElementById('lang-btn').textContent = t.langBtn;
-      document.getElementById('hdr-badge').textContent = t.hdrBadge;
-      document.getElementById('hdr-title').textContent = t.hdrTitle;
-      document.getElementById('hero-pill').textContent = t.heroPill;
-      document.getElementById('hero-title').textContent = t.heroTitle;
-      document.getElementById('hero-sub').textContent = t.heroSub;
-      document.getElementById('footer-left').textContent = t.footerLeft;
-      document.getElementById('footer-right').textContent = t.footerRight;
-
-      const grid = document.getElementById('apps-grid');
-      grid.innerHTML = APPS.map((app) => `
-        <a href="${app.href}" class="card-panel rounded-2xl p-6 border-t-4 ${app.accentBorder} flex flex-col justify-between gap-5 group no-underline">
-          <div class="space-y-3">
-            <div class="flex items-center justify-between gap-2">
-              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full border font-mono text-[11px] font-extrabold ${app.badgeBg}">
-                <span>${app.icon}</span>
-                <span>${app.badge[lang]}</span>
-              </span>
-              <span class="font-mono text-[11px] text-slate-400 truncate">${app.dataTag[lang]}</span>
-            </div>
-            <h3 class="text-lg sm:text-xl font-black text-slate-950 leading-snug group-hover:text-slate-700 transition">
-              ${app.title[lang]}
-            </h3>
-            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-              ${app.desc[lang]}
-            </p>
-          </div>
-
-          <div class="flex items-center justify-between pt-3 border-t border-slate-100">
-            <code class="text-[11px] font-mono text-slate-500">${app.href}</code>
-            <span class="px-3.5 py-2 rounded-xl ${app.btnBg} text-white text-xs font-extrabold shadow-sm transition">
-              ${t.openBtn}
-            </span>
-          </div>
-        </a>
-      `).join('');
-    }
-
-    function toggleLang() {
-      lang = lang === 'en' ? 'zh' : 'en';
-      render();
-    }
-
-    render();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./src/styles/base.css" />
+</head>
+<body class="min-h-screen flex flex-col antialiased text-slate-900 dark:text-slate-100 selection:bg-blue-200 dark:selection:bg-blue-900">
+  <div id="app" class="min-h-screen flex flex-col"></div>
+  <script type="module">
+    import { mountHub } from './src/app/hub.js';
+    mountHub(document.getElementById('app')).catch(err => {
+      document.getElementById('app').innerHTML = `<div class="p-8 text-center font-mono text-sm text-red-600">Failed to load hub: ${err.message}</div>`;
+    });
   </script>
 </body>
 </html>

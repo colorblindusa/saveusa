@@ -1,0 +1,164 @@
+{
+  "navHub": {
+    "en": "All Reports",
+    "zh": "全部报告"
+  },
+  "navSwitchReport": {
+    "en": "Switch Report",
+    "zh": "切换报告"
+  },
+  "openReport": {
+    "en": "Open Interactive Report →",
+    "zh": "打开交互式报告 →"
+  },
+  "btnShare": {
+    "en": "Share Fact Card",
+    "zh": "分享事实卡"
+  },
+  "btnData": {
+    "en": "JSON & LLM",
+    "zh": "JSON 与数据更新"
+  },
+  "themeToDark": {
+    "en": "Switch to Dark Mode",
+    "zh": "切换深色模式"
+  },
+  "themeToLight": {
+    "en": "Switch to Light Mode",
+    "zh": "切换浅色模式"
+  },
+  "langToggle": {
+    "en": "中文 / EN",
+    "zh": "EN / 中文"
+  },
+  "yrSuffix": {
+    "en": "yr",
+    "zh": "年"
+  },
+  "inspectorBadge": {
+    "en": "FORENSIC EVIDENCE & TRACE INSPECTOR",
+    "zh": "硬核审计证据与传导链拆解"
+  },
+  "inspectorNums": {
+    "en": "Verified Numbers & Empirical Facts",
+    "zh": "硬核审计数字与官方事实"
+  },
+  "inspectorTrace": {
+    "en": "End-to-End Causal Trace",
+    "zh": "端到端因果传导链"
+  },
+  "inspectorSources": {
+    "en": "Primary Government & Regulatory Sources",
+    "zh": "官方权威与监管原始出处"
+  },
+  "shareModalHeader": {
+    "en": "SHAREABLE FACT CARD // COPY OR SCREENSHOT",
+    "zh": "可转发事实卡 // 截图或一键复制"
+  },
+  "btnCopyShare": {
+    "en": "Copy Shareable Text",
+    "zh": "一键复制转发文案"
+  },
+  "toastCopied": {
+    "en": "Copied to clipboard!",
+    "zh": "已复制到剪贴板！"
+  },
+  "dataModalHeader": {
+    "en": "DATA-DRIVEN JSON & LLM REFRESH HARNESS",
+    "zh": "数据驱动 JSON 与 LLM 自动刷新工具"
+  },
+  "dataModalDesc": {
+    "en": "All text, statistics, and source IDs for this report are cleanly decoupled from UI code and loaded from pure JSON. Download the resolved JSON or copy the LLM update skill below to refresh figures without touching HTML/JS.",
+    "zh": "本报告全部文字、统计数字与官方出处均与渲染代码彻底分离，由纯 JSON 驱动。你可以下载当前 JSON，或复制下方 LLM 刷新提示词，仅更新数据文件即可同步全站。"
+  },
+  "btnDownloadJson": {
+    "en": "⬇️ Download Report JSON",
+    "zh": "⬇️ 下载本报告 JSON"
+  },
+  "btnCopyLlmPrompt": {
+    "en": "📋 Copy LLM Data-Refresh Prompt",
+    "zh": "📋 复制 LLM 数据刷新提示词"
+  },
+  "footerMeta": {
+    "en": "Data-driven static web app · Zero tracking · Bilingual EN/ZH · Light / Dark",
+    "zh": "纯静态数据驱动架构 · 零追踪 · 中英双语 · 深浅主题切换"
+  },
+  "roleSim": {
+    "grossLabel": {
+      "en": "Gross Income",
+      "zh": "税前年收入"
+    },
+    "taxLabel": {
+      "en": "Taxes Withheld",
+      "zh": "综合税负扣除"
+    },
+    "subLabel": {
+      "en": "Public Subsidies",
+      "zh": "政府补贴/退税"
+    },
+    "hiddenLabel": {
+      "en": "Daycare & Hidden Bills",
+      "zh": "托儿与隐形账单"
+    },
+    "netLabel": {
+      "en": "Usable Net Resources",
+      "zh": "实际可用净资源"
+    },
+    "noVote": {
+      "en": "NO VOTE",
+      "zh": "无投票权"
+    },
+    "promptVote": {
+      "en": "CAST YOUR BALLOT FOR THIS HOUSEHOLD:",
+      "zh": "以该家庭身份投出你的关键一票："
+    },
+    "promptVoice": {
+      "en": "NO VOTING RIGHT — CHOOSE YOUR POLICY ADVOCACY:",
+      "zh": "无选票身份 — 选择你支持的公共政策倡导："
+    },
+    "optABadge": {
+      "en": "OPTION A · SHORT-TERM PROMISE",
+      "zh": "选项 A · 短期糖衣承诺"
+    },
+    "optBBadge": {
+      "en": "OPTION B · STRUCTURAL REFORM",
+      "zh": "选项 B · 治本结构改革"
+    },
+    "ctaVote": {
+      "en": "Cast Vote ➔",
+      "zh": "投出此票 ➔"
+    },
+    "ctaVoice": {
+      "en": "Test Advocacy Outcome ➔",
+      "zh": "推演倡导结果 ➔"
+    },
+    "verdictGood": {
+      "en": "✅ LONG-TERM STRUCTURAL RECOVERY",
+      "zh": "✅ 长期结构性修复路径"
+    },
+    "verdictBad": {
+      "en": "⚠️ BOOMERANG TRAP TRIGGERED",
+      "zh": "⚠️ 触发回旋镖反噬陷阱"
+    },
+    "verdictSub": {
+      "en": "SIMULATION VERDICT AT INCOME",
+      "zh": "当前收入推演结论"
+    },
+    "compareOther": {
+      "en": "Compare Other Choice ⇄",
+      "zh": "对比另一选项 ⇄"
+    },
+    "hShort": {
+      "en": "1. SHORT-TERM (0–1 YR)",
+      "zh": "1. 短期结果 (0–1 年)"
+    },
+    "hLong": {
+      "en": "2. MEDIUM-TERM (3–5 YRS)",
+      "zh": "2. 中期账单反噬 (3–5 年)"
+    },
+    "hFuture": {
+      "en": "3. LONG-TERM HORIZON (10–20 YRS)",
+      "zh": "3. 长期终局 (10–20 年)"
+    }
+  }
+}

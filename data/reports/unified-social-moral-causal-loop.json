@@ -1,0 +1,161 @@
+{
+  "id": "unified-social-moral-causal-loop",
+  "meta": {
+    "version": "2026.1",
+    "updatedAt": "2026-12-16",
+    "llmSources": "U.S. Treasury Fiscal Data, NYC IBO, NYC/NYS Comptroller, NYS DFS, Con Edison EAP Schedule, MTA Fare Evasion Audits, U.S. EIA Diesel Prices, USCIS/DOJ EOIR"
+  },
+  "theme": {
+    "accent": "blue",
+    "icon": "🔄"
+  },
+  "badge": {
+    "en": "ONE CONNECTED SOCIETY",
+    "zh": "全社会统一因果闭环"
+  },
+  "title": {
+    "en": "THE UNIFIED SOCIAL & MORAL CAUSAL LOOP",
+    "zh": "社会钱流与因果闭环：一张图看懂你的账单、司法失公与国家安全"
+  },
+  "footerNote": {
+    "en": "Primary Sources: U.S. Treasury · NYC IBO · NYC/NYS Comptroller · NYS DFS · Con Edison EAP · MTA Audits · U.S. EIA · USCIS/EOIR",
+    "zh": "官方权威数据源：美国财政部 · 纽约市独立预算办(IBO) · 纽约主计长 · 纽约金融服务局 · Con Edison EAP · MTA 审计 · EIA · USCIS/EOIR"
+  },
+  "views": {
+    "default": "macro",
+    "options": [
+      {
+        "id": "macro",
+        "label": {
+          "en": "📊 Statistical Macro Flow",
+          "zh": "📊 统计宏观流动图"
+        }
+      },
+      {
+        "id": "sample",
+        "label": {
+          "en": "🧬 Representative Individual Sample",
+          "zh": "🧬 代表性个人采样流动图"
+        }
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "showViewSwitcher": true,
+      "headline": {
+        "en": "One Connected Loop: From Your Monthly Bills to Unconstitutional Justice & National Security",
+        "zh": "一张图看清全社会闭环：从每月隐形暗扣，到违宪司法、私力救济与国家安全风险"
+      },
+      "sub": {
+        "en": "No fragmented tabs—society is a single closed circuit. Follow how hidden taxes, insurance markups, and utility fees fund zero-penalty crime and benefit cliffs, erode constitutional Equal Protection, push victims toward unpredictable extra-judicial justice, and boomerang back onto every class.",
+        "zh": "不再割裂看问题——整个社会是一个连通的资金与契约闭环。看清你的重税、保费和电费是如何供养犯罪零成本与福利悬崖，进而撕毁宪法平等保护、逼出不可控的“司法之外公平”与国家安全危机，并最终无差别反噬每一个阶层。"
+      }
+    },
+    {
+      "type": "causal-graph",
+      "extends": "shared/causal-nodes",
+      "defaultNodeId": "n_constitution",
+      "hint": {
+        "en": "CLICK ANY CARD OR BOOMERANG LOOP BELOW TO INSPECT VERIFIED NUMBERS & TRACES 👇",
+        "zh": "点击下方任意方框或红色回环，立即拆解硬核数字、传导链与官方溯源链接 👇"
+      },
+      "resetLabel": {
+        "en": "Show All Nodes",
+        "zh": "显示全部节点"
+      }
+    },
+    {
+      "type": "role-voter-sim",
+      "extendsRoles": "shared/causal-roles",
+      "badge": {
+        "en": "ROLE & INCOME VOTER SIMULATOR",
+        "zh": "角色与年收入选票推演模拟"
+      },
+      "title": {
+        "en": "Put Yourself in the Ledger: Select Your Role & Annual Income",
+        "zh": "代入你的真实处境：选择身份角色与估计年收入"
+      },
+      "subtitle": {
+        "en": "Choose a real-world role, drag the annual income slider to match your household, and cast your vote (or use your voice if disenfranchised) to see exact short-term, long-term, and 20-year consequences.",
+        "zh": "选择你的社会角色、拖动年收入滑块匹配家庭情况，投出你的选票（或以无投票权纳税人身份发声），立即查看短期、长期与未来 20 年的连锁后果。"
+      },
+      "slider": {
+        "min": 15000,
+        "max": 450000,
+        "step": 5000,
+        "ticks": [
+          {
+            "en": "$15k (Subsidy Zone)",
+            "zh": "$15k (补贴区)"
+          },
+          {
+            "en": "$45k (Benefit Cliff)",
+            "zh": "$45k (福利悬崖)"
+          },
+          {
+            "en": "$120k (Middle Class)",
+            "zh": "$120k (中产家庭)"
+          },
+          {
+            "en": "$250k (High Earner)",
+            "zh": "$250k (高薪专业)"
+          },
+          {
+            "en": "$450k+ (Top 1% Base)",
+            "zh": "$450k+ (前1%税基)"
+          }
+        ]
+      }
+    }
+  ],
+  "shareCard": {
+    "title": {
+      "en": "Audit This Connected Social Ledger Before You Vote",
+      "zh": "投票前看清这张“全社会连通账单”"
+    },
+    "bullets": [
+      {
+        "label": {
+          "en": "1. Your Monthly Bills & Benefit Cliffs",
+          "zh": "1. 你的账单暗扣与福利倒挂"
+        },
+        "text": {
+          "en": "A married working NYC couple earning $120k (-$26k tax, -$24k daycare, -$5,700 in 4-bill surcharges) ends up with $64.3k net—$34,600/yr LESS than a full-subsidy single-parent household (~$98.9k/yr).",
+          "zh": "纽约年薪 $12 万双职工完整家庭交税 -$2.6万 + 自费托儿 -$2.4万 + 四张账单暗扣 -$5,700 后仅剩 $64.3k，反比吃透补贴的单亲家庭（~$98.9k/年）少 -$34,600/年。"
+        }
+      },
+      {
+        "label": {
+          "en": "2. Zero Deterrence & $556k/Yr Inmates",
+          "zh": "2. 零威慑与天价惩教黑洞"
+        },
+        "text": {
+          "en": "Detaining 1 NYC adult inmate costs $556,000/yr (118 compliant taxpayers’ city taxes) and juvenile detention costs $700k–$1M/yr, while retail theft (+64%) and fare evasion ($750M/yr) are pushed onto paying families.",
+          "zh": "关押 1 名纽约成年囚犯年耗 $55.6万（需 118 名纳税人市税供养），青少年中心年耗 $70万–$100万，零元购与 $7.5亿/年逃票全数转嫁给守法家庭。"
+        }
+      },
+      {
+        "label": {
+          "en": "3. Constitutional Breach & Extra-Judicial Risk",
+          "zh": "3. 违宪司法与国家安全风险"
+        },
+        "text": {
+          "en": "Selective enforcement breaching the 14th Amendment’s Equal Protection Clause tears up the Lockean social contract—creating dangerous extra-judicial justice and national security risks.",
+          "zh": "背弃宪法第 14 修正案平等保护、放纵惯犯却铐走自卫者，单方面撕毁社会契约，在法理上逼出不可控的私力救济与国家安全危机。"
+        }
+      },
+      {
+        "label": {
+          "en": "4. The Macro Boomerang Hits Every Class",
+          "zh": "4. 宏观终局反噬每一个阶层"
+        },
+        "text": {
+          "en": "$2.3T–$2.9T/yr in US systemic bloat fuels $36T+ national debt and inflation that erodes everyone’s 401(k) and hollows out domestic industry.",
+          "zh": "全美每年内耗烧掉 $2.3万亿–$2.9万亿，美债突破 $36万亿，通胀稀释所有人的 401(k) 养老金并掏空实体产业。"
+        }
+      }
+    ]
+  }
+}

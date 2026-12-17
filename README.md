@@ -1,16 +1,35 @@
-# Save USA — Interactive Causal & Policy Analysis Hub
+# Save USA — Data-Driven Policy & Causal Analysis Platform
 
-Static bilingual (EN / 中文) web apps deployed via **GitHub Pages**:
+A zero-build, data-driven bilingual (`EN / 中文`) static web app with Light/Dark theme switching, hosted on **GitHub Pages**:
 
-- **Live Site:** https://colorblindusa.github.io/saveusa/
+- **Live Hub:** https://colorblindusa.github.io/saveusa/
 - **Unified Social & Moral Causal Loop:** https://colorblindusa.github.io/saveusa/unified-social-moral-causal-loop/
 - **How You Funded the Murdering of Jackie Liang in NYC From Florida:** https://colorblindusa.github.io/saveusa/jackie-liang-funded-from-florida/
 - **NYC & LA Healthcare Cost X-Ray:** https://colorblindusa.github.io/saveusa/nyc-la-healthcare-cost-xray/
 - **Exposing the "Fair Share" & Collective Responsibility Lie:** https://colorblindusa.github.io/saveusa/fair-share-unconstitutional/
 
-## Deployment
+## Architecture (Code & Data Separated)
 
-Pushes to `main` automatically deploy the repository root to GitHub Pages via [`.github/workflows/pages.yml`](.github/workflows/pages.yml).
+- **`data/`** — Pure JSON single source of truth (zero UI code):
+  - `data/registry.json` — Master report index driving the hub page and top navigation switcher.
+  - `data/shared/sources.json` — Canonical registry of primary government/audit citation URLs referenced by `sourceIds`.
+  - `data/shared/ui.json`, `causal-nodes.json`, `causal-roles.json` — Reusable shared UI copy, causal graph nodes, and role models.
+  - `data/reports/<slug>.json` — Declarative report manifests composed of reusable typed sections (`hero`, `trend-ledger`, `causal-graph`, `radial-xray`, `comparison-tracks`, `pipeline-tabs`, `slogan-auditor`, `role-voter-sim`, `healthcare-calc`, `multi-round-voter`, `fair-share-calc`, `quiz`).
+- **`src/`** — Zero-build native ES Modules:
+  - `src/core/` — Universal `{ en, zh }` i18n, Light/Dark theme tokens (`prefers-color-scheme` + `localStorage`), and data loader resolving `extends` and `sourceIds`.
+  - `src/components/`, `src/visualizers/`, `src/calculators/` — Reusable UI components, SVG visualizers, and pure calculation models.
+  - `src/app/` — Hub (`hub.js`) and Report (`report.js`) controllers.
+- **`scripts/validate-data.mjs`** — Pre-deploy CI validator checking JSON schemas, `sourceIds` integrity, and 100% `EN / 中文` parity.
+
+## Adding a New Report
+
+1. Add any new citations to `data/shared/sources.json`.
+2. Create `data/reports/<new-slug>.json` composing any supported section types.
+3. Register it in `data/registry.json` (and optionally add a thin `<new-slug>/index.html` wrapper or link to `report.html?id=<new-slug>`).
+4. Validate locally:
+   ```bash
+   node scripts/validate-data.mjs
+   ```
 
 ## Local Preview
 

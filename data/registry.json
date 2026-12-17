@@ -1,0 +1,115 @@
+{
+  "siteTitle": {
+    "en": "Save USA — Interactive Policy & Causal Analysis Hub",
+    "zh": "Save USA — 政策、医保与社会钱流因果分析"
+  },
+  "siteBadge": {
+    "en": "SAVE USA · INTERACTIVE LEDGER HUB",
+    "zh": "SAVE USA · 交互式审计总览"
+  },
+  "repoUrl": "https://github.com/colorblindusa/saveusa",
+  "hero": {
+    "pill": {
+      "en": "BILINGUAL INTERACTIVE DATA & CAUSAL AUDITS (EN / 中文)",
+      "zh": "中英双语交互式数据与因果审计平台 (EN / 中文)"
+    },
+    "title": {
+      "en": "Four Interactive Reports Tracing Taxes, Healthcare Costs, Deterrence & Constitutional Principles",
+      "zh": "四份交互式报告：追踪税收流向、医保账单、司法威慑与宪法底线"
+    },
+    "sub": {
+      "en": "Select any interactive report below to explore visual causal diagrams, macro-to-household breakdowns, primary government data citations, and bilingual fact cards.",
+      "zh": "点击下方任意交互式报告，浏览动态因果闭环图、宏观与个人账单拆解、官方原始数据溯源链接及中英双语事实卡。"
+    }
+  },
+  "reports": [
+    {
+      "id": "unified-social-moral-causal-loop",
+      "path": "unified-social-moral-causal-loop/",
+      "icon": "🔄",
+      "accent": "blue",
+      "dataTag": {
+        "en": "Causal Loop · 13 Nodes · Role Sim",
+        "zh": "因果闭环 · 13 节点 · 选民模拟"
+      },
+      "badge": {
+        "en": "UNIFIED CAUSAL LOOP",
+        "zh": "全社会统一因果闭环"
+      },
+      "title": {
+        "en": "The Unified Social & Moral Causal Loop",
+        "zh": "社会钱流与因果闭环：账单、司法失公与国家安全"
+      },
+      "desc": {
+        "en": "Follow how hidden taxes, insurance markups, and utility fees fund zero-penalty crime and benefit cliffs, erode constitutional Equal Protection, and boomerang back onto every class.",
+        "zh": "一张图看清全社会闭环：从每月隐形暗扣、保费与电费，到威慑崩塌、违宪司法、私力救济与国家安全风险。"
+      }
+    },
+    {
+      "id": "jackie-liang-funded-from-florida",
+      "path": "jackie-liang-funded-from-florida/",
+      "icon": "🗽",
+      "accent": "amber",
+      "dataTag": {
+        "en": "20-Yr Trend · FL→NY Audit · Role Sim",
+        "zh": "20 年趋势 · 跨州账本 · 选民模拟"
+      },
+      "badge": {
+        "en": "INTERSTATE TRANSFER AUDIT",
+        "zh": "跨州吸血与因果审计"
+      },
+      "title": {
+        "en": "How You Funded the Murdering of Jackie Liang in NYC From Florida",
+        "zh": "佛州纳税人如何远程供养纽约地铁谋杀案"
+      },
+      "desc": {
+        "en": "Trace interstate federal transfers, hidden bills, and deterrence collapse from monthly Florida & NYC taxes to the Brooklyn D-Train tragedy and all-class fallout.",
+        "zh": "从佛州与纽约的联邦税单、保费和电费出发，追踪跨州转移支付如何传导至布鲁克林 D 线悲剧并反噬每一个阶层。"
+      }
+    },
+    {
+      "id": "nyc-la-healthcare-cost-xray",
+      "path": "nyc-la-healthcare-cost-xray/",
+      "icon": "🏥",
+      "accent": "rose",
+      "dataTag": {
+        "en": "6-Ray Radial X-Ray · NYC vs LA",
+        "zh": "六大并行放射图 · NYC 对比 LA"
+      },
+      "badge": {
+        "en": "HEALTHCARE COST X-RAY",
+        "zh": "医保账单解剖室"
+      },
+      "title": {
+        "en": "NYC & LA Healthcare Cost X-Ray: Where Did the Money Go?",
+        "zh": "NYC & LA 医保账单解剖室：每年 $28,000 保费去哪了？"
+      },
+      "desc": {
+        "en": "Inspect the Star-Shape Radial Diagram comparing NYC & LA to see how six parallel drains consume ~66% of health premiums, leaving only ~34% for frontline clinical care.",
+        "zh": "对比纽约与洛杉矶，通过六大并行吸金管道拆解行政编码、单亲孕产、创伤急救、医院垄断与 PBM 如何吞噬 66% 医保资金。"
+      }
+    },
+    {
+      "id": "fair-share-unconstitutional",
+      "path": "fair-share-unconstitutional/",
+      "icon": "⚖️",
+      "accent": "red",
+      "dataTag": {
+        "en": "Common Law · Dual Pipeline · Quiz",
+        "zh": "海洋法系 · 双管道 · 防忽悠测试"
+      },
+      "badge": {
+        "en": "CONSTITUTIONAL AUDIT",
+        "zh": "违宪与常识审计"
+      },
+      "title": {
+        "en": "Exposing the \"Fair Share\" & Collective Responsibility Lie",
+        "zh": "拆穿“公平份额(Fair Share)”与集体责任的反常识谎言"
+      },
+      "desc": {
+        "en": "Examine tax burden data, household benefit cliffs, Anglo-American Common Law principles of individual culpability, and where confiscated tax dollars actually flow.",
+        "zh": "用个税分布、双职工家庭福利悬崖、英美海洋法系个人罪责底线与资金流向对比，拆穿“公平份额”与集体责任话术。"
+      }
+    }
+  ]
+}

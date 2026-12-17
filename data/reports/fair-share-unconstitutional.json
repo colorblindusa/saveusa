@@ -1,0 +1,757 @@
+{
+  "id": "fair-share-unconstitutional",
+  "meta": {
+    "version": "2026.1",
+    "updatedAt": "2026-12-16",
+    "llmSources": "U.S. Constitution (5th, 10th, 14th Amendments), Federalist No. 10 & No. 51, IRS SOI Tax Shares, NYC IBO & Comptroller, KFF Medicaid FMAP, Con Edison EAP, SCOTUS SFFA v. Harvard, AAMC"
+  },
+  "theme": {
+    "accent": "red",
+    "icon": "⚖️"
+  },
+  "badge": {
+    "en": "COMMON SENSE & COMMON LAW AUDIT",
+    "zh": "COMMON SENSE & COMMON LAW // 常识与海洋法系粉碎机"
+  },
+  "title": {
+    "en": "EXPOSING THE ANTI-COMMON-SENSE \"FAIR SHARE\" & COLLECTIVE RESPONSIBILITY LIE",
+    "zh": "拆穿“公平份额(Fair Share)”与“集体责任”的反常识谎言：连海洋法系老祖宗的规矩都喂狗了！"
+  },
+  "footerNote": {
+    "en": "Constitutional & Empirical Sources: U.S. Constitution (5th, 10th & 14th Amendments) · Federalist No. 10 & No. 51 · IRS SOI Tax Shares · NYC IBO & Comptroller · KFF Medicaid FMAP",
+    "zh": "宪政与实证数据源：美国宪法第 5/10/14 修正案 · 联邦党人文集第 10/51 篇 · IRS SOI 税负分布 · NYC IBO 与主计长 · KFF Medicaid FMAP"
+  },
+  "sections": [
+    {
+      "type": "comparison-tracks",
+      "pill": {
+        "en": "HUMAN COMMON SENSE & COMMON LAW // PLAIN TRUTH, NO LEGAL JARGON",
+        "zh": "HUMAN COMMON SENSE & COMMON LAW // 别咬文嚼字，讲人话与天理！"
+      },
+      "headline": {
+        "en": "\"If Your Kid Beats People Up, Can You Do Nothing?\" \"A Life for a Life, Pay Your Debts\"—Politicians Threw Human Common Sense & Common Law to the Dogs!",
+        "zh": "“你家娃出去打人你能不管么？”“杀人偿命、欠债还钱”——政客把全人类常识和英美海洋法系都喂狗了！"
+      },
+      "sub": {
+        "en": "Forget dry legal jargon—look at basic human common sense and Anglo-American Common Law: 1) \"Pay your debts & earn your bread\": The top 10% already pay >70% of federal income taxes yet are smeared as not paying their \"Fair Share\"; 2) \"If your kid beats people up, can you do nothing?\": Blaming \"society\" destroys family discipline; 3) \"A life for a life & self-defense is a right\": Releasing repeat felons, capping 12-year-old killers at 18 months, and cuffing self-defending shopkeepers throws centuries of Common Law to the dogs!",
+        "zh": "别跟普通人扯那些咬文嚼字的法律黑话，直接看最朴素的人类社会常识与英美海洋法系（Common Law）底线：① “欠债还钱，不劳不得食”：前 10% 已经交了 70%+ 联邦个税，还被骂没交够“Fair Share”，这是明抢；② “你家娃出去打人，爹妈能不管么？”：纵容逃学打人、出事反怪“社会系统”，这是拆毁家庭与人伦底线；③ “杀人偿命，冤有头债有主”：英美海洋法系几百年立下的规矩是“个体罪责自负、正当防卫无罪”，如今重罪零保释、12岁杀人关18个月、自卫店主反被铐——把海洋法系老祖宗的常识都喂狗了！"
+      },
+      "tracks": {
+        "topTitle": {
+          "en": "✅ UNIVERSAL HUMAN COMMON SENSE & ANGLO-AMERICAN COMMON LAW",
+          "zh": "✅ UNIVERSAL HUMAN COMMON SENSE & ANGLO-AMERICAN COMMON LAW (天理常识与海洋法系正道)"
+        },
+        "topCards": [
+          {
+            "tag": "1. EARN YOUR BREAD",
+            "b1": {
+              "en": "Keep What You Earn · No Free Rides",
+              "zh": "多劳多得 · 不劳者不得食"
+            },
+            "b2": {
+              "en": "• Sweat-earned wages belong to earners",
+              "zh": "• 自己流汗赚的钱天经地义归自己"
+            },
+            "b3": {
+              "en": "• Aid true crises, not chronic dependency",
+              "zh": "• 救急不救穷，助人自助而非养懒汉"
+            }
+          },
+          {
+            "tag": "2. PARENT YOUR KIDS",
+            "b1": {
+              "en": "Family Discipline Comes First",
+              "zh": "养不教父之过 · 娃打人爹妈得管"
+            },
+            "b2": {
+              "en": "• Ages 0–12 home rules & strict schools",
+              "zh": "• 0–12岁家庭立规矩，学校严考严管"
+            },
+            "b3": {
+              "en": "• Protect intact marriage, don't penalize it",
+              "zh": "• 婚姻与完整家庭受到保护而非惩罚"
+            }
+          },
+          {
+            "tag": "3. COMMON LAW JUSTICE",
+            "b1": {
+              "en": "Individual Guilt · Self-Defense",
+              "zh": "杀人偿命 · 欠债还钱 · 自卫无罪"
+            },
+            "b2": {
+              "en": "• Pay your debts; punishment fits crime",
+              "zh": "• 海洋法系铁律：冤有头债有主，罚当其罪"
+            },
+            "b3": {
+              "en": "• Castle Doctrine protects law-abiding",
+              "zh": "• 城堡法与正当防卫保护守法良民"
+            }
+          },
+          {
+            "tag": "4. CIVIC ORDER & DIGNITY",
+            "b1": {
+              "en": "Respect Rules · Earn Honor",
+              "zh": "人人敬畏规则 · 靠创造赢尊重"
+            },
+            "b2": {
+              "en": "• Merit & value earn lasting respect",
+              "zh": "• 存在➔理解规律➔创造价值➔赢得尊重"
+            },
+            "b3": {
+              "en": "• Self-reliant states & lasting peace",
+              "zh": "• 各州自负盈亏，国家长治久安"
+            }
+          }
+        ],
+        "bottomTitle": {
+          "en": "❌ ANTI-COMMON-SENSE BS: THROWING HUMAN DECENCY & COMMON LAW TO THE DOGS",
+          "zh": "❌ ANTI-COMMON-SENSE BS: THROWING HUMAN DECENCY & COMMON LAW TO THE DOGS"
+        },
+        "bottomCards": [
+          {
+            "tag": "1. \"FAIR SHARE\" ROBBERY",
+            "b1": {
+              "en": "Squeezing Builders for Handouts",
+              "zh": "懒汉向勤劳者伸手要“公平份额”"
+            },
+            "b2": {
+              "en": "• Top 10% pay >70% tax, still smeared",
+              "zh": "• 前10%交了70%+个税还被骂没交够"
+            },
+            "b3": {
+              "en": "• $120k couples invert -$34.6k/yr",
+              "zh": "• 双职工完整家庭交重税+托儿反倒挂"
+            },
+            "b4": {
+              "en": "▶ Breaches 5th & 14th Amendments",
+              "zh": "▶ 违背天理常识 + 宪法第5/14修正案"
+            }
+          },
+          {
+            "tag": "2. \"KID BEATS PEOPLE? NOT MY FAULT!\"",
+            "b1": {
+              "en": "Zero Parenting · Blame \"Society\"",
+              "zh": "娃出去打人不管，反怪“社会系统”"
+            },
+            "b2": {
+              "en": "• $85k breakup subsidies; ban suspensions",
+              "zh": "• 领$8.5万单亲补贴拆家；学校禁止停学"
+            },
+            "b3": {
+              "en": "• Breeds youth predators on taxpayer dime",
+              "zh": "• 养出冷血少年恶魔，纳税人买单平账"
+            },
+            "b4": {
+              "en": "▶ Destroys family & moral boundaries",
+              "zh": "▶ 摧毁人类最基本的家庭人伦与管教"
+            }
+          },
+          {
+            "tag": "3. COMMON LAW FED TO THE DOGS",
+            "b1": {
+              "en": "No Bail for Felons · Cuff Victims",
+              "zh": "杀人不用偿命 · 欠债不用还钱"
+            },
+            "b2": {
+              "en": "• 18-mo squatters; walk-out shoplifters",
+              "zh": "• 租霸白住18个月；零元购当天放人"
+            },
+            "b3": {
+              "en": "• 12-yr killer: 18 mos; defenders cuffed",
+              "zh": "• 12岁杀人关18个月；自卫店主反被铐"
+            },
+            "b4": {
+              "en": "▶ Betrays centuries of Common Law",
+              "zh": "▶ 欧美的海洋法系老祖宗规矩全喂狗了"
+            }
+          },
+          {
+            "tag": "4. TERMINAL FALLOUT",
+            "b1": {
+              "en": "Trust Collapse · Crony Cash",
+              "zh": "官逼民反私力救济 · 政客发财"
+            },
+            "b2": {
+              "en": "• Extra-judicial backlash & risk",
+              "zh": "• 逼出“司法之外公平”与国家安全危机"
+            },
+            "b3": {
+              "en": "• $192B/yr interstate NGO drain",
+              "zh": "• 跨州吸血$1,920亿，投机政客NGO肥流油"
+            },
+            "b4": {
+              "en": "▶ Citizens pay, cronies profit",
+              "zh": "▶ 良民流血交钱，恶魔与政客狂欢"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "pipeline-tabs",
+      "badge": {
+        "en": "THE DUAL PIPELINE // WHERE THE CONFISCATED MONEY ACTUALLY GOES",
+        "zh": "THE DUAL PIPELINE // 钱流向哪两个最肮脏的出口？"
+      },
+      "title": {
+        "en": "How Taxes Systematically Breed Street Violence & Launder Into Opportunistic Politicians' Pockets",
+        "zh": "钱是如何系统性地“培养街头暴力恶魔”并“流入投机政客腰包”的？"
+      },
+      "tabs": [
+        {
+          "id": "violence",
+          "tone": "rose",
+          "label": {
+            "en": "🔪 Pipeline A: Breeding Street Violence",
+            "zh": "🔪 管道 A：如何批量培养街头暴力恶魔"
+          },
+          "bannerBadge": {
+            "en": "PIPELINE A // 4-STAGE ASSEMBLY LINE BREEDING REMORSELESS STREET VIOLENCE",
+            "zh": "PIPELINE A // 系统性培养街头暴力恶魔的四步流水线（基于 NYC IBO / Comptroller / NYPD 审计逻辑）"
+          },
+          "summary": {
+            "en": "Remorseless street predators are manufactured step-by-step using tax dollars confiscated under \"Fair Share\"—each stage strips away family structure, school discipline, and legal deterrence:",
+            "zh": "街头恶魔并非天生，而是由“Fair Share”抽来的税款通过四道逆向激励工序批量孵化出来的——每一道工序都在摧毁家庭边界、拆除法治敬畏，并把无辜守法纳税人变成猎物："
+          },
+          "steps": [
+            {
+              "num": "01",
+              "title": {
+                "en": "Step 1: Subsidize Fatherless Breakups (Destroying Ages 0–12 Moral Socialization)",
+                "zh": "第一步：用金钱奖励“父亲离家与家庭解体”（早期道德社会化归零）"
+              },
+              "desc": {
+                "en": "Per U.S. Census & NYC DOHMH data, tax and welfare rules stack $80k–$100k/yr onto low-income single-parent homes while penalizing intact working couples—driving single-parent rates to 55%–65% in high-dependency cohorts (vs. 10%–13% for Chinese households). Empathy and impulse control are forged in ages 0–12; father absence creates an immediate socialization void.",
+                "zh": "根据美国人口普查局与纽约市卫生局（DOHMH）统计，税法与福利体系重奖低收入单亲叠加（五重补贴年值 $8万–$10万），惩罚双职工完整家庭，导致纽约部分群体有孩家庭单亲率高达 55%–65%（华裔仅 10%–13%）。人类 0–12 岁的同理心、规则敬畏与延迟满足必须在完整双亲管教中建立——父亲缺位与代际依赖直接制造了第一代管教真空。"
+              },
+              "stat": {
+                "en": "Single-Parent Rate: 55%–65% vs. 10%–13% · Top actuarial predictor of youth felony offending",
+                "zh": "单亲率对比：55%–65% vs 10%–13% · 家庭结构断裂是青春期暴力最高精算风险因子"
+              }
+            },
+            {
+              "num": "02",
+              "title": {
+                "en": "Step 2: Spend $35,000+/Student to Ban School Discipline (Normalizing Impunity)",
+                "zh": "第二步：用每生 $35,000+ 预算推行“去纪律化学校”（固化违法零后果）"
+              },
+              "desc": {
+                "en": "NYC DOE spends $32.2B/yr ($35,000+/pupil, #1 highest in the US) yet restricts suspensions and disciplinary removals to equalize statistical disparity charts. Between ages 12 and 16, troubled youths internalize a lethal lesson: breaking rules and assaulting peers carries zero real penalty.",
+                "zh": "纽约市教育局（DOE）年预算高达 $322 亿（生均支出超 $35,000 全美第一），却为了抹平统计报表上的“停学率差异”严禁学校对逃学、欺凌和袭击教师实施实质性停学与纪律处分。青少年在 12–16 岁最关键的成长期学到了一条铁律：“我打人、破坏公物、不遵守任何规则，大人不仅不敢罚我，还得哄着我。”"
+              },
+              "stat": {
+                "en": "NYC DOE $32.2B/yr · Suspension bans & canceled exams erase behavioral boundaries",
+                "zh": "NYC 教育预算 $322亿/年 · 取消停学与硬性考核 ➔ 青春期规则敬畏彻底归零"
+              }
+            },
+            {
+              "num": "03",
+              "title": {
+                "en": "Step 3: Raise-the-Age & Cashless Bail Issue a Street Predation License",
+                "zh": "第三步：用“提高刑责年龄 + 无现金保释”发放街头作案许可证"
+              },
+              "desc": {
+                "en": "Under NYS’s 2017 Raise the Age and 2019 Cashless Bail laws, felony suspects under 13 stay in Family Court (18-month initial placement cap) and older teens walk without bail. Unchecked youths escalate from fare jumping and shoplifting to remorseless fatal mob attacks.",
+                "zh": "依据 2017 年《提高刑事责任年龄法》与 2019 年无现金保释改革，未满 13 岁重罪嫌犯留在家庭法院（初始封闭羁押上限仅 18 个月），16–17 岁青少年暴力犯普遍免保释放。当这批毫无道德边界的青少年走上地铁和商业街，面对“抢劫零元购不坐牢、拍落路人帽子围殴致死也受未成年法保护”的现实，暴力便演变成毫无悔意的冷血狂欢。"
+              },
+              "stat": {
+                "en": "Retail theft +64% (2019–23) · Nov 2026 D-Train killing of Chef Jackie Liang by ages 17, 15 & 12",
+                "zh": "2019–2023 零售盗窃 +64% · 2026 D线地铁 17/15/12 岁三嫌犯围殴厨师梁杰财致死"
+              }
+            },
+            {
+              "num": "04",
+              "title": {
+                "en": "Step 4: Burn $556k–$1M/Yr per Offender in Detention & Free Legal Defense",
+                "zh": "第四步：出事后再烧 $55.6万–$100万/年税金“精装供养”施暴者"
+              },
+              "desc": {
+                "en": "Per NYC Comptroller audits, once a tragedy strikes, taxpayers spend $700k–$1M/yr per youth in ACS detention ($1.05M–$1.5M for 18 mos) and $556k/yr at Rikers (118 taxpayers’ city taxes) plus free Public Defenders—while the victim’s family gets $0 restitution and relies on $8M+ in community charity.",
+                "zh": "根据纽约市主计长办公室审计，恶魔养成并杀人后，纳税人还要继续掏钱：12 岁嫌犯在 ACS 青少年中心年耗 $70万–$100万（18 个月耗 $105万–$150万），17 岁在雷克岛年耗 $55.6万（需 118 名高纳税市民供养），外加全程免费公辩律师；而受害者遗属一分钱赔偿拿不到，全靠同胞民间捐款 $800 万托底！"
+              },
+              "stat": {
+                "en": "1 Adult Inmate ($556k/yr) = 118 Compliant Taxpayers’ Annual City Taxes",
+                "zh": "1 名囚犯 ($55.6万/年) = 118 名勤劳纳税人全年市级地方税"
+              }
+            }
+          ]
+        },
+        {
+          "id": "politician",
+          "tone": "amber",
+          "label": {
+            "en": "🎩 Pipeline B: Political Kickback Loop",
+            "zh": "🎩 管道 B：如何洗白流入投机政客腰包"
+          },
+          "bannerBadge": {
+            "en": "PIPELINE B // HOW \"FAIR SHARE\" TAXES LAUNDER INTO OPPORTUNISTIC POLITICIANS’ POCKETS",
+            "zh": "PIPELINE B // “Fair Share” 税金如何合法洗白并流入投机政客腰包的四步闭环"
+          },
+          "summary": {
+            "en": "Opportunistic politicians never embezzle cash directly from the Treasury—they operate a legally insulated laundering loop: Taxpayer Confiscation ➔ Crony NGO/Union Contracts ➔ PAC Kickbacks, Consulting Jobs & Captive Voter Blocs:",
+            "zh": "投机政客当然不会傻到直接从国库往自己银行卡转账——他们搭建了一套完全合法的“政府拨款 ➔ 政治盟友 NGO/工会外包 ➔ 竞选献金回流与铁票绑定”旋转门机器："
+          },
+          "steps": [
+            {
+              "num": "01",
+              "title": {
+                "en": "Step 1: Manufacture \"Crisis\" Budgets & No-Bid Crony Contracts",
+                "zh": "第一环：借口“Fair Share”制造危机预算与无招标紧急外包合同"
+              },
+              "desc": {
+                "en": "After hiking \"Fair Share\" taxes and pulling $74B/yr in federal grants, politicians declare emergencies (shelter, migrant hotels, violence-interrupter grants) to bypass competitive bidding and route billions to politically connected NGOs and contractors (NYC DHS alone spends $4.2B/yr, at $70k–$90k per sheltered family).",
+                "zh": "政客高喊“Fair Share”加税并从联邦抽取 $740 亿/年配套后，以“游民危机、移民庇护、社区暴力干预、平权培训”为名绕开正常招标程序，将数十亿美元直接拨给政治盟友运营的非营利组织（NGO）与外包商（仅 NYC 游民局 DHS 年预算即达 $42 亿，单户家庭庇护年耗 $7万–$9万）。"
+              },
+              "stat": {
+                "en": "NYC DHS & Shelter Contracts: $4.2B+/yr · Crony NGO executives draw $250k–$600k+ salaries",
+                "zh": "NYC 游民与外包服务年耗 $42亿+ · NGO 高管年薪普遍 $25万–$60万+"
+              }
+            },
+            {
+              "num": "02",
+              "title": {
+                "en": "Step 2: Public-Sector Union & Bureaucracy Reciprocal Payback",
+                "zh": "第二环：公共部门工会与行政官僚的“双向利益输送”"
+              },
+              "desc": {
+                "en": "From correction overtime ($556k/inmate) and DOE administrative bloat to healthcare billing bureaucracies (burning 25%–30% of US medical spending), politicians shield inefficiency and rich benefit packages in exchange for massive union & industry PAC campaign donations and ground-game turnout.",
+                "zh": "无论惩教系统（单囚犯年均 $55.6万，其中巨额流向管理低效与加班费）、公立教育行政膨胀，还是大型医疗/保险合规编码机器（吞噬全美 25%–30% 医疗支出），政客通过立法保护垄断低效与天价薪酬包，换取公共部门工会与医疗游说集团的巨额政治献金（PACs）与扫街催票机器。"
+              },
+              "stat": {
+                "en": "Health/insurance lobbies & public-sector unions rank #1 in federal/state campaign donations",
+                "zh": "医疗保险游说与公共部门工会常年位居华盛顿与州府政治献金榜首"
+              }
+            },
+            {
+              "num": "03",
+              "title": {
+                "en": "Step 3: Buy Captive Voter Blocs Using Confiscated Taxpayer Cash",
+                "zh": "第三环：用纳税人的钱“收买依赖型铁票仓”（集体行动锁定选票）"
+              },
+              "desc": {
+                "en": "Following Nobel laureate James Buchanan’s \"Fiscal Illusion\" theory, politicians convert taxes withheld from working families into direct EITC cash checks, rent vouchers, and free transit—creating a unified, high-turnout dependent voting bloc incentivized to keep taxing builders.",
+                "zh": "依据公共选择学派（James Buchanan）“财政幻觉”原理，政客将从双职工中产扣来的税款转化为直接打入银行卡的负所得税退税（EITC/CTC）、免费托儿券、租金券与免费公交，制造出一个利益高度一致、投票率极高的依赖型铁票仓——让领钱的人永远投票支持继续向纳税人加税的政客。"
+              },
+              "stat": {
+                "en": "Concentrated aid recipients vote as a bloc while dispersed workers grind 11-hr shifts",
+                "zh": "集中受益者死忠投票 vs 分散受损的中产忙于每日工作 11 小时无暇监督预算"
+              }
+            },
+            {
+              "num": "04",
+              "title": {
+                "en": "Step 4: Post-Office Cash-Out via Consulting Firms, Lobbying & Family Foundations",
+                "zh": "第四环：卸任后通过“政治咨询、游说与家族基金会”完成个人变现"
+              },
+              "desc": {
+                "en": "Upon leaving office, opportunistic politicians cash out their regulatory favors through high-fee political consulting firms, board seats at subsidized healthcare/real-estate/utility monopolies, and grants steered to family-linked nonprofits—getting richer while cities decay.",
+                "zh": "投机政客在任期间积累的“政策批条权”与 NGO 人脉，在卸任或转岗后立刻通过开设政治公关顾问公司、进入受补贴医疗/地产/能源巨头董事会、或向亲属关联的非营利机构输送项目经费完成个人财富变现——这就是为什么纽约与加州问题越治越烂，政客与利益集团却越干越富！"
+              },
+              "stat": {
+                "en": "Bottom Line: Problems are never solved because perpetuating crises is the politicians’ ATM!",
+                "zh": "结论：问题永远解决不了，因为“制造并维持问题”正是投机政客的提款机！"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "slogan-auditor",
+      "badge": {
+        "en": "COMMON SENSE & COMMON LAW X-RAY // DISSECTING POLITICAL SLOGANS",
+        "zh": "COMMON SENSE & COMMON LAW X-RAY // 用人类常识与海洋法系扒皮政客黑话"
+      },
+      "title": {
+        "en": "Click Any of the 5 Slogans Below to See How They Violate Common Sense, Common Law & the U.S. Constitution",
+        "zh": "点击下方 5 大洗脑话术，看看它们是怎么把“天理常识、海洋法系和美国宪法”一起喂狗的？"
+      },
+      "items": [
+        {
+          "id": "fair_share_tax",
+          "icon": "💸",
+          "tab": {
+            "en": "1. \"Pay Your Fair Share\" Lie",
+            "zh": "1. “没交 Fair Share（公平份额）”"
+          },
+          "clause": {
+            "en": "Breaches Common Sense: Earn Your Bread ｜ Breaches Common Law Property + 5th/14th Amendments",
+            "zh": "违背常识：多劳多得、不劳不得食 ｜ 违背法理：海洋法系私有产权 + 宪法第5/14修正案"
+          },
+          "lie": {
+            "en": "Politician Slogan: \"Earners and businesses haven’t paid their Fair Share—we must levy punitive surtaxes on them to fund universal handouts.\"",
+            "zh": "政客洗脑话术：“企业和中高收入家庭享受了社会资源，却没有支付他们的 Fair Share（公平份额），必须对他们加征特别附加税来全民发钱。”"
+          },
+          "truth": {
+            "en": "Plain Common Sense & Law: Basic human decency says you keep what you earn and help the truly helpless—not subsidize able-bodied dependents. IRS data proves the top 10% already pay >70% of all federal income taxes (NYC top 1% pay ~50% of city income tax), while ~45% pay $0 or get refundable cash checks. \"Fair Share\" is plain-English robbery of builders—violating Magna Carta Common Law property protections and the 5th & 14th Amendments.",
+            "zh": "讲人话与常识：全人类几千年最基本的常识是“自己流汗挣的钱归自己，救急不救穷”。IRS 官方白纸黑字显示：全美前 10% 纳税人已经缴纳了超过 70% 的联邦个税（纽约市前 1% 更是交了近 50% 的市个税），而近 45% 的美国家庭联邦个税一分钱没交甚至倒拿纯现金退税！政客嘴里的“Fair Share”，翻译成大白话就是“懒汉与官僚嫌勤劳者被抢得还不够多”，最终一刀割到年薪 $12 万双职工完整家庭头上——违背天理常识、英国大宪章确立的海洋法系产权底线，以及宪法第 5、14 修正案！"
+          },
+          "nums": {
+            "en": [
+              "Top 10% earners pay >70% of all federal income taxes; NYC top 1% pay ~50% of city income tax (IRS & NYC Comptroller).",
+              "A married NYC couple earning $120k pays -$26k taxes + -$24k daycare + -$5,700 bill surcharges ($64.3k net) vs. ~$98.9k for a full-subsidy single parent (-$34,600/yr inversion)."
+            ],
+            "zh": [
+              "全美前 10% 纳税人缴纳 >70% 联邦个税；纽约市前 1% 贡献近 50% 市级个税（IRS & NYC Comptroller 官方数据）。",
+              "纽约年薪 $12 万双职工完整家庭交税 -$26,000 + 自费托儿 -$24,000 + 四张账单暗扣 -$5,700（仅剩 $64,300），反被吃透补贴的单亲家庭（~$98,900）反超 -$34,600/年。"
+            ]
+          },
+          "sourceIds": [
+            "irs_soi_tax_shares_data",
+            "federalist_no_10_madison"
+          ]
+        },
+        {
+          "id": "collective_crime",
+          "icon": "🔪",
+          "tab": {
+            "en": "2. \"Kid Beats People = Society’s Fault\"",
+            "zh": "2. “你家娃打人是社会集体责任”"
+          },
+          "clause": {
+            "en": "Breaches Common Sense: Parent Your Kids & A Life for a Life ｜ Breaches Common Law Guilt + 14th Amend.",
+            "zh": "违背常识：你家娃出去打人你能不管么？杀人偿命！ ｜ 违背法理：海洋法系个人罪责 + 第14修正案"
+          },
+          "lie": {
+            "en": "Politician Slogan: \"Youth street beatings, shoplifting, and subway attacks stem from systemic inequity—they are society’s collective responsibility, not the fault of youths or parents.\"",
+            "zh": "政客洗脑话术：“青少年街头打人、零元购和地铁袭击是结构性不公造成的，是整个社会的集体责任（Collective Responsibility），不能惩罚孩子和家长。”"
+          },
+          "truth": {
+            "en": "Plain Common Sense & Common Law: Every normal parent on earth knows: \"If your kid goes out and beats people up, can you just shrug and do nothing?\" And \"A life for a life—every person answers for their own crimes.\" Centuries of Anglo-American Common Law rest on individual criminal responsibility and the right of self-defense. Letting 12-year-old killers walk after 18 months, freeing repeat felons without bail, and cuffing self-defending shopkeepers throws Common Law justice to the dogs and breaches the 14th Amendment.",
+            "zh": "讲人话与常识：全天下任何一个正常家庭都知道一条铁律——“你家娃出去打人、抢东西，当爹妈的你能不管么？养不教，父之过！”、“杀人偿命，冤有头债有主，乃天经地义！”英美海洋法系（Common Law）几百年立下的根本规矩就是“个人罪责自负、罚当其罪、正当防卫无罪”。如今倒好：家里领单亲补贴把父亲逼走、学校禁止停学管教、12 岁围殴踩死人关 18 个月顶天、惯犯零保释上街、自卫店主反被戴手铐——这不仅是违宪，简直是把欧美海洋法系老祖宗的规矩都 TMD 喂狗了！"
+          },
+          "nums": {
+            "en": [
+              "Detaining 1 NYC adult inmate costs $556,000/yr (118 compliant taxpayers’ city taxes); juvenile detention costs $700k–$1M/yr.",
+              "2026 D-Train murder of Chef Jackie Liang: 3 juvenile suspects (17, 15, 12) burn millions in public detention/legal aid while the victim’s family relied on $8M+ in community donations."
+            ],
+            "zh": [
+              "纽约市关押 1 名成年囚犯年均消耗 $556,000（需 118 名高纳税市民全年市税供养），青少年矫正中心年均 $70万–$100万。",
+              "2026 布鲁克林 D 线地铁梁杰财厨师遇害案：17、15、12 岁三名嫌犯围殴致死，消耗数百万税金与免费律师，受害者遗属却全靠同胞自发捐款 $800 万托底。"
+            ]
+          },
+          "sourceIds": [
+            "u_s_constitution_14th_amendment",
+            "nyc_comptroller_doc_cost_per_inmate_audi"
+          ]
+        },
+        {
+          "id": "property_taking",
+          "icon": "🏠",
+          "tab": {
+            "en": "3. \"Debtors Stay Free, Neighbors Pay\"",
+            "zh": "3. “欠租欠电费不准赶，全区平摊”"
+          },
+          "clause": {
+            "en": "Breaches Common Sense: Pay Your Debts ｜ Breaches Common Law Contract + 5th Amend. Takings Clause",
+            "zh": "违背常识：欠债还钱，天经地义！ ｜ 违背法理：海洋法系契约神圣 + 宪法第5修正案征用条款"
+          },
+          "lie": {
+            "en": "Politician Slogan: \"Housing and utilities are collective human rights—evictions and shutoffs must be frozen, with unpaid bills shared by landlords and paying neighbors.\"",
+            "zh": "政客洗脑话术：“住房与水电是基本人权，不能因为租客不交房租或欠缴电费就驱逐或断供，应由房东和全价用户共同分担。”"
+          },
+          "truth": {
+            "en": "Plain Common Sense & Common Law: \"A debt must be repaid\" and \"If you sign a lease or burn electricity, you pay for it.\" Anglo-American Common Law is built on Sanctity of Contract and inviolable private property. Letting squatters live rent-free for 18 months under HSTPA while forcing working families to pay $200.81/mo EAP discounts and unpaid arrears via SBC electric fees rewards deadbeats and violates the 5th Amendment Takings Clause.",
+            "zh": "讲人话与常识：“欠债还钱，天经地义！”、“白纸黑字签了租房合同，住人家的房子就得交房租，用了电就得交电费！”英美海洋法系最核心的两根柱子就是“契约神圣（Sanctity of Contract）”和“风能进、雨能进、国王不能进的私有产权”。当 HSTPA 法案让“租霸”白住 18 个月不交租、电力公司把 $200.81/月 的福利减免和欠费坏账通过 SBC 附加费硬扣进守法家庭电费单时，这就是政府纵容老赖、变相抢劫第三方私有财产（违反宪法第 5 修正案征用条款）！"
+          },
+          "nums": {
+            "en": [
+              "Con Edison Dec 2026 EAP gas heating credit reaches $200.81/mo, paid by full-rate customers via SBC delivery surcharges.",
+              "NYC home insurance averages $3,295/yr ($3,500–$5,000+ for 2-family homes) due to ZIP-pool theft and squatter damage."
+            ],
+            "zh": [
+              "Con Edison 2026 年 12 月 EAP 费率给福利户减免高达 $200.81/月，全价户电费单近一半是输配与 SBC 政策附加费。",
+              "纽约市房屋保险均价飙升至 $3,295/年（两家庭普遍 $3,500–$5,000+），同邮编盗窃与租霸破坏直接转嫁给守法自住房东。"
+            ]
+          },
+          "sourceIds": [
+            "u_s_constitution_5th_amendment",
+            "con_edison_eap_rate_schedule_dec_2026"
+          ]
+        },
+        {
+          "id": "interstate_vampire",
+          "icon": "🩸",
+          "tab": {
+            "en": "4. \"Spendthrift States Bleeding 50 States\"",
+            "zh": "4. “败家子州跨州吸血叫全国团结”"
+          },
+          "clause": {
+            "en": "Breaches Common Sense: Pay Your Own Bar Tab ｜ Breaches 10th Amendment Fiscal Federalism",
+            "zh": "违背常识：自己惹的祸自己扛，哪有隔壁败家子天天刷你卡的？ ｜ 违背法理：宪法第10修正案"
+          },
+          "lie": {
+            "en": "Politician Slogan: \"Spendthrift states expanding universal Medicaid, migrant hotels, and welfare programs deserve open-ended federal matching funds as national solidarity.\"",
+            "zh": "政客洗脑话术：“高福利州扩张全民白卡、庇护酒店与社会项目理应由华盛顿按比例配套报销，这是全国共同承担的团结义务。”"
+          },
+          "truth": {
+            "en": "Plain Common Sense & Federalism: Imagine a neighbor running up a massive bar tab every night and mailing 50%–90% of the bill to your house—that is interstate bleeding. Open-ended Medicaid FMAP matching lets NY ($74B/yr) and CA ($118B/yr) siphon ~$192B/yr from Washington, forcing taxpayers in zero-income-tax Florida ($280B+/yr sent to IRS) and Texas to underwrite NYC’s broken system in breach of the 10th Amendment.",
+            "zh": "讲人话与常识：就像一条街上，隔壁邻居天天在酒吧豪饮请客、家里不锁门纵容小偷，月底却把账单寄给你让你报销 50%–90%——世上有这种道理吗？通过 1965 年 Medicaid 无上限联邦配套报销（FMAP），纽约（$740亿/年）与加州（$1,180亿/年）每年从华盛顿抽走 $1,920 亿，迫使免州税的佛州（年缴 IRS 超 $2,800 亿）和德州纳税人远程供养纽约的福利与百万级少年矫正黑洞——彻底架空宪法第 10 修正案！"
+          },
+          "nums": {
+            "en": [
+              "NY ($74B/yr) & CA ($118B/yr) pull ~$192B/yr in federal matching funds while U.S. debt surpasses $36 Trillion.",
+              "Until Congress replaces open-ended FMAP matching with fixed per-capita Block Grants under the 10th Amendment, moving to TX or FL cannot stop cross-state bleeding."
+            ],
+            "zh": [
+              "纽约（$740亿/年）与加州（$1,180亿/年）每年从华盛顿抽取约 $1,920 亿联邦配套资金，全美美债突破 $36 万亿。",
+              "不把无上限联邦配套改为固定人均整笔拨款（Block Grants）、回归第 10 修正案自负盈亏，搬到德州或佛州依然逃不出跨州吸血。"
+            ]
+          },
+          "sourceIds": [
+            "u_s_constitution_10th_amendment",
+            "kff_federal_state_medicaid_fmap_share"
+          ]
+        },
+        {
+          "id": "equity_quotas",
+          "icon": "🎓",
+          "tab": {
+            "en": "5. \"Cancel Math Exams & Use Quotas\"",
+            "zh": "5. “取消数学考、按肤色配额才公平”"
+          },
+          "clause": {
+            "en": "Breaches Common Sense: You Still Have to Do Math in Real Life ｜ Breaches 14th Amend. & SFFA",
+            "zh": "违背常识：你可以取消数学考，但生活里还得算账！ ｜ 违背法理：第14修正案 + SFFA 判例"
+          },
+          "lie": {
+            "en": "Politician Slogan: \"Any statistical disparity across racial groups proves systemic racism—we must cancel math graduation exams and enforce racial Equity quotas.\"",
+            "zh": "政客洗脑话术：“只要不同族群在名校、高薪岗位或考试通过率上存在统计差异，就是系统性歧视，必须取消数学考试并实行按族裔配额的 Equity。”"
+          },
+          "truth": {
+            "en": "Plain Common Sense & Law: Nobody cares about a surgeon’s, pilot’s, or chip engineer’s skin color—you care whether they are competent! You can cancel school math exams, but Walmart return clerks still have to read codes, doctors still have to calculate dosages, and factories still have to do precision math. Racial Equity quotas violate the 14th Amendment (SFFA v. Harvard) and hollow out national competence.",
+            "zh": "讲人话与常识：“真金不怕火炼，手艺不分肤色！”做手术的医生、开飞机的机长、造芯片的工程师，谁管你什么肤色？大家只看你有没有真本事！你可以取消学校的数学毕业考，但 Walmart 柜台退货核对 Code 还得算账、医院开药剂量还得算账、工厂造精密零件还得算账！用“结果均等”取消硬性考核、按肤色搞配额，不仅违背宪法第 14 修正案与最高法院 SFFA v. Harvard 判例，更亲手把美国的人才与制造底座全废了！"
+          },
+          "nums": {
+            "en": [
+              "AAMC admissions gaps across identical GPA/MCAT tiers erode trust in domestic clinical care, driving overseas medical flight.",
+              "Contrast US K–12 math exam cancellations against 5M+ annual STEM grads and 30M vocational students overseas—stalling US factory reshoring."
+            ],
+            "zh": [
+              "AAMC 数据显示相同 GPA/MCAT 分数段存在显著族裔录取落差，动摇公众对本土医疗体系的信任（迫使中产跨境求医）。",
+              "对比大洋对面自 1999 年扩招积累的每年 500 万+ STEM 毕业生与 3,000 万职校技工，美国教育放水正让实体回流企业拒绝当冤大头。"
+            ]
+          },
+          "sourceIds": [
+            "scotus_sffa_v_harvard_2023",
+            "aamc_medical_school_admissions_data"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fair-share-calc",
+      "badge": {
+        "en": "IRS & NYC REALITY LEDGER // WHO ACTUALLY PAYS THEIR \"FAIR SHARE\"?",
+        "zh": "IRS & NYC REALITY LEDGER // 到底谁在交“Fair Share”，谁在白拿？"
+      },
+      "title": {
+        "en": "Slide Your Household Annual Income to See How \"Fair Share\" Taxes & Cliffs Hit You",
+        "zh": "拖动你的家庭年收入滑块：看看政客嘴里的“Fair Share”是怎么割到你头上的"
+      },
+      "slider": {
+        "min": 15000,
+        "max": 400000,
+        "step": 5000,
+        "default": 120000,
+        "ticks": [
+          {
+            "en": "$15k (Full Subsidies)",
+            "zh": "$15k (全套补贴区)"
+          },
+          {
+            "en": "$50k (Benefit Cliff)",
+            "zh": "$50k (福利悬崖)"
+          },
+          {
+            "en": "$120k (Dual-Income)",
+            "zh": "$120k (双职工中产)"
+          },
+          {
+            "en": "$250k (Professionals)",
+            "zh": "$250k (专业人士)"
+          },
+          {
+            "en": "$400k+ (Top 2% Base)",
+            "zh": "$400k+ (Top 2% 税基)"
+          }
+        ]
+      },
+      "params": {
+        "lowTaxThreshold": 25000,
+        "lowTaxRate": 0.0765,
+        "baseTaxRate": 0.18,
+        "maxExtraRate": 0.14,
+        "extraRateDivisor": 2200000,
+        "daycareThreshold": 30000,
+        "daycareCost": 24000,
+        "hiddenBillsThreshold": 25000,
+        "hiddenBillsCost": 5700,
+        "singleParentBenchmark": 98900
+      }
+    },
+    {
+      "type": "quiz",
+      "badge": {
+        "en": "CONSTITUTIONAL BULLSHIT DETECTOR // VOTER REALITY CHECK",
+        "zh": "CONSTITUTIONAL BULLSHIT DETECTOR // 选票防忽悠实战测试"
+      },
+      "title": {
+        "en": "Can You Spot the Unconstitutional Trap Behind Campaign-Trail \"Fair Share\" & \"Collective Responsibility\" Slogans?",
+        "zh": "面对竞选舞台上的“Fair Share”与“集体责任”话术，你能一眼识破它的违宪本质吗？"
+      },
+      "restartLabel": {
+        "en": "Restart Quiz",
+        "zh": "重新测试"
+      },
+      "completeSummary": {
+        "en": "Remember the first rule of American constitutionalism: rights and responsibilities belong to individual persons, never political collectives. Reject \"Fair Share\" plunder and restore the 5th, 10th, and 14th Amendments!",
+        "zh": "记住美国宪政第一常识：权利与责任永远属于独立的个人，绝不属于任何政客划分的集体标签。拒绝“Fair Share”掠夺与“集体免责”，回归宪法第 5、10、14 修正案！"
+      },
+      "items": [
+        {
+          "question": {
+            "en": "1. Campaign ads claim: \"Top earners and middle-class builders haven’t paid their Fair Share!\" According to IRS data, what share of all federal income taxes does the top 10% already pay?",
+            "zh": "1. 竞选广告高喊：“顶层富豪和中产没有支付他们的 Fair Share（公平份额），所以必须加税！”——根据 IRS 官方数据，全美前 10% 纳税人实际承担了多少联邦个人所得税？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Over 70% (and NYC’s top 1% pay ~50% of city income tax), while ~45% of households pay $0 or get refundable cash checks",
+                "zh": "超过 70%（纽约市前 1% 更是缴纳了近 50% 的市级个人所得税），而近 45% 家庭联邦个税为 $0 或倒拿退税"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Less than 5%, as benefit recipients fund almost the entire federal treasury",
+                "zh": "不到 5%，几乎全靠低收入福利群体交税支撑联邦财政"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Spot on! \"Fair Share\" is an unconstitutional slogan for limitless confiscation. The top 10% already pay >70% of federal income taxes; politicians chant it to squeeze working middle-class families.",
+            "zh": "✅ 命中真相！“Fair Share”是一个无上限掠夺创造者的违宪话术。前 10% 已经承担了超 70% 的联邦个税，政客继续喊“Fair Share”的真实目的是向年薪 $12 万双职工中产加税并扩大依赖选票池。"
+          }
+        },
+        {
+          "question": {
+            "en": "2. When prosecutors invoke \"collective responsibility\" to release repeat violent offenders without bail while cuffing self-defending shopkeepers, which core Constitutional clause is breached?",
+            "zh": "2. 当法庭与检方宣称“街头盗窃与暴力是整个社会的集体责任”，从而零保释释放惯犯、却先行铐走正当防卫的店主时，这直接违反了美国宪法哪一条核心条款？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "The 14th Amendment’s Equal Protection Clause & 5th Amendment Property Protection",
+                "zh": "宪法第 14 修正案“法律平等保护条款（Equal Protection Clause）”与第 5 修正案财产权保护"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "The 18th Amendment Prohibition Clause",
+                "zh": "宪法第 18 修正案禁酒令条款"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Correct! Under the Lockean social contract, citizens surrender private retaliation only because the state guarantees Equal Protection under the 14th Amendment.",
+            "zh": "✅ 完全正确！依据洛克式立宪契约，公民让渡私人报复权的前提是国家平等保护生命与财产。背弃第 14 修正案平等保护，在法理上会逼出不可控的“司法之外公平”与社会动荡。"
+          }
+        },
+        {
+          "question": {
+            "en": "3. Why does NY & CA pulling ~$192B/yr in open-ended federal Medicaid FMAP & shelter matching funds from Washington violate the spirit of the 10th Amendment?",
+            "zh": "3. 为什么说高福利败家子州（如纽约与加州）每年从华盛顿抽取 $1,920 亿无上限白卡（Medicaid FMAP）与庇护补助，直接违背了宪法第 10 修正案？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "It guts fiscal federalism by letting spendthrift states export local welfare & crime deficits onto federal taxpayers in FL, TX, and all 50 states",
+                "zh": "它架空了财政联邦制，让败家子州可以把本地福利与治安黑洞转嫁给佛州、德州等全美 50 州的联邦纳税人"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Because the 10th Amendment requires Texas and Florida to pay for NYC subway fare evasion",
+                "zh": "因为宪法第 10 修正案要求德州和佛州必须替纽约支付地铁逃票损失"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Bullseye! Until Congress replaces open-ended FMAP matching with fixed per-capita Block Grants under the 10th Amendment, relocating to FL or TX cannot stop cross-state bleeding.",
+            "zh": "✅ 精准！宪法第 10 修正案确立各州治理权与财政责任对等。不废除无上限联邦配套、改为固定人均整笔拨款（Block Grants），搬到免州税的佛州或德州依然逃不出跨州吸血！"
+          }
+        },
+        {
+          "question": {
+            "en": "4. Compare a married dual-income NYC family earning $120k (-$26k tax, -$24k daycare, -$5,700 bill surcharges) against a full-subsidy single-parent household (~$98,900/yr). What is the net resource gap?",
+            "zh": "4. 纽约市一户年薪 $12 万的双职工完整家庭（交税 -$2.6万 + 自费托儿 -$2.4万 + 账单暗扣 -$5,700）与吃透五重补贴的单亲家庭（~$98,900/年）相比，实际可用生活资源相差多少？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "The intact working family ends up with -$34,600/yr LESS usable living resources (a severe marriage & work penalty)",
+                "zh": "双职工完整家庭实际可用生活资源反而比单亲补贴家庭少 -$34,600/年（严重的“婚姻惩罚与逆向淘汰”）"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "The working family keeps $100,000/yr in pure cash surplus",
+                "zh": "双职工家庭每年多出 $100,000 纯现金结余"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Ledger verified! In practice, \"Fair Share\" translates into a -$34,600/yr penalty against intact working families.",
+            "zh": "✅ 彻底看清账本！政客嘴里的“Fair Share”，在现实税法与福利公式里变成了对完整家庭与勤劳纳税人的双重收割。"
+          }
+        }
+      ]
+    }
+  ],
+  "shareCard": {
+    "title": {
+      "en": "What Are \"Fair Share\" & \"Collective Responsibility\"? An Unconstitutional Scam!",
+      "zh": "什么是“Fair Share（公平份额）”与“集体责任”？一套彻底违背美国宪法的骗局！"
+    },
+    "bullets": [
+      {
+        "label": {
+          "en": "1. Common Sense #1 — \"Pay Your Debts & Earn Your Bread\"",
+          "zh": "1. 常识第一条“欠债还钱、不劳不得食”"
+        },
+        "text": {
+          "en": "IRS data shows the top 10% already pay >70% of all federal income taxes (NYC top 1% pay ~50% of city income tax), while ~45% pay $0 or get cash refunds. \"Fair Share\" is plain robbery of builders—leaving $120k married working parents with -$34,600/yr LESS than full-subsidy single-parent homes.",
+          "zh": "全美前 10% 纳税人已缴纳超 70% 联邦个税（纽约前 1% 缴纳近 50% 市个税），近 45% 家庭联邦个税为 $0 甚至倒拿退税。政客嘴里的“Fair Share”，就是懒汉向勤劳者伸手明抢——年薪 $12 万双职工完整家庭交税 -$2.6万 + 自费托儿 -$2.4万 + 账单暗扣 -$5,700，实际生活资源反被单亲补贴家庭反超 -$34,600/年！"
+        }
+      },
+      {
+        "label": {
+          "en": "2. Common Sense #2 — \"If Your Kid Beats People Up, Can You Do Nothing? A Life for a Life!\"",
+          "zh": "2. 常识第二条“你家娃出去打人你能不管么？杀人偿命！”"
+        },
+        "text": {
+          "en": "Centuries of Anglo-American Common Law rest on individual criminal guilt and the right of self-defense. Subsidizing fatherless breakups, banning school suspensions, capping 12-year-old killers at 18 months, freeing repeat felons without bail, and cuffing self-defending shopkeepers throws Common Law justice to the dogs.",
+          "zh": "英美海洋法系（Common Law）几百年的铁律是“个人罪责自负、正当防卫无罪”。如今用单亲补贴拆散家庭、学校禁止停学、12 岁围殴致死关 18 个月顶天、惯犯零保释上街、自卫店主反被铐走——把海洋法系老祖宗的常识都喂狗了！"
+        }
+      },
+      {
+        "label": {
+          "en": "3. Where the Money Actually Goes",
+          "zh": "3. 这笔钱流向哪两个最肮脏的出口"
+        },
+        "text": {
+          "en": "Confiscated taxes fund a 4-stage pipeline breeding remorseless street predators (burning $556k–$1M/yr detaining offenders while victims rely on $8M+ community charity) and launder into crony NGO contracts ($4.2B/yr NYC DHS), union/medical PAC kickbacks, and captive voter blocs.",
+          "zh": "一边用单亲补贴和去纪律化学校批量孵化冷血街头恶魔（出事后再烧 $55.6万–$100万/年税金供养嫌犯，受害者遗属靠民间捐款 $800 万托底）；另一边通过无招标危机合同养肥政治盟友 NGO（NYC 游民局年耗 $42 亿）、换取工会/医疗 PAC 献金并收买铁票仓，让投机政客越干越富！"
+        }
+      }
+    ]
+  }
+}

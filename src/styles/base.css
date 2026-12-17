@@ -1,0 +1,119 @@
+:root {
+  color-scheme: light;
+  --bg-page: #f8fafc;
+  --dot-color: #cbd5e1;
+  --bg-card: #ffffff;
+  --bg-card-subtle: #f8fafc;
+  --border-card: #e2e8f0;
+  --shadow-card: 0 10px 25px -5px rgba(15, 23, 42, 0.06), 0 4px 10px -2px rgba(15, 23, 42, 0.04);
+  --slider-track: #cbd5e1;
+  --slider-thumb-bg: #0f172a;
+  --slider-thumb-border: #ffffff;
+}
+
+:root.dark {
+  color-scheme: dark;
+  --bg-page: #020617;
+  --dot-color: #1e293b;
+  --bg-card: #0f172a;
+  --bg-card-subtle: #1e293b;
+  --border-card: #1e293b;
+  --shadow-card: 0 12px 28px -6px rgba(0, 0, 0, 0.45), 0 4px 10px -2px rgba(0, 0, 0, 0.35);
+  --slider-track: #334155;
+  --slider-thumb-bg: #f8fafc;
+  --slider-thumb-border: #0f172a;
+}
+
+body {
+  background-color: var(--bg-page);
+  background-image: radial-gradient(var(--dot-color) 1px, transparent 1px);
+  background-size: 20px 20px;
+  overflow-x: hidden;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.su-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-card);
+  box-shadow: var(--shadow-card);
+  transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, transform 0.18s ease;
+}
+
+.su-card-hover:hover {
+  transform: translateY(-2px);
+}
+
+/* Range slider */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+}
+input[type="range"]::-webkit-slider-runnable-track {
+  height: 8px;
+  background: var(--slider-track);
+  border-radius: 999px;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 22px;
+  width: 22px;
+  border-radius: 50%;
+  background: var(--slider-thumb-bg);
+  cursor: pointer;
+  margin-top: -7px;
+  border: 3px solid var(--slider-thumb-border);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+}
+input[type="range"]::-moz-range-track {
+  height: 8px;
+  background: var(--slider-track);
+  border-radius: 999px;
+}
+input[type="range"]::-moz-range-thumb {
+  height: 22px;
+  width: 22px;
+  border-radius: 50%;
+  background: var(--slider-thumb-bg);
+  cursor: pointer;
+  border: 3px solid var(--slider-thumb-border);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+}
+
+/* SVG flow & radial animations */
+@keyframes flowDash {
+  to {
+    stroke-dashoffset: -36;
+  }
+}
+@keyframes flowDashReverse {
+  to {
+    stroke-dashoffset: 36;
+  }
+}
+.pipe-forward,
+.ray-pipe,
+.flow-line {
+  stroke-dasharray: 8 5;
+  animation: flowDash 1.35s linear infinite;
+}
+.pipe-boomerang {
+  stroke-dasharray: 9 6;
+  animation: flowDashReverse 1.5s linear infinite;
+}
+
+.viz-node {
+  cursor: pointer;
+  transition: opacity 0.2s ease, filter 0.2s ease;
+}
+.viz-node:hover {
+  opacity: 1 !important;
+  filter: brightness(1.12);
+}
+.viz-node.dimmed {
+  opacity: 0.32;
+}
+.viz-node.selected rect:first-of-type {
+  stroke-width: 3.4;
+}

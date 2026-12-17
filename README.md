@@ -10,7 +10,8 @@ A zero-build, data-driven bilingual (`EN / 中文`) static web app with Light/Da
 - **Power (Electric & Gas) & Water Bill X-Ray:** https://colorblindusa.github.io/saveusa/power-water-bill-xray/
 - **Commute & Transit Cost X-Ray (NJ Transit & MTA):** https://colorblindusa.github.io/saveusa/commute-njtransit-mta-xray/
 - **The Intergenerational Dependency Trap (Work Dignity & Zero Criticism):** https://colorblindusa.github.io/saveusa/intergenerational-dependency-trap/
-- **Exposing the "Fair Share" & Collective Responsibility Lie:** https://colorblindusa.github.io/saveusa/fair-share-unconstitutional/
+- **The Ideological Shield (Political Correctness, Sowell & Constitution):** https://colorblindusa.github.io/saveusa/ideological-shield-disparities/
+- **Exposing Who Actually Profits ("Fair Share", 6 Beneficiaries & Iron Triangles):** https://colorblindusa.github.io/saveusa/fair-share-unconstitutional/
 
 ## Architecture (Code & Data Separated)
 

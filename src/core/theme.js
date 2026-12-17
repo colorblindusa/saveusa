@@ -90,6 +90,14 @@ export const ACCENTS = {
     btn: 'bg-indigo-600 hover:bg-indigo-700 dark:bg-indigo-600 dark:hover:bg-indigo-500 text-white',
     pill: 'bg-indigo-100 text-indigo-900 dark:bg-indigo-950 dark:text-indigo-200 border border-indigo-200/80 dark:border-indigo-800/80',
     activeTab: 'bg-slate-950 text-white dark:bg-indigo-600 dark:text-white shadow-sm'
+  },
+  orange: {
+    borderTop: 'border-t-orange-600 dark:border-t-orange-500',
+    borderLeft: 'border-l-orange-600 dark:border-l-orange-500',
+    badge: 'bg-orange-50 text-orange-900 border-orange-200 dark:bg-orange-950/80 dark:text-orange-200 dark:border-orange-800',
+    btn: 'bg-orange-600 hover:bg-orange-700 dark:bg-orange-600 dark:hover:bg-orange-500 text-white',
+    pill: 'bg-orange-100 text-orange-950 dark:bg-orange-950 dark:text-orange-200 border border-orange-200/80 dark:border-orange-800/80',
+    activeTab: 'bg-slate-950 text-white dark:bg-orange-600 dark:text-white shadow-sm'
   }
 };
 

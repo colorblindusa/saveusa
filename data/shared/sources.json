@@ -402,5 +402,21 @@
   "openthebooks_federal_payroll": {
     "label": "OpenTheBooks — Federal Executive Agency Payroll & Bureaucracy Audits",
     "url": "https://www.openthebooks.com/"
+  },
+  "hoover_sowell_discrimination_disparities": {
+    "label": "Hoover Institution — Thomas Sowell, Discrimination and Disparities",
+    "url": "https://www.hoover.org/research/discrimination-and-disparities"
+  },
+  "jel_doleac_ban_the_box_review": {
+    "label": "Journal of Economic Literature — Review of Discrimination & Disparities / Ban-the-Box Evidence",
+    "url": "https://pubs.aeaweb.org/doi/10.1257/jel.20201541"
+  },
+  "scotus_ricci_v_destefano_2009": {
+    "label": "U.S. Supreme Court — Ricci v. DeStefano (2009) (Merit vs. Disparate Impact)",
+    "url": "https://supreme.justia.com/cases/federal/us/557/557/"
+  },
+  "u_s_constitution_1st_amendment": {
+    "label": "U.S. Constitution — 1st Amendment (Freedom of Speech & Inquiry)",
+    "url": "https://constitution.congress.gov/constitution/amendment-1/"
   }
 }

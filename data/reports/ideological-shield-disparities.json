@@ -1,0 +1,857 @@
+{
+  "id": "ideological-shield-disparities",
+  "meta": {
+    "version": "2026.1",
+    "updatedAt": "2026-12-17",
+    "llmSources": "Hoover Institution (Thomas Sowell, Discrimination and Disparities), Journal of Economic Literature (Doleac Review & Ban-the-Box Empirical Evidence), SCOTUS SFFA v. Harvard (2023), SCOTUS Ricci v. DeStefano (2009), U.S. Constitution (1st & 14th Amendments), NAEP National Report Card, NYC DOE Discipline Code"
+  },
+  "theme": {
+    "accent": "orange",
+    "icon": "🎭"
+  },
+  "badge": {
+    "en": "THE IDEOLOGICAL SHIELD AUDIT",
+    "zh": "意识形态盾牌与政治正确审计"
+  },
+  "title": {
+    "en": "THE IDEOLOGICAL SHIELD: HOW POLITICAL CORRECTNESS & \"DISPARITY = DISCRIMINATION\" OVERRIDE COMMON SENSE, COMMON LAW & THE CONSTITUTION",
+    "zh": "意识形态盾牌：政治正确与“差异即歧视”如何架空常识、海洋法系与美国宪法，死保整套吸血机器？"
+  },
+  "footerNote": {
+    "en": "Primary Sources: Hoover Institution (Thomas Sowell) · Journal of Economic Literature (Ban-the-Box Evidence) · SCOTUS SFFA v. Harvard & Ricci v. DeStefano · U.S. Constitution (1st & 14th Amend.) · NAEP",
+    "zh": "官方与学术数据源：胡佛研究所(托马斯·索维尔《歧视与差异》) · 经济学文献杂志(JEL 实证研究) · 最高法院 SFFA 与 Ricci 判例 · 美国宪法第 1/14 修正案 · NAEP"
+  },
+  "views": {
+    "default": "shield",
+    "options": [
+      {
+        "id": "shield",
+        "label": {
+          "en": "🎭 How the Ideological Shield Works",
+          "zh": "🎭 政治正确盾牌如何封口护盘"
+        }
+      },
+      {
+        "id": "law_truth",
+        "label": {
+          "en": "⚖️ Common Sense, Common Law & Constitution",
+          "zh": "⚖️ 常识、海洋法系与宪法反击"
+        }
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "showViewSwitcher": true,
+      "headline": {
+        "en": "If This System Bleeds Workers Dry and Traps Recipients in Dependency, Why Can't Anyone Stop It? Because Political Correctness Is Its Armor",
+        "zh": "既然这套体制既榨干打工人，又把受助者困死为受害工具，为什么几十年没人敢动它？因为“政治正确”正是它的防弹盾牌！"
+      },
+      "sub": {
+        "en": "As economist Thomas Sowell demonstrates in Discrimination and Disparities, treating every statistical gap as automatic proof of discrimination ('the invincible fallacy') turns political correctness into an impenetrable shield: it flips Anglo-American Common Law's burden of proof, chills 1st Amendment inquiry, violates the 14th Amendment Equal Protection Clause, and backfires on the very people it claims to help.",
+        "zh": "正如经济学家托马斯·索维尔在《歧视与差异》中所揭示的：把一切统计差异自动等同于“歧视”（即所谓“不可战胜的谬误”），让政治正确成了整套利益机器最坚硬的护城河——它倒置英美海洋法系的举证责任、封杀第一修正案自由讨论、违背第十四修正案平等保护，甚至直接反噬它声称要帮助的底层群体。"
+      }
+    },
+    {
+      "type": "radial-xray",
+      "defaultRayId": "invincible_fallacy",
+      "hint": {
+        "en": "CLICK ANY SHIELD LAYER BELOW TO SEE HOW POLITICAL CORRECTNESS PROTECTS THE SYSTEM 👇",
+        "zh": "点击下方任意护盾组件，拆解“差异即歧视”与政治正确如何架空常识与宪法 👇"
+      },
+      "resetLabel": {
+        "en": "Show All 6 Shield Layers",
+        "zh": "显示全部 6 层护盾"
+      },
+      "hub": {
+        "top": {
+          "en": "IDEOLOGICAL SHIELD",
+          "zh": "政治正确防弹盾牌"
+        },
+        "mid": {
+          "en": "Gap = Guilt",
+          "zh": "差异 = 歧视"
+        },
+        "sub": {
+          "en": "PC + Disparate Impact",
+          "zh": "政治正确 + 差异影响论"
+        },
+        "bot": {
+          "en": "6 SILENCING LAYERS",
+          "zh": "6 大封口护盘机制"
+        }
+      },
+      "geometry": [
+        { "id": "invincible_fallacy", "stroke": "#ef4444", "fill": "#2b1117", "tagFill": "#fca5a5", "bodyFill": "#fecaca", "statFill": "#f87171", "line": [550, 310, 215, 125, 5], "rect": [25, 42, 330, 122], "pct": 22 },
+        { "id": "disparate_impact", "stroke": "#ec4899", "fill": "#2a1226", "tagFill": "#f9a8d4", "bodyFill": "#fbcfe8", "statFill": "#f472b6", "line": [550, 310, 885, 125, 5], "rect": [745, 42, 330, 122], "pct": 18 },
+        { "id": "backfire_policies", "stroke": "#f59e0b", "fill": "#291d0e", "tagFill": "#fde68a", "bodyFill": "#fef3c7", "statFill": "#fbbf24", "line": [550, 310, 885, 495, 5], "rect": [745, 456, 330, 122], "pct": 16 },
+        { "id": "speech_taboo", "stroke": "#a855f7", "fill": "#1e1530", "tagFill": "#d8b4fe", "bodyFill": "#e9d5ff", "statFill": "#c084fc", "line": [550, 310, 215, 495, 5], "rect": [25, 456, 330, 122], "pct": 16 },
+        { "id": "standards_demolition", "stroke": "#f97316", "fill": "#2a160c", "tagFill": "#fdba74", "bodyFill": "#ffedd5", "statFill": "#fb923c", "line": [550, 225, 550, 145, 4.5], "rect": [390, 18, 320, 114], "pct": 14 },
+        { "id": "zero_cost_elites", "stroke": "#10b981", "fill": "#0c261d", "tagFill": "#6ee7b7", "bodyFill": "#d1fae5", "statFill": "#34d399", "line": [550, 395, 550, 475, 6], "rect": [390, 486, 320, 114], "pct": 14 }
+      ],
+      "rays": {
+        "invincible_fallacy": {
+          "stage": "SHIELD LAYER 1 · SOWELL'S \"INVINCIBLE FALLACY\" (DISPARITY ≠ DISCRIMINATION)",
+          "title": {
+            "en": "The Core Dogma: Assuming Every Statistical Disparity Proves Discrimination Without Causal Evidence",
+            "zh": "核心教条：把一切统计数字差异自动等同于“系统性歧视”（索维尔称为“不可战胜的谬误”）"
+          },
+          "svgLabel": {
+            "tag": { "en": "LAYER 1 · INVINCIBLE FALLACY", "zh": "护盾 1 · 不可战胜的谬误" },
+            "title": { "en": "Disparity ≠ Discrimination", "zh": "统计差异不等于歧视" },
+            "line1": { "en": "• Even siblings in 1 home differ", "zh": "• 连同一父母生的亲兄弟成绩都有差异" },
+            "line2": { "en": "• Small gaps multiply across steps", "zh": "• 多重前提叠加必然放大结果差距" },
+            "stat": { "en": "▶ Gap = Question, Never Proof", "zh": "▶ 差异只是起点，绝非定罪证据" }
+          },
+          "views": {
+            "shield": {
+              "nums": {
+                "en": [
+                  "The Shortcut That Replaces Evidence: Instead of measuring age, geography, family structure, hours worked, or school habits, political orthodoxy declares that ANY statistical gap between groups automatically proves discrimination.",
+                  "Even Siblings in the Same Home Aren't Equal (Sowell): National Merit Scholarship data shows huge disparities between first-born and later-born children raised by the exact same parents in the exact same house—proving unequal outcomes happen naturally without bias.",
+                  "Probability Math Ignored: When success requires 5 independent prerequisites, even small differences in each prerequisite multiply into massive final disparities—yet ideology blames a single villain every time."
+                ],
+                "zh": [
+                  "用情绪结论取代因果求证：根本不去核查年龄中位数、地域、家庭结构、工作时长或学业习惯，政治正确直接一锤定音——只要群体统计结果不等，就必然存在歧视。",
+                  "连同一屋檐下的亲兄妹结果都不均等（索维尔）：全美优秀奖学金（National Merit）数据显示，同一对父母在同一家庭养大的长子与弟妹之间存在显著获奖差距——直接戳破“无歧视必均等”的伪前提。",
+                  "无视基本概率乘法：当一项成就需要 5 个独立前提同时达标时，哪怕每一项只差一点点，乘起来也会产生巨大最终差距——但意识形态永远只抓一个替罪羊。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Observe any unequal statistical average in income, test scores, suspensions, or arrest rates.",
+                  "2. Skip all causal investigation of age, family, habits, or skills; declare 'systemic discrimination' automatically.",
+                  "3. Use that unproven accusation to demand trillions in new programs and silence dissent."
+                ],
+                "zh": [
+                  "1. 在收入、考试、停学率或逮捕率上看到任何统计均值差异。",
+                  "2. 跳过对年龄、家庭、学习习惯与技能的一切因果检验，直接宣判“系统性歧视”。",
+                  "3. 拿着这顶未经证实的道德大帽，理直气壮索要万亿预算并封杀质疑者。"
+                ]
+              },
+              "sourceIds": [
+                "hoover_sowell_discrimination_disparities",
+                "jel_doleac_ban_the_box_review"
+              ]
+            },
+            "law_truth": {
+              "nums": {
+                "en": [
+                  "Plain Common Sense: Correlation is not causation—a statistical gap is a signal to investigate concrete causes, never an automatic conviction.",
+                  "Acknowledge Real Discrimination, Prove It With Facts: As Sowell notes, real historical and legal discrimination (like Jim Crow) was documented with explicit evidence—serious policy demands proof, not assumptions.",
+                  "Multi-Factor Realism Protects Everyone: Honest diagnosis fixes real root causes (schools, family stability, skills) instead of wasting trillions chasing phantom villains."
+                ],
+                "zh": [
+                  "最朴素的科学常识：相关性不等于因果性——统计差距只是调查原因的起点，绝不是直接定罪的判决书。",
+                  "承认真实歧视，但必须靠证据说话：正如索维尔指出，历史上真实的法律歧视都有确凿铁证；严肃公共政策必须靠实证，而不是靠政治口号。",
+                  "实事求是才能真正帮到人：查清真实病因（烂校、家庭断裂、福利悬崖），才能对症下药，而不是拿万亿预算治假病。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Treat every disparity as an empirical question requiring controlled data.",
+                  "2. Separate actual illegal bias (punish it strictly) from skill, age, family, or policy-cliff gaps.",
+                  "3. Build targeted solutions that genuinely raise skills and mobility instead of feeding bureaucracies."
+                ],
+                "zh": [
+                  "1. 把每一项统计差距当作严肃的实证问题，控制变量逐一核查。",
+                  "2. 把真正的违法歧视（严惩不贷）与技能、年龄、家庭或福利悬崖导致的差距严格区分。",
+                  "3. 针对真实病因提升教育与技能，而不是养肥借题发挥的官僚机构。"
+                ]
+              },
+              "sourceIds": [
+                "hoover_sowell_discrimination_disparities",
+                "brookings_success_sequence"
+              ]
+            }
+          }
+        },
+        "disparate_impact": {
+          "stage": "SHIELD LAYER 2 · \"DISPARATE IMPACT\" VS. ANGLO-AMERICAN COMMON LAW",
+          "title": {
+            "en": "Flipping the Burden of Proof: How \"Disparate Impact\" Reverses Centuries of Common Law",
+            "zh": "倒置举证责任：“差异影响论（Disparate Impact）”如何把百年海洋法系掀翻在地"
+          },
+          "svgLabel": {
+            "tag": { "en": "LAYER 2 · DISPARATE IMPACT", "zh": "护盾 2 · 差异影响论倒置举证" },
+            "title": { "en": "Guilty Until Proven Equal", "zh": "结果不等即推定有罪" },
+            "line1": { "en": "• Common Law: prove intent & guilt", "zh": "• 海洋法系：谁指控谁举证个人恶意" },
+            "line2": { "en": "• Disparate Impact: stats = guilty", "zh": "• 差异影响论：考题达标率不等就违法" },
+            "stat": { "en": "▶ Forces Quotas & Lowered Bars", "zh": "▶ 逼迫全社会偷偷降标准搞配额" }
+          },
+          "views": {
+            "shield": {
+              "nums": {
+                "en": [
+                  "Reversing 'Innocent Until Proven Guilty': Under Disparate Impact theory, an employer, fire department, or school can use a completely colorblind, objective exam—and STILL be sued if different demographic groups pass at unequal rates.",
+                  "Guilty by Arithmetic Alone: Even when zero bias exists in the test, defending a Disparate Impact lawsuit costs millions—pressuring companies, cities, and schools to quietly scrap objective tests or adopt hidden racial quotas.",
+                  "Punishing Pre-Existing Gaps on the Last Institution in Line: As Sowell notes, Disparate Impact blames an employer at age 22 for skill gaps created by failing schools and broken standards ages 5–18."
+                ],
+                "zh": [
+                  "颠覆“无罪推定”：在“差异影响论（Disparate Impact）”下，即便企业、消防局或学校采用完全不看肤色的客观考试，只要不同群体通过率有差异，就会立刻被起诉违宪违法。",
+                  "仅凭算术直接定罪：打赢一场差异影响诉讼动辄耗资数百万，逼得企业、市政和学校为了免诉悄悄取消硬性考试，或私下执行按肤色配额。",
+                  "让链条最后一环替前 18 年背锅：正如索维尔指出，差异影响论把 5–18 岁烂校和家庭放任造成的技能差距，硬扣到 22 岁招工的企业头上。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Institution administers a neutral, merit-based math, reading, or firefighter promotion exam.",
+                  "2. Activists or regulators point to unequal pass rates and threaten a Disparate Impact lawsuit.",
+                  "3. Fearing legal ruin and PR smears, the institution cancels the exam—lowering competence nationwide."
+                ],
+                "zh": [
+                  "1. 机构组织一场完全客观、不看肤色的数学、阅读或消防员晋升考试。",
+                  "2. 维权机构或监管部门指着不同群体的通过率差异，威胁发起“差异影响”天价诉讼。",
+                  "3. 迫于诉讼成本与舆论污名，机构干脆取消考试——导致全社会专业门槛大滑坡。"
+                ]
+              },
+              "sourceIds": [
+                "hoover_sowell_discrimination_disparities",
+                "scotus_ricci_v_destefano_2009"
+              ]
+            },
+            "law_truth": {
+              "nums": {
+                "en": [
+                  "Anglo-American Common Law Foundation: For centuries, Common Law has required proving individual wrongdoing and intent—never collective presumption of guilt based on statistical averages.",
+                  "SCOTUS Ricci v. DeStefano (2009): The Supreme Court ruled New Haven violated Title VII when it threw out a fair firefighter promotion exam solely because of the racial makeup of top scorers.",
+                  "Equal Rules for Every Individual: Restoring intent-based standards lets employers and schools reward merit freely while strictly punishing actual individual discrimination."
+                ],
+                "zh": [
+                  "英美海洋法系百年铁律：一切定责必须以“个人具体过错与主观意图”为前提，绝不允许用群体统计均值搞有罪推定。",
+                  "最高法院 Ricci v. DeStefano (2009) 判例：康州纽黑文市仅因高分消防员族裔分布不均就强行作废公平晋升考试，被最高法院明确定性为非法歧视。",
+                  "回归同一把尺子：坚持“以个人意图和客观规则为准”，既能严惩真实歧视，又能保护所有凭本事考出成绩的普通人。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Require actual proof of discriminatory treatment or intent—never statistical quotas.",
+                  "2. Protect valid, job-related merit exams under Ricci v. DeStefano and the 14th Amendment.",
+                  "3. Fix early education gaps honestly instead of breaking the measuring stick at the finish line."
+                ],
+                "zh": [
+                  "1. 回归海洋法系举证原则：指控歧视必须拿个人差别对待的铁证，拒绝拿统计配额讹诈。",
+                  "2. 依据 Ricci 判例与第 14 修正案，保护所有与岗位能力直接相关的公平选拔考试。",
+                  "3. 老老实实补齐中小学教育短板，而不是在终点线砸烂尺子。"
+                ]
+              },
+              "sourceIds": [
+                "scotus_ricci_v_destefano_2009",
+                "scotus_sffa_v_harvard_2023",
+                "u_s_constitution_14th_amendment"
+              ]
+            }
+          }
+        },
+        "backfire_policies": {
+          "stage": "SHIELD LAYER 3 · POLICIES THAT BACKFIRE ON INTENDED BENEFICIARIES",
+          "title": {
+            "en": "The \"Ban the Box\" Proof: How Ideologically Driven Rules Directly Harm Law-Abiding Minorities",
+            "zh": "铁证反噬（“禁问案底法”实证）：按政治正确拍脑袋定政策，最先伤到守法底层群体"
+          },
+          "svgLabel": {
+            "tag": { "en": "LAYER 3 · POLICY BACKFIRE", "zh": "护盾 3 · 好心办坏事的铁证" },
+            "title": { "en": "Hurts the People It Claims to Help", "zh": "政治正确反噬守法弱势群体" },
+            "line1": { "en": "• 'Ban the Box' cut clean-record hires", "zh": "• 禁查案底令清白青年录用率反而大跌" },
+            "line2": { "en": "• Crime & school chaos hurt poor most", "zh": "• 治安与烂校最惨受害者是穷人家孩子" },
+            "stat": { "en": "▶ Confirmed in Journal of Econ. Lit.", "zh": "▶ 顶刊《经济学文献杂志》实证确认" }
+          },
+          "views": {
+            "shield": {
+              "nums": {
+                "en": [
+                  "Empirical Backfire Confirmed in Journal of Economic Literature (Agan & Starr 2018; Doleac & Hansen 2018): When 'Ban the Box' laws barred employers from asking about criminal records, hiring of young, low-skilled Black and Hispanic men with CLEAN records actually FELL—because they lost the ability to prove their clean history.",
+                  "Prior Studies Warned This Would Happen (Holzer, Raphael & Stoll 2006): Employers who CAN check criminal records hire MORE Black men than employers who cannot—yet ideology banned the check anyway.",
+                  "Zero-Discipline Schools & Defund Rhetoric Hurt Low-Income Families Most: Wealthy elites live in gated suburbs and private schools; low-income working families are trapped in the chaotic streets and classrooms left behind."
+                ],
+                "zh": [
+                  "顶刊《经济学文献杂志》实证重锤（Agan & Starr 2018；Doleac & Hansen 2018）：当“禁问案底法（Ban the Box）”禁止雇主核查犯罪记录后，拥有清白记录的年轻非裔与西裔男性录用率反而显著暴跌——因为他们被剥夺了自证清白的工具！",
+                  "早在 2006 年学界已发出预警（Holzer 等）：允许查背景记录的雇主反而雇佣了更多非裔男性——但政治正确无视数据照样一刀切禁查。",
+                  "治安放水与校园废纪最伤寒门子弟：高喊口号的精英住豪宅区、读私校，真正承受街头暴力与课堂混乱的恰恰是低收入守法家庭。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Politicians pass a feel-good 'equity' law (Ban the Box, zero suspensions, cashless bail) without testing incentives.",
+                  "2. Real-world behavior adapts rationally: employers hesitate, stores close, diligent kids cannot learn.",
+                  "3. Law-abiding low-income citizens pay the worst price—while the ideological shield forbids repealing the failed law."
+                ],
+                "zh": [
+                  "1. 政客无视激励规律，拍脑袋通过听起来很美的“平权法案”（禁查案底、禁停学、零保释）。",
+                  "2. 现实世界理性反制：雇主不敢招、商铺关门逃离、想读书的孩子在课堂里根本学不进去。",
+                  "3. 守法底层群众承受最惨重代价——而政治正确盾牌却严禁任何人推翻失败法案。"
+                ]
+              },
+              "sourceIds": [
+                "jel_doleac_ban_the_box_review",
+                "hoover_sowell_discrimination_disparities"
+              ]
+            },
+            "law_truth": {
+              "nums": {
+                "en": [
+                  "Judge Policies by Empirical Outcomes, Not Moral Slogans: Real compassion asks 'What actually happened to employment, test scores, and safety?' rather than 'How virtuous did the bill's title sound?'",
+                  "Individual Verification Empowers the Law-Abiding: Letting individuals prove clean records, pass objective tests, and earn credentials lifts striving workers of every background.",
+                  "Safe Neighborhoods & Orderly Schools Are Civil Rights: Enforcing equal law and order protects low-income working families first."
+                ],
+                "zh": [
+                  "拿真实结果验收政策，绝不听口号好听：真正的善意只问“就业率、成绩单和治安到底变好了还是变糟了”，不问法案名字多动听。",
+                  "个人资质验证保护每一个老实人：让清白者能自证清白、让勤学者能靠考试出头，才是对所有背景努力者最大的公平。",
+                  "安全街道与有序课堂是头号民权：严格平等执法首先保护的是无力搬走的低收入守法家庭。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Audit every 'equity' law against objective employment, literacy, and safety outcomes.",
+                  "2. Repeal policies that demonstrably backfire on law-abiding low-income citizens.",
+                  "3. Give every individual clear, verifiable ways to prove merit and character."
+                ],
+                "zh": [
+                  "1. 用客观就业、读写和治安数据逐项验收每一部“平权”法规。",
+                  "2. 果断废除被实证证明反噬守法底层群众的失败政策。",
+                  "3. 给每一个体保留靠清白记录与真本事脱颖而出的公开通道。"
+                ]
+              },
+              "sourceIds": [
+                "jel_doleac_ban_the_box_review",
+                "hoover_sowell_discrimination_disparities",
+                "brookings_success_sequence"
+              ]
+            }
+          }
+        },
+        "speech_taboo": {
+          "stage": "SHIELD LAYER 4 · SPEECH TABOOS & FIRST AMENDMENT CHILL",
+          "title": {
+            "en": "Weaponizing Moral Stigma: How Calling Every Audit \"Bias\" Silences Criticism & Protects Waste",
+            "zh": "把道德大帽武器化：只要查账或批评就扣“偏见/仇恨”帽子，彻底封死纠错机制"
+          },
+          "svgLabel": {
+            "tag": { "en": "LAYER 4 · SILENCING CRITICS", "zh": "护盾 4 · 封杀批评与寒蝉效应" },
+            "title": { "en": "Audit the Budget → Get Smeared", "zh": "谁敢查账质疑，就给谁扣大帽" },
+            "line1": { "en": "• Questioning waste = 'anti-poor'", "zh": "• 质疑福利浪费 = 被骂冷血歧视" },
+            "line2": { "en": "• Self-censorship chills free inquiry", "zh": "• 寒蝉效应令媒体学界集体噤声" },
+            "stat": { "en": "▶ Subverts 1st Amendment Debate", "zh": "▶ 架空第一修正案自由辩论根基" }
+          },
+          "views": {
+            "shield": {
+              "nums": {
+                "en": [
+                  "Ad Hominem Shield Around Trillion-Dollar Budgets: Ask why CA spent $24B on homelessness with worse results, or why NYC DOE spends $35k/pupil with <25% proficiency, and ideological gatekeepers immediately attack your motives instead of answering the math.",
+                  "Institutional Self-Censorship: Universities, HR departments, media rooms, and local officials fear career cancellation—creating an artificial consensus where obvious failures cannot even be named out loud.",
+                  "Protecting the 6 Beneficiaries Behind Moral Fog: Every time honest criticism is silenced as 'politically incorrect,' crony NGOs, bloated agencies, and lobbyists get another year of zero-audit cash."
+                ],
+                "zh": [
+                  "万亿预算外层的“人身攻击防护罩”：只要追问加州花 $240 亿治游民为何越治越多、纽约生均烧 $3.5 万为何达标不足 25%，守门人绝不回答算术，直接攻击提问者动机。",
+                  "体制内全面自我审查：高校、企业 HR、新闻编辑部与地方官员人人害怕被扣帽子丢饭碗，制造出“皇帝新衣”般的虚假共识——连显而易见的溃败都没人敢说出口。",
+                  "替 6 大终极受益人打掩护：每一次把诚实批评打成“政治不正确”，关系户 NGO、臃肿官僚和游说集团就又白赚一年零审计拨款。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Taxpayer, teacher, or parent presents official audit data exposing a failing program.",
+                  "2. Beneficiaries and ideological activists deploy PC labels ('insensitive', 'biased', 'anti-poor') to smear the critic.",
+                  "3. Observers go silent to protect their jobs—locking the failing policy in place indefinitely."
+                ],
+                "zh": [
+                  "1. 纳税人、一线教师或家长拿出官方审计数据指出某项目彻底失败。",
+                  "2. 既得利益者与意识形态活动家立刻扣上“冷血、歧视、反穷人”的政治正确大帽。",
+                  "3. 旁观者为保饭碗纷纷闭嘴——失败政策由此获得永久豁免权。"
+                ]
+              },
+              "sourceIds": [
+                "u_s_constitution_1st_amendment",
+                "hoover_sowell_discrimination_disparities",
+                "ca_auditor_homelessness_24b"
+              ]
+            },
+            "law_truth": {
+              "nums": {
+                "en": [
+                  "1st Amendment Marketplace of Ideas: A self-governing republic depends on fearless public scrutiny of government spending, laws, and official statistics—without speech taboos.",
+                  "Common Sense Rule of Debate: Attacking a critic's label instead of refuting their numbers is a confession that the numbers are true.",
+                  "Sunlight Disinfects Waste: When citizens openly publish primary government data (as on this ledger), the moral-guilt shield collapses instantly."
+                ],
+                "zh": [
+                  "宪法第一修正案思想自由市场：自治共和国的命脉，在于公民能够毫无恐惧地公开审查政府预算、法律与官方统计数据。",
+                  "最朴素的辩论常识：不敢反驳你的数字、只会给你贴标签，本身就证明你的数字戳中了痛处。",
+                  "阳光是最好的防腐剂：当普通公民直接摆出政府原始数据链接，所有道德绑架与政治正确盾牌瞬间失效。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Ground every argument in primary government audits and peer-reviewed empirical evidence.",
+                  "2. Refuse to retreat when labeled—demand critics answer the numbers directly.",
+                  "3. Restore open 1st Amendment debate in schools, town halls, and public media."
+                ],
+                "zh": [
+                  "1. 每一项批评都附上官方原始审计链接与实证数据，让人无法造谣抹黑。",
+                  "2. 面对扣帽子绝不退缩——直接追问对方正面回应账本数字。",
+                  "3. 在校园、市政厅与公共舆论场重新恢复第一修正案自由辩论。"
+                ]
+              },
+              "sourceIds": [
+                "u_s_constitution_1st_amendment",
+                "federalist_no_10_madison"
+              ]
+            }
+          }
+        },
+        "standards_demolition": {
+          "stage": "SHIELD LAYER 5 · DEMOLISHING MERIT & 14TH AMENDMENT EQUAL PROTECTION",
+          "title": {
+            "en": "Breaking the Measuring Stick: Abolishing Math Exams, Discipline & Merit Violates the 14th Amendment",
+            "zh": "砸烂尺子假装平等：取消数学考试、禁止停学与搞族裔配额直接违背第 14 修正案"
+          },
+          "svgLabel": {
+            "tag": { "en": "LAYER 5 · MERIT DEMOLITION", "zh": "护盾 5 · 砸烂标准与违宪配额" },
+            "title": { "en": "Equity Quotas Beat Equal Law", "zh": "用结果配额踩踏法律平等保护" },
+            "line1": { "en": "• Drop math/reading bars to hide gaps", "zh": "• 取消考试与纪律只为美化差距报表" },
+            "line2": { "en": "• SCOTUS SFFA (2023): quotas unlawful", "zh": "• 最高法院 SFFA 判例明令配额违宪" },
+            "stat": { "en": "▶ Breaches 14th Amend. Equal Protection", "zh": "▶ 直接违反宪法第 14 修正案平等保护" }
+          },
+          "views": {
+            "shield": {
+              "nums": {
+                "en": [
+                  "Equalizing Charts by Abolishing Standards: When math exams, gifted programs, or school discipline codes produce unequal group averages, bureaucrats eliminate the test or ban suspensions—hiding the gap while gutting excellence.",
+                  "Replacing Equality of Opportunity With Outcome Quotas ('Equity'): Treating citizens differently by race or group identity to engineer equal averages directly collides with the 14th Amendment.",
+                  "Real-World Competence Penalty: As industries depend on engineers, surgeons, pilots, and skilled trades, breaking objective merit weakens national safety and competitiveness."
+                ],
+                "zh": [
+                  "为了报表好看直接砸烂标准：一旦数学统考、资优班选拔或校纪处分出现群体统计差异，官僚就干脆取消考试、禁止停学——表面抹平差距，实质毁掉教育。",
+                  "用“结果配额（Equity）”偷换“机会平等”：为了人为拼凑群体均值，按族裔身份对个体区别对待，直接正面撞上宪法第 14 修正案。",
+                  "真实世界不认政治正确：医院手术台、飞机驾驶舱、芯片厂与精密制造只认过硬本事，摧毁客观择优最终掏空整个国家的竞争力。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Objective math, admissions, or discipline standards show unequal group outcomes.",
+                  "2. Ideologues invoke 'Equity' to cancel exams, dilute grading, or apply racial preferences.",
+                  "3. Striving students are penalized by identity, standards collapse, and real-world competence erodes."
+                ],
+                "zh": [
+                  "1. 客观数学考试、升学选拔或校纪处分呈现不同群体均值差异。",
+                  "2. 意识形态推手高喊“Equity”，强行取消考试、全员放水或按肤色搞配额。",
+                  "3. 勤奋学子因身份受罚、整体学业与专业水准双双塌陷。"
+                ]
+              },
+              "sourceIds": [
+                "scotus_sffa_v_harvard_2023",
+                "naep_national_report_card_math_reading",
+                "aamc_medical_school_admissions_data"
+              ]
+            },
+            "law_truth": {
+              "nums": {
+                "en": [
+                  "SCOTUS SFFA v. Harvard (2023): Chief Justice Roberts reaffirmed the 14th Amendment's core command: 'Eliminating racial discrimination means eliminating all of it'—every student must be judged as an individual, never a racial stereotype.",
+                  "Process Goals Over Outcome Quotas (Sowell): Constitutional law guarantees equal, colorblind rules for every person (process goals), not politically rigged group outcomes.",
+                  "Raise the Floor, Never Lower the Ceiling: Help struggling students master math and reading through strict tutoring, school choice, and discipline—never by canceling excellence."
+                ],
+                "zh": [
+                  "最高法院 SFFA v. Harvard (2023) 里程碑判决：首席大法官罗伯茨重申第 14 修正案铁律——“消除种族歧视意味着消除一切种族歧视”，每个人必须作为独立个体接受评判。",
+                  "程序公平高于结果配额（索维尔）：宪政保障的是对每个个体一视同仁的规则公平（Process Goals），绝不是政客操盘的群体结果配额。",
+                  "抬高底线，绝不压低天花板：用严格辅导、择校自由与有序校纪帮后进生真学懂数学，绝不靠取消考试自欺欺人。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Enforce the 14th Amendment Equal Protection Clause: one colorblind standard for every individual.",
+                  "2. Protect objective exams, merit admissions, and fair classroom discipline under SFFA and Ricci.",
+                  "3. Empower low-income families with school choice and rigorous fundamentals so excellence spreads everywhere."
+                ],
+                "zh": [
+                  "1. 严守第 14 修正案平等保护条款：对每一个独立公民适用同一把客观尺子。",
+                  "2. 依据 SFFA 与 Ricci 判例，捍卫客观考试、择优录取与公平课堂纪律。",
+                  "3. 给低收入家庭择校自由与扎实基础教育，让真正的高标准惠及所有人。"
+                ]
+              },
+              "sourceIds": [
+                "scotus_sffa_v_harvard_2023",
+                "u_s_constitution_14th_amendment",
+                "scotus_ricci_v_destefano_2009"
+              ]
+            }
+          }
+        },
+        "zero_cost_elites": {
+          "stage": "SHIELD LAYER 6 · ZERO-COST DECISION-MAKERS & ACCOUNTABILITY GAP",
+          "title": {
+            "en": "Zero Skin in the Game: Why Ideologues Pay $0 When Their Experiments Wreck Communities",
+            "zh": "零成本的布道者：为什么推销政治正确实验的精英从不为灾难后果付一分钱代价？"
+          },
+          "svgLabel": {
+            "tag": { "en": "LAYER 6 · ZERO-COST ELITES", "zh": "护盾 6 · 零代价的精英布道者" },
+            "title": { "en": "No Penalty When Policies Fail", "zh": "政策彻底失败，推手照样升官发财" },
+            "line1": { "en": "• Elites pay $0 for failed mandates", "zh": "• 制定者住安全区、读私校，零代价" },
+            "line2": { "en": "• Workers & poor pay 100% of cost", "zh": "• 打工人与底层承担 100% 恶果" },
+            "stat": { "en": "▶ Insulated From Reality Feedback", "zh": "▶ 彻底隔绝现实反馈的象牙塔特权" }
+          },
+          "views": {
+            "shield": {
+              "nums": {
+                "en": [
+                  "Sowell's Iron Law of Insulated Elites: Academics, media commentators, NGO executives, and politicians pay ZERO personal price when abolishing standards, banning bail, or expanding benefit cliffs ruins a neighborhood—their tenure, salaries, and gated homes stay untouched.",
+                  "Rewarded for Virtuous Rhetoric, Never for Outcomes: Inside the ideological bubble, repeating the approved 'equity' script wins promotions, grants, and applause even as literacy drops and streets decay.",
+                  "Double Shield Around the 6 Beneficiaries: Political correctness protects the elite's prestige while simultaneously shielding the $1.2T+/yr beneficiary machine behind them from taxpayer revolt."
+                ],
+                "zh": [
+                  "索维尔揭示的“零代价精英铁律”：当取消标准、零保释或扩大福利悬崖毁掉一整片社区时，象牙塔学者、媒体名嘴、NGO 总裁和政客付出 $0 个人代价——他们的终身教职、高薪与安全豪宅毫发无伤。",
+                  "只奖“政治正确口号”，从不奖“真实治理成果”：在封闭话语圈里，只要背熟标准平权台词就能拿拨款、升职、赢掌声，哪怕读写率暴跌、街道沦陷。",
+                  "替 6 大终极受益人筑起终极防线：政治正确一边保住精英的道德光环，一边把背后每年 $1.2万亿+ 的既得利益机器护得严严实实。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Insulated intellectuals and officials design ideological rules without bearing any personal risk.",
+                  "2. Working taxpayers pay soaring bills while poor recipients stay trapped without skills or safety.",
+                  "3. Because decision-makers feel $0 pain, failed experiments repeat for decades."
+                ],
+                "zh": [
+                  "1. 隔绝现实的学者与官员设计各种意识形态实验，自己不承担任何风险。",
+                  "2. 勤劳纳税人掏天价账单，受助者被困在无技能、无治安的牢笼里。",
+                  "3. 因为制定者感受不到 $1 痛感，失败政策可以几十年原封不动一直演下去。"
+                ]
+              },
+              "sourceIds": [
+                "hoover_sowell_discrimination_disparities",
+                "ca_auditor_homelessness_24b",
+                "aei_work_dignity_dependency"
+              ]
+            },
+            "law_truth": {
+              "nums": {
+                "en": [
+                  "Decentralize Power Back to Those Who Bear the Costs: Families, parents, local taxpayers, and voluntary workers bear the real consequences of decisions—which is why constitutional federalism (10th Amendment) keeps power close to citizens.",
+                  "Mandatory Outcome Audits & Sunset Clauses: Every government program should expire automatically unless independent data proves it improved real mobility, literacy, or safety.",
+                  "Tear Off the Shield → Follow the Money: Once citizens reject 'Disparity = Guilt' intimidation, the 6 beneficiaries behind the curtain lose their strongest weapon."
+                ],
+                "zh": [
+                  "把决策权还给真正承担后果的人：父母、本地纳税人与一线劳动者直接承受成败，这正是美国宪法第 10 修正案坚持权力下沉的根本智慧。",
+                  "强制绩效审计 + 日落条款：一切政府与 NGO 项目必须设定自动到期条款——拿不出脱贫、识字或治安改善的硬数据就自动停拨。",
+                  "撕下盾牌 → 直击金主：一旦公民不再被“差异即歧视”吓住，幕后 6 大受益人瞬间失去最强的舆论护甲。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Require automatic sunset clauses and independent GAO/state audits for every subsidy program.",
+                  "2. Return school, policing, and budget choices to parents and taxpayers who live with the results.",
+                  "3. Judge every policy strictly by empirical human progress—never by ideological labels."
+                ],
+                "zh": [
+                  "1. 为所有补贴与 NGO 项目立法增设自动日落条款与独立审计。",
+                  "2. 把学校、治安与预算决定权交还给承受日常后果的父母与纳税人。",
+                  "3. 用客观人类进步数据验收每一项政策，彻底告别意识形态话术绑架。"
+                ]
+              },
+              "sourceIds": [
+                "hoover_sowell_discrimination_disparities",
+                "u_s_constitution_10th_amendment",
+                "u_s_gao_improper_payments_report"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "pipeline-tabs",
+      "badge": {
+        "en": "HOW THE SHIELD OPERATES // STEP-BY-STEP VS. CONSTITUTIONAL LAW",
+        "zh": "意识形态盾牌运转全过程 // 对比常识与美国宪法"
+      },
+      "title": {
+        "en": "How Political Correctness Silences Audits — And How Common Sense, Common Law & the Constitution Break It",
+        "zh": "政治正确如何四步封杀问责——常识、海洋法系与美国宪法又如何一击破盾？"
+      },
+      "defaultTabId": "shield_mechanics",
+      "tabs": [
+        {
+          "id": "shield_mechanics",
+          "tone": "rose",
+          "label": {
+            "en": "🎭 How the Ideological Shield Works (4 Steps)",
+            "zh": "🎭 政治正确盾牌运转四步法"
+          },
+          "bannerBadge": {
+            "en": "THE IDEOLOGICAL SHIELD // HOW \"DISPARITY = DISCRIMINATION\" PROTECTS THE MACHINE",
+            "zh": "THE IDEOLOGICAL SHIELD // 拆解“差异即歧视”如何护盘万亿机器、封杀一切批评"
+          },
+          "summary": {
+            "en": "Money alone cannot defend a failing $1.2T+/yr system—it needs a moral force field that makes honest auditing socially untouchable. Here is the exact 4-step shield dissected by Thomas Sowell and empirical economics:",
+            "zh": "光靠撒钱守不住一台每年烧 $1.2万亿+ 却越治越烂的机器——它必须配上一层让诚实查账变成“道德禁忌”的防弹罩。以下就是索维尔与实证经济学拆解的四步封口流程："
+          },
+          "steps": [
+            {
+              "num": "01",
+              "title": { "en": "Axiom: Declare Every Statistical Gap = Discrimination", "zh": "第一环·立教条：宣称一切统计差异 = 系统歧视" },
+              "desc": {
+                "en": "Adopt Sowell's 'Invincible Fallacy': skip age, family, habits, and multi-factor prerequisites, and treat any unequal group average as automatic moral proof of systemic guilt.",
+                "zh": "强推“不可战胜的谬误”：跳过年龄、家庭结构、学业习惯与概率前提，把任何群体统计均值差异直接定性为系统性歧视铁证。"
+              },
+              "stat": { "en": "Replaces empirical causation with an unfalsifiable dogma", "zh": "用不可证伪的政治教条取代实事求是的因果分析" }
+            },
+            {
+              "num": "02",
+              "title": { "en": "Legal Hammer: Flip Common Law via \"Disparate Impact\"", "zh": "第二环·改法理：用“差异影响论”倒置海洋法系举证" },
+              "desc": {
+                "en": "Discard Common Law's requirement to prove individual intent; presume neutral exams, math bars, background checks, and discipline codes guilty whenever group averages differ.",
+                "zh": "抛弃海洋法系“谁指控谁举证个人恶意”的铁律，只要客观考题、背景核查或校纪出现群体结果差异，就推定制度有罪。"
+              },
+              "stat": { "en": "Pressures schools, cities & employers to scrap objective standards", "zh": "逼迫全美学校、警局与企业主动放弃客观门槛" }
+            },
+            {
+              "num": "03",
+              "title": { "en": "Speech Silencer: Label Every Audit as \"Hate\" or \"Bias\"", "zh": "第三环·封嘴巴：谁敢查预算或批评，就扣“偏见/冷血”大帽" },
+              "desc": {
+                "en": "When citizens cite $24B homelessness waste, <25% school proficiency, or benefit cliffs, gatekeepers attack the speaker's character—chilling 1st Amendment inquiry across media and campuses.",
+                "zh": "当公民拿出 $240亿 审计黑洞、不足 25% 达标率或福利悬崖数据时，守门人不答算术专扣帽子，制造遍及媒体与校园的寒蝉效应。"
+              },
+              "stat": { "en": "Zero criticism protects both bad policies and addicted dependency", "zh": "“禁止批评”既护住了失败政策，也把受助者惯成无出路的受害者" }
+            },
+            {
+              "num": "04",
+              "title": { "en": "Result: Backfiring Rules & Insulated Beneficiaries Roll On", "zh": "第四环·锁死局：反噬底层百姓，6 大受益人高枕无忧" },
+              "desc": {
+                "en": "Policies like 'Ban the Box' hurt clean-record minority applicants (JEL), failing schools trap poor kids, and zero-cost elites plus the 6 institutional beneficiaries keep cashing checks unchallenged.",
+                "zh": "禁问案底法反噬清白底层求职者（JEL 实证），烂校锁死寒门子弟，而零代价精英与幕后 6 大受益人稳稳继续收割。"
+              },
+              "stat": { "en": "Shield stays up → taxpayers bleed & recipients stay trapped", "zh": "盾牌不拆 → 纳税人持续失血，受助者继续被当成耗材" }
+            }
+          ]
+        },
+        {
+          "id": "constitutional_shield",
+          "tone": "emerald",
+          "label": {
+            "en": "⚖️ Breaking the Shield: Common Sense, Common Law & Constitution",
+            "zh": "⚖️ 破盾利器：常识、海洋法系与美国宪法"
+          },
+          "bannerBadge": {
+            "en": "CONSTITUTIONAL COUNTER-ARCHITECTURE // 1ST & 14TH AMENDMENTS + COMMON LAW",
+            "zh": "宪政与常识反击 // 海洋法系个体责任 + 第一/第十四修正案 + 实证验收"
+          },
+          "summary": {
+            "en": "American constitutionalism was built specifically to stop ideological factions from overriding individual rights and truth. Four plain principles shatter the shield completely:",
+            "zh": "美国宪政与英美海洋法系天生就是为了防止任何意识形态派系凌驾于个人权利与真相之上。四条朴素原则即可彻底击碎政治正确护盾："
+          },
+          "steps": [
+            {
+              "num": "01",
+              "title": { "en": "Common Sense: Demand Causal Evidence, Never Group Guilt", "zh": "第一剑·常识：只认实证因果，拒绝按统计差异定罪" },
+              "desc": {
+                "en": "Apply Sowell's empirical test: even siblings in the same household produce unequal outcomes. Investigate concrete mechanisms (schools, family stability, benefit cliffs) with open data.",
+                "zh": "坚守索维尔实证法：连同胞兄妹成绩都不一样，统计差距只是起点，必须用公开数据查清教育、家庭与福利悬崖等真实病因。"
+              },
+              "stat": { "en": "Data-first diagnosis ends moral blackmail immediately", "zh": "用硬数据说话，当场终结一切情绪勒索" }
+            },
+            {
+              "num": "02",
+              "title": { "en": "Common Law: Individual Proof of Intent & Responsibility", "zh": "第二剑·海洋法系：回归个体罪责与“谁指控谁举证”" },
+              "desc": {
+                "en": "Restore centuries of Anglo-American Common Law: rights and guilt belong exclusively to individuals. Strictly punish proven individual discrimination—never presume neutral merit tests guilty.",
+                "zh": "回归几百年海洋法系底线：权利与罪责永远归于独立个人；严惩有确凿证据的个体歧视，绝不用差异影响论讹诈公平考试。"
+              },
+              "stat": { "en": "SCOTUS Ricci (2009): Fair merit exams are legally protected", "zh": "最高法院 Ricci 判例：公平择优考试受法律明确保护" }
+            },
+            {
+              "num": "03",
+              "title": { "en": "1st & 14th Amendments: Free Inquiry + Equal Rules", "zh": "第三剑·宪法第 1/14 修正案：言论自由 + 人人平等规则" },
+              "desc": {
+                "en": "Defend fearless 1st Amendment criticism of public budgets and policies, and enforce SCOTUS SFFA v. Harvard (2023): equal, colorblind process rules for every citizen—zero racial quotas.",
+                "zh": "捍卫第 1 修正案无畏审查公款与政策的自由，并严格落实 SFFA v. Harvard (2023)：人人适用同一套不看肤色的规则，零配额。"
+              },
+              "stat": { "en": "SCOTUS SFFA (2023): Judge every person as an individual", "zh": "最高法院 SFFA 判例：必须把每个人当作独立个体评判" }
+            },
+            {
+              "num": "04",
+              "title": { "en": "Accountability: Put Skin in the Game With Outcome Audits", "zh": "第四剑·硬问责：强制独立绩效审计与自动日落条款" },
+              "desc": {
+                "en": "End zero-cost ideological experiments: attach mandatory GAO/state outcome metrics and sunset clauses to every program, and return choices to parents and local taxpayers.",
+                "zh": "终结零代价精英实验：为一切项目绑定强制 GAO 独立绩效验收与自动日落条款，把选择权交还给父母与本地纳税人。"
+              },
+              "stat": { "en": "Judge policies by human outcomes, never by PC slogans!", "zh": "永远按真实结果验收政策，绝不听政治正确口号！" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "badge": {
+        "en": "IDEOLOGICAL SHIELD DETECTOR // 4-QUESTION AUDIT",
+        "zh": "政治正确防忽悠实战测试 // 4 题核验"
+      },
+      "title": {
+        "en": "Can You Spot How \"Disparity = Discrimination\" Overrides Common Sense, Common Law & the Constitution?",
+        "zh": "你能一眼识破“差异即歧视”如何架空常识、海洋法系与美国宪法吗？"
+      },
+      "restartLabel": {
+        "en": "Restart Quiz",
+        "zh": "重新测试"
+      },
+      "completeSummary": {
+        "en": "Statistical gaps are questions to investigate, never automatic convictions. Restoring Common Law proof of intent, 1st Amendment open inquiry, and 14th Amendment equal rules strips the machine of its ideological armor.",
+        "zh": "统计差异只是调查因果的起点，绝不是直接定罪的铁证。回归海洋法系个人举证、第一修正案自由辩论与第十四修正案平等规则，才能彻底剥掉吸血机器的政治正确护甲。"
+      },
+      "items": [
+        {
+          "question": {
+            "en": "1. In Discrimination and Disparities, what does economist Thomas Sowell call \"the invincible fallacy\"?",
+            "zh": "1. 经济学家托马斯·索维尔在《歧视与差异》中将哪一种流行假设称为“不可战胜的谬误”？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Assuming without evidence that groups would have equal statistical outcomes unless discrimination (or genetics) caused the gap—ignoring age, family, skills, and multi-factor prerequisites",
+                "zh": "不经实证便假定若无歧视（或基因），所有群体统计结果必然均等——无视年龄、家庭、技能与多重前提叠加"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Measuring actual math proficiency and employment rates before spending $1 Trillion",
+                "zh": "花 1 万亿美元之前先核查真实数学达标率与就业率"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Spot on! Even first-born vs. later-born siblings in the same household show stark National Merit disparities—proving unequal outcomes require real causal analysis, not automatic accusations.",
+            "zh": "✅ 一针见血！连同一父母在同一家里养大的亲兄妹都有显著获奖差异——证明结果不等必须靠真实因果分析，不能直接扣歧视大帽。"
+          }
+        },
+        {
+          "question": {
+            "en": "2. How does \"Disparate Impact\" doctrine conflict with Anglo-American Common Law and SCOTUS precedent (Ricci v. DeStefano / SFFA v. Harvard)?",
+            "zh": "2. “差异影响论（Disparate Impact）”是如何与英美海洋法系及最高法院判例（Ricci / SFFA）正面冲突的？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "It flips the Common Law burden of proof by treating neutral, objective exams as presumptively guilty whenever group pass rates differ—pressuring institutions into unlawful racial quotas",
+                "zh": "它倒置了海洋法系举证责任，只要客观公平考试出现群体通过率差异就推定其有罪——逼迫机构违宪搞族裔配额"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "It strengthens objective merit exams and strictly protects every individual equally",
+                "zh": "它强化客观择优考试并平等保护每一个独立个体"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Correct! Both Ricci v. DeStefano (2009) and SFFA v. Harvard (2023) affirm that institutions may not discard fair individual standards to engineer racial outcome quotas.",
+            "zh": "✅ 精准！最高法院 Ricci (2009) 与 SFFA (2023) 判例均明确重申，绝不允许为了人为凑出族裔结果配额而推翻公平的个体考核标准。"
+          }
+        },
+        {
+          "question": {
+            "en": "3. What did peer-reviewed studies cited in the Journal of Economic Literature (Agan & Starr 2018; Doleac & Hansen 2018) find after \"Ban the Box\" barred employers from checking criminal records?",
+            "zh": "3. 顶刊《经济学文献杂志》引用的实证研究（Agan & Starr 2018；Doleac & Hansen 2018）发现，在“禁问案底法”禁止雇主核查犯罪记录后发生了什么？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Callbacks and employment for young Black and Hispanic men with CLEAN records actually FELL, because they lost the ability to prove their clean history",
+                "zh": "拥有清白记录的年轻非裔与西裔男性面试和录用率反而显著下降——因为他们被剥夺了自证清白的渠道"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Employment for all young applicants immediately doubled with zero side effects",
+                "zh": "所有年轻求职者录用率立刻翻倍且零副作用"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Verified! Policies built on ideological assumptions instead of real-world incentives repeatedly backfire on law-abiding low-income citizens.",
+            "zh": "✅ 核验无误！凭意识形态拍脑袋、无视现实激励的政策，最先反噬的恰恰是它声称要帮助的守法底层公民。"
+          }
+        },
+        {
+          "question": {
+            "en": "4. Why do failing, multi-billion-dollar policies survive for decades despite clear audit failures?",
+            "zh": "4. 为什么明明审计彻底失败、每年烧掉数百亿美元的政策却能存活几十年不被废除？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Because insulated decision-makers bear $0 personal cost when experiments fail, and the PC 'Disparity = Discrimination' shield stigmatizes critics who demand accountability",
+                "zh": "因为制定者对政策失败承担 $0 个人代价，且“差异即歧视”的政治正确盾牌直接污名化所有敢查账问责的批评者"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Because every government program is automatically audited and shut down whenever outcomes fall short",
+                "zh": "因为每个政府项目只要绩效不达标就会自动被审计叫停"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Bullseye! Tearing off the ideological shield exposes the 6 entrenched beneficiaries who profit behind it—and puts accountability back in taxpayers' hands.",
+            "zh": "✅ 命中要害！只有撕掉这层政治正确防弹衣，才能直击背后坐收渔利的 6 大终极受益人，把问责权夺回纳税人手中！"
+          }
+        }
+      ]
+    },
+    {
+      "type": "causal-bridge",
+      "targetReportId": "fair-share-unconstitutional",
+      "accent": "red",
+      "badge": {
+        "en": "FINAL REVEAL · ONCE YOU TEAR OFF THE IDEOLOGICAL SHIELD, WHO IS BEHIND IT?",
+        "zh": "终极揭秘 · 撕掉政治正确防弹衣之后，幕后数钱的到底是谁？"
+      },
+      "headline": {
+        "en": "Now Step Past the Ideological Shield & Follow the $1.2T+/Yr to the 6 Ultimate Beneficiaries & Iron Triangles!",
+        "zh": "彻底穿透政治正确盾牌：顺着每年 $1.2万亿+ 资金链，直击幕后 6 大终极受益人与华盛顿铁三角！"
+      },
+      "desc": {
+        "en": "Complete the full 9-report audit: start from the \"Fair Share\" numbers, trace how \"the poor\" are used as pass-through tools to (1) spend the money and (2) keep the system on, and audit all 6 beneficiary groups plus the bipartisan Iron Triangles:",
+        "zh": "进入全站第 9 篇终章大审计：从“Fair Share”硬核数字切入，看清所谓“穷人”如何被当成 ① 花钱工具 与 ② 维持机器燃料，逐一曝光 6 大终极受益人与跨党派铁三角："
+      },
+      "ctaLabel": {
+        "en": "Follow the Trillions: Expose the 6 Ultimate Beneficiaries & Iron Triangles",
+        "zh": "进入终章：追查万亿去向，曝光 6 大终极受益人与华盛顿铁三角"
+      }
+    }
+  ],
+  "shareCard": {
+    "title": {
+      "en": "The Ideological Shield: How \"Disparity = Discrimination\" Protects a Failing Machine",
+      "zh": "意识形态盾牌：政治正确与“差异即歧视”如何死保整套吸血机器"
+    },
+    "bullets": [
+      {
+        "label": { "en": "Sowell's \"Invincible Fallacy\" (Disparity ≠ Guilt)", "zh": "索维尔揭示“不可战胜的谬误”：统计差异 ≠ 歧视" },
+        "text": {
+          "en": "Even siblings raised by the same parents show stark National Merit disparities; skipping causal evidence turns ideology into an unfalsifiable moral weapon.",
+          "zh": "连同一父母养大的亲兄妹都有显著获奖差距；跳过因果求证直接给统计差距定罪，是把政治正确变成不可反驳的封口武器。"
+        }
+      },
+      {
+        "label": { "en": "Flips Common Law & Backfires on Law-Abiding Citizens", "zh": "倒置海洋法系举证 & 实证反噬守法底层群体" },
+        "text": {
+          "en": "Disparate Impact presumes neutral exams guilty, while JEL empirical studies proved 'Ban the Box' reduced hiring of clean-record Black and Hispanic men.",
+          "zh": "差异影响论推定公平考试有罪；顶刊 JEL 实证证实“禁问案底法”反而让清白非裔与西裔青年录用率暴跌。"
+        }
+      },
+      {
+        "label": { "en": "Violates 1st & 14th Amendments — Zero Cost to Elites", "zh": "违背第 1/14 修正案，精英零代价、群众背黑锅" },
+        "text": {
+          "en": "Stigmatizing budget audits chills 1st Amendment debate and racial quotas violate SFFA v. Harvard (14th Amend.), while insulated elites pay $0 when experiments fail.",
+          "zh": "给查账扣帽子扼杀第 1 修正案辩论，配额违背 SFFA 判例与第 14 修正案，零代价精英却在盾牌后高枕无忧。"
+        }
+      }
+    ]
+  }
+}

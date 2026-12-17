@@ -22,7 +22,8 @@ const ALLOWED_SECTION_TYPES = new Set([
   'healthcare-calc',
   'fair-share-calc',
   'multi-round-voter',
-  'quiz'
+  'quiz',
+  'causal-bridge'
 ]);
 
 const ALLOWED_ACCENTS = new Set(['blue', 'amber', 'rose', 'red', 'emerald']);
@@ -164,6 +165,11 @@ if (registry) {
         report.sections.forEach((sec, idx) => {
           if (!ALLOWED_SECTION_TYPES.has(sec.type)) {
             fail(`reports/${entry.id}.sections[${idx}].type unknown: "${sec.type}"`);
+          }
+          if (sec.type === 'causal-bridge') {
+            if (!registry.reports.some(r => r.id === sec.targetReportId)) {
+              fail(`reports/${entry.id}.sections[${idx}].targetReportId unknown: "${sec.targetReportId}"`);
+            }
           }
         });
       }

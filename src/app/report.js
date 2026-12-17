@@ -4,6 +4,7 @@ import { getInitialTheme, applyTheme } from '../core/theme.js';
 import { renderHeader, renderFooter } from '../components/shell.js';
 import { renderHero } from '../components/hero.js';
 import { renderPipelineTabs } from '../components/pipeline-tabs.js';
+import { renderCausalBridge } from '../components/causal-bridge.js';
 import { renderModals, buildSharePlainText, buildLlmRefreshPrompt, copyToClipboard } from '../components/modals.js';
 import { renderCausalGraph } from '../visualizers/causal-graph.js';
 import { renderRadialXray } from '../visualizers/radial-xray.js';
@@ -31,6 +32,7 @@ function renderSection(sec, secIdx, state) {
     case 'multi-round-voter': return renderMultiRoundVoter(sec, secIdx, state);
     case 'fair-share-calc': return renderFairShareCalc(sec, secIdx, state);
     case 'quiz': return renderQuiz(sec, secIdx, state);
+    case 'causal-bridge': return renderCausalBridge(sec, state);
     default: return '';
   }
 }

@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>拆穿“公平份额(Fair Share)”与集体责任的违宪谎言 | CONSTITUTIONAL AUDIT</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Noto Sans SC', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #f8fafc;
+      color: #0f172a;
+      overflow-x: hidden;
+    }
+    .parchment-grid {
+      background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+    .panel-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.06), 0 4px 10px -2px rgba(15, 23, 42, 0.04);
+    }
+    @keyframes pulseLine {
+      to {
+        stroke-dashoffset: -32;
+      }
+    }
+    .flow-line {
+      stroke-dasharray: 8 4;
+      animation: pulseLine 1.4s linear infinite;
+    }
+    input[type=range] {
+      -webkit-appearance: none;
+      background: transparent;
+    }
+    input[type=range]::-webkit-slider-runnable-track {
+      height: 8px;
+      background: #cbd5e1;
+      border-radius: 999px;
+    }
+    input[type=range]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      height: 22px;
+      width: 22px;
+      border-radius: 50%;
+      background: #0f172a;
+      cursor: pointer;
+      margin-top: -7px;
+      border: 3px solid #ffffff;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+    }
+  </style>
+</head>
+<body class="parchment-grid min-h-screen flex flex-col antialiased selection:bg-amber-200 selection:text-slate-950">
+
+  <!-- =================================================================== -->
+  <!-- STICKY HEADER                                                       -->
+  <!-- =================================================================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-slate-950 text-amber-400 flex items-center justify-center font-mono font-black text-lg shadow-sm">
+          📜
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="px-2 py-0.5 rounded bg-red-100 text-red-700 font-mono text-[10px] font-extrabold uppercase tracking-wider" data-i18n="hdr_badge">
+              COMMON SENSE &amp; COMMON LAW // 常识与海洋法系粉碎机
+            </span>
+            <span class="hidden sm:inline font-mono text-[10px] text-slate-500">COMMON LAW · NATURAL JUSTICE · 14TH AMEND</span>
+          </div>
+          <h1 id="hdr-title" class="text-sm sm:text-base lg:text-lg font-black tracking-tight text-slate-950">
+            拆穿“公平份额(Fair Share)”与“集体责任”的反常识谎言：连海洋法系老祖宗的规矩都喂狗了！
+          </h1>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2">
+        <button onclick="openShareModal()" class="px-3.5 py-2 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-extrabold shadow-sm transition flex items-center gap-1.5">
+          <span>📤</span>
+          <span data-i18n="btn_share">生成反“Fair Share”常识事实卡</span>
+        </button>
+        <button onclick="toggleLang()" id="lang-btn" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 border border-slate-300 text-slate-900 font-mono text-xs font-extrabold transition">
+          EN / 中文
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =================================================================== -->
+  <!-- MAIN CONTENT                                                        -->
+  <!-- =================================================================== -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
+
+    <!-- 1. HERO: WHY "FAIR SHARE" & "COLLECTIVE RESPONSIBILITY" VIOLATE BASIC HUMAN COMMON SENSE & COMMON LAW -->
+    <section class="panel-card rounded-2xl p-5 sm:p-7 border-t-4 border-t-red-600 space-y-5">
+      <div class="space-y-2.5 max-w-4xl">
+        <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-red-50 border border-red-200 text-red-700 font-mono text-[11px] font-extrabold">
+          <span>⚖️</span>
+          <span data-i18n="hero_pill">HUMAN COMMON SENSE &amp; COMMON LAW // 别咬文嚼字，讲人话与天理！</span>
+        </div>
+        <h2 id="hero-headline" class="text-2xl sm:text-3xl font-black text-slate-950 leading-tight">
+          “你家娃出去打人你能不管么？”“杀人偿命、欠债还钱”——政客把全人类常识和英美海洋法系都喂狗了！
+        </h2>
+        <p id="hero-sub" class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+          别跟普通人扯那些咬文嚼字的法律黑话，直接看最朴素的<strong>人类社会常识</strong>与<strong>英美海洋法系（Common Law）</strong>底线：
+          <strong>① “欠债还钱，不劳不得食”：</strong>哪有自己不干活、赖账不交租，还理直气壮管勤劳邻居要“Fair Share（公平份额）”的？前 10% 已经交了 70%+ 联邦个税，还被骂没交够，这是明抢！
+          <strong>② “你家娃出去打人，爹妈能不管么？”：</strong>家里纵容孩子逃学、打人、抢东西，出了事反怪“社会系统不公”，这是拆毁家庭与人伦底线！
+          <strong>③ “杀人偿命，冤有头债有主”：</strong>英美海洋法系几百年立下的规矩是“个体罪责自负、正当防卫无罪”。如今重罪犯零保释上街、12 岁杀人犯关 18 个月顶天、自卫店主反被铐走——<strong>把海洋法系老祖宗的常识都喂狗了</strong>，还顺带违背美国宪法第 5、10、14 修正案！
+        </p>
+      </div>
+
+      <!-- Visual Comparison Diagram: Human Common Sense & Common Law vs Collectivist BS -->
+      <div class="w-full overflow-x-auto rounded-2xl bg-slate-950 p-4 border border-slate-800">
+        <svg viewBox="0 0 1120 315" class="w-full min-w-[900px] h-auto select-none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b" />
+            </marker>
+            <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#ef4444" />
+            </marker>
+          </defs>
+
+          <!-- Top Track: Universal Common Sense & Common Law -->
+          <text id="svg-t1" x="20" y="26" fill="#34d399" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800">
+            ✅ UNIVERSAL HUMAN COMMON SENSE &amp; ANGLO-AMERICAN COMMON LAW (天理常识与海洋法系正道)
+          </text>
+          <rect x="20" y="38" width="245" height="92" rx="11" fill="#06281e" stroke="#10b981" stroke-width="2" />
+          <text id="c1-t" x="34" y="61" fill="#6ee7b7" font-family="JetBrains Mono, monospace" font-size="10" font-weight="800">1. EARN YOUR BREAD</text>
+          <text id="c1-b1" x="34" y="81" fill="#ffffff" font-size="11" font-weight="800">多劳多得 · 不劳者不得食</text>
+          <text id="c1-b2" x="34" y="99" fill="#d1fae5" font-size="9.5">• 自己流汗赚的钱天经地义归自己</text>
+          <text id="c1-b3" x="34" y="116" fill="#d1fae5" font-size="9.5">• 救急不救穷，助人自助而非养懒汉</text>
+
+          <line x1="265" y1="84" x2="305" y2="84" stroke="#f59e0b" stroke-width="2.2" class="flow-line" marker-end="url(#arr-gold)" />
+
+          <rect x="308" y="38" width="245" height="92" rx="11" fill="#06281e" stroke="#10b981" stroke-width="2" />
+          <text id="c2-t" x="322" y="61" fill="#6ee7b7" font-family="JetBrains Mono, monospace" font-size="10" font-weight="800">2. PARENT YOUR KIDS</text>
+          <text id="c2-b1" x="322" y="81" fill="#ffffff" font-size="11" font-weight="800">养不教父之过 · 娃打人爹妈得管</text>
+          <text id="c2-b2" x="322" y="99" fill="#d1fae5" font-size="9.5">• 0–12岁家庭立规矩，学校严考严管</text>
+          <text id="c2-b3" x="322" y="116" fill="#d1fae5" font-size="9.5">• 婚姻与完整家庭受到保护而非惩罚</text>
+
+          <line x1="553" y1="84" x2="593" y2="84" stroke="#f59e0b" stroke-width="2.2" class="flow-line" marker-end="url(#arr-gold)" />
+
+          <rect x="596" y="38" width="245" height="92" rx="11" fill="#06281e" stroke="#10b981" stroke-width="2" />
+          <text id="c3-t" x="610" y="61" fill="#6ee7b7" font-family="JetBrains Mono, monospace" font-size="10" font-weight="800">3. COMMON LAW JUSTICE</text>
+          <text id="c3-b1" x="610" y="81" fill="#ffffff" font-size="11" font-weight="800">杀人偿命 · 欠债还钱 · 自卫无罪</text>
+          <text id="c3-b2" x="610" y="99" fill="#d1fae5" font-size="9.5">• 海洋法系铁律：冤有头债有主，罚当其罪</text>
+          <text id="c3-b3" x="610" y="116" fill="#d1fae5" font-size="9.5">• 城堡法与正当防卫保护守法良民</text>
+
+          <line x1="841" y1="84" x2="881" y2="84" stroke="#f59e0b" stroke-width="2.2" class="flow-line" marker-end="url(#arr-gold)" />
+
+          <rect x="884" y="38" width="216" height="92" rx="11" fill="#06281e" stroke="#34d399" stroke-width="2.2" />
+          <text id="c4-t" x="898" y="61" fill="#fde047" font-family="JetBrains Mono, monospace" font-size="10" font-weight="800">4. CIVIC ORDER &amp; DIGNITY</text>
+          <text id="c4-b1" x="898" y="81" fill="#ffffff" font-size="11" font-weight="800">人人敬畏规则 · 靠创造赢尊重</text>
+          <text id="c4-b2" x="898" y="99" fill="#d1fae5" font-size="9.5">• 存在➔理解规律➔创造价值➔赢得尊重</text>
+          <text id="c4-b3" x="898" y="116" fill="#d1fae5" font-size="9.5">• 各州自负盈亏，国家长治久安</text>
+
+          <!-- Divider -->
+          <line x1="20" y1="154" x2="1100" y2="154" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 6" />
+
+          <!-- Bottom Track: Anti-Common-Sense BS & Common Law Betrayal -->
+          <text id="svg-t2" x="20" y="178" fill="#fb7185" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800">
+            ❌ ANTI-COMMON-SENSE BS: THROWING HUMAN DECENCY &amp; COMMON LAW TO THE DOGS
+          </text>
+
+          <rect x="20" y="190" width="245" height="105" rx="11" fill="#2b0d14" stroke="#ef4444" stroke-width="2" />
+          <text id="u1-t" x="34" y="212" fill="#fda4af" font-family="JetBrains Mono, monospace" font-size="10" font-weight="800">1. "FAIR SHARE" ROBBERY</text>
+          <text id="u1-b1" x="34" y="232" fill="#ffffff" font-size="11" font-weight="800">懒汉向勤劳者伸手要“公平份额”</text>
+          <text id="u1-b2" x="34" y="250" fill="#ffe4e6" font-size="9.5">• 前10%交了70%+个税还被骂没交够</text>
+          <text id="u1-b3" x="34" y="267" fill="#ffe4e6" font-size="9.5">• 双职工完整家庭交重税+托儿反倒挂</text>
+          <text id="u1-b4" x="34" y="284" fill="#fbbf24" font-family="JetBrains Mono, monospace" font-size="9" font-weight="800">▶ 违背天理常识 + 宪法第5/14修正案</text>
+
+          <line x1="265" y1="242" x2="305" y2="242" stroke="#ef4444" stroke-width="2.2" class="flow-line" marker-end="url(#arr-red)" />
+
+          <rect x="308" y="190" width="245" height="105" rx="11" fill="#2b0d14" stroke="#ef4444" stroke-width="2" />
+          <text id="u2-t" x="322" y="212" fill="#fda4af" font-family="JetBrains Mono, monospace" font-size="10" font-weight="800">2. "KID BEATS PEOPLE? NOT MY FAULT!"</text>
+          <text id="u2-b1" x="322" y="232" fill="#ffffff" font-size="11" font-weight="800">娃出去打人不管，反怪“社会系统”</text>
+          <text id="u2-b2" x="322" y="250" fill="#ffe4e6" font-size="9.5">• 领$8.5万单亲补贴拆家；学校禁止停学</text>
+          <text id="u2-b3" x="322" y="267" fill="#ffe4e6" font-size="9.5">• 养出冷血少年恶魔，纳税人买单平账</text>
+          <text id="u2-b4" x="322" y="284" fill="#fbbf24" font-family="JetBrains Mono, monospace" font-size="9" font-weight="800">▶ 摧毁人类最基本的家庭人伦与管教</text>
+
+          <line x1="553" y1="242" x2="593" y2="242" stroke="#ef4444" stroke-width="2.2" class="flow-line" marker-end="url(#arr-red)" />
+
+          <rect x="596" y="190" width="245" height="105" rx="11" fill="#2b0d14" stroke="#ef4444" stroke-width="2" />
+          <text id="u3-t" x="610" y="212" fill="#fda4af" font-family="JetBrains Mono, monospace" font-size="10" font-weight="800">3. COMMON LAW FED TO THE DOGS</text>
+          <text id="u3-b1" x="610" y="232" fill="#ffffff" font-size="11" font-weight="800">杀人不用偿命 · 欠债不用还钱</text>
+          <text id="u3-b2" x="610" y="250" fill="#ffe4e6" font-size="9.5">• 租霸白住18个月；零元购当天放人</text>
+          <text id="u3-b3" x="610" y="267" fill="#ffe4e6" font-size="9.5">• 12岁杀人关18个月；自卫店主反被铐</text>
+          <text id="u3-b4" x="610" y="284" fill="#fbbf24" font-family="JetBrains Mono, monospace" font-size="9" font-weight="800">▶ 欧美的海洋法系老祖宗规矩全喂狗了</text>
+
+          <line x1="841" y1="242" x2="881" y2="242" stroke="#ef4444" stroke-width="2.2" class="flow-line" marker-end="url(#arr-red)" />
+
+          <rect x="884" y="190" width="216" height="105" rx="11" fill="#450a0a" stroke="#fb7185" stroke-width="2.4" />
+          <text id="u4-t" x="898" y="212" fill="#fde047" font-family="JetBrains Mono, monospace" font-size="10" font-weight="800">4. TERMINAL FALLOUT</text>
+          <text id="u4-b1" x="898" y="232" fill="#ffffff" font-size="11" font-weight="800">官逼民反私力救济 · 政客发财</text>
+          <text id="u4-b2" x="898" y="250" fill="#ffe4e6" font-size="9.5">• 逼出“司法之外公平”与国家安全危机</text>
+          <text id="u4-b3" x="898" y="267" fill="#ffe4e6" font-size="9.5">• 跨州吸血$1,920亿，投机政客NGO肥流油</text>
+          <text id="u4-b4" x="898" y="284" fill="#fb7185" font-family="JetBrains Mono, monospace" font-size="9" font-weight="800">▶ 良民流血交钱，恶魔与政客狂欢</text>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 1B. DUAL PIPELINE AUDIT: BREEDING STREET VIOLENCE + POLITICAL KICKBACK LOOP -->
+    <section class="panel-card rounded-2xl p-5 sm:p-6 border-t-4 border-t-slate-950 space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 pb-3">
+        <div>
+          <span class="px-2.5 py-0.5 rounded bg-red-600 text-white font-mono text-xs font-extrabold uppercase">
+            THE DUAL PIPELINE // 钱流向哪两个最肮脏的出口？
+          </span>
+          <h3 class="text-lg sm:text-xl font-black text-slate-950 mt-1" data-i18n="pipe_sec_title">
+            钱是如何系统性地“培养街头暴力恶魔”并“流入投机政客腰包”的？
+          </h3>
+        </div>
+        <div class="flex gap-2">
+          <button onclick="setDualPipe('violence')" id="btn-pipe-violence" class="px-3.5 py-2 rounded-xl bg-slate-950 text-white text-xs font-extrabold transition" data-i18n="btn_pipe_v">
+            🔪 管道 A：如何批量培养街头暴力恶魔
+          </button>
+          <button onclick="setDualPipe('politician')" id="btn-pipe-politician" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-900 border border-slate-300 text-xs font-bold transition" data-i18n="btn_pipe_p">
+            🎩 管道 B：如何洗白流入投机政客腰包
+          </button>
+        </div>
+      </div>
+
+      <div id="dual-pipeline-stage" class="space-y-4"></div>
+    </section>
+
+    <!-- 2. INTERACTIVE COMMON SENSE & CONSTITUTIONAL AUDITOR -->
+    <section class="panel-card rounded-2xl p-5 sm:p-6 space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 pb-3">
+        <div>
+          <span class="px-2.5 py-0.5 rounded bg-slate-900 text-amber-400 font-mono text-xs font-extrabold">
+            COMMON SENSE &amp; COMMON LAW X-RAY // 用人类常识与海洋法系扒皮政客黑话
+          </span>
+          <h3 class="text-lg sm:text-xl font-black text-slate-950 mt-1" data-i18n="cl_sec_title">
+            点击下方 5 大洗脑话术，看看它们是怎么把“天理常识、海洋法系和美国宪法”一起喂狗的？
+          </h3>
+        </div>
+      </div>
+
+      <!-- 5 Slogan Buttons -->
+      <div id="slogan-tabs" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2.5"></div>
+
+      <!-- Detailed Constitutional & Quantitative Breakdown Card -->
+      <div id="clause-audit-detail" class="rounded-2xl bg-slate-50 border border-slate-200 p-5 sm:p-6 space-y-5"></div>
+    </section>
+
+    <!-- 3. INTERACTIVE "WHO ACTUALLY PAYS THEIR FAIR SHARE?" TAX & BENEFIT SIMULATOR -->
+    <section class="panel-card rounded-2xl p-5 sm:p-6 border-t-4 border-t-amber-500 space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 pb-3">
+        <div>
+          <span class="px-2.5 py-0.5 rounded bg-amber-100 text-amber-950 font-mono text-xs font-extrabold">
+            IRS &amp; NYC REALITY LEDGER // 到底谁在交“Fair Share”，谁在白拿？
+          </span>
+          <h3 class="text-lg sm:text-xl font-black text-slate-950 mt-1" data-i18n="calc_title">
+            拖动你的家庭年收入滑块：看看政客嘴里的“Fair Share”是怎么割到你头上的
+          </h3>
+        </div>
+        <span id="calc-inc-badge" class="px-3.5 py-1.5 rounded-xl bg-slate-950 text-amber-400 font-mono text-base font-black">
+          $120,000 / 年
+        </span>
+      </div>
+
+      <div class="space-y-2">
+        <input id="fs-income-slider" type="range" min="15000" max="400000" step="5000" value="120000" oninput="updateFairShareCalc(this.value)" class="w-full" />
+        <div class="flex justify-between font-mono text-[10px] text-slate-500">
+          <span>$15k (全套补贴区)</span>
+          <span>$50k (福利悬崖)</span>
+          <span>$120k (双职工中产)</span>
+          <span>$250k (专业人士)</span>
+          <span>$400k+ (Top 2% 税基)</span>
+        </div>
+      </div>
+
+      <div id="fs-calc-output" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+    </section>
+
+    <!-- 4. INTERACTIVE CONSTITUTIONAL DEFENDER GAME (拆穿洗脑话术测试) -->
+    <section class="panel-card rounded-2xl p-5 sm:p-6 border-t-4 border-t-slate-950 space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 pb-3">
+        <div>
+          <span class="px-2.5 py-0.5 rounded bg-red-100 text-red-800 font-mono text-xs font-extrabold">
+            CONSTITUTIONAL BULLSHIT DETECTOR // 选票防忽悠实战测试
+          </span>
+          <h3 class="text-lg sm:text-xl font-black text-slate-950 mt-1" data-i18n="quiz_title">
+            面对竞选舞台上的“Fair Share”与“集体责任”话术，你能一眼识破它的违宪本质吗？
+          </h3>
+        </div>
+        <div class="flex items-center gap-2">
+          <span id="quiz-score" class="px-3 py-1.5 rounded-xl bg-slate-950 text-amber-400 font-mono text-xs font-extrabold">SCORE: 0 / 4</span>
+          <button onclick="resetQuiz()" class="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 border border-slate-300 text-xs font-bold text-slate-800" data-i18n="btn_restart">重新测试</button>
+        </div>
+      </div>
+      <div id="quiz-stage"></div>
+    </section>
+
+  </main>
+
+  <!-- =================================================================== -->
+  <!-- MODAL: SHAREABLE ANTI-"FAIR SHARE" CONSTITUTIONAL FACT CARD         -->
+  <!-- =================================================================== -->
+  <div id="share-modal" class="fixed inset-0 z-50 hidden bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white border border-slate-300 rounded-2xl max-w-2xl w-full overflow-hidden shadow-2xl">
+      <div class="px-5 py-3.5 bg-slate-950 text-white flex items-center justify-between">
+        <span class="font-mono text-xs font-bold text-amber-400" data-i18n="sh_hdr">反“FAIR SHARE”与集体责任宪政事实卡 // 截图转发</span>
+        <button onclick="closeShareModal()" class="text-slate-300 hover:text-white text-xl font-bold leading-none px-1">&times;</button>
+      </div>
+      <div class="p-5 sm:p-6 bg-[#faf9f6] space-y-4 max-h-[82vh] overflow-y-auto">
+        <div class="bg-white border-2 border-slate-950 rounded-xl p-5 space-y-3 shadow-sm">
+          <h4 class="text-base sm:text-lg font-black text-slate-950 border-b-2 border-dashed border-slate-300 pb-2" data-i18n="sh_title">
+            什么是“Fair Share（公平份额）”与“集体责任”？一套彻底违背美国宪法的骗局！
+          </h4>
+          <div id="sh-body" class="text-xs sm:text-[13px] text-slate-800 leading-relaxed space-y-2.5"></div>
+        </div>
+        <div class="flex items-center justify-between">
+          <span id="sh-toast" class="text-xs font-extrabold text-emerald-700 opacity-0 transition-opacity">已复制！</span>
+          <button onclick="copyShareText()" class="ml-auto px-4 py-2.5 rounded-xl bg-slate-950 hover:bg-slate-800 text-white text-xs font-extrabold transition" data-i18n="btn_copy">
+            一键复制转发文案
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 bg-white py-4 px-4 text-center font-mono text-[11px] text-slate-500">
+    Constitutional &amp; Empirical Sources: U.S. Constitution (5th, 10th &amp; 14th Amendments) · Federalist No. 10 &amp; No. 51 · IRS SOI Tax Shares · NYC IBO &amp; Comptroller · KFF Medicaid FMAP
+  </footer>
+
+  <!-- =================================================================== -->
+  <!-- JAVASCRIPT ENGINE                                                   -->
+  <!-- =================================================================== -->
+  <script>
+    let lang = 'zh';
+    let activeSloganId = 'fair_share_tax';
+    let activeDualPipe = 'violence';
+    let quizIdx = 0;
+    let quizScore = 0;
+    let quizAnswered = false;
+
+    const DUAL_PIPELINES = {
+      violence: {
+        badgeZh: 'PIPELINE A // 系统性培养街头暴力恶魔的四步流水线（基于 NYC IBO / Comptroller / NYPD 审计逻辑）',
+        badgeEn: 'PIPELINE A // 4-STAGE ASSEMBLY LINE BREEDING REMORSELESS STREET VIOLENCE',
+        summaryZh: '街头恶魔并非天生，而是由“Fair Share”抽来的税款通过四道逆向激励工序批量孵化出来的——每一道工序都在摧毁家庭边界、拆除法治敬畏，并把无辜守法纳税人变成猎物：',
+        summaryEn: 'Remorseless street predators are manufactured step-by-step using tax dollars confiscated under "Fair Share"—each stage strips away family structure, school discipline, and legal deterrence:',
+        steps: [
+          {
+            num: '01',
+            titleZh: '第一步：用金钱奖励“父亲离家与家庭解体”（早期道德社会化归零）',
+            titleEn: 'Step 1: Subsidize Fatherless Breakups (Destroying Ages 0–12 Moral Socialization)',
+            descZh: '根据美国人口普查局与纽约市卫生局（DOHMH）统计，税法与福利体系重奖低收入单亲叠加（五重补贴年值 $8万–$10万），惩罚双职工完整家庭，导致纽约部分群体有孩家庭单亲率高达 55%–65%（华裔仅 10%–13%）。人类 0–12 岁的同理心、规则敬畏与延迟满足必须在完整双亲管教中建立——父亲缺位与代际依赖直接制造了第一代管教真空。',
+            descEn: 'Per U.S. Census & NYC DOHMH data, tax and welfare rules stack $80k–$100k/yr onto low-income single-parent homes while penalizing intact working couples—driving single-parent rates to 55%–65% in high-dependency cohorts (vs. 10%–13% for Chinese households). Empathy and impulse control are forged in ages 0–12; father absence creates an immediate socialization void.',
+            statZh: '单亲率对比：55%–65% vs 10%–13% · 家庭结构断裂是青春期暴力最高精算风险因子',
+            statEn: 'Single-Parent Rate: 55%–65% vs. 10%–13% · Top actuarial predictor of youth felony offending'
+          },
+          {
+            num: '02',
+            titleZh: '第二步：用每生 $35,000+ 预算推行“去纪律化学校”（固化违法零后果）',
+            titleEn: 'Step 2: Spend $35,000+/Student to Ban School Discipline (Normalizing Impunity)',
+            descZh: '纽约市教育局（DOE）年预算高达 $322 亿（生均支出超 $35,000 全美第一），却为了抹平统计报表上的“停学率差异”严禁学校对逃学、欺凌和袭击教师实施实质性停学与纪律处分。青少年在 12–16 岁最关键的成长期学到了一条铁律：“我打人、破坏公物、不遵守任何规则，大人不仅不敢罚我，还得哄着我。”',
+            descEn: 'NYC DOE spends $32.2B/yr ($35,000+/pupil, #1 highest in the US) yet restricts suspensions and disciplinary removals to equalize statistical disparity charts. Between ages 12 and 16, troubled youths internalize a lethal lesson: breaking rules and assaulting peers carries zero real penalty.',
+            statZh: 'NYC 教育预算 $322亿/年 · 取消停学与硬性考核 ➔ 青春期规则敬畏彻底归零',
+            statEn: 'NYC DOE $32.2B/yr · Suspension bans & canceled exams erase behavioral boundaries'
+          },
+          {
+            num: '03',
+            titleZh: '第三步：用“提高刑责年龄 + 无现金保释”发放街头作案许可证',
+            titleEn: 'Step 3: Raise-the-Age & Cashless Bail Issue a Street Predation License',
+            descZh: '依据 2017 年《提高刑事责任年龄法》与 2019 年无现金保释改革，未满 13 岁重罪嫌犯留在家庭法院（初始封闭羁押上限仅 18 个月），16–17 岁青少年暴力犯普遍免保释放。当这批毫无道德边界的青少年走上地铁和商业街，面对“抢劫零元购不坐牢、拍落路人帽子围殴致死也受未成年法保护”的现实，暴力便演变成毫无悔意的冷血狂欢。',
+            descEn: 'Under NYS’s 2017 Raise the Age and 2019 Cashless Bail laws, felony suspects under 13 stay in Family Court (18-month initial placement cap) and older teens walk without bail. Unchecked youths escalate from fare jumping and shoplifting to remorseless fatal mob attacks.',
+            statZh: '2019–2023 零售盗窃 +64% · 2026 D线地铁 17/15/12 岁三嫌犯围殴厨师梁杰财致死',
+            statEn: 'Retail theft +64% (2019–23) · Nov 2026 D-Train killing of Chef Jackie Liang by ages 17, 15 & 12'
+          },
+          {
+            num: '04',
+            titleZh: '第四步：出事后再烧 $55.6万–$100万/年税金“精装供养”施暴者',
+            titleEn: 'Step 4: Burn $556k–$1M/Yr per Offender in Detention & Free Legal Defense',
+            descZh: '根据纽约市主计长办公室审计，恶魔养成并杀人后，纳税人还要继续掏钱：12 岁嫌犯在 ACS 青少年中心年耗 $70万–$100万（18 个月耗 $105万–$150万），17 岁在雷克岛年耗 $55.6万（需 118 名高纳税市民供养），外加全程免费公辩律师；而受害者遗属一分钱赔偿拿不到，全靠同胞民间捐款 $800 万托底！',
+            descEn: 'Per NYC Comptroller audits, once a tragedy strikes, taxpayers spend $700k–$1M/yr per youth in ACS detention ($1.05M–$1.5M for 18 mos) and $556k/yr at Rikers (118 taxpayers’ city taxes) plus free Public Defenders—while the victim’s family gets $0 restitution and relies on $8M+ in community charity.',
+            statZh: '1 名囚犯 ($55.6万/年) = 118 名勤劳纳税人全年市级地方税',
+            statEn: '1 Adult Inmate ($556k/yr) = 118 Compliant Taxpayers’ Annual City Taxes'
+          }
+        ]
+      },
+      politician: {
+        badgeZh: 'PIPELINE B // “Fair Share” 税金如何合法洗白并流入投机政客腰包的四步闭环',
+        badgeEn: 'PIPELINE B // HOW "FAIR SHARE" TAXES LAUNDER INTO OPPORTUNISTIC POLITICIANS’ POCKETS',
+        summaryZh: '投机政客当然不会傻到直接从国库往自己银行卡转账——他们搭建了一套完全合法的“政府拨款 ➔ 政治盟友 NGO/工会外包 ➔ 竞选献金回流与铁票绑定”旋转门机器：',
+        summaryEn: 'Opportunistic politicians never embezzle cash directly from the Treasury—they operate a legally insulated laundering loop: Taxpayer Confiscation ➔ Crony NGO/Union Contracts ➔ PAC Kickbacks, Consulting Jobs & Captive Voter Blocs:',
+        steps: [
+          {
+            num: '01',
+            titleZh: '第一环：借口“Fair Share”制造危机预算与无招标紧急外包合同',
+            titleEn: 'Step 1: Manufacture "Crisis" Budgets & No-Bid Crony Contracts',
+            descZh: '政客高喊“Fair Share”加税并从联邦抽取 $740 亿/年配套后，以“游民危机、移民庇护、社区暴力干预、平权培训”为名绕开正常招标程序，将数十亿美元直接拨给政治盟友运营的非营利组织（NGO）与外包商（仅 NYC 游民局 DHS 年预算即达 $42 亿，单户家庭庇护年耗 $7万–$9万）。',
+            descEn: 'After hiking "Fair Share" taxes and pulling $74B/yr in federal grants, politicians declare emergencies (shelter, migrant hotels, violence-interrupter grants) to bypass competitive bidding and route billions to politically connected NGOs and contractors (NYC DHS alone spends $4.2B/yr, at $70k–$90k per sheltered family).',
+            statZh: 'NYC 游民与外包服务年耗 $42亿+ · NGO 高管年薪普遍 $25万–$60万+',
+            statEn: 'NYC DHS & Shelter Contracts: $4.2B+/yr · Crony NGO executives draw $250k–$600k+ salaries'
+          },
+          {
+            num: '02',
+            titleZh: '第二环：公共部门工会与行政官僚的“双向利益输送”',
+            titleEn: 'Step 2: Public-Sector Union & Bureaucracy Reciprocal Payback',
+            descZh: '无论惩教系统（单囚犯年均 $55.6万，其中巨额流向管理低效与加班费）、公立教育行政膨胀，还是大型医疗/保险合规编码机器（吞噬全美 25%–30% 医疗支出），政客通过立法保护垄断低效与天价薪酬包，换取公共部门工会与医疗游说集团的巨额政治献金（PACs）与扫街催票机器。',
+            descEn: 'From correction overtime ($556k/inmate) and DOE administrative bloat to healthcare billing bureaucracies (burning 25%–30% of US medical spending), politicians shield inefficiency and rich benefit packages in exchange for massive union & industry PAC campaign donations and ground-game turnout.',
+            statZh: '医疗保险游说与公共部门工会常年位居华盛顿与州府政治献金榜首',
+            statEn: 'Health/insurance lobbies & public-sector unions rank #1 in federal/state campaign donations'
+          },
+          {
+            num: '03',
+            titleZh: '第三环：用纳税人的钱“收买依赖型铁票仓”（集体行动锁定选票）',
+            titleEn: 'Step 3: Buy Captive Voter Blocs Using Confiscated Taxpayer Cash',
+            descZh: '依据公共选择学派（James Buchanan）“财政幻觉”原理，政客将从双职工中产扣来的税款转化为直接打入银行卡的负所得税退税（EITC/CTC）、免费托儿券、租金券与免费公交，制造出一个利益高度一致、投票率极高的依赖型铁票仓——让领钱的人永远投票支持继续向纳税人加税的政客。',
+            descEn: 'Following Nobel laureate James Buchanan’s "Fiscal Illusion" theory, politicians convert taxes withheld from working families into direct EITC cash checks, rent vouchers, and free transit—creating a unified, high-turnout dependent voting bloc incentivized to keep taxing builders.',
+            statZh: '集中受益者死忠投票 vs 分散受损的中产忙于每日工作 11 小时无暇监督预算',
+            statEn: 'Concentrated aid recipients vote as a bloc while dispersed workers grind 11-hr shifts'
+          },
+          {
+            num: '04',
+            titleZh: '第四环：卸任后通过“政治咨询、游说与家族基金会”完成个人变现',
+            titleEn: 'Step 4: Post-Office Cash-Out via Consulting Firms, Lobbying & Family Foundations',
+            descZh: '投机政客在任期间积累的“政策批条权”与 NGO 人脉，在卸任或转岗后立刻通过开设政治公关顾问公司、进入受补贴医疗/地产/能源巨头董事会、或向亲属关联的非营利机构输送项目经费完成个人财富变现——这就是为什么纽约与加州问题越治越烂，政客与利益集团却越干越富！',
+            descEn: 'Upon leaving office, opportunistic politicians cash out their regulatory favors through high-fee political consulting firms, board seats at subsidized healthcare/real-estate/utility monopolies, and grants steered to family-linked nonprofits—getting richer while cities decay.',
+            statZh: '结论：问题永远解决不了，因为“制造并维持问题”正是投机政客的提款机！',
+            statEn: 'Bottom Line: Problems are never solved because perpetuating crises is the politicians’ ATM!'
+          }
+        ]
+      }
+    };
+
+    const SLOGANS = [
+      {
+        id: 'fair_share_tax',
+        icon: '💸',
+        tabZh: '1. “没交 Fair Share（公平份额）”',
+        tabEn: '1. "Pay Your Fair Share" Lie',
+        clauseZh: '违背常识：多劳多得、不劳不得食 ｜ 违背法理：海洋法系私有产权 + 宪法第5/14修正案',
+        clauseEn: 'Breaches Common Sense: Earn Your Bread ｜ Breaches Common Law Property + 5th/14th Amendments',
+        lieZh: '政客洗脑话术：“企业和中高收入家庭享受了社会资源，却没有支付他们的 Fair Share（公平份额），必须对他们加征特别附加税来全民发钱。”',
+        lieEn: 'Politician Slogan: "Earners and businesses haven’t paid their Fair Share—we must levy punitive surtaxes on them to fund universal handouts."',
+        truthZh: '讲人话与常识：全人类几千年最基本的常识是“自己流汗挣的钱归自己，救急不救穷”。IRS 官方白纸黑字显示：全美前 10% 纳税人已经缴纳了超过 70% 的联邦个税（纽约市前 1% 更是交了近 50% 的市个税），而近 45% 的美国家庭联邦个税一分钱没交甚至倒拿纯现金退税！政客嘴里的“Fair Share”，翻译成大白话就是“懒汉与官僚嫌勤劳者被抢得还不够多”，最终一刀割到年薪 $12 万双职工完整家庭头上——违背天理常识、英国大宪章确立的海洋法系产权底线，以及宪法第 5、14 修正案！',
+        truthEn: 'Plain Common Sense & Law: Basic human decency says you keep what you earn and help the truly helpless—not subsidize able-bodied dependents. IRS data proves the top 10% already pay >70% of all federal income taxes (NYC top 1% pay ~50% of city income tax), while ~45% pay $0 or get refundable cash checks. "Fair Share" is plain-English robbery of builders—violating Magna Carta Common Law property protections and the 5th & 14th Amendments.',
+        numsZh: [
+          '全美前 10% 纳税人缴纳 >70% 联邦个税；纽约市前 1% 贡献近 50% 市级个税（IRS & NYC Comptroller 官方数据）。',
+          '纽约年薪 $12 万双职工完整家庭交税 -$26,000 + 自费托儿 -$24,000 + 四张账单暗扣 -$5,700（仅剩 $64,300），反被吃透补贴的单亲家庭（~$98,900）反超 -$34,600/年。'
+        ],
+        numsEn: [
+          'Top 10% earners pay >70% of all federal income taxes; NYC top 1% pay ~50% of city income tax (IRS & NYC Comptroller).',
+          'A married NYC couple earning $120k pays -$26k taxes + -$24k daycare + -$5,700 bill surcharges ($64.3k net) vs. ~$98.9k for a full-subsidy single parent (-$34,600/yr inversion).'
+        ],
+        sources: [
+          { label: 'IRS SOI Tax Shares Data', url: 'https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-rates-and-tax-shares' },
+          { label: 'Federalist No. 10 (Madison)', url: 'https://guides.loc.gov/federalist-papers/text-1-10' }
+        ]
+      },
+      {
+        id: 'collective_crime',
+        icon: '🔪',
+        tabZh: '2. “你家娃打人是社会集体责任”',
+        tabEn: '2. "Kid Beats People = Society’s Fault"',
+        clauseZh: '违背常识：你家娃出去打人你能不管么？杀人偿命！ ｜ 违背法理：海洋法系个人罪责 + 第14修正案',
+        clauseEn: 'Breaches Common Sense: Parent Your Kids & A Life for a Life ｜ Breaches Common Law Guilt + 14th Amend.',
+        lieZh: '政客洗脑话术：“青少年街头打人、零元购和地铁袭击是结构性不公造成的，是整个社会的集体责任（Collective Responsibility），不能惩罚孩子和家长。”',
+        lieEn: 'Politician Slogan: "Youth street beatings, shoplifting, and subway attacks stem from systemic inequity—they are society’s collective responsibility, not the fault of youths or parents."',
+        truthZh: '讲人话与常识：全天下任何一个正常家庭都知道一条铁律——“你家娃出去打人、抢东西，当爹妈的你能不管么？养不教，父之过！”、“杀人偿命，冤有头债有主，乃天经地义！”英美海洋法系（Common Law）几百年立下的根本规矩就是“个人罪责自负、罚当其罪、正当防卫无罪”。如今倒好：家里领单亲补贴把父亲逼走、学校禁止停学管教、12 岁围殴踩死人关 18 个月顶天、惯犯零保释上街、自卫店主反被戴手铐——这不仅是违宪，简直是把欧美海洋法系老祖宗的规矩都 TMD 喂狗了！',
+        truthEn: 'Plain Common Sense & Common Law: Every normal parent on earth knows: "If your kid goes out and beats people up, can you just shrug and do nothing?" And "A life for a life—every person answers for their own crimes." Centuries of Anglo-American Common Law rest on individual criminal responsibility and the right of self-defense. Letting 12-year-old killers walk after 18 months, freeing repeat felons without bail, and cuffing self-defending shopkeepers throws Common Law justice to the dogs and breaches the 14th Amendment.',
+        numsZh: [
+          '纽约市关押 1 名成年囚犯年均消耗 $556,000（需 118 名高纳税市民全年市税供养），青少年矫正中心年均 $70万–$100万。',
+          '2026 布鲁克林 D 线地铁梁杰财厨师遇害案：17、15、12 岁三名嫌犯围殴致死，消耗数百万税金与免费律师，受害者遗属却全靠同胞自发捐款 $800 万托底。'
+        ],
+        numsEn: [
+          'Detaining 1 NYC adult inmate costs $556,000/yr (118 compliant taxpayers’ city taxes); juvenile detention costs $700k–$1M/yr.',
+          '2026 D-Train murder of Chef Jackie Liang: 3 juvenile suspects (17, 15, 12) burn millions in public detention/legal aid while the victim’s family relied on $8M+ in community donations.'
+        ],
+        sources: [
+          { label: 'U.S. Constitution · 14th Amendment', url: 'https://constitution.congress.gov/constitution/amendment-14/' },
+          { label: 'NYC Comptroller DOC Cost Audit', url: 'https://comptroller.nyc.gov/reports/' }
+        ]
+      },
+      {
+        id: 'property_taking',
+        icon: '🏠',
+        tabZh: '3. “欠租欠电费不准赶，全区平摊”',
+        tabEn: '3. "Debtors Stay Free, Neighbors Pay"',
+        clauseZh: '违背常识：欠债还钱，天经地义！ ｜ 违背法理：海洋法系契约神圣 + 宪法第5修正案征用条款',
+        clauseEn: 'Breaches Common Sense: Pay Your Debts ｜ Breaches Common Law Contract + 5th Amend. Takings Clause',
+        lieZh: '政客洗脑话术：“住房与水电是基本人权，不能因为租客不交房租或欠缴电费就驱逐或断供，应由房东和全价用户共同分担。”',
+        lieEn: 'Politician Slogan: "Housing and utilities are collective human rights—evictions and shutoffs must be frozen, with unpaid bills shared by landlords and paying neighbors."',
+        truthZh: '讲人话与常识：“欠债还钱，天经地义！”、“白纸黑字签了租房合同，住人家的房子就得交房租，用了电就得交电费！”英美海洋法系最核心的两根柱子就是“契约神圣（Sanctity of Contract）”和“风能进、雨能进、国王不能进的私有产权”。当 HSTPA 法案让“租霸”白住 18 个月不交租、电力公司把 $200.81/月 的福利减免和欠费坏账通过 SBC 附加费硬扣进守法家庭电费单时，这就是政府纵容老赖、变相抢劫第三方私有财产（违反宪法第 5 修正案征用条款）！',
+        truthEn: 'Plain Common Sense & Common Law: "A debt must be repaid" and "If you sign a lease or burn electricity, you pay for it." Anglo-American Common Law is built on Sanctity of Contract and inviolable private property. Letting squatters live rent-free for 18 months under HSTPA while forcing working families to pay $200.81/mo EAP discounts and unpaid arrears via SBC electric fees rewards deadbeats and violates the 5th Amendment Takings Clause.',
+        numsZh: [
+          'Con Edison 2026 年 12 月 EAP 费率给福利户减免高达 $200.81/月，全价户电费单近一半是输配与 SBC 政策附加费。',
+          '纽约市房屋保险均价飙升至 $3,295/年（两家庭普遍 $3,500–$5,000+），同邮编盗窃与租霸破坏直接转嫁给守法自住房东。'
+        ],
+        numsEn: [
+          'Con Edison Dec 2026 EAP gas heating credit reaches $200.81/mo, paid by full-rate customers via SBC delivery surcharges.',
+          'NYC home insurance averages $3,295/yr ($3,500–$5,000+ for 2-family homes) due to ZIP-pool theft and squatter damage.'
+        ],
+        sources: [
+          { label: 'U.S. Constitution · 5th Amendment', url: 'https://constitution.congress.gov/constitution/amendment-5/' },
+          { label: 'Con Edison EAP Rate Schedule', url: 'https://www.coned.com/en/accounts-billing/payment-plans-assistance/help-paying-your-bill' }
+        ]
+      },
+      {
+        id: 'interstate_vampire',
+        icon: '🩸',
+        tabZh: '4. “败家子州跨州吸血叫全国团结”',
+        tabEn: '4. "Spendthrift States Bleeding 50 States"',
+        clauseZh: '违背常识：自己惹的祸自己扛，哪有隔壁败家子天天刷你卡的？ ｜ 违背法理：宪法第10修正案',
+        clauseEn: 'Breaches Common Sense: Pay Your Own Bar Tab ｜ Breaches 10th Amendment Fiscal Federalism',
+        lieZh: '政客洗脑话术：“高福利州扩张全民白卡、庇护酒店与社会项目理应由华盛顿按比例配套报销，这是全国共同承担的团结义务。”',
+        lieEn: 'Politician Slogan: "Spendthrift states expanding universal Medicaid, migrant hotels, and welfare programs deserve open-ended federal matching funds as national solidarity."',
+        truthZh: '讲人话与常识：就像一条街上，隔壁邻居天天在酒吧豪饮请客、家里不锁门纵容小偷，月底却把账单寄给你让你报销 50%–90%——世上有这种道理吗？通过 1965 年 Medicaid 无上限联邦配套报销（FMAP），纽约（$740亿/年）与加州（$1,180亿/年）每年从华盛顿抽走 $1,920 亿，迫使免州税的佛州（年缴 IRS 超 $2,800 亿）和德州纳税人远程供养纽约的福利与百万级少年矫正黑洞——彻底架空宪法第 10 修正案！',
+        truthEn: 'Plain Common Sense & Federalism: Imagine a neighbor running up a massive bar tab every night and mailing 50%–90% of the bill to your house—that is interstate bleeding. Open-ended Medicaid FMAP matching lets NY ($74B/yr) and CA ($118B/yr) siphon ~$192B/yr from Washington, forcing taxpayers in zero-income-tax Florida ($280B+/yr sent to IRS) and Texas to underwrite NYC’s broken system in breach of the 10th Amendment.',
+        numsZh: [
+          '纽约（$740亿/年）与加州（$1,180亿/年）每年从华盛顿抽取约 $1,920 亿联邦配套资金，全美美债突破 $36 万亿。',
+          '不把无上限联邦配套改为固定人均整笔拨款（Block Grants）、回归第 10 修正案自负盈亏，搬到德州或佛州依然逃不出跨州吸血。'
+        ],
+        numsEn: [
+          'NY ($74B/yr) & CA ($118B/yr) pull ~$192B/yr in federal matching funds while U.S. debt surpasses $36 Trillion.',
+          'Until Congress replaces open-ended FMAP matching with fixed per-capita Block Grants under the 10th Amendment, moving to TX or FL cannot stop cross-state bleeding.'
+        ],
+        sources: [
+          { label: 'U.S. Constitution · 10th Amendment', url: 'https://constitution.congress.gov/constitution/amendment-10/' },
+          { label: 'KFF Federal/State Medicaid FMAP Share', url: 'https://www.kff.org/medicaid/state-indicator/federalstate-share-of-spending/' }
+        ]
+      },
+      {
+        id: 'equity_quotas',
+        icon: '🎓',
+        tabZh: '5. “取消数学考、按肤色配额才公平”',
+        tabEn: '5. "Cancel Math Exams & Use Quotas"',
+        clauseZh: '违背常识：你可以取消数学考，但生活里还得算账！ ｜ 违背法理：第14修正案 + SFFA 判例',
+        clauseEn: 'Breaches Common Sense: You Still Have to Do Math in Real Life ｜ Breaches 14th Amend. & SFFA',
+        lieZh: '政客洗脑话术：“只要不同族群在名校、高薪岗位或考试通过率上存在统计差异，就是系统性歧视，必须取消数学考试并实行按族裔配额的 Equity。”',
+        lieEn: 'Politician Slogan: "Any statistical disparity across racial groups proves systemic racism—we must cancel math graduation exams and enforce racial Equity quotas."',
+        truthZh: '讲人话与常识：“真金不怕火炼，手艺不分肤色！”做手术的医生、开飞机的机长、造芯片的工程师，谁管你什么肤色？大家只看你有没有真本事！你可以取消学校的数学毕业考，但 Walmart 柜台退货核对 Code 还得算账、医院开药剂量还得算账、工厂造精密零件还得算账！用“结果均等”取消硬性考核、按肤色搞配额，不仅违背宪法第 14 修正案与最高法院 SFFA v. Harvard 判例，更亲手把美国的人才与制造底座全废了！',
+        truthEn: 'Plain Common Sense & Law: Nobody cares about a surgeon’s, pilot’s, or chip engineer’s skin color—you care whether they are competent! You can cancel school math exams, but Walmart return clerks still have to read codes, doctors still have to calculate dosages, and factories still have to do precision math. Racial Equity quotas violate the 14th Amendment (SFFA v. Harvard) and hollow out national competence.',
+        numsZh: [
+          'AAMC 数据显示相同 GPA/MCAT 分数段存在显著族裔录取落差，动摇公众对本土医疗体系的信任（迫使中产跨境求医）。',
+          '对比大洋对面自 1999 年扩招积累的每年 500 万+ STEM 毕业生与 3,000 万职校技工，美国教育放水正让实体回流企业拒绝当冤大头。'
+        ],
+        numsEn: [
+          'AAMC admissions gaps across identical GPA/MCAT tiers erode trust in domestic clinical care, driving overseas medical flight.',
+          'Contrast US K–12 math exam cancellations against 5M+ annual STEM grads and 30M vocational students overseas—stalling US factory reshoring.'
+        ],
+        sources: [
+          { label: 'SCOTUS SFFA v. Harvard (2023)', url: 'https://www.supremecourt.gov/opinions/22pdf/20-1199_hgdj.pdf' },
+          { label: 'AAMC Medical School Admissions Data', url: 'https://www.aamc.org/data-reports/students-residents/data/facts-applicants-and-matriculants' }
+        ]
+      }
+    ];
+
+    const QUIZ_ITEMS = [
+      {
+        qZh: '1. 竞选广告高喊：“顶层富豪和中产没有支付他们的 Fair Share（公平份额），所以必须加税！”——根据 IRS 官方数据，全美前 10% 纳税人实际承担了多少联邦个人所得税？',
+        qEn: '1. Campaign ads claim: "Top earners and middle-class builders haven’t paid their Fair Share!" According to IRS data, what share of all federal income taxes does the top 10% already pay?',
+        opts: [
+          { tZh: '超过 70%（纽约市前 1% 更是缴纳了近 50% 的市级个人所得税），而近 45% 家庭联邦个税为 $0 或倒拿退税', tEn: 'Over 70% (and NYC’s top 1% pay ~50% of city income tax), while ~45% of households pay $0 or get refundable cash checks', ok: true },
+          { tZh: '不到 5%，几乎全靠低收入福利群体交税支撑联邦财政', tEn: 'Less than 5%, as benefit recipients fund almost the entire federal treasury', ok: false }
+        ],
+        expZh: '✅ 命中真相！“Fair Share”是一个无上限掠夺创造者的违宪话术。前 10% 已经承担了超 70% 的联邦个税，政客继续喊“Fair Share”的真实目的是向年薪 $12 万双职工中产加税并扩大依赖选票池。',
+        expEn: '✅ Spot on! "Fair Share" is an unconstitutional slogan for limitless confiscation. The top 10% already pay >70% of federal income taxes; politicians chant it to squeeze working middle-class families.'
+      },
+      {
+        qZh: '2. 当法庭与检方宣称“街头盗窃与暴力是整个社会的集体责任”，从而零保释释放惯犯、却先行铐走正当防卫的店主时，这直接违反了美国宪法哪一条核心条款？',
+        qEn: '2. When prosecutors invoke "collective responsibility" to release repeat violent offenders without bail while cuffing self-defending shopkeepers, which core Constitutional clause is breached?',
+        opts: [
+          { tZh: '宪法第 14 修正案“法律平等保护条款（Equal Protection Clause）”与第 5 修正案财产权保护', tEn: 'The 14th Amendment’s Equal Protection Clause & 5th Amendment Property Protection', ok: true },
+          { tZh: '宪法第 18 修正案禁酒令条款', tEn: 'The 18th Amendment Prohibition Clause', ok: false }
+        ],
+        expZh: '✅ 完全正确！依据洛克式立宪契约，公民让渡私人报复权的前提是国家平等保护生命与财产。背弃第 14 修正案平等保护，在法理上会逼出不可控的“司法之外公平”与社会动荡。',
+        expEn: '✅ Correct! Under the Lockean social contract, citizens surrender private retaliation only because the state guarantees Equal Protection under the 14th Amendment.'
+      },
+      {
+        qZh: '3. 为什么说高福利败家子州（如纽约与加州）每年从华盛顿抽取 $1,920 亿无上限白卡（Medicaid FMAP）与庇护补助，直接违背了宪法第 10 修正案？',
+        qEn: '3. Why does NY & CA pulling ~$192B/yr in open-ended federal Medicaid FMAP & shelter matching funds from Washington violate the spirit of the 10th Amendment?',
+        opts: [
+          { tZh: '它架空了财政联邦制，让败家子州可以把本地福利与治安黑洞转嫁给佛州、德州等全美 50 州的联邦纳税人', tEn: 'It guts fiscal federalism by letting spendthrift states export local welfare & crime deficits onto federal taxpayers in FL, TX, and all 50 states', ok: true },
+          { tZh: '因为宪法第 10 修正案要求德州和佛州必须替纽约支付地铁逃票损失', tEn: 'Because the 10th Amendment requires Texas and Florida to pay for NYC subway fare evasion', ok: false }
+        ],
+        expZh: '✅ 精准！宪法第 10 修正案确立各州治理权与财政责任对等。不废除无上限联邦配套、改为固定人均整笔拨款（Block Grants），搬到免州税的佛州或德州依然逃不出跨州吸血！',
+        expEn: '✅ Bullseye! Until Congress replaces open-ended FMAP matching with fixed per-capita Block Grants under the 10th Amendment, relocating to FL or TX cannot stop cross-state bleeding.'
+      },
+      {
+        qZh: '4. 纽约市一户年薪 $12 万的双职工完整家庭（交税 -$2.6万 + 自费托儿 -$2.4万 + 账单暗扣 -$5,700）与吃透五重补贴的单亲家庭（~$98,900/年）相比，实际可用生活资源相差多少？',
+        qEn: '4. Compare a married dual-income NYC family earning $120k (-$26k tax, -$24k daycare, -$5,700 bill surcharges) against a full-subsidy single-parent household (~$98,900/yr). What is the net resource gap?',
+        opts: [
+          { tZh: '双职工完整家庭实际可用生活资源反而比单亲补贴家庭少 -$34,600/年（严重的“婚姻惩罚与逆向淘汰”）', tEn: 'The intact working family ends up with -$34,600/yr LESS usable living resources (a severe marriage & work penalty)', ok: true },
+          { tZh: '双职工家庭每年多出 $100,000 纯现金结余', tEn: 'The working family keeps $100,000/yr in pure cash surplus', ok: false }
+        ],
+        expZh: '✅ 彻底看清账本！政客嘴里的“Fair Share”，在现实税法与福利公式里变成了对完整家庭与勤劳纳税人的双重收割。',
+        expEn: '✅ Ledger verified! In practice, "Fair Share" translates into a -$34,600/yr penalty against intact working families.'
+      }
+    ];
+
+    function renderSloganTabs() {
+      const container = document.getElementById('slogan-tabs');
+      container.innerHTML = SLOGANS.map(s => {
+        const isSel = s.id === activeSloganId;
+        return `
+          <button onclick="selectSlogan('${s.id}')" class="p-3 rounded-xl text-left transition flex flex-col justify-between gap-1.5 ${isSel ? 'bg-slate-950 text-white border-2 border-slate-950 shadow-md' : 'bg-slate-50 hover:bg-white text-slate-900 border border-slate-300'}">
+            <span class="text-lg">${s.icon}</span>
+            <span class="text-xs font-extrabold leading-snug">${lang === 'zh' ? s.tabZh : s.tabEn}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectSlogan(id) {
+      activeSloganId = id;
+      renderSloganTabs();
+      renderClauseDetail();
+    }
+
+    function setDualPipe(pipeKey) {
+      activeDualPipe = pipeKey;
+      const bV = document.getElementById('btn-pipe-violence');
+      const bP = document.getElementById('btn-pipe-politician');
+      if (bV && bP) {
+        if (pipeKey === 'violence') {
+          bV.className = 'px-3.5 py-2 rounded-xl bg-slate-950 text-white text-xs font-extrabold transition';
+          bP.className = 'px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-900 border border-slate-300 text-xs font-bold transition';
+        } else {
+          bP.className = 'px-3.5 py-2 rounded-xl bg-slate-950 text-white text-xs font-extrabold transition';
+          bV.className = 'px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-900 border border-slate-300 text-xs font-bold transition';
+        }
+      }
+      renderDualPipeline();
+    }
+
+    function renderDualPipeline() {
+      const stage = document.getElementById('dual-pipeline-stage');
+      if (!stage) return;
+      const data = DUAL_PIPELINES[activeDualPipe] || DUAL_PIPELINES.violence;
+      stage.innerHTML = `
+        <div class="p-4 rounded-xl ${activeDualPipe === 'violence' ? 'bg-rose-50/90 border border-rose-200' : 'bg-amber-50/90 border border-amber-200'} space-y-1.5">
+          <div class="font-mono text-[11px] font-extrabold ${activeDualPipe === 'violence' ? 'text-rose-800' : 'text-amber-900'}">
+            ${lang === 'zh' ? data.badgeZh : data.badgeEn}
+          </div>
+          <p class="text-xs sm:text-sm text-slate-800 leading-relaxed font-medium">
+            ${lang === 'zh' ? data.summaryZh : data.summaryEn}
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3.5">
+          ${data.steps.map((st, idx) => `
+            <div class="p-4 rounded-2xl ${idx === 3 ? 'bg-slate-950 text-white border-2 border-red-500' : 'bg-slate-50 text-slate-900 border border-slate-200'} flex flex-col justify-between gap-3">
+              <div class="space-y-2">
+                <div class="flex items-center justify-between">
+                  <span class="px-2 py-0.5 rounded font-mono text-[10px] font-black ${idx === 3 ? 'bg-red-600 text-white' : 'bg-slate-900 text-amber-400'}">
+                    STAGE ${st.num}
+                  </span>
+                  <span class="font-mono text-xs ${idx === 3 ? 'text-red-400' : 'text-slate-400'}">${idx < 3 ? '➔' : '💥'}</span>
+                </div>
+                <h4 class="text-xs sm:text-sm font-black leading-snug">
+                  ${lang === 'zh' ? st.titleZh : st.titleEn}
+                </h4>
+                <p class="text-xs ${idx === 3 ? 'text-slate-300' : 'text-slate-700'} leading-relaxed">
+                  ${lang === 'zh' ? st.descZh : st.descEn}
+                </p>
+              </div>
+              <div class="p-2.5 rounded-xl font-mono text-[10.5px] font-bold leading-snug ${idx === 3 ? 'bg-red-950/90 text-amber-300 border border-red-700' : 'bg-white text-red-700 border border-slate-200'}">
+                📊 ${lang === 'zh' ? st.statZh : st.statEn}
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function renderClauseDetail() {
+      const s = SLOGANS.find(x => x.id === activeSloganId) || SLOGANS[0];
+      const nums = lang === 'zh' ? s.numsZh : s.numsEn;
+      document.getElementById('clause-audit-detail').innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-3">
+          <span class="px-3 py-1 rounded-lg bg-red-600 text-white font-mono text-xs font-extrabold">
+            ${lang === 'zh' ? s.clauseZh : s.clauseEn}
+          </span>
+          <span class="text-xl">${s.icon}</span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <div class="p-4 rounded-xl bg-rose-50/90 border border-rose-200 space-y-1.5">
+            <div class="font-mono text-[11px] font-extrabold text-rose-800">
+              ${lang === 'zh' ? '🎭 政客洗脑口号（表面包装）：' : '🎭 THE SLOGAN (SURFACE PACKAGING):'}
+            </div>
+            <p class="text-xs sm:text-sm font-bold text-slate-900 leading-relaxed">
+              ${lang === 'zh' ? s.lieZh : s.lieEn}
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-slate-900 text-white space-y-1.5">
+            <div class="font-mono text-[11px] font-extrabold text-amber-400">
+              ${lang === 'zh' ? '⚖️ 宪政法理与现实铁证（彻底拆穿）：' : '⚖️ CONSTITUTIONAL & EMPIRICAL REALITY:'}
+            </div>
+            <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">
+              ${lang === 'zh' ? s.truthZh : s.truthEn}
+            </p>
+          </div>
+        </div>
+
+        <div class="space-y-2">
+          <div class="font-mono text-[11px] font-extrabold uppercase text-slate-500">
+            ${lang === 'zh' ? '硬核审计数字与官方出处：' : 'HARD AUDIT DATA & PRIMARY SOURCES:'}
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5">
+            ${nums.map(n => `
+              <div class="p-3 rounded-xl bg-white border border-slate-200 text-xs text-slate-800 leading-relaxed flex items-start gap-2">
+                <span class="text-red-600 font-black">▸</span>
+                <span>${n}</span>
+              </div>
+            `).join('')}
+          </div>
+          <div class="flex flex-wrap gap-2 pt-1">
+            ${s.sources.map(src => `
+              <a href="${src.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-blue-50 hover:bg-blue-100 border border-blue-200 text-blue-800 font-mono text-[11px] font-bold transition">
+                <span>🔗</span><span>${src.label}</span>
+              </a>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function updateFairShareCalc(val) {
+      const inc = Number(val);
+      document.getElementById('calc-inc-badge').textContent = `$${inc.toLocaleString()} / ${lang === 'zh' ? '年' : 'yr'}`;
+
+      // Realistic tax + benefit cliff + hidden bill math
+      const fedStateCityTax = inc <= 25000 ? Math.round(inc * 0.0765) : Math.round(inc * (0.18 + Math.min(0.14, (inc - 25000) / 2200000)));
+      const singleParentSub = inc <= 20000 ? 85000 : (inc <= 48000 ? Math.max(0, Math.round(85000 - (inc - 20000) * 3.0)) : 0);
+      const daycareOutOfPocket = inc > 30000 ? 24000 : 0;
+      const hiddenBills = inc > 25000 ? 5700 : 0;
+      const netMarried = inc - fedStateCityTax - daycareOutOfPocket - hiddenBills;
+
+      document.getElementById('fs-calc-output').innerHTML = `
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5">
+          <div class="font-mono text-[11px] font-extrabold text-slate-500">
+            ${lang === 'zh' ? '1. 你的真实税务地位' : '1. YOUR REAL TAX STATUS'}
+          </div>
+          <div class="text-xl font-black text-red-600 font-mono">-$${fedStateCityTax.toLocaleString()} / ${lang === 'zh' ? '年' : 'yr'}</div>
+          <p class="text-xs text-slate-700 leading-relaxed">
+            ${inc >= 100000
+              ? (lang === 'zh' ? '你已进入贡献全美超 70% 联邦个税的核心纳税群体——政客喊“Fair Share”割的就是你！' : 'You are in the core taxpaying tier funding >70% of federal income taxes—"Fair Share" targets YOU!')
+              : (inc <= 25000
+                ? (lang === 'zh' ? '处于低收入退税区，实际享受负所得税退现与全套凭证补贴。' : 'Inside the refundable credit & voucher zone.')
+                : (lang === 'zh' ? '刚跨过福利悬崖，一分钱补贴拿不到却开始全额交税。' : 'Just crossed the benefit cliff: $0 subsidies while paying full payroll & income taxes.'))}
+          </p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-rose-50/70 border border-rose-200 space-y-1.5">
+          <div class="font-mono text-[11px] font-extrabold text-rose-800">
+            ${lang === 'zh' ? '2. 强加的托儿与隐形账单抽血' : '2. DAYCARE & HIDDEN BILL PASS-THROUGHS'}
+          </div>
+          <div class="text-xl font-black text-red-700 font-mono">-$${(daycareOutOfPocket + hiddenBills).toLocaleString()} / ${lang === 'zh' ? '年' : 'yr'}</div>
+          <p class="text-xs text-slate-800 leading-relaxed">
+            ${lang === 'zh'
+              ? `包含自费全价托儿 ($${daycareOutOfPocket.toLocaleString()}) + 四张账单暗扣 ($${hiddenBills.toLocaleString()})——全是在替免责罪犯与福利池平账。`
+              : `Includes out-of-pocket daycare ($${daycareOutOfPocket.toLocaleString()}) + 4-bill surcharges ($${hiddenBills.toLocaleString()}) subsidizing unpaid ERs, theft & discounts.`}
+          </p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-slate-950 text-white space-y-1.5">
+          <div class="font-mono text-[11px] font-extrabold text-amber-400">
+            ${lang === 'zh' ? '3. 双职工完整家庭实际可用资源' : '3. INTACT FAMILY NET RESOURCES'}
+          </div>
+          <div class="text-xl font-black ${netMarried >= 98900 ? 'text-emerald-400' : 'text-amber-300'} font-mono">
+            $${netMarried.toLocaleString()} / ${lang === 'zh' ? '年' : 'yr'}
+          </div>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            ${netMarried < 98900
+              ? (lang === 'zh' ? `比吃满五重补贴的单亲家庭（~$98,900/年）还要少 $${(98900 - netMarried).toLocaleString()}/年！这就是“Fair Share”制造的逆向淘汰。` : `That is $${(98900 - netMarried).toLocaleString()}/yr LESS than a full-subsidy single-parent household (~$98,900/yr)!`)
+              : (lang === 'zh' ? '只有赚到这个水平，税后扣完硬支出才刚刚追平吃透全套福利的单亲家庭。' : 'Only at this income does an intact working family finally match a full-subsidy household.')}
+          </p>
+        </div>
+      `;
+    }
+
+    function renderQuiz() {
+      const stage = document.getElementById('quiz-stage');
+      document.getElementById('quiz-score').textContent = `SCORE: ${quizScore} / ${QUIZ_ITEMS.length}`;
+
+      if (quizIdx >= QUIZ_ITEMS.length) {
+        stage.innerHTML = `
+          <div class="p-5 rounded-2xl bg-slate-950 text-white space-y-3">
+            <div class="font-mono text-xs text-amber-400">CONSTITUTIONAL AUDIT COMPLETE</div>
+            <h4 class="text-lg sm:text-xl font-black text-emerald-400">
+              ${lang === 'zh' ? `你识破了 ${quizScore} / ${QUIZ_ITEMS.length} 个“Fair Share”与集体责任话术陷阱！` : `You exposed ${quizScore} / ${QUIZ_ITEMS.length} "Fair Share" & Collective Responsibility traps!`}
+            </h4>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              ${lang === 'zh'
+                ? '记住美国宪政第一常识：权利与责任永远属于独立的个人，绝不属于任何政客划分的集体标签。拒绝“Fair Share”掠夺与“集体免责”，回归宪法第 5、10、14 修正案！'
+                : 'Remember the first rule of American constitutionalism: rights and responsibilities belong to individual persons, never political collectives. Reject "Fair Share" plunder and restore the 5th, 10th, and 14th Amendments!'}
+            </p>
+            <div class="flex flex-wrap gap-2.5 pt-1">
+              <button onclick="openShareModal()" class="px-4 py-2 rounded-xl bg-red-600 hover:bg-red-500 text-white text-xs font-extrabold transition">
+                ${lang === 'zh' ? '📤 转发反“Fair Share”宪政卡' : '📤 Share Constitutional Fact Card'}
+              </button>
+              <button onclick="resetQuiz()" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-bold border border-slate-600">
+                ${lang === 'zh' ? '再测一次' : 'Play Again'}
+              </button>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      const item = QUIZ_ITEMS[quizIdx];
+      stage.innerHTML = `
+        <div class="p-4 sm:p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-4">
+          <div class="font-mono text-xs font-extrabold text-red-700">QUESTION ${quizIdx + 1} / ${QUIZ_ITEMS.length}</div>
+          <div class="text-sm sm:text-base font-black text-slate-950 leading-snug">
+            ${lang === 'zh' ? item.qZh : item.qEn}
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+            ${item.opts.map((o, i) => `
+              <button onclick="answerQuiz(${i})" class="text-left p-4 rounded-xl bg-white hover:bg-slate-900 hover:text-white border-2 border-slate-300 hover:border-slate-900 transition text-xs sm:text-sm font-bold leading-relaxed">
+                ${lang === 'zh' ? o.tZh : o.tEn}
+              </button>
+            `).join('')}
+          </div>
+          <div id="quiz-fb" class="hidden"></div>
+        </div>
+      `;
+    }
+
+    function answerQuiz(idx) {
+      if (quizAnswered) return;
+      quizAnswered = true;
+      const item = QUIZ_ITEMS[quizIdx];
+      const chosen = item.opts[idx];
+      if (chosen.ok) quizScore += 1;
+      document.getElementById('quiz-score').textContent = `SCORE: ${quizScore} / ${QUIZ_ITEMS.length}`;
+
+      const fb = document.getElementById('quiz-fb');
+      fb.classList.remove('hidden');
+      fb.className = `p-4 rounded-xl border-2 text-xs sm:text-sm font-medium leading-relaxed space-y-3 ${chosen.ok ? 'bg-emerald-50 border-emerald-300 text-emerald-950' : 'bg-red-50 border-red-300 text-red-950'}`;
+      fb.innerHTML = `
+        <div>${lang === 'zh' ? item.expZh : item.expEn}</div>
+        <button onclick="nextQuiz()" class="px-4 py-2 rounded-xl bg-slate-950 text-white text-xs font-extrabold">
+          ${lang === 'zh' ? '下一题 ➔' : 'Next Question ➔'}
+        </button>
+      `;
+    }
+
+    function nextQuiz() {
+      quizIdx += 1;
+      quizAnswered = false;
+      renderQuiz();
+    }
+
+    function resetQuiz() {
+      quizIdx = 0;
+      quizScore = 0;
+      quizAnswered = false;
+      renderQuiz();
+    }
+
+    function toggleLang() {
+      lang = lang === 'zh' ? 'en' : 'zh';
+      applyLang();
+    }
+
+    function applyLang() {
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+      document.getElementById('lang-btn').textContent = lang === 'zh' ? 'EN / 中文' : '中文 / EN';
+      document.getElementById('hdr-title').textContent = lang === 'zh'
+        ? '拆穿“公平份额(Fair Share)”与“集体责任”的反常识谎言：连海洋法系老祖宗的规矩都喂狗了！'
+        : 'EXPOSING THE ANTI-COMMON-SENSE "FAIR SHARE" & COLLECTIVE RESPONSIBILITY LIE';
+
+      document.getElementById('hero-headline').innerHTML = lang === 'zh'
+        ? '“你家娃出去打人你能不管么？”“杀人偿命、欠债还钱”——政客把<span class="text-red-600 underline decoration-wavy decoration-red-300">人类常识和英美海洋法系</span>都喂狗了！'
+        : '"If Your Kid Beats People Up, Can You Do Nothing?" "A Life for a Life, Pay Your Debts"—Politicians Threw <span class="text-red-600 underline decoration-wavy decoration-red-300">Human Common Sense &amp; Common Law</span> to the Dogs!';
+
+      document.getElementById('hero-sub').innerHTML = lang === 'zh'
+        ? '别跟普通人扯那些咬文嚼字的法律黑话，直接看最朴素的<strong>人类社会常识</strong>与<strong>英美海洋法系（Common Law）</strong>底线：<strong>① “欠债还钱，不劳不得食”：</strong>前 10% 已经交了 70%+ 联邦个税，还被骂没交够“Fair Share”，这是明抢；<strong>② “你家娃出去打人，爹妈能不管么？”：</strong>纵容逃学打人、出事反怪“社会系统”，这是拆毁家庭与人伦底线；<strong>③ “杀人偿命，冤有头债有主”：</strong>英美海洋法系几百年立下的规矩是“个体罪责自负、正当防卫无罪”，如今重罪零保释、12岁杀人关18个月、自卫店主反被铐——<strong>把海洋法系老祖宗的常识都喂狗了</strong>！'
+        : 'Forget dry legal jargon—look at basic <strong>human common sense</strong> and <strong>Anglo-American Common Law</strong>: <strong>1) "Pay your debts &amp; earn your bread":</strong> The top 10% already pay &gt;70% of federal income taxes yet are smeared as not paying their "Fair Share"; <strong>2) "If your kid beats people up, can you do nothing?":</strong> Blaming "society" destroys family discipline; <strong>3) "A life for a life &amp; self-defense is a right":</strong> Releasing repeat felons, capping 12-year-old killers at 18 months, and cuffing self-defending shopkeepers throws centuries of Common Law to the dogs!';
+
+      document.getElementById('sh-body').innerHTML = lang === 'zh'
+        ? `<p><strong>1. 常识第一条“欠债还钱、不劳不得食”：</strong>全美前 10% 纳税人已缴纳超 70% 联邦个税（纽约前 1% 缴纳近 50% 市个税），近 45% 家庭联邦个税为 $0 甚至倒拿退税。政客嘴里的“Fair Share”，就是懒汉向勤劳者伸手明抢——年薪 $12 万双职工完整家庭交税 -$2.6万 + 自费托儿 -$2.4万 + 账单暗扣 -$5,700，实际生活资源反被单亲补贴家庭反超 -$34,600/年！</p>
+           <p><strong>2. 常识第二条“你家娃出去打人你能不管么？杀人偿命，冤有头债有主！”：</strong>英美海洋法系（Common Law）几百年的铁律是“个人罪责自负、正当防卫无罪”。如今用单亲补贴拆散家庭、学校禁止停学、12 岁围殴致死关 18 个月顶天、惯犯零保释上街、自卫店主反被铐走——把海洋法系老祖宗的常识都喂狗了！</p>
+           <p><strong>3. 这笔钱流向哪两个最肮脏的出口：</strong>一边用单亲补贴和去纪律化学校批量孵化冷血街头恶魔（出事后再烧 $55.6万–$100万/年税金供养嫌犯，受害者遗属靠民间捐款 $800 万托底）；另一边通过无招标危机合同养肥政治盟友 NGO（NYC 游民局年耗 $42 亿）、换取工会/医疗 PAC 献金并收买铁票仓，让投机政客越干越富！</p>`
+        : `<p><strong>1. Common Sense #1 — "Pay Your Debts &amp; Earn Your Bread":</strong> IRS data shows the top 10% already pay &gt;70% of all federal income taxes (NYC top 1% pay ~50% of city income tax), while ~45% pay $0 or get cash refunds. "Fair Share" is plain robbery of builders—leaving $120k married working parents with -$34,600/yr LESS than full-subsidy single-parent homes.</p>
+           <p><strong>2. Common Sense #2 — "If Your Kid Beats People Up, Can You Do Nothing? A Life for a Life!":</strong> Centuries of Anglo-American Common Law rest on individual criminal guilt and the right of self-defense. Subsidizing fatherless breakups, banning school suspensions, capping 12-year-old killers at 18 months, freeing repeat felons without bail, and cuffing self-defending shopkeepers throws Common Law justice to the dogs.</p>
+           <p><strong>3. Where the Money Actually Goes:</strong> Confiscated taxes fund a 4-stage pipeline breeding remorseless street predators (burning $556k–$1M/yr detaining offenders while victims rely on $8M+ community charity) and launder into crony NGO contracts ($4.2B/yr NYC DHS), union/medical PAC kickbacks, and captive voter blocs.</p>`;
+
+      renderDualPipeline();
+      renderSloganTabs();
+      renderClauseDetail();
+      updateFairShareCalc(document.getElementById('fs-income-slider').value);
+      renderQuiz();
+    }
+
+    function openShareModal() {
+      document.getElementById('share-modal').classList.remove('hidden');
+    }
+
+    function closeShareModal() {
+      document.getElementById('share-modal').classList.add('hidden');
+    }
+
+    function copyShareText() {
+      const txtZh = `【什么是“Fair Share（公平份额）”与“集体责任”？一套彻底违背美国宪法的骗局！】
+1. “Fair Share（公平份额）”违背宪法第5修正案财产权与第14修正案平等保护：IRS 官方数据显示，全美前 10% 纳税人已缴纳超 70% 联邦个税（纽约前 1% 缴纳近 50% 市个税），而近 45% 家庭联邦个税为 $0 甚至倒拿退税。纽约年薪 $12 万双职工完整家庭交税 -$2.6万 + 自费托儿 -$2.4万 + 账单暗扣 -$5,700，实际生活资源反被单亲补贴家庭反超 -$34,600/年！
+2. “集体责任”违背个体独立责任：美国宪政基石是每个人对自身行为独立负责。用“系统责任”替懒惰、拆家与暴力惯犯免责，却铐走正当防卫店主，单方面撕毁社会契约，在法理上逼出不可控的“司法之外公平”与国家安全风险。
+3. 跨州转移支付违背第10修正案：通过 50%–90% 无上限白卡配套，纽约与加州每年向全美 50 州跨州吸血 $1,920 亿——不封顶跨州转移支付，搬到佛州或德州都没有真自由！`;
+
+      const txtEn = `[EXPOSING THE UNCONSTITUTIONAL 'FAIR SHARE' & COLLECTIVE RESPONSIBILITY LIE]
+1. 'Fair Share' Violates 5th Amendment Property Rights & 14th Amendment Equal Protection: IRS data shows the top 10% already pay >70% of all federal income taxes (NYC top 1% pay ~50% of city income tax), while ~45% pay $0 or get cash refunds. Meanwhile, a married NYC couple earning $120k ends up with -$34,600/yr LESS usable resources than a full-subsidy single-parent household.
+2. 'Collective Responsibility' Destroys Individual Accountability: American liberty rests on individual moral responsibility before God and the law. Exonerating repeat attackers under 'systemic guilt' while cuffing self-defenders breaches the Lockean social contract and invites extra-judicial justice.
+3. Interstate Transfers Breach the 10th Amendment: Open-ended 50%–90% Medicaid FMAP matching lets NY & CA siphon $192B/yr from all 50 states—leaving no true freedom even in TX or FL until federal transfers are capped.`;
+
+      const ta = document.createElement('textarea');
+      ta.value = lang === 'zh' ? txtZh : txtEn;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+
+      const toast = document.getElementById('sh-toast');
+      toast.textContent = lang === 'zh' ? '已复制！可直接粘贴转发亲友群。' : 'Copied! Ready to share.';
+      toast.style.opacity = '1';
+      setTimeout(() => { toast.style.opacity = '0'; }, 3000);
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      applyLang();
+    });
+  </script>
+</body>
+</html>

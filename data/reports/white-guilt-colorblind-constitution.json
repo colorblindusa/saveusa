@@ -1,9 +1,9 @@
 {
   "id": "white-guilt-colorblind-constitution",
   "meta": {
-    "version": "2026.1",
+    "version": "2026.2",
     "updatedAt": "2026-12-18",
-    "llmSources": "Hoover Institution (Shelby Steele, White Guilt, 2006; Thomas Sowell, Discrimination and Disparities), U.S. Supreme Court: Griggs v. Duke Power (1971), Washington v. Davis (1976), Bakke (1978), United Steelworkers v. Weber (1979), Adarand v. Pena (1995), Johnson v. California (2005), Parents Involved (2007), Ricci v. DeStefano (2009), SFFA v. Harvard (2023), Loper Bright v. Raimondo (2024), U.S. Constitution (5th & 14th Amendments), U.S. Dept. of Labor OFCCP Rescission of E.O. 11246 Regulations"
+    "llmSources": "Hoover Institution (Shelby Steele, White Guilt, 2006; Thomas Sowell, Discrimination and Disparities), U.S. Constitution (Art. I § 9 Ex Post Facto Clause, Art. III § 3 No Corruption of Blood Clause, 5th & 14th Amendments), U.S. Supreme Court: Griggs v. Duke Power (1971), Washington v. Davis (1976), Bakke (1978), United Steelworkers v. Weber (1979), Adarand v. Pena (1995), Johnson v. California (2005), Parents Involved (2007), Ricci v. DeStefano (2009), SFFA v. Harvard (2023), Loper Bright v. Raimondo (2024), U.S. Dept. of Labor OFCCP Rescission of E.O. 11246 Regulations"
   },
   "theme": {
     "accent": "purple",
@@ -18,8 +18,8 @@
     "zh": "“白人负罪感”与色盲宪法的隐形架空：象征性赎罪如何从细节一步步绕开平等保护 (1965–2026)"
   },
   "footerNote": {
-    "en": "Primary Sources: Hoover Institution (Shelby Steele, White Guilt; Thomas Sowell) · SCOTUS: Griggs (1971), Washington v. Davis (1976), Bakke (1978), Weber (1979), Adarand (1995), Parents Involved (2007), SFFA (2023), Loper Bright (2024) · DOL OFCCP",
-    "zh": "官方与权威数据源：胡佛研究所(谢尔比·斯蒂尔《白人负罪感》；托马斯·索维尔) · 最高法院判例：Griggs(1971)、Washington v. Davis(1976)、Bakke(1978)、Weber(1979)、Adarand(1995)、Parents Involved(2007)、SFFA(2023)、Loper Bright(2024) · 美国劳工部 OFCCP"
+    "en": "Primary Sources: U.S. Constitution (Art. I § 9 Ex Post Facto, Art. III § 3 No Corruption of Blood, 5th & 14th Amends.) · Hoover Institution (Shelby Steele, White Guilt; Thomas Sowell) · SCOTUS: Griggs (1971), Washington v. Davis (1976), Bakke (1978), Weber (1979), Adarand (1995), Parents Involved (2007), SFFA (2023), Loper Bright (2024) · DOL OFCCP",
+    "zh": "官方与权威数据源：美国宪法（第一条第9款禁溯及既往、第三条第3款禁血统株连、第5及第14修正案）· 胡佛研究所(谢尔比·斯蒂尔《白人负罪感》；托马斯·索维尔) · 最高法院判例：Griggs(1971)、Washington v. Davis(1976)、Bakke(1978)、Weber(1979)、Adarand(1995)、Parents Involved(2007)、SFFA(2023)、Loper Bright(2024) · 美国劳工部 OFCCP"
   },
   "views": {
     "default": "guilt_drift",
@@ -80,76 +80,80 @@
       ],
       "rays": {
         "steele_white_guilt": {
-          "stage": "ENGINE · SHELBY STEELE'S 'WHITE GUILT' DIAGNOSIS (MORAL ABSOLUTION OVER REAL HELP)",
+          "stage": "ENGINE · SHELBY STEELE'S 'WHITE GUILT' & WHY INHERITED RACIAL GUILT IS CONSTITUTIONALLY ABSURD",
           "title": {
-            "en": "What 'White Guilt' Actually Is: Trading Standards & Colorblind Law for Elite Moral Absolution",
-            "zh": "什么是“白人负罪感”：精英机构用色盲法律与诚实标准换取“自证清白”的心理交易"
+            "en": "What 'White Guilt' Actually Is—And Why Using Skin Color for Guilt Is Just as Irrational as Using It for Discrimination",
+            "zh": "什么是“白人负罪感”——以及为何把肤色当负罪标签，与按肤色搞歧视同样荒谬"
           },
           "svgLabel": {
             "tag": { "en": "ENGINE · WHITE GUILT (STEELE)", "zh": "核心引擎 · 白人负罪感 (斯蒂尔)" },
-            "title": { "en": "Symbolic Absolution > Real Results", "zh": "象征赎罪压倒真实帮扶与法治" },
-            "line1": { "en": "• Guilt craves 'innocence,' not truth", "zh": "• 负罪感只求自证无罪，不管实效" },
-            "line2": { "en": "• Selective quotas expose asymmetry", "zh": "• 选择性配额暴露双重标准自相矛盾" },
+            "title": { "en": "Symbolic Absolution > Real Results", "zh": "象征赎罪压倒常识与法治" },
+            "line1": { "en": "• Color is NEVER a guilt or bias ID", "zh": "• 肤色绝非歧视或负罪标识" },
+            "line2": { "en": "• No Ex Post Facto / hereditary guilt", "zh": "• 禁溯及既往，禁血统株连" },
             "stat": { "en": "▶ Fuels Every Override Below", "zh": "▶ 驱动以下全部次级规则绕开宪法" }
           },
           "views": {
             "guilt_drift": {
               "nums": {
                 "en": [
-                  "Shelby Steele's Core Insight (Hoover Institution, 2006): 'White guilt' is not healthy remorse for historical wrongs—it is an institutional loss of moral authority where elites feel compelled to prove they are NOT racist by handing out racial preferences, lowering standards, and avoiding candid criticism.",
-                  "Self-Absolution Disguised as Compassion: Policies driven by guilt optimize for making administrators, universities, and politicians FEEL morally clean—even when lowered bars, unconditional cash, and lax discipline hurt disadvantaged communities most.",
-                  "The Glaring Asymmetry: Guilt-driven politics demands proportional racial outcomes in elite universities, boardrooms, and federal contracts—yet never applies racial quotas to prison spending, welfare shares, or dangerous trades, exposing that the rule isn't universal fairness."
+                  "Shelby Steele's Core Insight (Hoover Institution, 2006): 'White guilt' is not healthy remorse—it is an institutional loss of moral authority where elites trade away colorblind standards, honest accountability, and real skill-building just to prove they are NOT racist.",
+                  "Violates Foundational Constitutional Logic (Art. I § 9 & Art. III § 3): You cannot measure past centuries with today's law (Ex Post Facto ban) or pass guilt down by bloodline or skin color (No Corruption of Blood). Skin color is NEVER a valid identifier—neither for discriminating against someone nor for assigning guilt to them.",
+                  "The Absurdity Test ('Jail Random Asians to Balance Ratios?'): If skin color is a group ledger where statistical disparities automatically prove unfairness, then society would have to put random Asians in prison just to equalize prison demographics—exposing how utterly irrational group-ratio thinking is."
                 ],
                 "zh": [
-                  "谢尔比·斯蒂尔的核心诊断（胡佛研究所，2006）：“白人负罪感”绝不是对历史错误的健康反思，而是机构丧失道德底气后的心理焦虑——精英们为了急于自证“我不是种族主义者”，不断通过种族倾斜、降低标准与放弃批评来换取赎罪券。",
-                  "披着同情外衣的自我安慰：由负罪感驱动的政策，首要目标不是把底层孩子教出真本事，而是让官僚、大学和政客自己感觉道德高尚——哪怕放水标准、直接撒钱与放弃纪律伤得最深的是弱势群体自己。",
-                  "刺眼的逻辑双标：负罪感政治只在名校录取、高管席位与联邦合同里高喊按人口比例配额，却从不提议按种族给监狱经费、福利占比或高危行业设配额——赤裸裸暴露它根本不是一视同仁的普遍正义。"
+                  "谢尔比·斯蒂尔的核心诊断（胡佛研究所，2006）：“白人负罪感”绝不是健康反思，而是机构丧失道德底气后的心理焦虑——精英们为了急于自证清白，不断拿色盲标准、诚实问责与真实育人去做交易。",
+                  "公然违背宪法根基（第一条第 9 款与第三条第 3 款）：既不能拿今天的法律去回溯审判历史（禁溯及既往），也不能按血统或肤色世袭罪责（禁血统株连）。肤色从来不是有效身份标签——既绝不能用来歧视任何人，也绝不能用来给任何人定罪或施加负罪感。",
+                  "一秒戳穿的归谬测试（“随机抓亚裔坐牢来凑比例？”）：如果真把肤色当成群体账本、把比例不齐一律当成不公，那顺着这套逻辑就得随机把无辜亚裔送进监狱来平衡在押人口比例——荒唐至此，一眼立判！"
                 ]
               },
               "trace": {
                 "en": [
-                  "1. Historical guilt creates a fear of being accused of racism—stripping institutions of courage to enforce neutral standards.",
+                  "1. Treating skin color as a unit of inherited guilt breaks both common sense (you can't indict living citizens for past centuries or lecture nature) and the Constitution's ban on hereditary guilt.",
                   "2. To buy symbolic innocence, elites approve 'temporary' race-based exceptions and stop holding everyone to equal rules.",
-                  "3. The result harms BOTH merit-based citizens (treated unequally by group) AND disadvantaged youth (robbed of high expectations and skills)."
+                  "3. The result harms BOTH merit-based citizens (sorted by group rather than character) AND disadvantaged youth (robbed of high expectations and real skills)."
                 ],
                 "zh": [
-                  "1. 历史负罪感催生了“最怕被扣种族歧视帽子”的恐惧，让机构彻底失去坚持中性标准的勇气。",
+                  "1. 把肤色当成世袭负罪单位，既违背生活常识（不能拿今天的法判几百年前的历史，也不能骂猫不该抓老鼠），更违背宪法禁绝血统株连的铁律。",
                   "2. 为了花钱买象征清白，精英阶层批准一个个“临时”按种族区别对待的例外，放弃一视同仁的规矩。",
                   "3. 结果两头通杀：既伤害被按肤色区别对待的勤劳公民，也害惨了被抽空高标准与真技能的弱势青年。"
                 ]
               },
               "sourceIds": [
                 "hoover_steele_white_guilt",
+                "u_s_constitution_ex_post_facto",
+                "u_s_constitution_corruption_of_blood",
                 "hoover_sowell_discrimination_disparities"
               ]
             },
             "colorblind_reset": {
               "nums": {
                 "en": [
-                  "Personal Responsibility Over Symbolic Guilt: Steele's cure is returning to the original Civil Rights promise—judge individuals by character, effort, and merit under one equal, colorblind standard.",
-                  "True Respect Requires Equal Expectations: Holding every citizen to the exact same bar of law, literacy, and work dignity respects human capability far more than guilt-driven patronage.",
-                  "Consistency Across Every Domain: Individual colorblind equality works consistently across admissions, hiring, contracting, welfare, and criminal justice—zero contradictions, zero group politics."
+                  "One Simple, Unbreakable Rule: Skin color is NOT an identifier—not for discrimination, not for preferences, and not for inherited guilt. Judge every person solely by individual character, merit, need, and conduct.",
+                  "Constitutional Sanity (Art. I § 9, Art. III § 3 & 14th Amend.): No retroactive prosecution of history, zero hereditary guilt ('No Corruption of Blood'), and equal protection of the laws for every individual citizen.",
+                  "Consistency Across Every Domain: Colorblind individual law works identically across admissions, hiring, contracting, welfare, and criminal justice—zero contradictions, zero 'jail random Asians' absurdities."
                 ],
                 "zh": [
-                  "用个人责任取代象征负罪感：斯蒂尔开出的解药，是回到民权运动最初的庄严承诺——在统一、色盲的法律标准下，只按品格、努力与真本事评判每一个独立个体。",
-                  "真正的尊重是平等的高标准：用完全一致的法治、学业与劳动标准要求所有人，远比靠负罪感施舍更尊重人的尊严与潜能。",
-                  "全领域逻辑自洽：色盲的个人平等原则在入学、招聘、合同、福利与司法里完全一贯，彻底消除双重标准与族群撕裂。"
+                  "一条简单而不可动摇的底线：肤色从来不是身份或价值标识——既不能用于歧视，也不能用于优待，更不能用于背负历史原罪；一切只看具体个人的品格、实力、真实困难与守法行为。",
+                  "回归宪法理性（第一条第 9 款、第三条第 3 款与第 14 修正案）：禁止溯及既往定罪、严禁血统株连、保障每一个独立公民享有完全平等的法律保护。",
+                  "全领域逻辑自洽：色盲个人法治在入学、招聘、合同、福利与司法里完全一贯——零双标、零撕裂、彻底杜绝“抓随机亚裔凑监狱比例”之类的荒唐推论。"
                 ]
               },
               "trace": {
                 "en": [
-                  "1. Reject guilt-driven moral theater and reclaim courage to enforce neutral, honest standards.",
-                  "2. Replace group-based preferences with colorblind individual opportunity and need-based support.",
+                  "1. Reject inherited racial guilt and moral theater; learn from history without prosecuting living individuals by skin color.",
+                  "2. Replace group-based preferences with colorblind individual opportunity, respect for objective reality, and need-based support.",
                   "3. Restore universal Equal Protection across every public and civic institution."
                 ],
                 "zh": [
-                  "1. 拒绝用降低标准换取自我安慰的道德表演，重拾坚持客观标准的勇气。",
-                  "2. 用色盲的个人机会平等与按真实困难帮扶，取代按肤色划线。",
+                  "1. 彻底拒绝世袭种族负罪感与道德表演——从历史中吸取教训，绝不按肤色向今人摊派罪责。",
+                  "2. 用色盲的个人机会平等、尊重客观规律与按真实困难帮扶，取代按肤色划线。",
                   "3. 在所有公共与社会机构全面恢复一视同仁的平等保护。"
                 ]
               },
               "sourceIds": [
                 "hoover_steele_white_guilt",
+                "u_s_constitution_ex_post_facto",
+                "u_s_constitution_corruption_of_blood",
                 "scotus_sffa_v_harvard_2023",
                 "u_s_constitution_equal_protection_clause"
               ]
@@ -550,15 +554,69 @@
     {
       "type": "pipeline-tabs",
       "badge": {
-        "en": "THE FULL LEGAL ARC (1965–2026) // OVERRIDE VS. CONSTITUTIONAL RESTORATION",
-        "zh": "1965–2026 完整法治博弈线 // 细节架空 vs 宪法反击回归"
+        "en": "THE FULL LEGAL & LOGICAL ARC // WHY WHITE GUILT COLLAPSES · OVERRIDE · CONSTITUTIONAL RESTORATION",
+        "zh": "完整法理与常识核验 // 4 条铁律戳穿荒谬 · 细节架空 · 宪法反击回归"
       },
       "title": {
-        "en": "How 'White Guilt' + Sub-Constitutional Rules Overrode Equal Protection—And How the Solid Constitution Is Fighting Back",
-        "zh": "“白人负罪感”+次级规则如何一步步绕开平等保护——以及稳固的美国宪法如何开启反击回归"
+        "en": "Why Inherited Racial Guilt Violates Both Constitution & Common Sense—And How Colorblind Law Is Winning Back the Details",
+        "zh": "为什么“白人负罪感”同时撞碎宪法与常识——以及稳固的美国宪法如何一步步夺回执行细节"
       },
-      "defaultTabId": "guilt_overrides_law",
+      "defaultTabId": "why_white_guilt_is_absurd",
       "tabs": [
+        {
+          "id": "why_white_guilt_is_absurd",
+          "tone": "rose",
+          "label": {
+            "en": "🧠 Why Inherited Racial Guilt Is Absurd: 4 Constitutional & Common-Sense Pillars",
+            "zh": "🧠 为什么“白人负罪感”极其荒谬：4 条宪法与常识铁律"
+          },
+          "bannerBadge": {
+            "en": "4 FOUNDATIONAL PILLARS // NO EX POST FACTO · RESPECT NATURE · COLOR IS NEVER AN ID · REDUCTIO AD ABSURDUM",
+            "zh": "4 大宪法与常识支柱 // 禁溯及既往 · 尊重自然规律 · 肤色绝非身份或罪责标签 · 归谬法彻底现形"
+          },
+          "summary": {
+            "en": "Beyond Shelby Steele's sociological diagnosis, 'white guilt' fails four elementary tests of constitutional law and common sense—proving that treating skin color as a unit of inherited guilt is the exact mirror image of racial discrimination.",
+            "zh": "除了谢尔比·斯蒂尔的社会学剖析，“白人负罪感”更直接撞碎了四条最基本的宪法原则与生活常识——彻底证明把肤色当成世袭负罪单位，与按肤色搞歧视本质上是同一枚荒谬硬币的两面。"
+          },
+          "steps": [
+            {
+              "num": "01",
+              "title": { "en": "Can't Measure History by Today's Law (Art. I, § 9 — Ex Post Facto)", "zh": "第一条：不能拿今天的法律审判历史（宪法第一条第 9 款·禁溯及既往）" },
+              "desc": {
+                "en": "You cannot apply modern legal codes retroactively to centuries past—when conquest, serfdom, and harsh survival norms existed on nearly every continent—to indict living people who were never even born. The Constitution explicitly bans Ex Post Facto laws: history is for learning so civilization moves forward, never for retroactive collective punishment.",
+                "zh": "绝不能拿今天的现代法律去回溯审判几百年前的历史——当时征服、农奴制与残酷生存法则几乎遍布全球各大洲，更不能拿历史去定罪尚未出生的今人。美国宪法第一条第 9 款明文禁止“溯及既往法”（Ex Post Facto）：历史是用来吸取教训、推动文明前行的，绝不是拿来向当代人搞跨代秋后算账的工具。"
+              },
+              "stat": { "en": "U.S. Const. Art. I, § 9: 'No Bill of Attainder or ex post facto Law shall be passed'", "zh": "宪法第一条第 9 款明令禁止溯及既往定罪与剥夺公权法案" }
+            },
+            {
+              "num": "02",
+              "title": { "en": "Respect Objective Reality & Nature ('Can't Blame Cats for Hunting Mice')", "zh": "第二条：尊重自然与客观规律（“不能指责猫抓老鼠”）" },
+              "desc": {
+                "en": "Lecturing a cat for hunting mice does not make anyone moral—it merely denies nature. Likewise, trying to lecture away human nature, scarcity, differing individual choices, and basic cause-and-effect with utopian slogans breeds irrational, self-destructive policies that hurt the very citizens they claim to save.",
+                "zh": "指责猫为什么要抓老鼠并不能显得你高尚，只会暴露你无视自然规律。同样，用道德高调去否认客观现实、人性激励、资源稀缺与因果规律，必然催生荒唐且自毁的政策——到头来连它号称要保护的群体一并坑害。"
+              },
+              "stat": { "en": "Thomas Sowell: Reality and incentives never vanish just because a slogan disapproves", "zh": "托马斯·索维尔：客观现实与人性激励绝不会因为道德口号反对而消失" }
+            },
+            {
+              "num": "03",
+              "title": { "en": "Skin Color Is NEVER an Identifier—Not for Discrimination AND Not for Guilt (Art. III, § 3)", "zh": "第三条：肤色绝非身份标签——既不能用于歧视，也不能用于负罪（宪法第三条第 3 款）" },
+              "desc": {
+                "en": "Even for treason—the highest crime against the republic—the Constitution bans 'Corruption of Blood' (Art. III, § 3): guilt CANNOT be inherited by bloodline, ancestry, or skin color. Treating skin color as a badge of inherited guilt ('white guilt') commits the exact same collectivist fallacy as using skin color for discrimination.",
+                "zh": "哪怕犯下叛国重罪，美国宪法第三条第 3 款仍严禁“血统株连”（Corruption of Blood）——罪责绝不能按血缘、祖先或肤色世袭。把肤色当成群体负罪标签（“白人负罪感”），与把肤色当成歧视标签犯的是完全相同的集体主义谬误：肤色既绝不能用来歧视任何人，也绝不能用来给任何人定罪或施加愧疚！"
+              },
+              "stat": { "en": "U.S. Const. Art. III, § 3: Zero hereditary guilt—skin color is NEVER a moral or legal ID", "zh": "宪法第三条第 3 款禁绝血统株连：肤色既不是歧视依据，更不是负罪标识" }
+            },
+            {
+              "num": "04",
+              "title": { "en": "Reductio ad Absurdum: 'Put Random Asians in Prison to Balance Ratios?'", "zh": "第四条：归谬法一秒现形——“难道要随机抓亚裔坐牢来凑监狱比例？”" },
+              "desc": {
+                "en": "Once skin color is accepted as a collective ledger where statistical gaps automatically prove unfairness, the exact same logic would demand putting random Asians (or any underrepresented group) into prison just to equalize prison demographics. Everyone instantly sees how ridiculous that is—proving that rejecting skin color for BOTH discrimination and guilt is the ONLY sane rule.",
+                "zh": "一旦承认“肤色是集体账本、各族群比例不齐就自动证明不公”，顺着同一套逻辑推下去，社会就得随机抓无辜亚裔（或任何占比偏低的族群）坐牢来凑齐监狱人口比例！所有人一听就知道这荒唐透顶——恰恰证明彻底拒用肤色来搞歧视、也拒用肤色来搞负罪，回归色盲个人法治才是唯一清醒的底线。"
+              },
+              "stat": { "en": "Same logic, same absurdity: reject racial group ledgers for BOTH guilt and quotas", "zh": "同一套荒谬逻辑：无论是世袭负罪还是按族群凑比例，必须一并清零" }
+            }
+          ]
+        },
         {
           "id": "guilt_overrides_law",
           "tone": "rose",
@@ -723,29 +781,30 @@
             "zh": "2. “按种族配额是公平正义”"
           },
           "clause": {
-            "en": "Logical Test: Why Demand Racial Ratios in Colleges & Contracts—Never in Prison Budgets or Welfare?",
-            "zh": "逻辑照妖镜：既然相信按种族配额公平，为何只在名校与合同搞，却从不在监狱经费或福利里搞？"
+            "en": "Reductio ad Absurdum: By That Same Group-Ratio Logic, Should We Put Random Asians in Prison to Balance Ratios?",
+            "zh": "归谬照妖镜：顺着“按族群比例凑齐才算公平”的逻辑，难道要随机抓亚裔坐牢来平衡监狱比例？"
           },
           "lie": {
             "en": "Equity Slogan: \"True fairness means every institution must mirror population demographics—any statistical gap proves unfairness.\"",
             "zh": "所谓公平口号：“真正的公平就是所有机构都必须匹配人口种族比例——只要比例不一致就是不公。”"
           },
           "truth": {
-            "en": "The Consistency Exposure: If racial proportionality were truly a neutral universal law, it would apply symmetrically everywhere—including prison budgets, welfare spending shares, pro sports rosters, and dangerous trades. In practice, it is demanded selectively in prestigious seats and contracts (or to relax discipline/prosecution), proving it is ideological patronage rather than a consistent principle. Only COLORBLIND INDIVIDUAL LAW (same rules for merit, need, and conduct) stays logically consistent in every arena.",
-            "zh": "逻辑彻底现形：如果按人口比例配额真是普遍公平法则，那就该在监狱经费、福利占比、职业体育和高危行业一视同仁地搞配额。现实却是它只被选择性地用在名校、董事会和联邦合同（以及放松纪律与执法）上——证明它根本不是中立原则，而是赤裸裸的政治倾斜。唯有色盲的个人法治（择优、救急、守法全按同一把尺子）才能在一切领域逻辑自洽。"
+            "en": "The Consistency Exposure: If skin color were truly a valid quota ledger where statistical gaps automatically prove unfairness, society would have to arrest random Asians (or any underrepresented group) to equalize prison ratios—and set racial quotas for prison budgets, welfare shares, pro sports, and dangerous trades. Everyone immediately sees that is absurd! Because skin color is NEVER a valid identifier—not for discrimination and not for guilt—only COLORBLIND INDIVIDUAL LAW (same rules for merit, need, and conduct) stays sane and consistent everywhere.",
+            "zh": "逻辑彻底现形：如果真把肤色当成群体账本、把比例差异一律当成不公，那顺着同一套逻辑，社会就得随机抓无辜亚裔（或任何占比偏低族群）进监狱来凑齐在押比例，还得给监狱经费、福利占比、职业体育和高危行业全套上种族配额！所有人一听就知道荒唐至极。因为肤色从来不是有效标识——既绝不能用来搞歧视，也绝不能用来背负罪责——唯有色盲的个人法治（择优、救急、守法全按同一把尺子）才能在一切领域逻辑自洽。"
           },
           "nums": {
             "en": [
               "Thomas Sowell (Discrimination and Disparities): Across global history, no two demographic groups have ever shown identical statistical distributions across all fields even with zero discrimination.",
-              "Colorblind law passes the symmetry test: evaluate individual merit for admissions/jobs, individual need for safety nets, and individual conduct for justice."
+              "Same absurd premise: Whether using skin color to discriminate, assign inherited guilt, or force equal ratios (like jailing random Asians for prison parity), group-identity scoring collapses on contact with common sense."
             ],
             "zh": [
               "托马斯·索维尔《歧视与差异》：纵观人类历史，即便在零歧视环境下，任何两个群体在各个行业也不可能天然呈现完全一致的统计分布。",
-              "色盲法治通过全部对称检验：录取招聘看个人实力、救济看个人真实困难、司法看个人具体行为，毫无双标。"
+              "同源谬误：无论是用肤色搞歧视、搞世袭负罪，还是强行拉平族群比例（如抓无辜亚裔平衡监狱占比），只要把肤色当账本就会瞬间撞碎常识。"
             ]
           },
           "sourceIds": [
             "hoover_sowell_discrimination_disparities",
+            "u_s_constitution_corruption_of_blood",
             "scotus_sffa_v_harvard_2023"
           ]
         },
@@ -792,29 +851,31 @@
             "zh": "4. “白人负罪感是在帮弱势群体”"
           },
           "clause": {
-            "en": "Shelby Steele's Warning: Guilt-Driven Symbolism Serves Elite Innocence While Harming Struggling Families",
-            "zh": "谢尔比·斯蒂尔警示：负罪感驱动的象征政治只替精英赎罪，却害惨了底层家庭"
+            "en": "Constitution & Common Sense: Can't Judge Past Centuries by Today's Law, Can't Blame Nature, & Zero Hereditary Guilt",
+            "zh": "宪法与常识双杀：不能拿今天法律审判历史、不能骂猫抓老鼠、更严禁按肤色世袭负罪"
           },
           "lie": {
-            "en": "Moral Framing: \"Lowering standards, waiving discipline, and handing out race-conscious favors are proof of deep compassion for historically disadvantaged groups.\"",
-            "zh": "道德包装：“降低学业与纪律标准、给特殊照顾与无条件撒钱，是对历史弱势群体最深沉的同情与补偿。”"
+            "en": "Moral Framing: \"Living citizens should feel collective racial guilt for centuries past—and lowering standards or waiving discipline proves deep compassion.\"",
+            "zh": "道德包装：“今天的公民应当为几百年前的历史背负集体肤色负罪感——降低学业与纪律标准、给特殊照顾才是真正的同情与补偿。”"
           },
           "truth": {
-            "en": "Steele's Diagnosis: In White Guilt (2006), Hoover scholar Shelby Steele explains that white guilt is fundamentally SELF-CENTERED—it cares about redeeming white/elite institutions from the stigma of racism, not about actually building skills, discipline, or self-reliance in struggling neighborhoods. Lowering bars and banning honest criticism leaves disadvantaged youth with worthless diplomas, trapped in dependency while elites pat themselves on the back.",
-            "zh": "斯蒂尔的犀利诊断：胡佛研究所黑人学者谢尔比·斯蒂尔在《白人负罪感》（2006）中一针见血指出，白人负罪感本质上是“以自我为中心”的——它只在乎帮精英和机构洗脱歧视污名，根本不在乎底层孩子到底有没有学到真本事。降标准、废校纪、禁批评的结果，是精英们自我感动着拿到道德赎罪券，而底层年轻人却拿着空头文凭被困在依赖陷阱里。"
+            "en": "Double Collapse (Constitutional & Practical): First, the U.S. Constitution explicitly bans Ex Post Facto punishment (Art. I § 9) and hereditary guilt ('No Corruption of Blood,' Art. III § 3): you cannot measure past centuries with today's law, lecture nature ('blame cats for hunting mice'), or use skin color as an ID for either discrimination or guilt. Second, as Hoover scholar Shelby Steele showed in White Guilt (2006), guilt-driven concessions are SELF-CENTERED—elites buy moral absolution while lowered bars leave disadvantaged youth with empty diplomas.",
+            "zh": "宪法与现实双重崩塌：第一，美国宪法明文禁止溯及既往定罪（第一条第 9 款）与血统株连（第三条第 3 款）——你既不能拿今天的法去审判几百年前的历史、也不能像骂猫抓老鼠一样否认客观规律，更绝不能把肤色当成歧视或负罪的标识。第二，正如胡佛研究所学者谢尔比·斯蒂尔在《白人负罪感》（2006）中指出的，负罪感驱动的政策极其自私——精英靠降标准、废校纪换来自我感动，底层年轻人却拿着空头文凭被困在依赖泥潭里。"
           },
           "nums": {
             "en": [
-              "60 years after 1965, big-city K–12 schools under zero-discipline/guilt policies spend $28k–$38k/student while leaving <25% proficient in math and reading (NAEP).",
-              "Genuine help—strict schooling, vocational trades, family neutrality, and the Brookings Success Sequence—achieves 97%–98% poverty escape across all races."
+              "U.S. Const. Art. I § 9 (No Ex Post Facto) & Art. III § 3 (No Corruption of Blood): Guilt is strictly individual and contemporary—NEVER inherited by ancestry or skin color.",
+              "60 years after 1965, big-city K–12 schools under zero-discipline/guilt policies spend $28k–$38k/student while leaving <25% proficient in math and reading (NAEP)—whereas strict schooling and the Success Sequence deliver 97%–98% poverty escape across all races."
             ],
             "zh": [
-              "1965 年至今 60 年，推行去纪律、低标准“赎罪教育”的大城市公校生均狂烧 $2.8万–$3.8万，读写数学达标率却不足 25%（NAEP）。",
-              "真正帮人的路——严格教育、技工手艺、婚姻中性与成功序列——在所有族裔中都能实现 97%–98% 脱贫。"
+              "美国宪法第一条第 9 款（禁溯及既往）与第三条第 3 款（禁血统株连）：责任与罪责只归于具体个人与当代行为，绝不按血统或肤色世袭。",
+              "1965 年至今 60 年，推行去纪律、低标准“赎罪教育”的大城市公校生均狂烧 $2.8万–$3.8万，读写数学达标率却不足 25%（NAEP）；反观严格教育与成功序列，在所有族裔中都能实现 97%–98% 脱贫。"
             ]
           },
           "sourceIds": [
             "hoover_steele_white_guilt",
+            "u_s_constitution_ex_post_facto",
+            "u_s_constitution_corruption_of_blood",
             "naep_national_report_card_math_reading",
             "brookings_success_sequence"
           ]
@@ -859,20 +920,20 @@
     {
       "type": "quiz",
       "badge": {
-        "en": "WHITE GUILT & COLORBLIND LAW AUDIT // 5-QUESTION REVIEW",
-        "zh": "白人负罪感与色盲宪法核验 // 5 题自检"
+        "en": "WHITE GUILT & COLORBLIND LAW AUDIT // 6-QUESTION REVIEW",
+        "zh": "白人负罪感与色盲宪法核验 // 6 题自检"
       },
       "title": {
-        "en": "Can You Trace When, Where & How Sub-Constitutional Rules Overrode Colorblind Law?",
-        "zh": "你能精准指出“允许按种族区别对待”何时、何地、如何借由负罪感绕开稳固宪法吗？"
+        "en": "Can You Trace Why Inherited Racial Guilt Collapses & How Colorblind Law Is Winning Back the Details?",
+        "zh": "你能精准拆穿“白人负罪感”的荒谬逻辑，并看清色盲宪法如何夺回执行细节吗？"
       },
       "restartLabel": {
         "en": "Restart Legal Quiz",
         "zh": "重新法理自检"
       },
       "completeSummary": {
-        "en": "You've mapped the exact constitutional line: the U.S. Constitution stayed colorblind (Washington v. Davis, 1976), while executive orders, Bakke/Weber/Griggs exceptions, Chevron-shielded agency memos, and Shelby Steele's 'White Guilt' overrode equal treatment in the details—and SFFA (2023), Loper Bright (2024), and the 2025–2026 rescissions are restoring equal individual law.",
-        "zh": "你已精准打通整条宪法与法理脉络：美国宪法本身始终色盲稳固（Washington v. Davis，1976），真正架空平等保护的是行政令、Bakke/Weber/Griggs 例外、雪佛龙护航下的部委指导信以及谢尔比·斯蒂尔揭示的“白人负罪感”——而 SFFA(2023)、Loper Bright(2024) 与 2025–2026 规章撤销正在把色盲个人法治一步步夺回。"
+        "en": "You've mastered both the constitutional text and common-sense logic: no Ex Post Facto indictment of history (Art. I § 9), zero hereditary guilt ('No Corruption of Blood,' Art. III § 3), skin color is NEVER an identifier for either discrimination or guilt, and the U.S. Constitution (Washington v. Davis 1976, SFFA 2023, Loper Bright 2024) is restoring equal individual law.",
+        "zh": "你已彻底打通宪法原则与生活常识：禁止拿今天法律回溯审判历史（第一条第 9 款）、严禁血统株连与世袭负罪（第三条第 3 款）、肤色既绝非歧视标签更绝非负罪标识，而稳固的美国宪法（Washington v. Davis 1976、SFFA 2023、Loper Bright 2024）正在全面夺回色盲个人法治。"
       },
       "items": [
         {
@@ -1001,8 +1062,34 @@
             }
           ],
           "explanation": {
-            "en": "✅ Complete mastery! As Chief Justice Roberts wrote in Parents Involved (2007), 'The way to stop discrimination on the basis of race is to stop discriminating on the basis of race.'",
-            "zh": "✅ 彻底掌握！正如罗伯茨首席大法官在 2007 年判词中所写：“停止按种族歧视的唯一办法，就是停止按种族歧视。”"
+            "en": "✅ Spot on! As Chief Justice Roberts wrote in Parents Involved (2007), 'The way to stop discrimination on the basis of race is to stop discriminating on the basis of race.'",
+            "zh": "✅ 一针见血！正如罗伯茨首席大法官在 2007 年判词中所写：“停止按种族歧视的唯一办法，就是停止按种族歧视。”"
+          }
+        },
+        {
+          "question": {
+            "en": "6. Why do the U.S. Constitution's Ex Post Facto Clause (Art. I, § 9) and No Corruption of Blood Clause (Art. III, § 3) dismantle the idea of collective 'white guilt'—just as common sense rejects jailing random Asians to equalize prison ratios?",
+            "zh": "6. 为什么美国宪法的“禁溯及既往条款”（第一条第 9 款）与“禁血统株连条款”（第三条第 3 款）彻底瓦解了集体“白人负罪感”——正如常识一眼就能否定“随机抓亚裔坐牢凑监狱比例”？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Because you cannot prosecute past centuries using today's law or inherit guilt by bloodline/skin color—skin color is NEVER a valid identifier for discrimination OR for guilt, and treating racial ratios as a collective ledger leads straight to absurdities like jailing random Asians for parity",
+                "zh": "因为绝不能拿今天的法律回溯审判几百年前的历史，也不能按血统或肤色世袭罪责——肤色既不是歧视标识、更不是负罪标识；一旦把种族比例当集体账本，就会滑向“随机抓亚裔凑监狱比例”的荒唐深渊"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Because the Constitution assigns hereditary guilt by skin color across generations whenever statistical ratios differ",
+                "zh": "因为只要各族群统计比例不同，宪法就会按肤色向后代世袭分摊历史罪责"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Complete mastery! Learning from history without retroactive collective blame, respecting objective reality ('can't blame cats for hunting mice'), and refusing to use skin color for EITHER discrimination OR guilt is the unbreakable bedrock of colorblind law.",
+            "zh": "✅ 彻底通透！从历史中吸取教训而不搞跨代秋后算账、尊重客观规律（不能指责猫抓老鼠）、彻底拒用肤色来搞歧视或施加负罪感——这就是色盲个人法治最不可动摇的常识与宪法基石。"
           }
         }
       ]
@@ -1043,10 +1130,10 @@
         }
       },
       {
-        "label": { "en": "Shelby Steele's 'White Guilt' & Selective Quotas", "zh": "谢尔比·斯蒂尔《白人负罪感》与选择性配额双标" },
+        "label": { "en": "Why 'White Guilt' Fails Both Constitution & Common Sense", "zh": "为什么“白人负罪感”同时撞碎宪法与常识" },
         "text": {
-          "en": "Guilt-driven elites traded colorblind standards for symbolic absolution—demanding racial ratios in colleges and contracts (never prisons or welfare), harming both merit and disadvantaged youth.",
-          "zh": "负罪感驱使精英拿色盲标准换取自证清白——只在名校与合同搞配额（绝不在监狱或福利搞），两头伤害择优公民与弱势青年。"
+          "en": "No Ex Post Facto trial of history (Art. I § 9), zero hereditary guilt (Art. III § 3), and skin color is NEVER an identifier—not for discrimination and not for guilt (or by the same ratio logic you'd jail random Asians to balance prison parity).",
+          "zh": "禁溯及既往审历史（宪法第一条第 9 款）、禁血统株连（第三条第 3 款），肤色既绝不能用于歧视、也绝不能用于负罪——否则按同一套比例逻辑就得随机抓亚裔坐牢来平衡监狱占比。"
         }
       },
       {

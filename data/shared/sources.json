@@ -470,5 +470,13 @@
   "ofccp_eo_11246_rescission_2026": {
     "label": "U.S. Dept. of Labor (OFCCP) — Rescission of Executive Order 11246 Implementing Regulations",
     "url": "https://www.regulations.gov/document/OFCCP_FRDOC_0001-0092"
+  },
+  "u_s_constitution_ex_post_facto": {
+    "label": "U.S. Constitution — Article I, Section 9, Clause 3 (Ban on Ex Post Facto Laws)",
+    "url": "https://constitution.congress.gov/browse/article-1/section-9/clause-3/"
+  },
+  "u_s_constitution_corruption_of_blood": {
+    "label": "U.S. Constitution — Article III, Section 3, Clause 2 (Ban on Corruption of Blood / Hereditary Guilt)",
+    "url": "https://constitution.congress.gov/browse/article-3/section-3/clause-2/"
   }
 }

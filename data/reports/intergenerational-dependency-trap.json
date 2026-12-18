@@ -2,7 +2,7 @@
   "id": "intergenerational-dependency-trap",
   "meta": {
     "version": "2026.1",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "llmSources": "Federal Reserve Bank of Atlanta Policy Rules Database (Benefit Cliffs), Brookings Institution Success Sequence, U.S. Dept. of Labor Moynihan Report (1965), CBO Effective Marginal Tax Rates, U.S. BLS Labor Force Participation, Harvard Opportunity Insights, U.S. Census Family Structure, NAEP National Report Card"
   },
   "theme": {
@@ -14,8 +14,8 @@
     "zh": "劳动尊严与代际依赖审计"
   },
   "title": {
-    "en": "THE INTERGENERATIONAL DEPENDENCY TRAP: HOW FREE EVERYTHING & ZERO CRITICISM STRIP AWAY WORK, DIGNITY & CHOICES",
-    "zh": "多代福利依赖陷阱：无条件免费与“零批评”如何吞噬劳动尊严、常识与人生出路"
+    "en": "THE INTERGENERATIONAL DEPENDENCY TRAP: HOW FREE EVERYTHING & ZERO CRITICISM STRIP AWAY AWE, WORK & DIGNITY",
+    "zh": "多代福利依赖陷阱：直接发钱与“零批评”如何抽空敬畏、劳动尊严与人生出路"
   },
   "footerNote": {
     "en": "Primary Sources: Atlanta Fed Benefit Cliffs Database · Brookings Success Sequence · U.S. DOL Moynihan Report · CBO · BLS · Harvard Opportunity Insights · NAEP",
@@ -34,8 +34,8 @@
       {
         "id": "work",
         "label": {
-          "en": "🔨 Earned Work & Cross-Cultural Dignity",
-          "zh": "🔨 天道酬勤与劳动立身文明"
+          "en": "🔨 Reverence, Earned Work & Civilization",
+          "zh": "🔨 敬畏因果、天道酬勤与劳动立身"
         }
       }
     ]
@@ -45,12 +45,12 @@
       "type": "hero",
       "showViewSwitcher": true,
       "headline": {
-        "en": "Civilization Runs on Hard Work and Honest Standards — When Generations Get Everything Free and Never Hear Criticism, Recipients Become Victims Too",
-        "zh": "文明建立在勤劳与诚实标准之上：当几代人习惯一切免费、从听不到一句批评，受助者自己也沦为没有出路的受害者"
+        "en": "Civilization Rests on Reverence for Nature/God and Respect for Labor — When Handing Over Money Replaces Standards, Recipients Become Victims Too",
+        "zh": "文明的根基是对自然界/神的敬畏与对劳动的尊重：当直接发钱取代标准与批评，受助者自己也沦为受害者"
       },
       "sub": {
-        "en": "Every enduring culture teaches the same truth: Heaven rewards diligence, and labor transforms both the world and the self. People learn how reality works, earn self-respect, and learn to respect others' effort through hard work. Decades of unconditional transfers, 80%–120% benefit cliffs, and 'zero-criticism' coddling make 'the poor' BOTH victims (addicted to free everything without honest criticism) AND tools used by the system (to spend $1.2T+/yr into institutional vaults and serve as vote-buying fuel).",
-        "zh": "古今中外所有文明都记录着同一条铁律：“天道酬勤”、“劳动改造世界”。文明人通过辛勤劳动认识世界、赢得尊严，并因流过汗而懂得尊重他人的劳动成果。而美国几代人的“一切免费”加上“零批评溺爱”，让所谓“穷人”同时沦为受害者（对免费供给上瘾、听不到真批评而失去出路）与被系统利用的工具（替背后大鳄花掉每年 $1.2万亿+ 税金，并充当选票收买燃料）。"
+        "en": "Every enduring culture rests on two inseparable foundations: reverence for nature/God (honoring objective cause-and-effect and limits) and respect for labor ('Heaven rewards diligence'; 'Labor builds the world'). When decades of unconditional cash handouts, 80%–120% benefit cliffs, and 'zero-criticism' coddling sever effort from survival—producing real-world breakdowns like NYC's viral 'McTrap'—simply handing over money does not help; it actively harms, turning recipients into BOTH victims (stripped of awe, skills, and choices) AND tools of a $1.2T+/yr patronage machine.",
+        "zh": "古今中外所有历久弥新的文明都建立在两块不可分割的地基上：对自然界/神（客观规律与因果律）的敬畏，以及对劳动的尊重（“天道酬勤”、“劳动改造世界”）。当几十年的直接发钱、80%–120% 福利悬崖与“零批评溺爱”彻底剪断付出与回报的因果链——乃至催生纽约皇后区“McTrap”这样的失序缩影——单纯把钱递过去根本不是帮人，而是在害人：它让所谓“穷人”同时沦为失去敬畏、技能与出路的受害者，以及替幕后大鳄消耗每年 $1.2万亿+ 税金的政治工具。"
       }
     },
     {
@@ -479,42 +479,42 @@
           }
         },
         "work_dignity": {
-          "stage": "RAY 6 · UNIVERSAL CIVILIZATION CODE (97%–98% SUCCESS SEQUENCE)",
+          "stage": "RAY 6 · REVERENCE FOR NATURE/GOD & RESPECT FOR LABOR (97%–98% ESCAPE)",
           "title": {
-            "en": "'Heaven Rewards Diligence' & 'Labor Builds the World': How Hard Work Creates Self-Respect & Respect for Others",
-            "zh": "“天道酬勤”与“劳动改造世界”：勤劳如何造就自尊与对他人的尊重"
+            "en": "Reverence for Nature/God & Respect for Labor: Why Handing Over Money Harms When Cause-and-Effect Is Severed",
+            "zh": "对自然界/神的敬畏与对劳动的尊重：抽空因果律后，直接发钱为何不是帮人而是害人"
           },
           "svgLabel": {
-            "tag": { "en": "RAY 6 · WORK DIGNITY (98% ESCAPE)", "zh": "管道 6 · 天道酬勤 (98% 脱贫率)" },
-            "title": { "en": "Work Builds Respect & Civilization", "zh": "天道酬勤 · 劳动造就相互尊重" },
-            "line1": { "en": "• Brookings: 97%–98% avoid poverty", "zh": "• 毕业+全职+先婚后育：98% 脱贫" },
+            "tag": { "en": "RAY 6 · AWE & WORK DIGNITY (98%)", "zh": "管道 6 · 敬畏自然与劳动尊重 (98%)" },
+            "title": { "en": "Awe for Reality & Respect for Work", "zh": "敬畏自然/神 · 尊重每一份劳动" },
+            "line1": { "en": "• Reverence honors cause & effect", "zh": "• 敬畏自然/神，才懂边界与因果律" },
             "line2": { "en": "• Sweat teaches respect for others", "zh": "• 自己流过汗，才懂珍惜他人心血" },
-            "stat": { "en": "▶ Every Culture's Timeless Truth", "zh": "▶ 全人类共通的文明立身之道" }
+            "stat": { "en": "▶ Without Both, Handouts Harm", "zh": "▶ 两者皆失，发钱不是帮人而是害人" }
           },
           "views": {
             "trap": {
               "nums": {
                 "en": [
-                  "Why People Who Never Built Easily Destroy: If you have never saved for years to open a shop or labored to maintain a home, smashing a storefront or skipping a fare feels costless.",
-                  "Invisibility of Human Effort: Unconditional free goods hide the thousands of hours of farmers, truckers, nurses, and engineers required to keep civilization running.",
-                  "Collapse of Mutual Trust: Once effort is detached from survival, society splits into an exhausted builder class and an alienated dependent class."
+                  "No Reverence for Nature/God = No Fear of Consequences: Reverence for nature or God teaches that reality has immutable laws—nothing comes from nothing and you reap what you sow. Erase those consequences with unconditional checks, and hubris replaces humility.",
+                  "No Respect for Labor (The 'McTrap' Warning): Someone saved, invested, and worked shifts to run a 24-hour McDonald's on Jamaica Ave in Queens—yet under zero enforcement and lost work norms, school dropouts hijacked it into the viral 'McTrap', while bystanders pitched $10k–$20k cash payouts just to bribe a teen back into school.",
+                  "Why Handing Over Money Harms Instead of Helps: Dropping cash into a vacuum without awe, discipline, or standards subsidizes destruction and entitlement—splitting society into an exhausted builder class and an alienated class trapped in disorder."
                 ],
                 "zh": [
-                  "为什么从未辛苦创造过的人最容易轻率破坏：如果从未省吃俭用攒钱开过一家小店、从未流汗修过一个家，砸毁商铺或逃票就显得毫无心理成本。",
-                  "隐形化了他人的血汗：无条件免费供给遮蔽了农民、卡车司机、护士与工程师维持文明运转的无数汗水。",
-                  "社会互信瓦解：一旦付出与生存脱钩，社会便撕裂成筋疲力尽的建设者与疏离绝望的依赖者。"
+                  "没有对自然界/神的敬畏，就没有边界感与因果律：敬畏自然或神，本质上是承认客观规律不可违背、种瓜得瓜、破坏必有代价；一旦无条件支票抹平所有后果，狂妄与虚无就会取代谦卑。",
+                  "没有对劳动的尊重（“McTrap” 现实警钟）：有人省吃俭用投资开店、员工轮班煎炸清扫才撑起纽约皇后区牙买加大道一家 24 小时麦当劳，却在零执法与劳动伦理崩塌下被辍学青少年占领成公开的“McTrap”，甚至有人在视频里试图直接掏 $1万–$2万 现金哄少年回校念书。",
+                  "为什么直接发钱不是帮人而是害人：在缺乏敬畏、规矩与劳动习惯的真空里单纯塞钱，只会把索取和失序合理化——最终把社会撕裂成筋疲力尽的建设者与深陷虚无的受害者。"
                 ]
               },
               "trace": {
                 "en": [
-                  "1. Unconditional free goods erase all visibility into the human sweat required to produce them.",
-                  "2. Without personal labor experience, property and public infrastructure feel 'free' and replaceable.",
-                  "3. Society fractures into an exhausted builder class and an alienated dependent class."
+                  "1. Unconditional handouts and zero enforcement erase awe for natural cause-and-effect and hide the human sweat behind every store and paycheck.",
+                  "2. Without personal labor experience, another person's business or neighborhood feels 'free' to trash (as seen in the Queens 'McTrap' breakdown).",
+                  "3. Throwing more cash at the wreckage without restoring standards deepens dependency and harms the very people it claims to rescue."
                 ],
                 "zh": [
-                  "1. 无条件免费供给把商品与服务背后无数人的汗水彻底隐形化。",
-                  "2. 缺乏亲身劳动体验，就容易把他人财物与公共设施当成天上掉下来的消耗品。",
-                  "3. 社会最终撕裂成筋疲力尽的建设者阶层与被体制困死的被动依赖阶层。"
+                  "1. 无条件发钱与零执法抽空了对自然规律/因果律的敬畏，也把每间商铺与工资单背后的汗水彻底隐形化。",
+                  "2. 缺乏亲身劳动体验，就会把别人辛苦经营的店铺与社区当成可以随意糟蹋的无主之地（纽约皇后区“McTrap”正是缩影）。",
+                  "3. 不重建标准与敬畏、只继续往里塞钱，非但救不了人，反而把当事人更深地推入失序与依赖的深渊。"
                 ]
               },
               "sourceIds": [
@@ -526,26 +526,26 @@
             "work": {
               "nums": {
                 "en": [
+                  "Twin Foundations — Reverence & Labor: Reverence for nature/God humbles us before immutable reality (scarcity, gravity, cause-and-effect), while labor ('Heaven rewards diligence'; 'Labor transforms the world') turns that humility into real creation.",
                   "97%–98% Avoid Poverty (Brookings Success Sequence): Young adults who (1) finish high school, (2) work full-time, and (3) marry before having children escape poverty at a 97%–98% rate across all backgrounds.",
-                  "Timeless Cross-Cultural Wisdom: From 'Heaven rewards diligence' (Tiandao Chouqin) and 'Labor transforms the world' to modern mobility research, every thriving society rests on earned contribution.",
-                  "The Moral School of Hard Work: Working teaches you how the physical world works, earns you quiet self-respect, and inspires deep respect for what your neighbors worked to build."
+                  "The Moral School of Hard Work: Earning your own living teaches what every meal, storefront, and public space costs—creating quiet self-respect and instinctive respect for your neighbors' labor."
                 ],
                 "zh": [
+                  "文明的双重基石——敬畏自然/神与尊重劳动：对自然界/神的敬畏让人在客观因果与稀缺法则面前保持谦卑，而劳动（“天道酬勤”、“劳动改造世界”）把这份敬畏转化为亲手创造世界的力量。",
                   "97%–98% 脱贫铁律（布鲁金斯成功序列）：做到（1）高中毕业、（2）全职工作、（3）结婚后再育，跨越一切族裔与家庭背景，97%–98% 都能彻底摆脱贫困。",
-                  "东西方共通的千年文明密码：从东方古训“天道酬勤”、“劳动改造世界”到现代大数据，所有繁荣文明都建立在勤劳贡献之上。",
-                  "劳动是最好的道德课堂：通过流汗认识真实世界、赢得自我尊严，并打心底尊重邻里与全社会每一个流汗建设者。"
+                  "劳动是最好的道德课堂：亲手流汗挣钱，才会真正懂得一餐一饭、一间商铺与公共秩序背后的血汗——既赢得踏实自尊，也打心底尊重邻里与全社会每一个建设者。"
                 ]
               },
               "trace": {
                 "en": [
-                  "1. Understand the world through work: learn gravity, budgets, craftsmanship, and cause-and-effect.",
-                  "2. Earn self-respect through contribution: stand on your own two feet with quiet pride.",
-                  "3. Respect others through shared effort: protect your neighbor's shop, home, and labor because you know what it cost."
+                  "1. Revere nature/God and objective cause-and-effect: accept that real value must be grown, built, and earned—never conjured by handouts.",
+                  "2. Earn self-respect through contribution: master a real craft and stand on your own two feet with quiet pride.",
+                  "3. Respect others through shared sweat: protect your neighbor's shop, home, and labor because you know firsthand what it cost."
                 ],
                 "zh": [
-                  "1. 在劳动中认识世界：懂得成本、工艺、协作与真实的因果律。",
-                  "2. 在贡献中赢得自尊：凭双手养活自己与家人，活得坦荡有底气。",
-                  "3. 在共情中尊重他人：因为自己流过汗，所以打心底珍惜并守护邻里的商铺、家园与劳动成果。"
+                  "1. 敬畏自然界/神与客观因果律：承认任何真实财富都必须靠耕耘与创造换来，绝非凭空施舍可得。",
+                  "2. 在贡献中赢得自尊：掌握一门真手艺，凭双手养活自己与家人，活得坦荡有底气。",
+                  "3. 在共情中尊重他人：因为自己亲手流过汗，所以打心底珍惜并守护邻里的商铺、家园与劳动成果。"
                 ]
               },
               "sourceIds": [
@@ -628,26 +628,26 @@
           "id": "civilization_code",
           "tone": "emerald",
           "label": {
-            "en": "🔨 Path B: Hard Work, Honest Standards & Mutual Respect",
-            "zh": "🔨 路径 B：天道酬勤、诚实标准与文明互敬"
+            "en": "🔨 Path B: Reverence for Nature/God, Hard Work & Mutual Respect",
+            "zh": "🔨 路径 B：敬畏自然/神、天道酬勤与文明互敬"
           },
           "bannerBadge": {
-            "en": "UNIVERSAL CIVILIZATION CODE // EARNED DIGNITY + 98% SUCCESS SEQUENCE",
-            "zh": "全人类文明底色 // 天道酬勤 + 劳动改造世界 + 98% 脱贫序列"
+            "en": "UNIVERSAL CIVILIZATION CODE // REVERENCE FOR REALITY + EARNED DIGNITY + 98% SUCCESS SEQUENCE",
+            "zh": "全人类文明底色 // 敬畏自然/神 + 天道酬勤 + 98% 脱贫序列"
           },
           "summary": {
-            "en": "The highest respect you can show any human being is to expect them to work, learn, hear honest feedback, and build their own proud life—restoring both self-respect and respect for others.",
-            "zh": "对一个人最高的尊重，是相信他有能力劳动、学习、听取诚实批评，并用自己的双手建起值得骄傲的人生——同时找回自尊与社会互敬。"
+            "en": "The highest respect you can show any human being is to expect them to revere objective truth, work, hear honest feedback, and build their own proud life—restoring both self-respect and respect for others.",
+            "zh": "对一个人最高的尊重，是相信他能敬畏客观规律、踏实劳动、听取诚实批评，并用自己的双手建起值得骄傲的人生——同时找回自尊与社会互敬。"
           },
           "steps": [
             {
               "num": "01",
-              "title": { "en": "Understand Reality Through Hard Work (Tiandao Chouqin)", "zh": "基石一：天道酬勤——通过劳动认识真实世界" },
+              "title": { "en": "Revere Nature/God & Reality Through Work (Tiandao Chouqin)", "zh": "基石一：敬畏自然/神与天道酬勤——通过劳动认识因果律" },
               "desc": {
-                "en": "Every thriving culture teaches 'Heaven rewards diligence.' Working with your hands and mind teaches real-world physics, budgets, patience, and cause-and-effect that no slogan can replace.",
-                "zh": "古今中外皆言“天道酬勤”。用双手和头脑解决真实问题，让人真正理解成本、规律、耐心与因果律，这是任何空谈无法替代的成人礼。"
+                "en": "Reverence for nature or God anchors humility before immutable laws: nothing comes from nothing, and every action carries consequences. Working with your hands and mind ('Heaven rewards diligence') turns that awe into grounded judgment.",
+                "zh": "对自然界/神的敬畏确立了对不可违背规律的谦卑：万物皆有因果，种瓜得瓜、一分耕耘一分收获。用双手和头脑解决真实问题（“天道酬勤”），正是任何空谈无法替代的成人礼。"
               },
-              "stat": { "en": "Real effort builds real mastery and grounded judgment", "zh": "亲身流汗创造价值，是建立常识与判断力的唯一课堂" }
+              "stat": { "en": "Awe for cause-and-effect + real effort build grounded wisdom", "zh": "敬畏因果律 + 亲身流汗，是建立常识与判断力的唯一课堂" }
             },
             {
               "num": "02",
@@ -677,26 +677,80 @@
               "stat": { "en": "Brookings data: 97%–98% avoid poverty across all backgrounds", "zh": "布鲁金斯大数据：跨越所有背景，97%–98% 彻底摆脱贫困" }
             }
           ]
+        },
+        {
+          "id": "mctrap_handout_harm",
+          "tone": "rose",
+          "label": {
+            "en": "⚠️ Case Study: 'McTrap' & Why Handing Over Money Harms",
+            "zh": "⚠️ 现实缩影：McTrap 与“直接发钱为何反而害人”"
+          },
+          "bannerBadge": {
+            "en": "REAL-WORLD WARNING: QUEENS 'MCTRAP' // NO REVERENCE FOR NATURE/GOD + NO RESPECT FOR LABOR = HANDOUTS HARM",
+            "zh": "现实警示：纽约皇后区 McTrap // 没有对自然/神的敬畏 + 没有对劳动的尊重 = 发钱不是帮人而是害人"
+          },
+          "summary": {
+            "en": "On Jamaica Ave in Queens, NY, a working 24-hour McDonald's became infamous as the 'McTrap'—taken over by school-dropout teens as an open drug hangout under lax enforcement, while viral videos even pitched $10,000–$20,000 cash payouts to bribe a teen to finish school. It is the textbook warning of what happens when awe for natural law/God and respect for labor collapse: simply handing over money does not help—it actively harms.",
+            "zh": "在纽约皇后区牙买加大道，一家正常营业的 24 小时麦当劳沦为全网震动的“McTrap”——在长期松懈执法下被辍学青少年当成公开交易与盘踞窝点，甚至连网红在现场都提出直接给 $1万–$2万 现金哄少年回校念书。这是最令人警醒的典型样本：一旦抽空对自然界/神的敬畏和对劳动的尊重，单纯“递钱、发钱”根本不是帮人，而是在害人。"
+          },
+          "steps": [
+            {
+              "num": "01",
+              "title": { "en": "No Reverence for Nature/God: Cause-and-Effect Erased", "zh": "第一重崩塌：没有对自然界/神的敬畏，因果律荡然无存" },
+              "desc": {
+                "en": "Reverence for nature or God instills a vital boundary: reality cannot be cheated, scarcity is real, and actions carry consequences. When unconditional checks and zero enforcement erase accountability, people stop fearing objective law altogether.",
+                "zh": "对自然界或神的敬畏，本质是承认客观规律不可欺骗、资源不会凭空产生、越界必有代价。当无条件补贴与零执法把后果全部抹平，人便对真实世界彻底失去敬畏与边界感。"
+              },
+              "stat": { "en": "Erasing consequences breeds hubris, nihilism & lawlessness", "zh": "抹平因果代价的终点，必然是狂妄、虚无与全面失序" }
+            },
+            {
+              "num": "02",
+              "title": { "en": "No Respect for Labor: Hijacking a Working Store ('McTrap')", "zh": "第二重崩塌：没有对劳动的尊重，把他人店铺变成“McTrap”" },
+              "desc": {
+                "en": "Franchise owners risked savings and crew members scrubbed floors and worked night shifts to keep that Jamaica Ave McDonald's open. People who never respected hard work treat another person's business as a costless stage to occupy and trash.",
+                "zh": "那家牙买加大道麦当劳背后，是店主真金白银的投入和员工通宵刷地、煎炸的辛勤汗水。从未懂得尊重劳动的人，会把别人辛苦经营的商铺当成零成本的占领地与糟蹋场。"
+              },
+              "stat": { "en": "Zero respect for labor turns working storefronts into chaos", "zh": "不尊重他人血汗，任何正常营业的社区商铺都会沦陷" }
+            },
+            {
+              "num": "03",
+              "title": { "en": "The Cash-Bribe Fallacy: Handing Over Money Harms", "zh": "第三重陷阱：直接发钱的幻觉——不仅救不了人，反而害人" },
+              "desc": {
+                "en": "Offering $10k–$20k cash to bribe a dropout back to school mirrors trillions in unconditional transfers: dropping money onto broken habits without discipline or standards does not build character—it rewards defiance and deepens the trap.",
+                "zh": "就像视频里掏 $1万–$2万 现金哄辍学少年回校、就像政府每年砸下万亿无条件现金补贴：在没有规矩、标准与劳动习惯的地方直接发钱，造不出尊严与能力，只会奖励失序、把人推入更深的陷阱。"
+              },
+              "stat": { "en": "Cash disconnected from effort subsidizes harm, not healing", "zh": "与努力脱钩的直接发钱，补贴的不是成长而是沉沦" }
+            },
+            {
+              "num": "04",
+              "title": { "en": "The Only Real Rescue: Restore Awe, Order & Earned Work", "zh": "真正救人的唯一出路：重拾敬畏、秩序与劳动尊严" },
+              "desc": {
+                "en": "Real compassion refuses to bribe people into lifelong helplessness. Enforce lawful boundaries, protect working businesses, restore strict schooling and trades, and rebuild the moral foundation: revere reality and honor honest work.",
+                "zh": "真正的善意绝不是用发钱把人圈养在失序与无助里，而是恢复法律边界、保护每一家辛勤经营的小店、重建严格教育与技工通道——重新立起“敬畏自然/神、尊重每一份劳动”的文明根基。"
+              },
+              "stat": { "en": "Reverence + work standards rescue both youth & communities", "zh": "唯有敬畏规律与尊重劳动，才能同时救下年轻人与整个社区" }
+            }
+          ]
         }
       ]
     },
     {
       "type": "quiz",
       "badge": {
-        "en": "WORK DIGNITY & POLICY REALITY CHECK // 4-QUESTION AUDIT",
-        "zh": "劳动尊严与政策真相测试 // 4 题核验"
+        "en": "WORK DIGNITY & POLICY REALITY CHECK // 5-QUESTION AUDIT",
+        "zh": "劳动尊严与政策真相测试 // 5 题核验"
       },
       "title": {
-        "en": "Can You Spot How 'Free Everything + Zero Criticism' Traps Generations?",
-        "zh": "你能看穿“一切免费 + 零批评”如何跨代毁掉劳动尊严与人生出路吗？"
+        "en": "Can You Spot How 'Handing Over Money + Zero Criticism' Destroys Awe, Work & Dignity?",
+        "zh": "你能看穿“直接发钱 + 零批评”如何跨代抽空敬畏、劳动尊严与人生出路吗？"
       },
       "restartLabel": {
         "en": "Restart Quiz",
         "zh": "重新测试"
       },
       "completeSummary": {
-        "en": "Every thriving civilization rests on hard work, honest standards, and earned dignity. Eliminating benefit cliffs, marriage penalties, and zero-criticism coddling rescues both taxpayers and recipients.",
-        "zh": "一切繁荣文明都建立在勤劳、诚实标准与自我尊严之上。消除福利悬崖、婚姻惩罚与“零批评溺爱”，才能同时拯救纳税人与被困在依赖陷阱里的受助者。"
+        "en": "Every thriving civilization rests on reverence for nature/God (objective cause-and-effect), respect for labor, and honest standards. Ending benefit cliffs, marriage penalties, and cash-without-accountability rescues both taxpayers and recipients.",
+        "zh": "一切繁荣文明都建立在对自然界/神的敬畏、对劳动的尊重与诚实标准之上。消除福利悬崖、婚姻惩罚与“只发钱不讲标准”，才能同时拯救纳税人与被困在依赖陷阱里的受助者。"
       },
       "items": [
         {
@@ -802,6 +856,32 @@
             "en": "✅ Bullseye! Hard work is the foundation of both self-respect and mutual respect—without it, a free society's trust quickly unravels.",
             "zh": "✅ 命中要害！勤劳既是自尊的根基，也是社会互敬的根基——抽空劳动尊严，文明秩序便会迅速崩塌。"
           }
+        },
+        {
+          "question": {
+            "en": "5. What does the viral Queens 'McTrap' phenomenon reveal about handing over money when reverence for nature/God and respect for labor are absent?",
+            "zh": "5. 纽约皇后区爆火的“McTrap”现象揭示了什么：当一个人既没有对自然界/神的敬畏、也没有对劳动的尊重时，单纯“发钱/塞钱”会带来什么后果？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Handing over cash without boundaries, standards, or earned work does not help—it actively harms, subsidizing lawlessness and stripping away both awe for cause-and-effect and respect for working people",
+                "zh": "在缺乏边界、标准与劳动习惯的地方直接发钱根本不是帮人，而是在害人——它纵容失序、抽空对因果律的敬畏，也让人把他人辛苦经营的劳动成果视为草芥"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Throwing $10k–$20k cash handouts at dropouts automatically creates work ethic, discipline, and respect for local businesses",
+                "zh": "直接给辍学青年发 $1万–$2万 现金就能自动培养出敬业精神、自律和对当地商户的尊重"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Exact truth! Without reverence for natural law/God and respect for labor, unconditional cash handouts harm recipients and communities alike—real rescue requires restoring standards, order, and earned work.",
+            "zh": "✅ 一语中的！没有对自然界/神的敬畏、没有对劳动的尊重，单纯发钱只会反噬受助者与整个社区——真正救人的路永远是恢复边界、标准与劳动尊严。"
+          }
         }
       ]
     },
@@ -829,8 +909,8 @@
   ],
   "shareCard": {
     "title": {
-      "en": "The Intergenerational Dependency Trap: Work, Dignity & Zero Criticism",
-      "zh": "多代福利依赖陷阱：天道酬勤、零批评溺爱与双重受害"
+      "en": "The Intergenerational Dependency Trap: Reverence, Labor & Why Handouts Harm",
+      "zh": "多代福利依赖陷阱：敬畏自然/神、劳动尊严与“直接发钱为何害人”"
     },
     "bullets": [
       {
@@ -841,17 +921,17 @@
         }
       },
       {
-        "label": { "en": "Zero Criticism = Entitlement & Trapped Victims", "zh": "“零批评”溺爱 = 把一切视作理所当然" },
+        "label": { "en": "No Awe for Nature/God + No Respect for Labor = Handouts Harm ('McTrap')", "zh": "失去敬畏与劳动尊重 = 直接发钱反成害人（McTrap 警示）" },
         "text": {
-          "en": "Banning honest feedback and school standards robs recipients of self-correction and skills—turning them into victims with few choices.",
-          "zh": "封杀诚实批评与校园标准，剥夺了受助者的自我纠偏与谋生技能，让他们自己也沦为无出路的受害者。"
+          "en": "When cash handouts and zero criticism erase cause-and-effect and labor norms—as seen in Queens' 'McTrap'—handing over money deepens disorder and traps recipients as victims.",
+          "zh": "当无条件发钱与零批评抹平因果律与劳动伦理（如纽约皇后区 McTrap），单纯塞钱根本不是帮人，而是把受助者推向失序与绝望。"
         }
       },
       {
         "label": { "en": "Universal Civilization Code: 97%–98% Poverty Escape", "zh": "跨文化铁律“天道酬勤”：成功序列 97%–98% 脱贫" },
         "text": {
-          "en": "Through hard work people understand reality, earn self-respect, and respect others' labor; the Brookings Success Sequence achieves 97%–98% poverty escape.",
-          "zh": "劳动让人认识世界、赢得自尊并懂得尊重他人心血；布鲁金斯“毕业+全职+先婚后育”脱贫率高达 97%–98%。"
+          "en": "Revering natural law and earning one's living build self-respect and respect for others' work; the Brookings Success Sequence achieves 97%–98% poverty escape.",
+          "zh": "敬畏自然规律与辛勤劳动让人赢得自尊并尊重他人心血；布鲁金斯“毕业+全职+先婚后育”脱贫率高达 97%–98%。"
         }
       }
     ]

@@ -28,12 +28,12 @@
       "zh": "中英双语交互式数据与因果审计平台 (EN / 中文)"
     },
     "title": {
-      "en": "Nine Interactive Reports Tracing Taxes, ObamaCare, Insurance, Utilities, Transit, Dependency, Political Correctness & Follow-the-Money Beneficiaries",
-      "zh": "九份交互式报告：追踪税收、医保、保费、水电、通勤、多代依赖、政治正确盾牌与幕后终极受益人"
+      "en": "Ten Interactive Reports Tracing Taxes, ObamaCare, Insurance, Utilities, Transit, Dependency, 60-Year History, Political Correctness & Follow-the-Money Beneficiaries",
+      "zh": "十份交互式报告：追踪税收、医保、保费、水电、通勤、多代依赖、60 年历史演进、政治正确盾牌与幕后终极受益人"
     },
     "sub": {
-      "en": "Follow the complete paycheck-to-system causal chain below — from taxes and major household bills, to how recipients are made victims & tools, how Political Correctness & 'Disparity = Discrimination' shield the system, and who actually pockets the trillions.",
-      "zh": "沿着下方完整的“工资单→幕后金库”九步因果链条逐层深入：从税单与四大刚需账单，到受助者如何沦为受害者与花钱买票工具，再到政治正确如何当防弹盾牌，最终直击收割万亿的 6 大终极受益人。"
+      "en": "Follow the complete paycheck-to-system causal chain below — from taxes and major household bills, to how recipients are made victims & tools across a 60-year historical arc (1965–2026), how Political Correctness & 'Disparity = Discrimination' shield the system, and who actually pockets the trillions.",
+      "zh": "沿着下方完整的“工资单→幕后金库”十步因果链条逐层深入：从税单与四大刚需账单，到受助者如何在 1965–2026 六十年间沦为上瘾受害者与政治工具，再到政治正确如何当防弹盾牌，最终直击收割万亿的 6 大终极受益人。"
     }
   },
   "reports": [
@@ -189,6 +189,28 @@
       "desc": {
         "en": "See how 80%–120% benefit cliffs, marriage penalties, and zero-criticism coddling—illustrated by Queens' 'McTrap'—erode reverence for nature/God and respect for labor, proving handing over money harms recipients while serving patronage politics.",
         "zh": "拆解 80%–120% 福利悬崖、婚姻惩罚与“零批评溺爱”（结合纽约皇后区 McTrap 现实缩影）如何抽空对自然界/神的敬畏与对劳动的尊重，印证单纯发钱不仅帮不到人反而害人。"
+      }
+    },
+    {
+      "id": "sixty-year-dependency-history",
+      "path": "sixty-year-dependency-history/",
+      "icon": "📜",
+      "accent": "amber",
+      "dataTag": {
+        "en": "1965–2026 Arc · Moynihan · Culture Lock-In · Quiz",
+        "zh": "1965–2026 六十年 · 莫伊尼汉 · 文化固化 · 复盘测试"
+      },
+      "badge": {
+        "en": "60-YEAR HISTORICAL AUDIT (1965–2026)",
+        "zh": "美国 60 年历史演变审计 (1965–2026)"
+      },
+      "title": {
+        "en": "60 Years of Warnings Ignored (1965–2026): From Moynihan & the 'Welfare Queen' Debate to Cultural Lock-In, Trapped Victims & Today's 'McTrap'",
+        "zh": "六十载预警与沉沦史 (1965–2026)：从莫伊尼汉报告、“福利女王”之争到文化固化、上瘾受害者与今日 McTrap"
+      },
+      "desc": {
+        "en": "Review and learn the unbroken 60-year U.S. arc with CDC, BLS, SSA & HHS curves: how 1965 warnings were silenced, why the 'welfare queen' caricature missed the legal $1.2T+ trap, and how broken incentives hardened into cross-racial culture trapping victims through today.",
+        "zh": "用 CDC、BLS、社保署与 HHS 六十年曲线系统复盘：1965 年警报如何遭封杀、“福利女王”脸谱与合法万亿陷阱的本质区别，以及扭曲激励如何跨族裔固化成文化、一路演进至今日 McTrap。"
       }
     },
     {

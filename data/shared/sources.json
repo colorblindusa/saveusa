@@ -418,5 +418,21 @@
   "u_s_constitution_1st_amendment": {
     "label": "U.S. Constitution — 1st Amendment (Freedom of Speech & Inquiry)",
     "url": "https://constitution.congress.gov/constitution/amendment-1/"
+  },
+  "hhs_aspe_prwora_1996": {
+    "label": "U.S. HHS ASPE — Personal Responsibility and Work Opportunity Reconciliation Act (1996 PRWORA / TANF)",
+    "url": "https://aspe.hhs.gov/reports/personal-responsibility-work-opportunity-reconciliation-act-1996"
+  },
+  "cdc_nchs_unmarried_childbearing": {
+    "label": "CDC / NCHS — National Vital Statistics: Unmarried Childbearing Data",
+    "url": "https://www.cdc.gov/nchs/fastats/unmarried-childbearing.htm"
+  },
+  "ssa_di_asr_history": {
+    "label": "U.S. Social Security Administration — SSDI & SSI Legislative History & Statistical Report",
+    "url": "https://www.ssa.gov/policy/docs/statcomps/di_asr/2024/background.html"
+  },
+  "brookings_prime_age_lfp": {
+    "label": "Brookings Institution — Prime-Age Labor Force Participation Trends (1960–2025)",
+    "url": "https://www.brookings.edu/articles/seven-economic-facts-about-prime-age-labor-force-participation/"
   }
 }

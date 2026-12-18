@@ -887,23 +887,23 @@
     },
     {
       "type": "causal-bridge",
-      "targetReportId": "ideological-shield-disparities",
-      "accent": "orange",
+      "targetReportId": "sixty-year-dependency-history",
+      "accent": "amber",
       "badge": {
-        "en": "NEXT LAYER · WHY NOBODY DARES CRITICIZE OR STOP THIS MACHINE",
-        "zh": "下一环 · 既然两头受害，为什么几十年来没人敢批评、没人能叫停？"
+        "en": "NEXT LAYER · THE 60-YEAR UNBROKEN HISTORY (1965–2026)",
+        "zh": "下一环 · 冰冻三尺非一日之寒：从 1965 年预警到今天 60 年完整演变史"
       },
       "headline": {
-        "en": "How Political Correctness & \"Disparity = Discrimination\" Act as the Ideological Shield Protecting This System!",
-        "zh": "揭开防弹护甲：政治正确与“差异即歧视”如何架空常识、海洋法系与宪法，死保整套吸血机器？"
+        "en": "60 Years of Warnings Ignored (1965–2026): How Incentives Hardened Into Culture & Trapped Victims Across All Races!",
+        "zh": "六十载预警与沉沦史 (1965–2026)：从莫伊尼汉报告、“福利女王”之争到文化固化、上瘾受害者与今日 McTrap"
       },
       "desc": {
-        "en": "Drawing on Thomas Sowell's Discrimination and Disparities, Journal of Economic Literature Ban-the-Box evidence, and SCOTUS rulings (Ricci & SFFA), dissect how the ideological shield silences audits and flips Common Law:",
-        "zh": "结合托马斯·索维尔《歧视与差异》、顶刊 JEL “禁问案底法”反噬实证及最高法院判例，逐层拆解这层政治正确护盾如何封杀查账、倒置海洋法系举证："
+        "en": "Trace the continuous 60-year arc using official CDC, BLS, SSA, and HHS archives—separating the 1970s 'welfare queen' caricature from the legal $1.2T+ structural trap, proving why White rural/Rust Belt and urban communities suffered the exact same incentive-to-culture collapse:",
+        "zh": "沿着 CDC、BLS、社保署与 HHS 官方六十年档案，厘清 1970 年代“福利女王”脸谱与合法 $1.2万亿+ 陷阱的本质区别，用跨族裔铁证看清激励如何用三代人固化成文化、把受助者困成上瘾受害者："
       },
       "ctaLabel": {
-        "en": "Inspect The Ideological Shield (Political Correctness, Sowell & Constitution)",
-        "zh": "深入解剖：意识形态盾牌（政治正确、索维尔与宪法反击）"
+        "en": "Study the 60-Year Historical Arc (1965 Moynihan → Culture → Today)",
+        "zh": "复盘 60 年完整历史链条（1965 莫伊尼汉预警 → 文化固化 → 今日 McTrap）"
       }
     }
   ],

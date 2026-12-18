@@ -1,0 +1,1061 @@
+{
+  "id": "white-guilt-colorblind-constitution",
+  "meta": {
+    "version": "2026.1",
+    "updatedAt": "2026-12-18",
+    "llmSources": "Hoover Institution (Shelby Steele, White Guilt, 2006; Thomas Sowell, Discrimination and Disparities), U.S. Supreme Court: Griggs v. Duke Power (1971), Washington v. Davis (1976), Bakke (1978), United Steelworkers v. Weber (1979), Adarand v. Pena (1995), Johnson v. California (2005), Parents Involved (2007), Ricci v. DeStefano (2009), SFFA v. Harvard (2023), Loper Bright v. Raimondo (2024), U.S. Constitution (5th & 14th Amendments), U.S. Dept. of Labor OFCCP Rescission of E.O. 11246 Regulations"
+  },
+  "theme": {
+    "accent": "purple",
+    "icon": "🏛️"
+  },
+  "badge": {
+    "en": "WHITE GUILT & COLORBLIND LAW AUDIT (1965–2026)",
+    "zh": "“白人负罪感”与色盲宪法审计 (1965–2026)"
+  },
+  "title": {
+    "en": "WHITE GUILT & THE EROSION OF COLORBLIND LAW: HOW SYMBOLIC ABSOLUTION OVERRODE EQUAL PROTECTION IN THE DETAILS (1965–2026)",
+    "zh": "“白人负罪感”与色盲宪法的隐形架空：象征性赎罪如何从细节一步步绕开平等保护 (1965–2026)"
+  },
+  "footerNote": {
+    "en": "Primary Sources: Hoover Institution (Shelby Steele, White Guilt; Thomas Sowell) · SCOTUS: Griggs (1971), Washington v. Davis (1976), Bakke (1978), Weber (1979), Adarand (1995), Parents Involved (2007), SFFA (2023), Loper Bright (2024) · DOL OFCCP",
+    "zh": "官方与权威数据源：胡佛研究所(谢尔比·斯蒂尔《白人负罪感》；托马斯·索维尔) · 最高法院判例：Griggs(1971)、Washington v. Davis(1976)、Bakke(1978)、Weber(1979)、Adarand(1995)、Parents Involved(2007)、SFFA(2023)、Loper Bright(2024) · 美国劳工部 OFCCP"
+  },
+  "views": {
+    "default": "guilt_drift",
+    "options": [
+      {
+        "id": "guilt_drift",
+        "label": {
+          "en": "🎭 How 'White Guilt' & Sub-Constitutional Rules Overrode Law",
+          "zh": "🎭 “白人负罪感”与次级规则如何绕开宪法"
+        }
+      },
+      {
+        "id": "colorblind_reset",
+        "label": {
+          "en": "🏛️ The Solid Constitution & Colorblind Restoration (1995–2026)",
+          "zh": "🏛️ 稳固的宪法与色盲法治回归 (1995–2026)"
+        }
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "showViewSwitcher": true,
+      "headline": {
+        "en": "The Constitution Stayed Colorblind — So How Did Race-Based Preferences & 'White Guilt' Take Over Universities, Agencies & Workplaces in the Details?",
+        "zh": "美国宪法本身依然稳固且“色盲”——那为什么按种族倾斜的规则与“白人负罪感”能在大学、政府和职场里从细节全面接管？"
+      },
+      "sub": {
+        "en": "In Washington v. Davis (1976), the Supreme Court affirmed that the U.S. Constitution itself prohibits intentional discrimination, not mere statistical disparities. Yet between 1965 and 2016, a chain of executive orders, statutory exceptions ('allowing race to be used'), and agency guidance letters overrode equal treatment in the details—powered by what Hoover Institution scholar Shelby Steele diagnosed as 'White Guilt': elite institutions trading away colorblind standards and honest accountability for symbolic moral absolution.",
+        "zh": "早在 1976 年 Washington v. Davis 判例中，美国最高法院就明确重申：宪法本身的平等保护条款要求的是禁止歧视意图，而非强求各族群统计结果相等。然而 1965 至 2016 年间，一连串行政命令、成文法例外（“允许将种族作为考量因素”）与联邦部委指导信，在执行细节里悄然架空了色盲原则——其背后的心理与政治引擎，正是胡佛研究所黑人学者谢尔比·斯蒂尔所剖析的“白人负罪感”（White Guilt）：精英机构为了自证清白、换取象征性道德赎罪，不断拿公平标准、法治边界与受助者的长远出路去做交易。"
+      }
+    },
+    {
+      "type": "radial-xray",
+      "defaultRayId": "steele_white_guilt",
+      "hint": {
+        "en": "CLICK ANY OF THE 6 MECHANISMS BELOW TO SEE WHEN, WHERE & HOW 'ALLOWING RACE TO BE USED' EXPANDED EVERYWHERE 👇",
+        "zh": "点击下方 6 大法律与心理节点，看清“允许按种族区别对待”何时、何地、如何借由负罪感蔓延至全社会 👇"
+      },
+      "resetLabel": {
+        "en": "Show All 6 Override Layers",
+        "zh": "显示全部 6 大架空节点"
+      },
+      "hub": {
+        "top": { "en": "SOLID CONSTITUTION", "zh": "稳固的色盲宪法" },
+        "mid": { "en": "1965 → 2026", "zh": "1965 → 2026" },
+        "sub": { "en": "Overridden in Details", "zh": "在执行细节被绕开" },
+        "bot": { "en": "6 EXPANSION LAYERS", "zh": "6 大蔓延与赎罪机制" }
+      },
+      "geometry": [
+        { "id": "steele_white_guilt", "stroke": "#a855f7", "fill": "#1e1530", "tagFill": "#d8b4fe", "bodyFill": "#e9d5ff", "statFill": "#c084fc", "line": [550, 225, 550, 145, 5], "rect": [390, 18, 320, 114], "pct": 20 },
+        { "id": "eo_11246_contracts", "stroke": "#ef4444", "fill": "#2b1117", "tagFill": "#fca5a5", "bodyFill": "#fecaca", "statFill": "#f87171", "line": [550, 310, 215, 125, 5], "rect": [25, 42, 330, 122], "pct": 16 },
+        { "id": "griggs_vs_davis", "stroke": "#f97316", "fill": "#2a160c", "tagFill": "#fdba74", "bodyFill": "#ffedd5", "statFill": "#fb923c", "line": [550, 310, 885, 125, 5], "rect": [745, 42, 330, 122], "pct": 16 },
+        { "id": "bakke_grutter_colleges", "stroke": "#f59e0b", "fill": "#291d0e", "tagFill": "#fde68a", "bodyFill": "#fef3c7", "statFill": "#fbbf24", "line": [550, 310, 885, 495, 5], "rect": [745, 456, 330, 122], "pct": 16 },
+        { "id": "weber_corporate_hr", "stroke": "#ec4899", "fill": "#2a1226", "tagFill": "#f9a8d4", "bodyFill": "#fbcfe8", "statFill": "#f472b6", "line": [550, 310, 215, 495, 5], "rect": [25, 456, 330, 122], "pct": 16 },
+        { "id": "chevron_dear_colleague", "stroke": "#10b981", "fill": "#0c261d", "tagFill": "#6ee7b7", "bodyFill": "#d1fae5", "statFill": "#34d399", "line": [550, 395, 550, 475, 5.5], "rect": [390, 486, 320, 114], "pct": 16 }
+      ],
+      "rays": {
+        "steele_white_guilt": {
+          "stage": "ENGINE · SHELBY STEELE'S 'WHITE GUILT' DIAGNOSIS (MORAL ABSOLUTION OVER REAL HELP)",
+          "title": {
+            "en": "What 'White Guilt' Actually Is: Trading Standards & Colorblind Law for Elite Moral Absolution",
+            "zh": "什么是“白人负罪感”：精英机构用色盲法律与诚实标准换取“自证清白”的心理交易"
+          },
+          "svgLabel": {
+            "tag": { "en": "ENGINE · WHITE GUILT (STEELE)", "zh": "核心引擎 · 白人负罪感 (斯蒂尔)" },
+            "title": { "en": "Symbolic Absolution > Real Results", "zh": "象征赎罪压倒真实帮扶与法治" },
+            "line1": { "en": "• Guilt craves 'innocence,' not truth", "zh": "• 负罪感只求自证无罪，不管实效" },
+            "line2": { "en": "• Selective quotas expose asymmetry", "zh": "• 选择性配额暴露双重标准自相矛盾" },
+            "stat": { "en": "▶ Fuels Every Override Below", "zh": "▶ 驱动以下全部次级规则绕开宪法" }
+          },
+          "views": {
+            "guilt_drift": {
+              "nums": {
+                "en": [
+                  "Shelby Steele's Core Insight (Hoover Institution, 2006): 'White guilt' is not healthy remorse for historical wrongs—it is an institutional loss of moral authority where elites feel compelled to prove they are NOT racist by handing out racial preferences, lowering standards, and avoiding candid criticism.",
+                  "Self-Absolution Disguised as Compassion: Policies driven by guilt optimize for making administrators, universities, and politicians FEEL morally clean—even when lowered bars, unconditional cash, and lax discipline hurt disadvantaged communities most.",
+                  "The Glaring Asymmetry: Guilt-driven politics demands proportional racial outcomes in elite universities, boardrooms, and federal contracts—yet never applies racial quotas to prison spending, welfare shares, or dangerous trades, exposing that the rule isn't universal fairness."
+                ],
+                "zh": [
+                  "谢尔比·斯蒂尔的核心诊断（胡佛研究所，2006）：“白人负罪感”绝不是对历史错误的健康反思，而是机构丧失道德底气后的心理焦虑——精英们为了急于自证“我不是种族主义者”，不断通过种族倾斜、降低标准与放弃批评来换取赎罪券。",
+                  "披着同情外衣的自我安慰：由负罪感驱动的政策，首要目标不是把底层孩子教出真本事，而是让官僚、大学和政客自己感觉道德高尚——哪怕放水标准、直接撒钱与放弃纪律伤得最深的是弱势群体自己。",
+                  "刺眼的逻辑双标：负罪感政治只在名校录取、高管席位与联邦合同里高喊按人口比例配额，却从不提议按种族给监狱经费、福利占比或高危行业设配额——赤裸裸暴露它根本不是一视同仁的普遍正义。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Historical guilt creates a fear of being accused of racism—stripping institutions of courage to enforce neutral standards.",
+                  "2. To buy symbolic innocence, elites approve 'temporary' race-based exceptions and stop holding everyone to equal rules.",
+                  "3. The result harms BOTH merit-based citizens (treated unequally by group) AND disadvantaged youth (robbed of high expectations and skills)."
+                ],
+                "zh": [
+                  "1. 历史负罪感催生了“最怕被扣种族歧视帽子”的恐惧，让机构彻底失去坚持中性标准的勇气。",
+                  "2. 为了花钱买象征清白，精英阶层批准一个个“临时”按种族区别对待的例外，放弃一视同仁的规矩。",
+                  "3. 结果两头通杀：既伤害被按肤色区别对待的勤劳公民，也害惨了被抽空高标准与真技能的弱势青年。"
+                ]
+              },
+              "sourceIds": [
+                "hoover_steele_white_guilt",
+                "hoover_sowell_discrimination_disparities"
+              ]
+            },
+            "colorblind_reset": {
+              "nums": {
+                "en": [
+                  "Personal Responsibility Over Symbolic Guilt: Steele's cure is returning to the original Civil Rights promise—judge individuals by character, effort, and merit under one equal, colorblind standard.",
+                  "True Respect Requires Equal Expectations: Holding every citizen to the exact same bar of law, literacy, and work dignity respects human capability far more than guilt-driven patronage.",
+                  "Consistency Across Every Domain: Individual colorblind equality works consistently across admissions, hiring, contracting, welfare, and criminal justice—zero contradictions, zero group politics."
+                ],
+                "zh": [
+                  "用个人责任取代象征负罪感：斯蒂尔开出的解药，是回到民权运动最初的庄严承诺——在统一、色盲的法律标准下，只按品格、努力与真本事评判每一个独立个体。",
+                  "真正的尊重是平等的高标准：用完全一致的法治、学业与劳动标准要求所有人，远比靠负罪感施舍更尊重人的尊严与潜能。",
+                  "全领域逻辑自洽：色盲的个人平等原则在入学、招聘、合同、福利与司法里完全一贯，彻底消除双重标准与族群撕裂。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Reject guilt-driven moral theater and reclaim courage to enforce neutral, honest standards.",
+                  "2. Replace group-based preferences with colorblind individual opportunity and need-based support.",
+                  "3. Restore universal Equal Protection across every public and civic institution."
+                ],
+                "zh": [
+                  "1. 拒绝用降低标准换取自我安慰的道德表演，重拾坚持客观标准的勇气。",
+                  "2. 用色盲的个人机会平等与按真实困难帮扶，取代按肤色划线。",
+                  "3. 在所有公共与社会机构全面恢复一视同仁的平等保护。"
+                ]
+              },
+              "sourceIds": [
+                "hoover_steele_white_guilt",
+                "scotus_sffa_v_harvard_2023",
+                "u_s_constitution_equal_protection_clause"
+              ]
+            }
+          }
+        },
+        "eo_11246_contracts": {
+          "stage": "LAYER 1 · 1965 & 1969 — FEDERAL CONTRACTING & RACIAL PRESUMPTIONS (E.O. 11246 → PHILADELPHIA PLAN)",
+          "title": {
+            "en": "1965–1969: How Federal Contracting Turned 'Affirmative Action' Into Numerical Racial Goals",
+            "zh": "1965–1969 年：联邦政府合同如何把“平权”悄悄变成数字化的种族指标"
+          },
+          "svgLabel": {
+            "tag": { "en": "LAYER 1 · 1965–69 CONTRACTING", "zh": "节点 1 · 1965–69 联邦合同" },
+            "title": { "en": "E.O. 11246 & SBA Racial Presumptions", "zh": "行政令 11246 与种族优待合同" },
+            "line1": { "en": "• 1969 Philadelphia Plan set targets", "zh": "• 1969 费城计划首创量化种族目标" },
+            "line2": { "en": "• SBA 8(a) presumed disadvantage", "zh": "• SBA 8(a) 按肤色自动推定弱势" },
+            "stat": { "en": "▶ Rescinded & Enjoined (2023–26)", "zh": "▶ 2023–26 遭法院叫停并撤销" }
+          },
+          "views": {
+            "guilt_drift": {
+              "nums": {
+                "en": [
+                  "1965 E.O. 11246 & 1969 Revised Philadelphia Plan: Originally worded to ensure hiring 'without regard to race,' Labor Department rules under the 1969 Philadelphia Plan added numerical hiring targets and written demographic plans for federal contractors.",
+                  "SBA 8(a) & DOT DBE Racial Presumptions: Federal regulations (13 C.F.R. § 124.103(b)(1)) automatically presumed listed racial/ethnic groups were 'socially disadvantaged' for exclusive federal contracting set-asides—requiring non-listed owners to prove individual hardship.",
+                  "Spending Power as Backdoor Legislation: Without changing the Constitution, conditioning trillions in federal contracts forced corporations, universities, and hospitals nationwide to classify employees and subcontractors by race."
+                ],
+                "zh": [
+                  "1965 年 E.O. 11246 与 1969 年费城计划：最初条文写的是“不分种族雇佣”，但 1969 年劳工部费城计划开始对联邦承包商引入量化族群目标与书面人口配比计划，迅速成为全美模板。",
+                  "SBA 8(a) 与交通部 DBE 的种族推定：联邦规章直接按肤色清单自动推定指定族群“社会弱势”，优先拿独占联邦合同；清单之外的普通店主（哪怕是伤残退伍老兵）却必须自证遭遇歧视。",
+                  "用联邦花钱权当后门立法：无需修宪，只要在数万亿联邦合同里绑定族群统计与目标，就能迫使全美大公司、大学和医院按种族分类管理员工与供应商。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. 1965 E.O. 11246 creates OFCCP oversight of federal contractors.",
+                  "2. 1969 Philadelphia Plan and SBA/DOT set-asides introduce numerical racial goals and automatic group presumptions.",
+                  "3. Any firm wanting federal dollars adopts race-conscious benchmarking—normalizing racial classification across the economy."
+                ],
+                "zh": [
+                  "1. 1965 年第 11246 号行政令设立 OFCCP 监管联邦承包商。",
+                  "2. 1969 年费城计划与 SBA/DOT 专享合同引入量化种族指标与自动族群推定。",
+                  "3. 全美想拿联邦合同的企业与机构纷纷引入按肤色盘点与配额导向，种族分类由此遍地开花。"
+                ]
+              },
+              "sourceIds": [
+                "ofccp_eo_11246_rescission_2026",
+                "scotus_adarand_v_pena_1995"
+              ]
+            },
+            "colorblind_reset": {
+              "nums": {
+                "en": [
+                  "Adarand Constructors v. Peña (1995): Supreme Court ruled ALL federal racial classifications face strict scrutiny, warning 'it may not always be clear that a so-called preference is in fact benign' and overruling Metro Broadcasting (1990).",
+                  "Ultima Services v. USDA (2023) & Vitolo v. Guzman (2021): Federal courts enjoined the SBA 8(a) racial presumption and struck down ARPA's race-prioritized restaurant grants under the 5th Amendment (followed by the 2026 SBA rule ending individual racial presumptions).",
+                  "2025–2026 E.O. 14173 & OFCCP Rescission: Revoked E.O. 11246's 60-year affirmative-action contracting regulations, returning federal contracting to merit and colorblind nondiscrimination."
+                ],
+                "zh": [
+                  "Adarand v. Peña（1995）：最高法院裁定所有联邦级种族分类都必须接受最严格审查，警示“所谓善意优待未必真的善意”，并直接推翻了 1990 年 Metro Broadcasting 判例。",
+                  "Ultima（2023）与 Vitolo（2021）：联邦法院以违反宪法第 5 修正案平等保护为由，叫停 SBA 8(a) 按种族推定弱势规则，并推翻疫情期间按种族优先排队的餐厅补助（SBA 于 2026 年正式废止个人种族推定）。",
+                  "2025–2026 撤销 E.O. 11246 规章：终结延续 60 年的联邦承包商平权指标规章，让联邦采购回归择优竞标与色盲反歧视。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Enforce strict scrutiny against every federal and state racial presumption in contracting.",
+                  "2. Base small-business support strictly on individual economic need and competitive merit—never group checklists.",
+                  "3. Keep federal procurement colorblind under the 5th and 14th Amendments."
+                ],
+                "zh": [
+                  "1. 对联邦与各州所有合同中的种族优待推定一律适用宪法最严格审查。",
+                  "2. 小微企业扶持严格按个体经济困难与竞争实力，绝不按肤色清单自动划拨。",
+                  "3. 让联邦采购回归宪法第 5、14 修正案确立的色盲底线。"
+                ]
+              },
+              "sourceIds": [
+                "scotus_adarand_v_pena_1995",
+                "ofccp_eo_11246_rescission_2026",
+                "u_s_constitution_5th_amendment"
+              ]
+            }
+          }
+        },
+        "griggs_vs_davis": {
+          "stage": "LAYER 2 · 1971 & 1976 — STATUTORY 'DISPARATE IMPACT' VS. THE INTENT-BASED CONSTITUTION",
+          "title": {
+            "en": "Griggs (1971) vs. Washington v. Davis (1976): How Law Split Into a Solid Constitution & an Outcome-Based Statutory Track",
+            "zh": "Griggs(1971) 对比 Washington v. Davis(1976)：宪法守住了“看意图”，成文法却劈出了“看比例”的另一条轨道"
+          },
+          "svgLabel": {
+            "tag": { "en": "LAYER 2 · 1971/76 TWO-TRACK SPLIT", "zh": "节点 2 · 1971/76 双轨分裂" },
+            "title": { "en": "Constitution = Intent; Statute = Gaps", "zh": "宪法看意图，成文法却看统计差" },
+            "line1": { "en": "• Griggs (1971): neutral tests liable", "zh": "• Griggs 判例：中性考试也能定责" },
+            "line2": { "en": "• Davis (1976): Constitution = intent", "zh": "• Davis 判例：宪法只禁歧视意图" },
+            "stat": { "en": "▶ Forced Secret Ratio Balancing", "zh": "▶ 逼迫雇主暗中按比例改标准" }
+          },
+          "views": {
+            "guilt_drift": {
+              "nums": {
+                "en": [
+                  "Griggs v. Duke Power Co. (1971) & Civil Rights Act of 1991: The Court read Title VII to make facially neutral tests unlawful if they produced unequal group pass rates ('disparate impact') without costly 'business necessity' proof—codified by Congress in 1991.",
+                  "Washington v. Davis (1976) Proved the Constitution Stayed Solid: Just five years later, the Court refused to apply Griggs to the U.S. Constitution, ruling that 5th/14th Amendment violations require discriminatory INTENT—not mere statistical disparity.",
+                  "The Real-World Collision (Ricci v. DeStefano, 2009): Caught between Title VII disparate-impact lawsuits and Equal Protection, New Haven threw out a fair firefighter promotion exam purely because of the racial mix of top scorers—until the Supreme Court intervened."
+                ],
+                "zh": [
+                  "Griggs v. Duke Power（1971）与 1991 年民权法：最高法院在解释《民权法案》第七章时创设“差异影响”原则——哪怕考试完全中性、毫无歧视意图，只要各族群通过率不同，雇主就可能被告（国会于 1991 年写入成文法）。",
+                  "Washington v. Davis（1976）证明宪法本身依然稳固：仅五年后，最高法院明确拒绝把“差异影响”套进宪法，裁定违宪必须证明存在歧视意图，单纯统计比例不同不构成违宪。",
+                  "现实中的正面撞车（Ricci v. DeStefano，2009）：被夹在“差异影响”诉讼与宪法平等保护之间，纽黑文市竟因高分者族裔比例不合意，直接作废了公平的消防员晋升考试，直到最高法院出手推翻。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. 1971 Griggs creates statutory disparate-impact liability for neutral hiring exams.",
+                  "2. 1976 Washington v. Davis keeps the Constitution strictly intent-based—creating a two-track collision.",
+                  "3. To dodge expensive disparate-impact lawsuits, employers and cities quietly abandon objective tests or adjust scores by race."
+                ],
+                "zh": [
+                  "1. 1971 年 Griggs 判例在成文法层面把“中性考试结果比例不均”变成诉讼雷区。",
+                  "2. 1976 年 Washington v. Davis 守住了宪法“只看意图”的底线，由此形成上下双轨冲突。",
+                  "3. 为躲避天价差异影响诉讼，雇主与市政当局纷纷暗中取消客观考试或按族裔调整门槛。"
+                ]
+              },
+              "sourceIds": [
+                "scotus_griggs_v_duke_power_1971",
+                "scotus_washington_v_davis_1976",
+                "scotus_ricci_v_destefano_2009"
+              ]
+            },
+            "colorblind_reset": {
+              "nums": {
+                "en": [
+                  "Justice Scalia's Ricci Warning (2009): Warned plainly that forcing employers to alter neutral standards solely to hit racial pass-rate ratios puts statutory disparate impact on a direct collision course with the 14th Amendment.",
+                  "Keep Objective Merit Tests: Clear, job-relevant exams protect public safety (firefighters, pilots, doctors, police) and give talented applicants from humble backgrounds an impartial ladder.",
+                  "2025–2026 Federal Deprioritization: Federal agencies have begun rolling back aggressive disparate-impact guidance, refocusing civil-rights enforcement on provable individual discrimination."
+                ],
+                "zh": [
+                  "斯卡利亚大法官在 Ricci 案中的预警（2009）：直言如果成文法逼迫雇主为了凑族裔通过率而作废公平考试，那么“差异影响”教条就与宪法第 14 修正案迎面相撞。",
+                  "守住客观专业考核：清晰、与岗位直接相关的考试既保护公共安全（消防、航空、医疗、警务），也为出身寒门却有真本事的申请者守住唯一不看背景的上升阶梯。",
+                  "2025–2026 联邦执法纠偏：联邦机构正逐步撤回激进的差异影响指导意见，把民权执法拉回可查证的个体歧视案件。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Uphold Washington v. Davis's constitutional intent standard as the supreme rule.",
+                  "2. Protect fair, transparent, job-related merit exams from outcome-based invalidation.",
+                  "3. Prosecute actual intentional discrimination against any individual regardless of race."
+                ],
+                "zh": [
+                  "1. 坚守 Washington v. Davis 确立的宪法意图标准作为最高准则。",
+                  "2. 保护公平、透明、与岗位相关的客观考核免遭“按比例作废”。",
+                  "3. 严惩针对任何个体（无论何种肤色）的真实故意歧视。"
+                ]
+              },
+              "sourceIds": [
+                "scotus_washington_v_davis_1976",
+                "scotus_ricci_v_destefano_2009",
+                "hoover_sowell_discrimination_disparities"
+              ]
+            }
+          }
+        },
+        "bakke_grutter_colleges": {
+          "stage": "LAYER 3 · 1978–2003 — UNIVERSITIES & THE 'DIVERSITY' EXCEPTION (BAKKE → GRUTTER → SFFA)",
+          "title": {
+            "en": "Bakke (1978) → Grutter (2003): How One Lone Vote Invented the 'Diversity' Carve-Out That Swallowed Higher Ed",
+            "zh": "Bakke(1978) → Grutter(2003)：一票之差造出的“多元化例外”，如何吞噬全美高校？"
+          },
+          "svgLabel": {
+            "tag": { "en": "LAYER 3 · 1978–2003 COLLEGES", "zh": "节点 3 · 1978–2003 高校" },
+            "title": { "en": "Bakke's 'Plus Factor' Spread Everywhere", "zh": "Bakke“加分项”演变为全校配额" },
+            "line1": { "en": "• 1978 Powell lone vote: 'diversity'", "zh": "• 1978 鲍威尔孤票放行“多元化”" },
+            "line2": { "en": "• 2003 Grutter gave 25-yr sunset", "zh": "• 2003 Grutter 设 25 年日落预期" },
+            "stat": { "en": "▶ Ended by SFFA v. Harvard (2023)", "zh": "▶ 2023 SFFA 案一锤定音叫停" }
+          },
+          "views": {
+            "guilt_drift": {
+              "nums": {
+                "en": [
+                  "Regents of UC v. Bakke (1978): Four justices read Title VI as strictly colorblind; four wanted broad remedial preferences; Justice Lewis Powell cast the lone swing vote—banning explicit quotas while allowing race as a 'plus factor' for 'educational diversity.'",
+                  "Grutter v. Bollinger (2003): A 5–4 Court elevated Powell's lone opinion into binding precedent, giving universities legal cover to weigh race in admissions—even though Justice O'Connor warned it should end within 25 years.",
+                  "Zero-Sum Penalty on Merit & Asian Americans: Because elite college seats are finite, treating race as a 'plus' for some groups mathematically became a 'minus' for others—documented in Harvard's own admissions data showing Asian American applicants scored lowest on subjective 'personal ratings' despite top academics."
+                ],
+                "zh": [
+                  "Bakke 案（1978）：四名大法官认为《民权法案》第六章要求彻底色盲，四名主张广泛补救性优待；刘易斯·鲍威尔大法官投下唯一关键摇摆票——禁止明面配额，却放行大学以“教育多元化”为由把种族当成“加分项”。",
+                  "Grutter 案（2003）：最高法院以 5–4 把鲍威尔的个人意见升格为正式先例，给全美高校撑起了按种族倾斜录取的保护伞——尽管奥康纳大法官在判词里明确写明预期 25 年后不再需要。",
+                  "零和博弈反噬择优与亚裔学子：名校名额是有限的，给部分族群加分在算术上必然等于给另一部分族群扣分——哈佛诉讼庭审档案显示，亚裔学子学业成绩最高，却在主观“人格评分”里被系统性打最低分。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. 1978 Bakke opens a narrow 'educational diversity' exception to colorblind admissions.",
+                  "2. 2003 Grutter institutionalizes race-conscious holistic admissions and sprawling campus DEI bureaucracies.",
+                  "3. Admissions turn into a zero-sum racial sorting game penalizing high-achieving applicants."
+                ],
+                "zh": [
+                  "1. 1978 年 Bakke 案在色盲原则上撕开一道“教育多元化”的口子。",
+                  "2. 2003 年 Grutter 案将种族考量制度化，催生庞大的校园 DEI 官僚机器。",
+                  "3. 录取演变为零和种族排序游戏，高分努力的申请者反遭系统性扣分。"
+                ]
+              },
+              "sourceIds": [
+                "scotus_bakke_1978",
+                "scotus_sffa_v_harvard_2023",
+                "aamc_medical_school_admissions_data"
+              ]
+            },
+            "colorblind_reset": {
+              "nums": {
+                "en": [
+                  "SFFA v. Harvard & UNC (2023): Chief Justice Roberts's majority ended Grutter-style race-conscious admissions, holding that university diversity rationales were unmeasurable, used race as a negative/stereotype, and had no logical endpoint.",
+                  "Character Over Skin Color: The Court affirmed colleges may still honor an applicant's individual courage, hardship, or resilience—just strictly as an individual human being, never by racial checkbox.",
+                  "Restoring Trust in Merit: Returning universities, medical schools, and STEM pipelines to objective academic standards restores public trust and protects excellence for everyone."
+                ],
+                "zh": [
+                  "SFFA 诉哈佛与北卡案（2023）：罗伯茨首席大法官执笔终结了 Grutter 式的种族倾斜录取，指出高校的“多元化”目标无法量化、实质上把种族当成扣分项与刻板印象，且毫无终点。",
+                  "看个人品格，绝不看肤色勾选框：最高法院明确指出，大学依然可以赞赏申请者克服逆境的勇气与品格——但必须针对具体个人，绝不能按种族标签打分。",
+                  "重塑对专业与择优的信任：让大学、医学院与理工科回归客观学业标准，既护住国家竞争力，也护住每个努力学子的公平机会。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Enforce SFFA v. Harvard strictly under the 14th Amendment and Title VI.",
+                  "2. Evaluate every student on objective academic readiness and individual character—not group boxes.",
+                  "3. Support low-income students of all races through socioeconomic and K–12 mastery investments."
+                ],
+                "zh": [
+                  "1. 依据宪法第 14 修正案与《民权法案》第六章严格落实 SFFA 判例。",
+                  "2. 按客观学业水平与个人品格评估每一位申请者，彻底告别种族勾选框。",
+                  "3. 通过真正的低收入经济帮扶与严抓中小学基础教育，帮所有族裔的寒门学子靠真本事考进去。"
+                ]
+              },
+              "sourceIds": [
+                "scotus_sffa_v_harvard_2023",
+                "u_s_constitution_14th_amendment",
+                "hoover_steele_white_guilt"
+              ]
+            }
+          }
+        },
+        "weber_corporate_hr": {
+          "stage": "LAYER 4 · 1979–1990 — PRIVATE WORKPLACES, CORPORATE HR & BROADCASTING (WEBER → METRO BROADCASTING)",
+          "title": {
+            "en": "United Steelworkers v. Weber (1979): How Race Preferences Crossed From Government Into Private Companies",
+            "zh": "United Steelworkers v. Weber(1979)：种族倾斜如何从政府部门一步跨进私营企业与职场？"
+          },
+          "svgLabel": {
+            "tag": { "en": "LAYER 4 · 1979 PRIVATE SECTOR", "zh": "节点 4 · 1979 私企与职场" },
+            "title": { "en": "Weber Opened Corporate DEI Targets", "zh": "Weber 案打开私企种族指标闸门" },
+            "line1": { "en": "• 1979: allowed private 50% set-aside", "zh": "• 1979 放行私企培训班 50% 种族名额" },
+            "line2": { "en": "• 1990: even FCC licenses used race", "zh": "• 1990 连广播执照都引入种族优待" },
+            "stat": { "en": "▶ Rehnquist: Flipped Title VII Text", "zh": "▶ 伦奎斯特异议：彻底颠倒法案原文" }
+          },
+          "views": {
+            "guilt_drift": {
+              "nums": {
+                "en": [
+                  "United Steelworkers v. Weber (1979): Although Title VII explicitly barred employers from discriminating on race, a 5–2 Supreme Court upheld a private plant's 50% racial set-aside training program—invoking the 'spirit' over the plain text.",
+                  "Justice Rehnquist's Famous Dissent: Warned the majority had performed an Orwellian reversal of Title VII's explicit text (and Section 703(j)'s anti-quota clause), opening the floodgates to private racial preferences.",
+                  "Spread to Licensing & Corporate America: By 1990, Metro Broadcasting v. FCC even allowed racial preferences in federal broadcast licenses; combined with Griggs and E.O. 11246, corporate HR nationwide built demographic hiring targets and DEI compliance divisions."
+                ],
+                "zh": [
+                  "United Steelworkers v. Weber（1979）：尽管 1964 年《民权法案》第七章白纸黑字禁止雇主按种族歧视，最高法院却以 5–2 放行了一家私企培训班预留 50% 种族名额的做法，理由是所谓“立法精神”高于条文原文。",
+                  "伦奎斯特大法官的经典异议：尖锐指出多数派把第七章（以及明确禁止配额的第 703(j) 条）的字面含义彻底颠倒，亲手打开了私营部门按种族优待的闸门。",
+                  "一路蔓延至牌照与全美职场：到 1990 年 Metro Broadcasting 案，连联邦广播执照都搞起种族优待；叠加 Griggs 诉讼风险与 E.O. 11246 合同要求，全美企业 HR 纷纷建起量化族群目标与 DEI 合规部门。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. 1979 Weber permits voluntary race-conscious preferences in private workplaces despite Title VII's plain text.",
+                  "2. 1990 Metro Broadcasting extends 'diversity' preferences even into federal broadcast licensing.",
+                  "3. Private corporations adopt race-based targets, pipelines, and DEI bonuses to shield against lawsuits and signal moral virtue."
+                ],
+                "zh": [
+                  "1. 1979 年 Weber 案绕过第七章原文，放行私企自愿实施种族优待计划。",
+                  "2. 1990 年 Metro Broadcasting 案甚至把“多元化”种族倾斜塞进联邦广播牌照审批。",
+                  "3. 商业公司为免遭诉讼并标榜道德正确，纷纷在招聘与晋升里铺开族群指标与 DEI 考核。"
+                ]
+              },
+              "sourceIds": [
+                "scotus_weber_1979",
+                "scotus_adarand_v_pena_1995",
+                "hoover_steele_white_guilt"
+              ]
+            },
+            "colorblind_reset": {
+              "nums": {
+                "en": [
+                  "Metro Broadcasting Overruled (1995): Just five years after Metro Broadcasting, the Supreme Court overruled it in Adarand v. Peña—reaffirming strict scrutiny for federal racial classifications.",
+                  "Post-SFFA Corporate Legal Reset (2023–2026): Following SFFA v. Harvard, major employers, law firms, and federal agencies have scaled back race-restricted fellowships and quotas as legally indefensible under Title VII and 42 U.S.C. § 1981.",
+                  "Merit & Competence Build Prosperity: When companies hire the best engineer, surgeon, pilot, or manager regardless of race, consumers, workers, and innovation all win."
+                ],
+                "zh": [
+                  "Metro Broadcasting 仅活五年即被推翻（1995）：最高法院在 Adarand 案中直接推翻广播执照种族优待，重申联邦任何种族分类都必须过最严格审查。",
+                  "后 SFFA 时代的职场法治回归（2023–2026）：SFFA 案落地后，大批企业、律所与联邦机构因面临第七章与《民权法》§ 1981 违宪违法风险，陆续撤回限肤色奖学金与招聘配额。",
+                  "唯才是举才造就共同繁荣：无论肤色只聘最过硬的工程师、外科医生、飞行员与管理者，消费者、劳动者与国家创新才是真正赢家。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Enforce Title VII's plain text equally for every worker of every background.",
+                  "2. Replace demographic quotas with transparent, skill-based hiring and apprenticeship pipelines.",
+                  "3. Keep civil-rights law focused on stopping real individual discrimination, not engineering group ratios."
+                ],
+                "zh": [
+                  "1. 严格按《民权法案》第七章原文，对所有背景的劳动者提供完全平等的保护。",
+                  "2. 用透明的技能考核与学徒通道取代族群比例指标。",
+                  "3. 让民权法回归制止真实的个体歧视，而不是强行捏造群体比例。"
+                ]
+              },
+              "sourceIds": [
+                "scotus_adarand_v_pena_1995",
+                "scotus_sffa_v_harvard_2023",
+                "ofccp_eo_11246_rescission_2026"
+              ]
+            }
+          }
+        },
+        "chevron_dear_colleague": {
+          "stage": "LAYER 5 · 1984–2016 — ADMINISTRATIVE STATE, CHEVRON DEFERENCE & 'DEAR COLLEAGUE' LETTERS",
+          "title": {
+            "en": "How Unelected Agencies Overrode Local Schools & Law Through Funding Threats—Until Loper Bright (2024)",
+            "zh": "非民选官僚机构如何用“撤资威胁信”接管全美校园与地方法治——直到 2024 年 Loper Bright 案重锤叫停"
+          },
+          "svgLabel": {
+            "tag": { "en": "LAYER 5 · 1984–2024 AGENCIES", "zh": "节点 5 · 1984–2024 官僚越权" },
+            "title": { "en": "Chevron & 'Dear Colleague' Rule", "zh": "雪佛龙尊让 + 部委指导信治国" },
+            "line1": { "en": "• 2014 OCR letter gutted K–12 order", "zh": "• 2014 教育部信函逼停中小学校纪" },
+            "line2": { "en": "• 2012–16 EEOC/HUD hit background", "zh": "• EEOC/HUD 限制雇主与房东查案底" },
+            "stat": { "en": "▶ Loper Bright (2024) Ended Chevron", "zh": "▶ 2024 Loper Bright 终结雪佛龙" }
+          },
+          "views": {
+            "guilt_drift": {
+              "nums": {
+                "en": [
+                  "40 Years of Chevron Deference (1984–2024): Under Chevron U.S.A. v. NRDC (1984), courts deferred to federal agencies' readings of ambiguous statutes—turning bureaucrats into de facto lawmakers in the details.",
+                  "2014 DOJ/OCR 'Dear Colleague' School-Discipline Letter: Threatened local K–12 districts with federal civil-rights investigations and funding cuts if suspension rates showed racial disparities—pressuring schools to abolish suspensions and classroom discipline.",
+                  "2012–2016 EEOC & HUD Guidance Letters: Warned employers and landlords that neutral criminal-background checks could trigger federal disparate-impact enforcement—all without a single new vote in Congress."
+                ],
+                "zh": [
+                  "延续 40 年的“雪佛龙尊让”（1984–2024）：1984 年 Chevron 判例要求法院在法律条文模糊时服从行政机构解释，结果让非民选部委官僚成了执行细节里的实际立法者。",
+                  "2014 年司法部/教育部“致同僚信”（Dear Colleague Letter）：威胁全美中小学，只要停学处分的族裔比例存在差异就启动民权调查并卡联邦经费——直接逼得大批学区取消校纪与停学处分。",
+                  "2012–2016 年 EEOC 与 HUD 指导函：警告雇主和房东，使用中性的犯罪背景审查可能触发联邦“差异影响”执法——全程无需国会投下哪怕一张赞成票。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Agencies issue informal 'Dear Colleague' guidance backed by the threat of cutting billions in federal grants.",
+                  "2. Risk-averse school boards, colleges, and employers comply immediately to avoid investigations—even when Congress never passed such rules.",
+                  "3. Classroom order, hiring clarity, and constitutional separation of powers erode in the day-to-day details."
+                ],
+                "zh": [
+                  "1. 联邦部委绕开国会发出“指导信”，背后悬着砍掉数十亿联邦拨款的大棒。",
+                  "2. 害怕惹上民权调查的学区、大学与企业立刻照办——哪怕国会从未立过这些法。",
+                  "3. 校园秩序、招聘透明度与宪法三权分立就在这一纸纸细节文件里被悄然架空。"
+                ]
+              },
+              "sourceIds": [
+                "scotus_loper_bright_2024",
+                "nyc_doe_school_discipline_code",
+                "jel_doleac_ban_the_box_review"
+              ]
+            },
+            "colorblind_reset": {
+              "nums": {
+                "en": [
+                  "Loper Bright Enterprises v. Raimondo (June 2024): The Supreme Court overruled 40 years of Chevron deference (6–2), restoring the constitutional rule that courts—not executive agencies—must independently interpret federal statutes.",
+                  "2025 Rescission of the 2014 K–12 Discipline Guidance: Revoked the federal pressure letter that discouraged fair classroom discipline, restoring local schools' ability to keep classrooms safe for every student.",
+                  "Separation of Powers Restored: Only elected Congress writes laws, only courts say what the law is, and no agency can smuggle racial outcome mandates into guidance memos."
+                ],
+                "zh": [
+                  "Loper Bright 判例（2024 年 6 月）：最高法院以 6–2 正式推翻延续 40 年的雪佛龙尊让原则，重申宪法三权分立底线——法律含义由独立法院裁决，绝不由行政官僚说了算。",
+                  "2025 年撤销 2014 年校园纪律施压信：正式取消逼迫学区按族裔比例放松校纪的联邦指导文件，把维护安全课堂的权力还给地方学校与家长。",
+                  "回归三权分立原意：唯有民选国会能立法，唯有独立法院能释法，任何行政部委不得再借指导备忘录私自塞进按种族定结果的规则。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Apply Loper Bright strictly so agencies cannot invent race-based rules Congress never enacted.",
+                  "2. End 'governance by Dear Colleague letter' and funding-threat coercion.",
+                  "3. Protect orderly classrooms, lawful hiring checks, and local democratic accountability."
+                ],
+                "zh": [
+                  "1. 严格执行 Loper Bright 判例，禁止行政机构私自编造国会从未通过的种族结果规则。",
+                  "2. 终结靠“致同僚信”和断供经费威胁治国的后门行政模式。",
+                  "3. 保护有序课堂、合法背景核查与地方民主问责。"
+                ]
+              },
+              "sourceIds": [
+                "scotus_loper_bright_2024",
+                "ofccp_eo_11246_rescission_2026",
+                "u_s_constitution_10th_amendment"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "pipeline-tabs",
+      "badge": {
+        "en": "THE FULL LEGAL ARC (1965–2026) // OVERRIDE VS. CONSTITUTIONAL RESTORATION",
+        "zh": "1965–2026 完整法治博弈线 // 细节架空 vs 宪法反击回归"
+      },
+      "title": {
+        "en": "How 'White Guilt' + Sub-Constitutional Rules Overrode Equal Protection—And How the Solid Constitution Is Fighting Back",
+        "zh": "“白人负罪感”+次级规则如何一步步绕开平等保护——以及稳固的美国宪法如何开启反击回归"
+      },
+      "defaultTabId": "guilt_overrides_law",
+      "tabs": [
+        {
+          "id": "guilt_overrides_law",
+          "tone": "rose",
+          "label": {
+            "en": "🎭 How 'White Guilt' Overrode Colorblind Law (1965–2021)",
+            "zh": "🎭 “白人负罪感”如何架空色盲法律 (1965–2021)"
+          },
+          "bannerBadge": {
+            "en": "THE 4-STAGE OVERRIDE PIPELINE // MORAL GUILT → RACE EXCEPTIONS → SELECTIVE QUOTAS → INSTITUTIONAL CAPTURE",
+            "zh": "四步架空链条 // 道德负罪感 → 放行种族例外 → 选择性双标 → 机构全面沦陷"
+          },
+          "summary": {
+            "en": "The U.S. Constitution was never amended to authorize racial preferences. Instead, institutional 'white guilt' (Shelby Steele) fueled four sequential sub-constitutional shifts that turned 'temporary exceptions' into an entrenched status quo.",
+            "zh": "美国宪法从未修宪授权按种族优待。相反，谢尔比·斯蒂尔所揭示的机构性“白人负罪感”推动了四步连续的次级规则漂移，把一个个“临时例外”膨胀成了盘踞全社会的既定格局。"
+          },
+          "steps": [
+            {
+              "num": "01",
+              "title": { "en": "The Moral Vacuum: Seeking Absolution Over Truth", "zh": "第一阶段：道德底气流失——用赎罪感取代客观真相" },
+              "desc": {
+                "en": "After the Civil Rights era, institutions terrified of being labeled racist traded moral courage for symbolic gestures—focusing on proving their own innocence rather than demanding real competence and accountability.",
+                "zh": "民权时代之后，极度害怕被贴“种族歧视”标签的精英机构用象征性表态取代了道德勇气——重心变成自证清白，而非坚持真实能力与责任。"
+              },
+              "stat": { "en": "Shelby Steele: Guilt buys elite comfort, not real upward mobility", "zh": "谢尔比·斯蒂尔：负罪感买的是精英心理安慰，绝非弱势群体真进步" }
+            },
+            {
+              "num": "02",
+              "title": { "en": "Opening the Floodgate: 'Allow Race to Be Used' (1969–1979)", "zh": "第二阶段：撕开缺口——“允许将种族作为考量因素”(1969–1979)" },
+              "desc": {
+                "en": "Once the 1969 Philadelphia Plan, 1971 Griggs, 1978 Bakke ('diversity plus factor'), and 1979 Weber ('voluntary private preferences') cracked the colorblind wall, race-conscious sorting rapidly jumped from contracting to campuses to corporate HR.",
+                "zh": "1969 费城计划、1971 Griggs、1978 Bakke（多元化加分项）与 1979 Weber（私企自愿优待）相继在色盲高墙上打开缺口后，按肤色排序迅速从合同蔓延到高校与全美职场。"
+              },
+              "stat": { "en": "4 narrow exceptions expanded into nearly every major U.S. sector", "zh": "4 个所谓“有限例外”迅速蔓延至美国几乎所有核心行业" }
+            },
+            {
+              "num": "03",
+              "title": { "en": "Bureaucratic Enforcement Without Congress (1984–2016)", "zh": "第三阶段：官僚越权——靠指导信与撤资威胁绕开国会 (1984–2016)" },
+              "desc": {
+                "en": "Shielded by Chevron deference (1984), agencies like OCR, DOJ, EEOC, and HUD used 'Dear Colleague' guidance and grant threats to weaken K–12 discipline, restrict background checks, and enforce outcome benchmarks.",
+                "zh": "在 1984 年雪佛龙尊让护航下，教育部 OCR、司法部、EEOC 与 HUD 借“致同僚信”和断供威胁弱化校园纪律、限制案底审查、强推族群结果指标。"
+              },
+              "stat": { "en": "Details rewritten by agency memos without a single vote in Congress", "zh": "执行细节被一纸部委备忘录改写，国会甚至从未投票" }
+            },
+            {
+              "num": "04",
+              "title": { "en": "Peak Contradiction: Selective Quotas & Zero-Sum Resentment", "zh": "第四阶段：彻底自相矛盾——选择性配额与社会撕裂" },
+              "desc": {
+                "en": "Demanding racial proportionality in elite colleges, corporate boards, and COVID relief grants (2021 ARPA)—while never applying quotas symmetrically to prisons, welfare shares, or trades—exposed the logical collapse and fueled public backlash.",
+                "zh": "只在名校、董事会与 2021 年疫情救济款里按种族排队，却绝不在监狱支出、福利占比或高危行业实行同等配额——彻底暴露了逻辑双标，引爆全社会强烈反弹。"
+              },
+              "stat": { "en": "Zero-sum group sorting broke merit trust and harmed disadvantaged youth too", "zh": "零和族群排序既毁掉择优互信，也让弱势青年被困在低标准泥潭" }
+            }
+          ]
+        },
+        {
+          "id": "colorblind_restoration",
+          "tone": "emerald",
+          "label": {
+            "en": "🏛️ The Constitutional Comeback: Restoring Colorblind Law (1995–2026)",
+            "zh": "🏛️ 稳固宪法的反击：色盲法治如何一步步收复失地 (1995–2026)"
+          },
+          "bannerBadge": {
+            "en": "CONSTITUTIONAL SELF-CORRECTION // ADARAND (1995) → PARENTS INVOLVED (2007) → SFFA (2023) → LOPER BRIGHT (2024)",
+            "zh": "宪法自我纠偏四步里程碑 // Adarand(1995) → Parents Involved(2007) → SFFA(2023) → Loper Bright(2024)"
+          },
+          "summary": {
+            "en": "Precisely because the U.S. Constitution's text and Equal Protection core remained rock-solid, federal courts and recent executive actions have systematically dismantled the sub-constitutional exceptions one by one.",
+            "zh": "正因为美国宪法文本与平等保护根基始终稳固如磐，联邦最高法院与近年法治纠偏正在把过去 60 年堆叠起来的次级例外一层层精准拆除。"
+          },
+          "steps": [
+            {
+              "num": "01",
+              "title": { "en": "Strict Scrutiny Everywhere (1995–2007)", "zh": "第一役：确立全领域最严格审查 (1995–2007)" },
+              "desc": {
+                "en": "Adarand (1995) subjected all federal racial rules to strict scrutiny (overruling Metro Broadcasting); Johnson v. California (2005) held even prison sorting faces strict scrutiny; Parents Involved (2007) struck down K–12 racial assignments.",
+                "zh": "Adarand(1995) 把所有联邦种族规则纳入最严格审查并推翻广播牌照特权；Johnson(2005) 明确连监狱按种族分房都不得豁免；Parents Involved(2007) 叫停中小学按种族派位。"
+              },
+              "stat": { "en": "Roberts (2007): 'The way to stop discrimination on race is to stop'", "zh": "罗伯茨首席大法官(2007)：“停止种族歧视的唯一办法就是停止按种族歧视”" }
+            },
+            {
+              "num": "02",
+              "title": { "en": "Ending Race Preferences in Colleges & Relief Grants (2021–2023)", "zh": "第二役：终结高校与联邦补助中的种族优待 (2021–2023)" },
+              "desc": {
+                "en": "Vitolo v. Guzman (2021) struck down ARPA race-prioritized restaurant grants; SFFA v. Harvard (2023) effectively ended Grutter-era college racial preferences; Ultima (2023) enjoined SBA 8(a)'s automatic racial disadvantage presumption.",
+                "zh": "Vitolo(2021) 推翻疫情餐厅补助的种族优先队列；SFFA(2023) 实质终结高校种族倾斜录取；Ultima(2023) 叫停 SBA 8(a) 合同按肤色自动推定弱势。"
+              },
+              "stat": { "en": "Equal Protection reasserted across campuses, SBA & federal relief", "zh": "宪法平等保护在高校、小微企业合同与联邦救济领域全面收复失地" }
+            },
+            {
+              "num": "03",
+              "title": { "en": "Ending 40 Years of Agency Rule (Loper Bright, 2024)", "zh": "第三役：终结 40 年行政官僚释法霸权 (Loper Bright, 2024)" },
+              "desc": {
+                "en": "By overturning Chevron deference (1984), the Supreme Court stripped unelected bureaucracies of the power to stretch ambiguous statutes into sweeping social-engineering mandates without Congress.",
+                "zh": "推翻 1984 年雪佛龙尊让判例后，非民选官僚机构再也不能趁法条模糊私自扩张权力、绕开国会强推社会工程指标。"
+              },
+              "stat": { "en": "Restored Article I (Congress legislates) & Article III (courts interpret)", "zh": "重申宪法第一条（国会立法）与第三条（独立法院释法）的三权分立底线" }
+            },
+            {
+              "num": "04",
+              "title": { "en": "Rescinding E.O. 11246 & 2014 OCR Guidance (2025–2026)", "zh": "第四役：撤销 60 年行政令规章与校园施压信 (2025–2026)" },
+              "desc": {
+                "en": "E.O. 14173 revoked 1965 E.O. 11246's contractor affirmative-action machinery, the 2014 K–12 school-discipline pressure letter was rescinded, and SBA formally eliminated individual racial presumptions in 2026—clearing the runway back to colorblind law.",
+                "zh": "E.O. 14173 撤销 1965 年 E.O. 11246 承包商平权指标体系，2014 年中小学校纪施压信被废止，SBA 于 2026 年正式取消个人种族推定——为回归色盲法治扫清通道。"
+              },
+              "stat": { "en": "The Constitution's colorblind anchor held—and is winning back the details", "zh": "美国宪法的色盲之锚从未动摇，正在把执行细节一步步夺回" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "slogan-auditor",
+      "badge": {
+        "en": "LEGAL & MORAL REALITY CHECK // 5 CORE CONTRADICTIONS EXPOSED",
+        "zh": "法理与逻辑自洽核验 // 5 大核心矛盾彻底拆穿"
+      },
+      "title": {
+        "en": "Click Any of the 5 Claims Below to See Why 'Allowing Race to Be Used' & 'White Guilt' Collide With Colorblind Law",
+        "zh": "点击下方 5 大常见话术，看清“允许按种族区别对待”与“白人负罪感”如何自相矛盾并撞上宪法底线"
+      },
+      "items": [
+        {
+          "id": "constitution_still_solid",
+          "icon": "📜",
+          "tab": {
+            "en": "1. \"The Constitution Allows Outcome Quotas\"",
+            "zh": "1. “宪法本来就要求看族群比例”"
+          },
+          "clause": {
+            "en": "Constitutional Fact: Washington v. Davis (1976) Kept the 14th Amendment Strictly Intent-Based",
+            "zh": "宪法铁证：Washington v. Davis(1976) 明确宪法只禁歧视意图，不认统计比例定罪"
+          },
+          "lie": {
+            "en": "Common Misconception: \"If race-based preferences and disparity rules are everywhere, the U.S. Constitution itself must have changed to require them.\"",
+            "zh": "常见误解：“既然大学、职场和政府都在搞按族群看比例，那一定是美国宪法本身出了问题或已经改了。”"
+          },
+          "truth": {
+            "en": "Constitutional Reality: The Constitution stayed rock-solid. In Washington v. Davis (1976), the Supreme Court explicitly rejected reading 'disparate impact' into the Constitution, holding that Equal Protection requires proof of discriminatory intent. Everything that felt like overriding the law happened in SUB-CONSTITUTIONAL layers: executive orders (E.O. 11246), statutory rulings (Griggs 1971, Weber 1979), one lone swing vote (Bakke 1978), and agency guidance under Chevron (1984).",
+            "zh": "宪法真相：美国宪法本身从未动摇！最高法院在 Washington v. Davis（1976）中明确拒绝把“差异影响”写进宪法，裁定违宪必须证明歧视意图。真正让人觉得“政治正确压倒法律”的，全部发生在宪法之下的次级层级：行政令（E.O. 11246）、成文法判例（Griggs 1971、Weber 1979）、一票摇摆例外（Bakke 1978）与雪佛龙护航下的部委指导信。"
+          },
+          "nums": {
+            "en": [
+              "Washington v. Davis (1976): Upheld D.C. police verbal exam ('Test 21') despite unequal group pass rates because there was zero discriminatory intent.",
+              "Justice Harlan (Plessy dissent, 1896) & Chief Justice Roberts (Parents Involved, 2007; SFFA, 2023): Equal Protection protects individual persons, not racial blocs."
+            ],
+            "zh": [
+              "Washington v. Davis（1976）：尽管华盛顿警局语言测试各族群通过率不同，但因毫无歧视意图，最高法院裁定完全合宪。",
+              "哈兰大法官（1896 经典异议）与罗伯茨首席大法官（2007、2023）：平等保护保护的是每一个独立个人，而不是按肤色划出的群体块。"
+            ]
+          },
+          "sourceIds": [
+            "scotus_washington_v_davis_1976",
+            "scotus_parents_involved_2007",
+            "u_s_constitution_equal_protection_clause"
+          ]
+        },
+        {
+          "id": "selective_quota_contradiction",
+          "icon": "⚖️",
+          "tab": {
+            "en": "2. \"Proportionality Is Neutral Fairness\"",
+            "zh": "2. “按种族配额是公平正义”"
+          },
+          "clause": {
+            "en": "Logical Test: Why Demand Racial Ratios in Colleges & Contracts—Never in Prison Budgets or Welfare?",
+            "zh": "逻辑照妖镜：既然相信按种族配额公平，为何只在名校与合同搞，却从不在监狱经费或福利里搞？"
+          },
+          "lie": {
+            "en": "Equity Slogan: \"True fairness means every institution must mirror population demographics—any statistical gap proves unfairness.\"",
+            "zh": "所谓公平口号：“真正的公平就是所有机构都必须匹配人口种族比例——只要比例不一致就是不公。”"
+          },
+          "truth": {
+            "en": "The Consistency Exposure: If racial proportionality were truly a neutral universal law, it would apply symmetrically everywhere—including prison budgets, welfare spending shares, pro sports rosters, and dangerous trades. In practice, it is demanded selectively in prestigious seats and contracts (or to relax discipline/prosecution), proving it is ideological patronage rather than a consistent principle. Only COLORBLIND INDIVIDUAL LAW (same rules for merit, need, and conduct) stays logically consistent in every arena.",
+            "zh": "逻辑彻底现形：如果按人口比例配额真是普遍公平法则，那就该在监狱经费、福利占比、职业体育和高危行业一视同仁地搞配额。现实却是它只被选择性地用在名校、董事会和联邦合同（以及放松纪律与执法）上——证明它根本不是中立原则，而是赤裸裸的政治倾斜。唯有色盲的个人法治（择优、救急、守法全按同一把尺子）才能在一切领域逻辑自洽。"
+          },
+          "nums": {
+            "en": [
+              "Thomas Sowell (Discrimination and Disparities): Across global history, no two demographic groups have ever shown identical statistical distributions across all fields even with zero discrimination.",
+              "Colorblind law passes the symmetry test: evaluate individual merit for admissions/jobs, individual need for safety nets, and individual conduct for justice."
+            ],
+            "zh": [
+              "托马斯·索维尔《歧视与差异》：纵观人类历史，即便在零歧视环境下，任何两个群体在各个行业也不可能天然呈现完全一致的统计分布。",
+              "色盲法治通过全部对称检验：录取招聘看个人实力、救济看个人真实困难、司法看个人具体行为，毫无双标。"
+            ]
+          },
+          "sourceIds": [
+            "hoover_sowell_discrimination_disparities",
+            "scotus_sffa_v_harvard_2023"
+          ]
+        },
+        {
+          "id": "plus_factor_creep",
+          "icon": "🚪",
+          "tab": {
+            "en": "3. \"One Small Exception Won't Spread\"",
+            "zh": "3. “只开一个小口子不会失控”"
+          },
+          "clause": {
+            "en": "Historical Proof: Once Law Allows Race to Be Used Anywhere, It Spreads Everywhere",
+            "zh": "历史铁证：法律只要在一处放行“按种族优待”，就会迅速蔓延到全社会"
+          },
+          "lie": {
+            "en": "1978 Assurance: \"Allowing race as just one subtle 'plus factor' in college admissions will stay small, temporary, and strictly contained.\"",
+            "zh": "1978 年的承诺：“只在大学录取里把种族当成一个温和、临时的‘加分项’，绝不会演变成配额或蔓延到别处。”"
+          },
+          "truth": {
+            "en": "50-Year Expansion Record: Once the colorblind boundary broke, 'allowing race to be used' spread across nearly every American institution: federal contracting (1969 Philadelphia Plan & SBA 8(a)), universities (1978 Bakke → 2003 Grutter), private corporate workplaces (1979 Weber), FCC broadcast licenses (1990 Metro Broadcasting), K–12 student assignments (struck down in 2007), and even 2021 COVID restaurant relief grants (struck down in Vitolo v. Guzman).",
+            "zh": "五十年蔓延铁证：色盲底线一旦破口，“允许按种族区别对待”便像野火一样席卷全美——从联邦合同（1969 费城计划与 SBA 8(a)）、高校（1978 Bakke → 2003 Grutter）、私营企业（1979 Weber）、联邦广播执照（1990 Metro Broadcasting）、中小学派位（2007 被叫停），一路烧到 2021 年疫情餐厅救济款（Vitolo 案被叫停）。"
+          },
+          "nums": {
+            "en": [
+              "Justice O'Connor (Grutter, 2003) expected racial preferences to end within 25 years; 20 years later in SFFA (2023), Harvard and UNC admitted their race-based programs still had no end date.",
+              "Every expansion relied on borrowing the previous sector's exception ('if colleges can do it for diversity, why not FCC licenses, corporate HR, or COVID relief?')."
+            ],
+            "zh": [
+              "奥康纳大法官 2003 年预期种族倾斜 25 年内退场；20 年后在 2023 SFFA 庭审上，哈佛与北卡坦承其种族录取机制依然毫无终止日期。",
+              "每一次扩张都在照搬上一个行业的先例（“既然大学能以多元化名义按肤色加分，广播执照、私企 HR 和疫情救济凭什么不行？”）。"
+            ]
+          },
+          "sourceIds": [
+            "scotus_bakke_1978",
+            "scotus_weber_1979",
+            "scotus_sffa_v_harvard_2023"
+          ]
+        },
+        {
+          "id": "white_guilt_not_help",
+          "icon": "🎭",
+          "tab": {
+            "en": "4. \"White Guilt Helps the Disadvantaged\"",
+            "zh": "4. “白人负罪感是在帮弱势群体”"
+          },
+          "clause": {
+            "en": "Shelby Steele's Warning: Guilt-Driven Symbolism Serves Elite Innocence While Harming Struggling Families",
+            "zh": "谢尔比·斯蒂尔警示：负罪感驱动的象征政治只替精英赎罪，却害惨了底层家庭"
+          },
+          "lie": {
+            "en": "Moral Framing: \"Lowering standards, waiving discipline, and handing out race-conscious favors are proof of deep compassion for historically disadvantaged groups.\"",
+            "zh": "道德包装：“降低学业与纪律标准、给特殊照顾与无条件撒钱，是对历史弱势群体最深沉的同情与补偿。”"
+          },
+          "truth": {
+            "en": "Steele's Diagnosis: In White Guilt (2006), Hoover scholar Shelby Steele explains that white guilt is fundamentally SELF-CENTERED—it cares about redeeming white/elite institutions from the stigma of racism, not about actually building skills, discipline, or self-reliance in struggling neighborhoods. Lowering bars and banning honest criticism leaves disadvantaged youth with worthless diplomas, trapped in dependency while elites pat themselves on the back.",
+            "zh": "斯蒂尔的犀利诊断：胡佛研究所黑人学者谢尔比·斯蒂尔在《白人负罪感》（2006）中一针见血指出，白人负罪感本质上是“以自我为中心”的——它只在乎帮精英和机构洗脱歧视污名，根本不在乎底层孩子到底有没有学到真本事。降标准、废校纪、禁批评的结果，是精英们自我感动着拿到道德赎罪券，而底层年轻人却拿着空头文凭被困在依赖陷阱里。"
+          },
+          "nums": {
+            "en": [
+              "60 years after 1965, big-city K–12 schools under zero-discipline/guilt policies spend $28k–$38k/student while leaving <25% proficient in math and reading (NAEP).",
+              "Genuine help—strict schooling, vocational trades, family neutrality, and the Brookings Success Sequence—achieves 97%–98% poverty escape across all races."
+            ],
+            "zh": [
+              "1965 年至今 60 年，推行去纪律、低标准“赎罪教育”的大城市公校生均狂烧 $2.8万–$3.8万，读写数学达标率却不足 25%（NAEP）。",
+              "真正帮人的路——严格教育、技工手艺、婚姻中性与成功序列——在所有族裔中都能实现 97%–98% 脱贫。"
+            ]
+          },
+          "sourceIds": [
+            "hoover_steele_white_guilt",
+            "naep_national_report_card_math_reading",
+            "brookings_success_sequence"
+          ]
+        },
+        {
+          "id": "even_prisons_strict_scrutiny",
+          "icon": "🔒",
+          "tab": {
+            "en": "5. \"Even Prisons Get a Carve-Out?\"",
+            "zh": "5. “难道连监狱都能豁免平等保护？”"
+          },
+          "clause": {
+            "en": "Supreme Court Rule: Johnson v. California (2005) Applied Strict Scrutiny Even Inside Prison Cellblocks",
+            "zh": "最高法院铁律：Johnson v. California(2005) 明确连监狱按种族分房都必须过最严格审查"
+          },
+          "lie": {
+            "en": "Cynical Assumption: \"Government can carve out racial sorting rules whenever administrators claim it's 'practical'—whether in campuses, contracts, or prisons.\"",
+            "zh": "官僚借口：“只要管理者声称出于‘现实需要’，政府随时可以按种族划线分类——不管是大学、合同还是监狱。”"
+          },
+          "truth": {
+            "en": "Equal Protection Has No Easy Carve-Outs: In Johnson v. California (2005), California prisons defended automatically sorting incoming inmates into cells strictly by race for 60 days as a gang-safety measure. The Supreme Court refused to exempt prisons from Equal Protection, holding that EVERY government racial classification—even inside a prison—triggers strict scrutiny. That same constitutional rigor is what later tore down K–12 racial assignments (2007), college racial preferences (2023), and SBA racial presumptions (2023).",
+            "zh": "平等保护绝无廉价豁免：在 Johnson v. California（2005）案中，加州监狱辩称把新入狱囚犯按种族隔离分房 60 天是为了防帮派斗殴。最高法院断然拒绝给监狱开绿灯，裁定政府的一切种族分类——哪怕在监狱高墙之内——都必须接受宪法最严格审查。正是这套毫不退让的宪法铁律，最终一路拆除了中小学种族派位（2007）、高校种族优待（2023）与 SBA 种族推定（2023）。"
+          },
+          "nums": {
+            "en": [
+              "Johnson v. California (2005): Rejected lenient deference for prison racial sorting; California subsequently settled and ended automatic race-based reception cell assignments.",
+              "Combined with Adarand (1995), Parents Involved (2007), and SFFA (2023), SCOTUS reaffirmed that strict scrutiny applies to every government use of race—no exceptions."
+            ],
+            "zh": [
+              "Johnson v. California（2005）：最高法院拒绝给监狱按种族分房开宽松审查后门，加州随后和解并停止自动按肤色分配收押牢房。",
+              "与 Adarand(1995)、Parents Involved(2007) 及 SFFA(2023) 一脉相承，最高法院反复重申：任何政府按种族区别对待都必须直面最严格违宪审查。"
+            ]
+          },
+          "sourceIds": [
+            "scotus_parents_involved_2007",
+            "scotus_adarand_v_pena_1995",
+            "u_s_constitution_14th_amendment"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "badge": {
+        "en": "WHITE GUILT & COLORBLIND LAW AUDIT // 5-QUESTION REVIEW",
+        "zh": "白人负罪感与色盲宪法核验 // 5 题自检"
+      },
+      "title": {
+        "en": "Can You Trace When, Where & How Sub-Constitutional Rules Overrode Colorblind Law?",
+        "zh": "你能精准指出“允许按种族区别对待”何时、何地、如何借由负罪感绕开稳固宪法吗？"
+      },
+      "restartLabel": {
+        "en": "Restart Legal Quiz",
+        "zh": "重新法理自检"
+      },
+      "completeSummary": {
+        "en": "You've mapped the exact constitutional line: the U.S. Constitution stayed colorblind (Washington v. Davis, 1976), while executive orders, Bakke/Weber/Griggs exceptions, Chevron-shielded agency memos, and Shelby Steele's 'White Guilt' overrode equal treatment in the details—and SFFA (2023), Loper Bright (2024), and the 2025–2026 rescissions are restoring equal individual law.",
+        "zh": "你已精准打通整条宪法与法理脉络：美国宪法本身始终色盲稳固（Washington v. Davis，1976），真正架空平等保护的是行政令、Bakke/Weber/Griggs 例外、雪佛龙护航下的部委指导信以及谢尔比·斯蒂尔揭示的“白人负罪感”——而 SFFA(2023)、Loper Bright(2024) 与 2025–2026 规章撤销正在把色盲个人法治一步步夺回。"
+      },
+      "items": [
+        {
+          "question": {
+            "en": "1. Which 1976 Supreme Court ruling proved that the U.S. Constitution itself stayed solid—requiring proof of discriminatory INTENT rather than mere statistical disparity?",
+            "zh": "1. 哪一项 1976 年最高法院判例明确证明：美国宪法本身依然稳固，违宪必须证明“歧视意图”，而非仅凭统计比例不同？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Washington v. Davis (1976)—holding that facially neutral laws with unequal group outcomes do not violate the Constitution without discriminatory purpose",
+                "zh": "Washington v. Davis（1976）——裁定表面中性的法律即便各族群通过率不同，只要没有歧视意图就不违宪"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "The Constitution was amended in 1976 to require equal racial percentages in every job and school",
+                "zh": "美国在 1976 年修宪要求每个岗位和学校都必须按种族人口比例分配"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Exact! Washington v. Davis kept the Constitution anchored in discriminatory intent, proving the outcome-based drift happened in sub-constitutional statutes, executive orders, and agency memos.",
+            "zh": "✅ 精准！Washington v. Davis 守住了宪法“看意图”的根基，证明后来泛滥的“看比例”全部发生在次级成文法、行政令与部委指导信层面。"
+          }
+        },
+        {
+          "question": {
+            "en": "2. How did 'allowing race to be used' expand from federal contracting into universities and private workplaces during 1969–1979?",
+            "zh": "2. 1969–1979 年间，“允许按种族区别对待”是如何从联邦合同一步步扩散到高校和私营企业的？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Through a chain of sub-constitutional openings: the 1969 Philadelphia Plan (contractors), 1971 Griggs (disparate impact), 1978 Bakke (Justice Powell's lone 'diversity' vote for colleges), and 1979 Weber (voluntary private-sector racial plans)",
+                "zh": "通过一连串次级缺口层层扩散：1969 费城计划（承包商）、1971 Griggs（差异影响）、1978 Bakke（鲍威尔孤票放行高校多元化）与 1979 Weber（私企自愿种族优待）"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Congress repealed the 14th Amendment in 1978",
+                "zh": "国会在 1978 年废除了宪法第 14 修正案"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Bullseye! Every 'narrow temporary exception' became the precedent for the next sector—until race-conscious sorting touched contracting, higher ed, corporate HR, licensing, and relief grants.",
+            "zh": "✅ 命中要害！每一个所谓“有限临时例外”都成了下一个行业照搬的先例，一路扩散到合同、大学、私企、牌照与救济款。"
+          }
+        },
+        {
+          "question": {
+            "en": "3. According to Hoover Institution scholar Shelby Steele in White Guilt (2006), what is the core flaw of guilt-driven symbolic policies?",
+            "zh": "3. 根据胡佛研究所学者谢尔比·斯蒂尔在《白人负罪感》（2006）中的剖析，负罪感驱动的象征性政策最核心的弊端是什么？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "They prioritize buying moral absolution for elites and institutions over actually building skills, discipline, and equal standards—harming BOTH merit-based citizens and disadvantaged communities",
+                "zh": "它们把帮精英和机构买“道德赎罪券”放在首位，而非真正帮弱势群体建立技能、自律与平等标准——最终既伤害择优公民，也害惨弱势社区"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Lowering academic and behavioral standards automatically eliminates poverty and builds self-respect",
+                "zh": "降低学业与行为标准会自动消除贫困并建立自尊"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Spot on! Steele showed that guilt-driven concessions are self-centered moral theater—true respect restores colorblind standards, personal responsibility, and high expectations for everyone.",
+            "zh": "✅ 一针见血！斯蒂尔揭示负罪感让步本质上是精英的自我安慰——真正的尊重是恢复色盲标准、个人责任与对所有人的高预期。"
+          }
+        },
+        {
+          "question": {
+            "en": "4. How did federal agencies like OCR, EEOC, and HUD override local school discipline and hiring practices in the 2010s without new votes in Congress?",
+            "zh": "4. 2010 年代，教育部 OCR、EEOC 与 HUD 等联邦机构是如何在国会未立新法的情况下，改变全美地方校园纪律与雇主招聘规则的？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "By issuing 'Dear Colleague' guidance letters backed by federal grant-cutoff threats under 40 years of Chevron agency deference—until Loper Bright (2024) overturned Chevron",
+                "zh": "借延续 40 年的雪佛龙尊让原则，发出以砍掉联邦拨款为威胁的“致同僚指导信”——直到 2024 年 Loper Bright 判例正式推翻雪佛龙尊让"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "By winning a 38-state constitutional convention",
+                "zh": "通过召开 38 州修宪大会正式写入宪法"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Verified! Loper Bright (2024) and the 2025 rescission of the 2014 OCR school-discipline letter directly targeted this 'governance by guidance memo' loophole.",
+            "zh": "✅ 核验无误！2024 年 Loper Bright 判例与 2025 年撤销 2014 年校园纪律施压信，正是直击这种“靠指导信治国”的越权漏洞。"
+          }
+        },
+        {
+          "question": {
+            "en": "5. Why does the selective demand for racial quotas (in elite colleges and contracts, never symmetrically in prison spending or welfare shares) highlight the strength of colorblind law?",
+            "zh": "5. 为什么只在名校和联邦合同高喊按种族配额、却从不在监狱经费或福利占比实行对称配额，恰恰反衬出色盲法治的力量？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Because selective group quotas contradict themselves, whereas colorblind individual law—judging merit, need, and conduct by one equal rule—stays 100% consistent across every institution",
+                "zh": "因为选择性族群配额逻辑自相矛盾，而色盲的个人法治——择优、救急与守法一律按个人统一标准——在所有领域都 100% 逻辑自洽"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Because the Supreme Court held in Parents Involved (2007) and SFFA (2023) that group quotas are superior to individual rights",
+                "zh": "因为最高法院在 2007 年和 2023 年裁定群体配额优于个人权利"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Complete mastery! As Chief Justice Roberts wrote in Parents Involved (2007), 'The way to stop discrimination on the basis of race is to stop discriminating on the basis of race.'",
+            "zh": "✅ 彻底掌握！正如罗伯茨首席大法官在 2007 年判词中所写：“停止按种族歧视的唯一办法，就是停止按种族歧视。”"
+          }
+        }
+      ]
+    },
+    {
+      "type": "causal-bridge",
+      "targetReportId": "fair-share-unconstitutional",
+      "accent": "red",
+      "badge": {
+        "en": "FINAL LAYER · FOLLOW THE MONEY BEHIND THE GUILT & THE SHIELD",
+        "zh": "终极压轴 · 撕开负罪感与政治正确外衣，钱到底流进了谁的口袋？"
+      },
+      "headline": {
+        "en": "Exposing Who Actually Profits From \"Fair Share\", White Guilt & This $1.2T+/Yr System!",
+        "zh": "扒皮整套系统的设计与终极受益人：谁在借着“负罪感”与“公平份额”每年狂吞 $1.2万亿+？"
+      },
+      "desc": {
+        "en": "Now that you see how colorblind law was bypassed in the details, trace the final ledger: the 6 institutional beneficiary groups and bipartisan Iron Triangles pocketing $1.2T+/yr while using both guilt and struggling citizens purely as tools:",
+        "zh": "看清色盲宪法如何在细节中被绕开之后，直击最后一本总账——曝光真正收割每年 $1.2万亿+ 的 6 大终极受益集团与华盛顿跨党派铁三角："
+      },
+      "ctaLabel": {
+        "en": "Inspect Who Actually Pockets the $1.2T+/Yr (6 Beneficiaries & Iron Triangles)",
+        "zh": "直击终极总账：扒皮收割 $1.2万亿+/年的 6 大幕后受益人"
+      }
+    }
+  ],
+  "shareCard": {
+    "title": {
+      "en": "White Guilt & Colorblind Law (1965–2026): How Details Overrode Equal Protection",
+      "zh": "“白人负罪感”与色盲宪法 (1965–2026)：执行细节如何绕开平等保护"
+    },
+    "bullets": [
+      {
+        "label": { "en": "The Constitution Stayed Solid (Washington v. Davis, 1976)", "zh": "宪法本身始终稳固 (Washington v. Davis, 1976)" },
+        "text": {
+          "en": "The 14th Amendment requires proof of discriminatory intent—not equal group ratios. The override happened beneath it via E.O. 11246, Griggs (1971), Bakke (1978), Weber (1979), and Chevron-era agency memos.",
+          "zh": "宪法第 14 修正案始终要求证明歧视意图而非强求比例相等；真正绕开它的是 E.O. 11246、Griggs、Bakke、Weber 与雪佛龙时期的部委指导信。"
+        }
+      },
+      {
+        "label": { "en": "Shelby Steele's 'White Guilt' & Selective Quotas", "zh": "谢尔比·斯蒂尔《白人负罪感》与选择性配额双标" },
+        "text": {
+          "en": "Guilt-driven elites traded colorblind standards for symbolic absolution—demanding racial ratios in colleges and contracts (never prisons or welfare), harming both merit and disadvantaged youth.",
+          "zh": "负罪感驱使精英拿色盲标准换取自证清白——只在名校与合同搞配额（绝不在监狱或福利搞），两头伤害择优公民与弱势青年。"
+        }
+      },
+      {
+        "label": { "en": "Constitutional Comeback (2023–2026)", "zh": "宪法强势反击回归 (2023–2026)" },
+        "text": {
+          "en": "SFFA v. Harvard (2023), Ultima (2023), Loper Bright (2024), and the 2025–2026 E.O. 11246 & OCR rescissions are systematically restoring colorblind individual Equal Protection.",
+          "zh": "SFFA(2023)、Ultima(2023)、Loper Bright(2024) 与 2025–2026 撤销 E.O. 11246 及校园施压信，正在把色盲个人法治一步步夺回。"
+        }
+      }
+    ]
+  }
+}

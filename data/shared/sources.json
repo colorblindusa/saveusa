@@ -434,5 +434,41 @@
   "brookings_prime_age_lfp": {
     "label": "Brookings Institution — Prime-Age Labor Force Participation Trends (1960–2025)",
     "url": "https://www.brookings.edu/articles/seven-economic-facts-about-prime-age-labor-force-participation/"
+  },
+  "hoover_steele_white_guilt": {
+    "label": "Hoover Institution — Shelby Steele, White Guilt: How Blacks and Whites Together Destroyed the Promise of the Civil Rights Era (2006)",
+    "url": "https://www.hoover.org/research/white-guilt-how-blacks-and-whites-together-destroyed-promise-civil-rights-era"
+  },
+  "scotus_griggs_v_duke_power_1971": {
+    "label": "U.S. Supreme Court — Griggs v. Duke Power Co., 401 U.S. 424 (1971) (Title VII Disparate Impact)",
+    "url": "https://supreme.justia.com/cases/federal/us/401/424/"
+  },
+  "scotus_washington_v_davis_1976": {
+    "label": "U.S. Supreme Court — Washington v. Davis, 426 U.S. 229 (1976) (Constitutional Intent Standard)",
+    "url": "https://supreme.justia.com/cases/federal/us/426/229/"
+  },
+  "scotus_bakke_1978": {
+    "label": "U.S. Supreme Court — Regents of the Univ. of California v. Bakke, 438 U.S. 265 (1978)",
+    "url": "https://supreme.justia.com/cases/federal/us/438/265/"
+  },
+  "scotus_weber_1979": {
+    "label": "U.S. Supreme Court — United Steelworkers v. Weber, 443 U.S. 193 (1979) (Title VII Private Preferences)",
+    "url": "https://www.oyez.org/cases/1978/78-432"
+  },
+  "scotus_adarand_v_pena_1995": {
+    "label": "U.S. Supreme Court — Adarand Constructors, Inc. v. Pena, 515 U.S. 200 (1995) (Federal Strict Scrutiny)",
+    "url": "https://www.law.cornell.edu/supct/html/93-1841.ZS.html"
+  },
+  "scotus_parents_involved_2007": {
+    "label": "U.S. Supreme Court — Parents Involved in Community Schools v. Seattle School Dist. No. 1, 551 U.S. 701 (2007)",
+    "url": "https://supreme.justia.com/cases/federal/us/551/701/"
+  },
+  "scotus_loper_bright_2024": {
+    "label": "U.S. Supreme Court — Loper Bright Enterprises v. Raimondo, 603 U.S. 369 (2024) (End of Chevron Deference)",
+    "url": "https://www.supremecourt.gov/opinions/23pdf/22-451_7m58.pdf"
+  },
+  "ofccp_eo_11246_rescission_2026": {
+    "label": "U.S. Dept. of Labor (OFCCP) — Rescission of Executive Order 11246 Implementing Regulations",
+    "url": "https://www.regulations.gov/document/OFCCP_FRDOC_0001-0092"
   }
 }

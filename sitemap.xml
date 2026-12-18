@@ -51,6 +51,11 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://colorblindusa.github.io/saveusa/white-guilt-colorblind-constitution/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://colorblindusa.github.io/saveusa/fair-share-unconstitutional/</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.9</priority>
@@ -118,6 +123,11 @@
   <url>
     <loc>https://colorblindusa.github.io/saveusa/data/reports/ideological-shield-disparities.json</loc>
     <lastmod>2026-12-17</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://colorblindusa.github.io/saveusa/data/reports/white-guilt-colorblind-constitution.json</loc>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
   </url>
   <url>

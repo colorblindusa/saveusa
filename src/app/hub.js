@@ -2,6 +2,7 @@ import { loadBaseData, REPO_ROOT_URL } from '../core/loader.js';
 import { getInitialLang, saveLang, t, escapeHtml } from '../core/i18n.js';
 import { getInitialTheme, applyTheme, getAccent } from '../core/theme.js';
 import { renderHeader, renderFooter } from '../components/shell.js';
+import { mountComments } from '../components/comments.js';
 
 export async function mountHub(rootEl) {
   const { registry, ui } = await loadBaseData();
@@ -14,6 +15,29 @@ export async function mountHub(rootEl) {
   };
 
   applyTheme(state.theme, false);
+
+  rootEl.innerHTML = `
+    <div id="header-root" class="sm:sticky sm:top-0 z-40"></div>
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 space-y-8">
+      <div id="hub-content-root" class="space-y-8"></div>
+      <div id="comments-root"></div>
+    </main>
+    <div id="footer-root"></div>
+  `;
+
+  const headerRoot = rootEl.querySelector('#header-root');
+  const contentRoot = rootEl.querySelector('#hub-content-root');
+  const commentsRoot = rootEl.querySelector('#comments-root');
+  const footerRoot = rootEl.querySelector('#footer-root');
+
+  const commentsCtrl = mountComments(commentsRoot, {
+    registry,
+    ui,
+    report: null,
+    term: 'saveusa-hub',
+    lang: state.lang,
+    theme: state.theme
+  });
 
   function render() {
     const { lang } = state;
@@ -50,27 +74,26 @@ export async function mountHub(rootEl) {
       `;
     }).join('');
 
-    rootEl.innerHTML = `
-      ${renderHeader(state, { mode: 'hub' })}
-      <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 space-y-8">
-        <section class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-slate-950 dark:border-t-slate-400 space-y-3.5">
-          <div class="inline-block px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 font-mono text-xs font-bold leading-snug">
-            ${escapeHtml(t(registry.hero.pill, lang))}
-          </div>
-          <h2 class="text-2xl sm:text-3xl font-black text-slate-950 dark:text-white leading-tight max-w-4xl">
-            ${escapeHtml(t(registry.hero.title, lang))}
-          </h2>
-          <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed max-w-3xl">
-            ${escapeHtml(t(registry.hero.sub, lang))}
-          </p>
-        </section>
+    headerRoot.innerHTML = renderHeader(state, { mode: 'hub' });
+    contentRoot.innerHTML = `
+      <section class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-slate-950 dark:border-t-slate-400 space-y-3.5">
+        <div class="inline-block px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 font-mono text-xs font-bold leading-snug">
+          ${escapeHtml(t(registry.hero.pill, lang))}
+        </div>
+        <h2 class="text-2xl sm:text-3xl font-black text-slate-950 dark:text-white leading-tight max-w-4xl">
+          ${escapeHtml(t(registry.hero.title, lang))}
+        </h2>
+        <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed max-w-3xl">
+          ${escapeHtml(t(registry.hero.sub, lang))}
+        </p>
+      </section>
 
-        <section class="grid grid-cols-1 md:grid-cols-2 gap-6" aria-label="Interactive Reports">
-          ${cardsHtml}
-        </section>
-      </main>
-      ${renderFooter(state)}
+      <section class="grid grid-cols-1 md:grid-cols-2 gap-6" aria-label="Interactive Reports">
+        ${cardsHtml}
+      </section>
     `;
+    footerRoot.innerHTML = renderFooter(state);
+    commentsCtrl.update({ lang: state.lang, theme: state.theme });
   }
 
   rootEl.addEventListener('click', (e) => {

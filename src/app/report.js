@@ -2,6 +2,7 @@ import { loadReport } from '../core/loader.js';
 import { getInitialLang, saveLang, t } from '../core/i18n.js';
 import { getInitialTheme, applyTheme } from '../core/theme.js';
 import { renderHeader, renderFooter } from '../components/shell.js';
+import { mountComments } from '../components/comments.js';
 import { renderHero } from '../components/hero.js';
 import { renderPipelineTabs } from '../components/pipeline-tabs.js';
 import { renderCausalBridge } from '../components/causal-bridge.js';
@@ -59,6 +60,31 @@ export async function mountReport(rootEl, reportId) {
 
   applyTheme(state.theme, false);
 
+  rootEl.innerHTML = `
+    <div id="header-root" class="sm:sticky sm:top-0 z-40"></div>
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
+      <div id="sections-root" class="space-y-6"></div>
+      <div id="comments-root"></div>
+    </main>
+    <div id="footer-root"></div>
+    <div id="modal-root"></div>
+  `;
+
+  const headerRoot = rootEl.querySelector('#header-root');
+  const sectionsRoot = rootEl.querySelector('#sections-root');
+  const commentsRoot = rootEl.querySelector('#comments-root');
+  const footerRoot = rootEl.querySelector('#footer-root');
+  const modalRoot = rootEl.querySelector('#modal-root');
+
+  const commentsCtrl = mountComments(commentsRoot, {
+    registry,
+    ui,
+    report,
+    term: report.id,
+    lang: state.lang,
+    theme: state.theme
+  });
+
   function renderAll() {
     document.documentElement.lang = state.lang === 'zh' ? 'zh-CN' : 'en';
     document.title = t(report.title, state.lang);
@@ -67,14 +93,11 @@ export async function mountReport(rootEl, reportId) {
       .map((sec, idx) => `<div data-section-wrapper="${idx}" class="space-y-6">${renderSection(sec, idx, state)}</div>`)
       .join('');
 
-    rootEl.innerHTML = `
-      ${renderHeader(state, { mode: 'report' })}
-      <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
-        ${sectionsHtml}
-      </main>
-      ${renderFooter(state)}
-      <div id="modal-root">${renderModals(state)}</div>
-    `;
+    headerRoot.innerHTML = renderHeader(state, { mode: 'report' });
+    sectionsRoot.innerHTML = sectionsHtml;
+    footerRoot.innerHTML = renderFooter(state);
+    modalRoot.innerHTML = renderModals(state);
+    commentsCtrl.update({ lang: state.lang, theme: state.theme });
   }
 
   function rerenderSection(secIdx, restoreFocusSelector = null) {

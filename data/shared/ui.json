@@ -83,6 +83,24 @@
     "en": "Data-driven static web app · Zero tracking · Bilingual EN/ZH · Light / Dark",
     "zh": "纯静态数据驱动架构 · 零追踪 · 中英双语 · 深浅主题切换"
   },
+  "comments": {
+    "badge": {
+      "en": "READER DISCUSSION · GITHUB DISCUSSIONS",
+      "zh": "读者讨论区 · GITHUB DISCUSSIONS"
+    },
+    "title": {
+      "en": "Comments & Fact-Checks",
+      "zh": "评论、补充与事实核查"
+    },
+    "subtitle": {
+      "en": "Discuss this page, share additional primary sources, or challenge any figure. Sign in with GitHub to comment or react.",
+      "zh": "欢迎就本页内容展开讨论、补充官方原始数据出处或提出质询。使用 GitHub 账号登录后即可发表评论与点赞回应。"
+    },
+    "viewOnGithub": {
+      "en": "All Discussions ↗",
+      "zh": "前往 GitHub 讨论区 ↗"
+    }
+  },
   "roleSim": {
     "grossLabel": {
       "en": "Gross Income",

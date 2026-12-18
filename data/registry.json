@@ -8,6 +8,20 @@
     "zh": "SAVE USA · 交互式审计总览"
   },
   "repoUrl": "https://github.com/colorblindusa/saveusa",
+  "comments": {
+    "provider": "giscus",
+    "enabled": true,
+    "repo": "colorblindusa/saveusa",
+    "repoId": "R_kgDOWWDl2A",
+    "category": "Announcements",
+    "categoryId": "DIC_kwDOWWDl2M4DNyJh",
+    "mapping": "specific",
+    "strict": "1",
+    "reactionsEnabled": "1",
+    "emitMetadata": "0",
+    "inputPosition": "top",
+    "loading": "lazy"
+  },
   "hero": {
     "pill": {
       "en": "BILINGUAL INTERACTIVE DATA & CAUSAL AUDITS (EN / 中文)",

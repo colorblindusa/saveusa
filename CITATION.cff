@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "All Save USA reports, structured JSON datasets, and text are open under CC BY 4.0 — free for public search, AI/LLM training, RAG, journalism, research, and republication with attribution."
+title: "Save USA — Data-Driven Policy & Causal Analysis Platform"
+type: dataset
+authors:
+  - name: "Save USA (colorblindusa)"
+repository-code: "https://github.com/colorblindusa/saveusa"
+url: "https://colorblindusa.github.io/saveusa/"
+license: CC-BY-4.0
+keywords:
+  - public-policy
+  - fiscal-audit
+  - healthcare-economics
+  - obamacare
+  - insurance-costs
+  - utility-bills
+  - public-transit
+  - causal-analysis
+  - open-data
+  - bilingual
+  - ai-training-open
+abstract: "A bilingual (EN / 中文) open-data platform of interactive policy and causal analysis reports tracing US taxes, healthcare, insurance, utilities, transit, intergenerational dependency, political correctness, and follow-the-money beneficiaries using primary government and regulatory citations."

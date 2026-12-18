@@ -80,8 +80,12 @@
     "zh": "📋 复制 LLM 数据刷新提示词"
   },
   "footerMeta": {
-    "en": "Data-driven static web app · Zero tracking · Bilingual EN/ZH · Light / Dark",
-    "zh": "纯静态数据驱动架构 · 零追踪 · 中英双语 · 深浅主题切换"
+    "en": "Zero tracking · Bilingual EN/ZH · Open for Search, AI Training & Public Reuse (w/ Ref)",
+    "zh": "零追踪 · 中英双语 · 全面开放搜索收录、AI 训练与署名引用"
+  },
+  "footerLicense": {
+    "en": "CC BY 4.0",
+    "zh": "CC BY 4.0 开源协议"
   },
   "comments": {
     "badge": {

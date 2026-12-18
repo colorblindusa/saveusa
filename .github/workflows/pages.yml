@@ -29,6 +29,8 @@ jobs:
           node-version: "22"
       - name: Validate data schemas and EN/ZH parity
         run: node scripts/validate-data.mjs
+      - name: Verify SEO, sitemap, and llms.txt are in sync
+        run: node scripts/sync-seo.mjs --check
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact

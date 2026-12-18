@@ -202,6 +202,13 @@ if (registry) {
   }
 }
 
+// 4. Validate required open-access, licensing & crawlability files
+for (const reqFile of ['LICENSE', 'LICENSE-CODE', 'CITATION.cff', 'robots.txt', 'sitemap.xml', 'llms.txt', 'llms-full.txt']) {
+  if (!fs.existsSync(path.join(ROOT, reqFile))) {
+    fail(`Missing required public/SEO/license file: ${reqFile}`);
+  }
+}
+
 if (errors.length > 0) {
   console.error(`\n❌ Data validation failed with ${errors.length} error(s):`);
   for (const e of errors) console.error(`  - ${e}`);

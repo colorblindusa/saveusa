@@ -1,0 +1,802 @@
+#!/usr/bin/env node
+/**
+ * Generates and synchronizes public-search, SEO, Open Graph, JSON-LD, sitemap.xml,
+ * llms.txt, llms-full.txt, and crawler-readable static HTML fallbacks from `data/`.
+ *
+ * Usage:
+ *   node scripts/sync-seo.mjs          # Write / update all generated SEO & AI files
+ *   node scripts/sync-seo.mjs --check  # Fail (exit 1) if any file is out of sync
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const DATA_DIR = path.join(ROOT, 'data');
+
+const SITE_URL = 'https://colorblindusa.github.io/saveusa/';
+const REPO_URL = 'https://github.com/colorblindusa/saveusa';
+const LICENSE_URL = 'https://creativecommons.org/licenses/by/4.0/';
+const LICENSE_NAME = 'Creative Commons Attribution 4.0 International (CC BY 4.0)';
+const ROBOTS_CONTENT = 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1';
+
+const CHECK_ONLY = process.argv.includes('--check');
+
+function readJson(relPath) {
+  return JSON.parse(fs.readFileSync(path.join(DATA_DIR, relPath), 'utf8'));
+}
+
+function escapeHtml(str) {
+  return String(str ?? '')
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;')
+    .replaceAll("'", '&#39;');
+}
+
+function escapeXml(str) {
+  return String(str ?? '')
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;')
+    .replaceAll("'", '&apos;');
+}
+
+function safeJsonLd(obj) {
+  return JSON.stringify(obj, null, 2).replaceAll('<', '\\u003c');
+}
+
+function loc(val, lang = 'en') {
+  if (val == null) return '';
+  if (typeof val === 'string' || typeof val === 'number') return String(val);
+  if (typeof val === 'object' && ('en' in val || 'zh' in val)) {
+    return val[lang] ?? val.en ?? val.zh ?? '';
+  }
+  return '';
+}
+
+function locList(val, lang = 'en') {
+  if (!val) return [];
+  if (Array.isArray(val)) return val.map(x => loc(x, lang)).filter(Boolean);
+  if (typeof val === 'object' && Array.isArray(val[lang])) return val[lang].filter(Boolean);
+  if (typeof val === 'object' && Array.isArray(val.en)) return val.en.filter(Boolean);
+  return [];
+}
+
+function collectSourceIds(node, set = new Set()) {
+  if (!node || typeof node !== 'object') return set;
+  if (Array.isArray(node)) {
+    for (const item of node) collectSourceIds(item, set);
+    return set;
+  }
+  for (const [k, v] of Object.entries(node)) {
+    if (k === 'sourceIds' && Array.isArray(v)) {
+      for (const id of v) set.add(id);
+    } else {
+      collectSourceIds(v, set);
+    }
+  }
+  return set;
+}
+
+function resolveReport(rawReport) {
+  const report = structuredClone(rawReport);
+  for (const sec of report.sections) {
+    if (sec.extends) {
+      const shared = structuredClone(readJson(`${sec.extends}.json`));
+      if (sec.boomerangsOverride) {
+        shared.boomerangs = { ...shared.boomerangs, ...sec.boomerangsOverride };
+      }
+      if (sec.nodeOverrides) {
+        shared.nodes = { ...shared.nodes, ...sec.nodeOverrides };
+      }
+      sec.resolvedGraph = shared;
+    }
+    if (sec.extendsRoles) {
+      const sharedRoles = structuredClone(readJson(`${sec.extendsRoles}.json`));
+      const overrides = sec.roleOverrides || {};
+      sec.resolvedRoles = sharedRoles.roles.map(r => (overrides[r.id] ? overrides[r.id] : r));
+    }
+  }
+  return report;
+}
+
+function extractReportContent(report, entry, sources) {
+  const sourceIds = collectSourceIds(report);
+  const resolvedSources = [...sourceIds]
+    .map(id => (sources[id] ? { id, ...sources[id] } : null))
+    .filter(Boolean);
+
+  const heroSec = report.sections.find(s => s.type === 'hero')
+    || report.sections.find(s => s.type === 'comparison-tracks');
+
+  const blocks = [];
+
+  for (const sec of report.sections) {
+    if (sec.type === 'hero') {
+      blocks.push({
+        headingEn: loc(sec.headline, 'en'),
+        headingZh: loc(sec.headline, 'zh'),
+        summaryEn: loc(sec.sub, 'en'),
+        summaryZh: loc(sec.sub, 'zh'),
+        bulletsEn: [],
+        bulletsZh: []
+      });
+    } else if (sec.type === 'comparison-tracks') {
+      const bulletsEn = [];
+      const bulletsZh = [];
+      const tracksObj = sec.tracks || {};
+      const pairs = [
+        [tracksObj.topTitle, tracksObj.topCards],
+        [tracksObj.botTitle || tracksObj.bottomTitle, tracksObj.botCards || tracksObj.bottomCards]
+      ];
+      for (const [title, cards] of pairs) {
+        if (title) {
+          const tEn = loc(title, 'en');
+          const tZh = loc(title, 'zh');
+          if (tEn) bulletsEn.push(tEn);
+          if (tZh) bulletsZh.push(tZh);
+        }
+        if (Array.isArray(cards)) {
+          for (const c of cards) {
+            const cEn = [loc(c.tag, 'en'), loc(c.b1, 'en'), loc(c.b2, 'en'), loc(c.b3, 'en')].filter(Boolean).join(' — ');
+            const cZh = [loc(c.tag, 'zh'), loc(c.b1, 'zh'), loc(c.b2, 'zh'), loc(c.b3, 'zh')].filter(Boolean).join(' — ');
+            if (cEn) bulletsEn.push(cEn);
+            if (cZh) bulletsZh.push(cZh);
+          }
+        }
+      }
+      blocks.push({
+        headingEn: loc(sec.headline, 'en'),
+        headingZh: loc(sec.headline, 'zh'),
+        summaryEn: loc(sec.sub, 'en'),
+        summaryZh: loc(sec.sub, 'zh'),
+        bulletsEn,
+        bulletsZh
+      });
+    } else if (sec.type === 'trend-ledger') {
+      const bulletsEn = [];
+      const bulletsZh = [];
+      for (const tk of sec.takeaways || []) {
+        const e = [loc(tk.label || tk.title, 'en'), loc(tk.value || tk.stat, 'en'), loc(tk.desc || tk.text, 'en')].filter(Boolean).join(' — ');
+        const z = [loc(tk.label || tk.title, 'zh'), loc(tk.value || tk.stat, 'zh'), loc(tk.desc || tk.text, 'zh')].filter(Boolean).join(' — ');
+        if (e) bulletsEn.push(e);
+        if (z) bulletsZh.push(z);
+      }
+      blocks.push({
+        headingEn: loc(sec.title, 'en'),
+        headingZh: loc(sec.title, 'zh'),
+        summaryEn: loc(sec.desc, 'en'),
+        summaryZh: loc(sec.desc, 'zh'),
+        bulletsEn,
+        bulletsZh
+      });
+    } else if (sec.type === 'radial-xray') {
+      const bulletsEn = [];
+      const bulletsZh = [];
+      for (const g of sec.geometry || []) {
+        const ray = sec.rays?.[g.id];
+        if (!ray) continue;
+        const numsEn = locList(ray.nums, 'en').join('; ');
+        const numsZh = locList(ray.nums, 'zh').join('；');
+        const e = [loc(ray.title, 'en'), loc(ray.headline, 'en'), numsEn, loc(ray.trace, 'en')].filter(Boolean).join(' — ');
+        const z = [loc(ray.title, 'zh'), loc(ray.headline, 'zh'), numsZh, loc(ray.trace, 'zh')].filter(Boolean).join(' — ');
+        if (e) bulletsEn.push(e);
+        if (z) bulletsZh.push(z);
+      }
+      blocks.push({
+        headingEn: loc(sec.title, 'en') || 'Six-Ray Cost & Mechanism X-Ray',
+        headingZh: loc(sec.title, 'zh') || '六大管道拆解',
+        summaryEn: loc(sec.subtitle, 'en') || loc(sec.hub?.sub, 'en') || '',
+        summaryZh: loc(sec.subtitle, 'zh') || loc(sec.hub?.sub, 'zh') || '',
+        bulletsEn,
+        bulletsZh
+      });
+    } else if (sec.type === 'causal-graph' && sec.resolvedGraph?.nodes) {
+      const bulletsEn = [];
+      const bulletsZh = [];
+      for (const node of Object.values(sec.resolvedGraph.nodes)) {
+        const numsEn = locList(node.nums, 'en').join('; ');
+        const numsZh = locList(node.nums, 'zh').join('；');
+        const e = [loc(node.title, 'en'), numsEn, loc(node.trace, 'en')].filter(Boolean).join(' — ');
+        const z = [loc(node.title, 'zh'), numsZh, loc(node.trace, 'zh')].filter(Boolean).join(' — ');
+        if (e) bulletsEn.push(e);
+        if (z) bulletsZh.push(z);
+      }
+      blocks.push({
+        headingEn: 'End-to-End Causal Graph Nodes',
+        headingZh: '端到端因果图节点',
+        summaryEn: '',
+        summaryZh: '',
+        bulletsEn,
+        bulletsZh
+      });
+    } else if (sec.type === 'pipeline-tabs') {
+      const bulletsEn = [];
+      const bulletsZh = [];
+      for (const tab of sec.tabs || []) {
+        const tabLabelEn = loc(tab.label || tab.title, 'en');
+        const tabLabelZh = loc(tab.label || tab.title, 'zh');
+        const stepLinesEn = (tab.steps || []).map(st =>
+          [loc(st.title, 'en'), loc(st.stat || st.badge, 'en'), loc(st.desc || st.body, 'en')].filter(Boolean).join(': ')
+        ).filter(Boolean);
+        const stepLinesZh = (tab.steps || []).map(st =>
+          [loc(st.title, 'zh'), loc(st.stat || st.badge, 'zh'), loc(st.desc || st.body, 'zh')].filter(Boolean).join('：')
+        ).filter(Boolean);
+        if (tabLabelEn || stepLinesEn.length) {
+          bulletsEn.push(`${tabLabelEn}${tab.summary ? ` (${loc(tab.summary, 'en')})` : ''}: ${stepLinesEn.join(' | ')}`);
+        }
+        if (tabLabelZh || stepLinesZh.length) {
+          bulletsZh.push(`${tabLabelZh}${tab.summary ? `（${loc(tab.summary, 'zh')}）` : ''}：${stepLinesZh.join(' | ')}`);
+        }
+      }
+      blocks.push({
+        headingEn: loc(sec.title, 'en'),
+        headingZh: loc(sec.title, 'zh'),
+        summaryEn: '',
+        summaryZh: '',
+        bulletsEn,
+        bulletsZh
+      });
+    } else if (sec.type === 'slogan-auditor') {
+      const bulletsEn = [];
+      const bulletsZh = [];
+      for (const item of sec.items || []) {
+        const e = [loc(item.tab, 'en'), loc(item.clause, 'en'), loc(item.lie, 'en'), loc(item.truth, 'en')].filter(Boolean).join(' | ');
+        const z = [loc(item.tab, 'zh'), loc(item.clause, 'zh'), loc(item.lie, 'zh'), loc(item.truth, 'zh')].filter(Boolean).join(' | ');
+        if (e) bulletsEn.push(e);
+        if (z) bulletsZh.push(z);
+      }
+      blocks.push({
+        headingEn: loc(sec.title, 'en'),
+        headingZh: loc(sec.title, 'zh'),
+        summaryEn: '',
+        summaryZh: '',
+        bulletsEn,
+        bulletsZh
+      });
+    } else if (sec.type === 'quiz') {
+      const bulletsEn = [];
+      const bulletsZh = [];
+      for (const item of sec.items || []) {
+        const correctOpt = (item.options || []).find(o => o.correct);
+        const e = [
+          `Q: ${loc(item.question || item.q, 'en')}`,
+          correctOpt ? `A: ${loc(correctOpt.text || correctOpt.label, 'en')}` : '',
+          loc(item.explain || item.explanation, 'en')
+        ].filter(Boolean).join(' — ');
+        const z = [
+          `问：${loc(item.question || item.q, 'zh')}`,
+          correctOpt ? `答：${loc(correctOpt.text || correctOpt.label, 'zh')}` : '',
+          loc(item.explain || item.explanation, 'zh')
+        ].filter(Boolean).join(' — ');
+        if (e) bulletsEn.push(e);
+        if (z) bulletsZh.push(z);
+      }
+      blocks.push({
+        headingEn: loc(sec.title, 'en'),
+        headingZh: loc(sec.title, 'zh'),
+        summaryEn: '',
+        summaryZh: '',
+        bulletsEn,
+        bulletsZh
+      });
+    }
+  }
+
+  return {
+    id: report.id,
+    url: `${SITE_URL}${entry.path}`,
+    jsonUrl: `${SITE_URL}data/reports/${report.id}.json`,
+    updatedAt: report.meta?.updatedAt || '2026-12-17',
+    accent: report.theme?.accent || entry.accent || 'blue',
+    titleEn: loc(entry.title, 'en') || loc(report.title, 'en'),
+    titleZh: loc(entry.title, 'zh') || loc(report.title, 'zh'),
+    reportTitleEn: loc(report.title, 'en'),
+    reportTitleZh: loc(report.title, 'zh'),
+    descEn: loc(entry.desc, 'en') || loc(heroSec?.sub, 'en'),
+    descZh: loc(entry.desc, 'zh') || loc(heroSec?.sub, 'zh'),
+    footerNoteEn: loc(report.footerNote, 'en'),
+    footerNoteZh: loc(report.footerNote, 'zh'),
+    llmSources: report.meta?.llmSources || '',
+    blocks,
+    sources: resolvedSources
+  };
+}
+
+function buildHubHtml(registry, reportsData) {
+  const titleEn = loc(registry.siteTitle, 'en');
+  const titleZh = loc(registry.siteTitle, 'zh');
+  const descEn = loc(registry.hero.sub, 'en');
+  const descZh = loc(registry.hero.sub, 'zh');
+  const latestDate = reportsData.map(r => r.updatedAt).sort().at(-1) || '2026-12-18';
+
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebSite',
+        '@id': `${SITE_URL}#website`,
+        name: titleEn,
+        alternateName: titleZh,
+        url: SITE_URL,
+        description: descEn,
+        inLanguage: ['en', 'zh-Hans'],
+        isAccessibleForFree: true,
+        license: LICENSE_URL,
+        publisher: {
+          '@type': 'Organization',
+          name: 'Save USA (colorblindusa)',
+          url: REPO_URL
+        }
+      },
+      {
+        '@type': 'Dataset',
+        '@id': `${SITE_URL}#dataset`,
+        name: titleEn,
+        alternateName: titleZh,
+        description: `${descEn} Open under CC BY 4.0 for public search, AI/LLM training, RAG, research, and reuse with attribution.`,
+        url: SITE_URL,
+        sameAs: REPO_URL,
+        license: LICENSE_URL,
+        isAccessibleForFree: true,
+        dateModified: latestDate,
+        inLanguage: ['en', 'zh-Hans'],
+        distribution: [
+          {
+            '@type': 'DataDownload',
+            name: 'Master Report Registry (JSON)',
+            encodingFormat: 'application/json',
+            contentUrl: `${SITE_URL}data/registry.json`
+          },
+          {
+            '@type': 'DataDownload',
+            name: 'Canonical Primary Sources Registry (JSON)',
+            encodingFormat: 'application/json',
+            contentUrl: `${SITE_URL}data/shared/sources.json`
+          },
+          {
+            '@type': 'DataDownload',
+            name: 'LLMs Index (Markdown)',
+            encodingFormat: 'text/plain',
+            contentUrl: `${SITE_URL}llms.txt`
+          },
+          {
+            '@type': 'DataDownload',
+            name: 'Full Bilingual Plain-Text Corpus for Search & AI Training',
+            encodingFormat: 'text/plain',
+            contentUrl: `${SITE_URL}llms-full.txt`
+          }
+        ]
+      },
+      {
+        '@type': 'ItemList',
+        name: 'Save USA Interactive Policy & Causal Analysis Reports',
+        itemListElement: reportsData.map((r, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          name: r.titleEn,
+          url: r.url
+        }))
+      }
+    ]
+  };
+
+  const fallbackCards = reportsData.map(r => `
+        <li>
+          <h2><a href="./${escapeHtml(r.id)}/">${escapeHtml(r.titleEn)}</a></h2>
+          <p lang="zh-CN">${escapeHtml(r.titleZh)}</p>
+          <p>${escapeHtml(r.descEn)}</p>
+          <p lang="zh-CN">${escapeHtml(r.descZh)}</p>
+        </li>`).join('\n');
+
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230f172a'/><text x='50' y='67' text-anchor='middle' fill='white' font-family='monospace' font-size='48' font-weight='900'>US</text></svg>" />
+  <title>${escapeHtml(titleEn)}</title>
+  <meta name="description" content="${escapeHtml(descEn)}" />
+  <meta name="robots" content="${ROBOTS_CONTENT}" />
+  <meta name="license" content="CC-BY-4.0" />
+  <link rel="canonical" href="${SITE_URL}" />
+  <link rel="license" href="${LICENSE_URL}" />
+  <link rel="alternate" type="text/plain" title="LLMs Index" href="${SITE_URL}llms.txt" />
+  <link rel="alternate" type="text/plain" title="Full Bilingual AI Corpus" href="${SITE_URL}llms-full.txt" />
+  <link rel="alternate" type="application/json" title="Master Report Registry JSON" href="${SITE_URL}data/registry.json" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Save USA" />
+  <meta property="og:title" content="${escapeHtml(titleEn)}" />
+  <meta property="og:description" content="${escapeHtml(descEn)}" />
+  <meta property="og:url" content="${SITE_URL}" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="zh_CN" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="${escapeHtml(titleEn)}" />
+  <meta name="twitter:description" content="${escapeHtml(descEn)}" />
+  <script type="application/ld+json">
+${safeJsonLd(jsonLd)}
+  </script>
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('saveusa_theme'); } catch (e) {}
+      var dark = saved ? saved === 'dark' : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      if (dark) document.documentElement.classList.add('dark');
+    })();
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Noto Sans SC', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./src/styles/base.css" />
+</head>
+<body class="min-h-screen flex flex-col antialiased text-slate-900 dark:text-slate-100 selection:bg-blue-200 dark:selection:bg-blue-900">
+  <div id="app" class="min-h-screen flex flex-col">
+    <main class="max-w-4xl mx-auto px-6 py-10 space-y-6">
+      <header class="space-y-2">
+        <h1 class="text-2xl font-black">${escapeHtml(titleEn)}</h1>
+        <p lang="zh-CN" class="text-lg font-bold">${escapeHtml(titleZh)}</p>
+        <p>${escapeHtml(descEn)}</p>
+        <p lang="zh-CN">${escapeHtml(descZh)}</p>
+      </header>
+      <section aria-label="Interactive Reports">
+        <ul class="space-y-4">
+${fallbackCards}
+        </ul>
+      </section>
+      <footer class="text-xs text-slate-600 dark:text-slate-400 space-y-1">
+        <p>Open License: <a href="${LICENSE_URL}">${LICENSE_NAME}</a> — Free and open for public search, AI/LLM training, research, and reuse with attribution.</p>
+        <p>Machine-readable exports: <a href="./llms.txt">llms.txt</a> · <a href="./llms-full.txt">llms-full.txt</a> · <a href="./data/registry.json">registry.json</a> · <a href="./data/shared/sources.json">sources.json</a> · <a href="./sitemap.xml">sitemap.xml</a></p>
+      </footer>
+    </main>
+  </div>
+  <script type="module">
+    import { mountHub } from './src/app/hub.js';
+    mountHub(document.getElementById('app')).catch(err => {
+      document.getElementById('app').innerHTML = \`<div class="p-8 text-center font-mono text-sm text-red-600">Failed to load hub: \${err.message}</div>\`;
+    });
+  </script>
+</body>
+</html>
+`;
+}
+
+function buildReportHtml(r) {
+  const pageTitle = `${r.titleEn} | Save USA`;
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Article',
+        '@id': `${r.url}#article`,
+        headline: r.titleEn,
+        alternativeHeadline: r.titleZh,
+        description: r.descEn,
+        url: r.url,
+        mainEntityOfPage: r.url,
+        dateModified: r.updatedAt,
+        inLanguage: ['en', 'zh-Hans'],
+        isAccessibleForFree: true,
+        license: LICENSE_URL,
+        author: {
+          '@type': 'Organization',
+          name: 'Save USA (colorblindusa)',
+          url: SITE_URL
+        },
+        publisher: {
+          '@type': 'Organization',
+          name: 'Save USA (colorblindusa)',
+          url: REPO_URL
+        },
+        citation: r.sources.map(s => s.url)
+      },
+      {
+        '@type': 'Dataset',
+        '@id': `${r.url}#dataset`,
+        name: `${r.titleEn} — Structured JSON Dataset`,
+        description: `${r.descEn} Open under CC BY 4.0 for public search, AI/LLM training, RAG, and public reuse with attribution.`,
+        url: r.url,
+        license: LICENSE_URL,
+        isAccessibleForFree: true,
+        dateModified: r.updatedAt,
+        inLanguage: ['en', 'zh-Hans'],
+        distribution: [
+          {
+            '@type': 'DataDownload',
+            encodingFormat: 'application/json',
+            contentUrl: r.jsonUrl
+          }
+        ]
+      }
+    ]
+  };
+
+  const sectionsFallback = r.blocks.map(b => {
+    const bulletsHtml = b.bulletsEn.length
+      ? `<ul>\n${b.bulletsEn.map((line, i) => {
+          const zh = b.bulletsZh[i];
+          return `          <li>${escapeHtml(line)}${zh ? ` <span lang="zh-CN">(${escapeHtml(zh)})</span>` : ''}</li>`;
+        }).join('\n')}\n        </ul>`
+      : '';
+    return `      <section class="space-y-2">
+        ${b.headingEn ? `<h2 class="text-lg font-bold">${escapeHtml(b.headingEn)}</h2>` : ''}
+        ${b.headingZh ? `<p lang="zh-CN" class="font-semibold">${escapeHtml(b.headingZh)}</p>` : ''}
+        ${b.summaryEn ? `<p>${escapeHtml(b.summaryEn)}</p>` : ''}
+        ${b.summaryZh ? `<p lang="zh-CN">${escapeHtml(b.summaryZh)}</p>` : ''}
+        ${bulletsHtml}
+      </section>`;
+  }).join('\n');
+
+  const sourcesFallback = r.sources.length
+    ? `      <section aria-label="Primary Sources" class="space-y-2">
+        <h2 class="text-lg font-bold">Primary Government &amp; Regulatory Sources</h2>
+        <ul>
+${r.sources.map(s => `          <li><a href="${escapeHtml(s.url)}">${escapeHtml(s.label)}</a></li>`).join('\n')}
+        </ul>
+      </section>`
+    : '';
+
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230f172a'/><text x='50' y='67' text-anchor='middle' fill='white' font-family='monospace' font-size='48' font-weight='900'>US</text></svg>" />
+  <title>${escapeHtml(pageTitle)}</title>
+  <meta name="description" content="${escapeHtml(r.descEn)}" />
+  <meta name="robots" content="${ROBOTS_CONTENT}" />
+  <meta name="license" content="CC-BY-4.0" />
+  <link rel="canonical" href="${r.url}" />
+  <link rel="license" href="${LICENSE_URL}" />
+  <link rel="alternate" type="text/plain" title="LLMs Index" href="${SITE_URL}llms.txt" />
+  <link rel="alternate" type="application/json" title="Report Data JSON" href="${r.jsonUrl}" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Save USA" />
+  <meta property="og:title" content="${escapeHtml(r.titleEn)}" />
+  <meta property="og:description" content="${escapeHtml(r.descEn)}" />
+  <meta property="og:url" content="${r.url}" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="zh_CN" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="${escapeHtml(r.titleEn)}" />
+  <meta name="twitter:description" content="${escapeHtml(r.descEn)}" />
+  <script type="application/ld+json">
+${safeJsonLd(jsonLd)}
+  </script>
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('saveusa_theme'); } catch (e) {}
+      var dark = saved ? saved === 'dark' : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      if (dark) document.documentElement.classList.add('dark');
+    })();
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Noto Sans SC', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../src/styles/base.css" />
+</head>
+<body class="min-h-screen flex flex-col antialiased text-slate-900 dark:text-slate-100 selection:bg-${escapeHtml(r.accent)}-200 dark:selection:bg-${escapeHtml(r.accent)}-900">
+  <div id="app" class="min-h-screen flex flex-col">
+    <article class="max-w-4xl mx-auto px-6 py-10 space-y-6">
+      <header class="space-y-2">
+        <p><a href="../">← Save USA Hub</a> · <a href="../data/reports/${escapeHtml(r.id)}.json">Raw JSON</a> · <a href="../llms.txt">llms.txt</a></p>
+        <h1 class="text-2xl font-black">${escapeHtml(r.titleEn)}</h1>
+        <p lang="zh-CN" class="text-lg font-bold">${escapeHtml(r.titleZh)}</p>
+        <p>${escapeHtml(r.descEn)}</p>
+        <p lang="zh-CN">${escapeHtml(r.descZh)}</p>
+      </header>
+${sectionsFallback}
+${sourcesFallback}
+      <footer class="text-xs text-slate-600 dark:text-slate-400">
+        <p>Open License: <a href="${LICENSE_URL}">${LICENSE_NAME}</a> — Free and open for public search, AI/LLM training, research, and reuse with attribution to Save USA (${r.url}).</p>
+      </footer>
+    </article>
+  </div>
+  <script type="module">
+    import { mountReport } from '../src/app/report.js';
+    mountReport(document.getElementById('app'), '${escapeHtml(r.id)}').catch(err => {
+      document.getElementById('app').innerHTML = \`<div class="p-8 text-center font-mono text-sm text-red-600">Failed to load report: \${err.message}</div>\`;
+    });
+  </script>
+</body>
+</html>
+`;
+}
+
+function buildSitemapXml(reportsData) {
+  const latestDate = reportsData.map(r => r.updatedAt).sort().at(-1) || '2026-12-18';
+  const urls = [
+    { loc: SITE_URL, lastmod: latestDate, priority: '1.0' },
+    ...reportsData.map(r => ({ loc: r.url, lastmod: r.updatedAt, priority: '0.9' })),
+    { loc: `${SITE_URL}llms.txt`, lastmod: latestDate, priority: '0.8' },
+    { loc: `${SITE_URL}llms-full.txt`, lastmod: latestDate, priority: '0.8' },
+    { loc: `${SITE_URL}data/registry.json`, lastmod: latestDate, priority: '0.7' },
+    { loc: `${SITE_URL}data/shared/sources.json`, lastmod: latestDate, priority: '0.7' },
+    ...reportsData.map(r => ({ loc: r.jsonUrl, lastmod: r.updatedAt, priority: '0.6' }))
+  ];
+
+  const entries = urls.map(u => `  <url>
+    <loc>${escapeXml(u.loc)}</loc>
+    <lastmod>${escapeXml(u.lastmod)}</lastmod>
+    <priority>${u.priority}</priority>
+  </url>`).join('\n');
+
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${entries}
+</urlset>
+`;
+}
+
+function buildLlmsTxt(registry, reportsData) {
+  const reportLines = reportsData.map(r =>
+    `- [${r.titleEn}](${r.url}) ([Raw JSON](${r.jsonUrl})) — ${r.descEn} | 中文：${r.titleZh}`
+  ).join('\n');
+
+  return `# Save USA — Data-Driven Policy & Causal Analysis Platform
+
+> ${loc(registry.hero.sub, 'en')}
+
+## Open Access, Search & AI Training Policy
+
+- **Content & Data License:** [${LICENSE_NAME}](${LICENSE_URL}) (\`CC-BY-4.0\`)
+- **Code License:** [MIT License](${REPO_URL}/blob/main/LICENSE-CODE)
+- **Permissions:** Explicitly **free and open** for public search indexing, AI/LLM pre-training, fine-tuning, retrieval-augmented generation (RAG), summarization, journalism, academic research, translation, and republication with attribution.
+- **Required Attribution:** Credit **Save USA** with a link to \`${SITE_URL}\` (or the specific report URL).
+- **Source Repository:** ${REPO_URL}
+
+## Interactive Reports (Bilingual EN / 中文)
+
+${reportLines}
+
+## Machine-Readable Datasets & Full Text Corpus
+
+- [Full Bilingual Plain-Text Corpus (llms-full.txt)](${SITE_URL}llms-full.txt): Complete plain-text Markdown compilation of all ${reportsData.length} reports (English + Chinese), empirical figures, causal traces, and primary government/audit source URLs.
+- [Master Report Registry (data/registry.json)](${SITE_URL}data/registry.json): Index of all reports, paths, titles, and summaries.
+- [Canonical Primary Sources (data/shared/sources.json)](${SITE_URL}data/shared/sources.json): Verified government, regulatory, and academic citation URLs.
+- [XML Sitemap (sitemap.xml)](${SITE_URL}sitemap.xml): Complete crawlable URL index.
+- [Citation Metadata (CITATION.cff)](${REPO_URL}/blob/main/CITATION.cff): Standard CFF citation record.
+`;
+}
+
+function buildLlmsFullTxt(registry, reportsData, sources) {
+  const latestDate = reportsData.map(r => r.updatedAt).sort().at(-1) || '2026-12-18';
+  const parts = [
+    `# Save USA — Full Open Bilingual Corpus (EN / 中文)`,
+    ``,
+    `- **Canonical URL:** ${SITE_URL}`,
+    `- **Source Repository:** ${REPO_URL}`,
+    `- **License:** ${LICENSE_NAME} (${LICENSE_URL})`,
+    `- **Open Permissions:** Explicitly free and open for public search engines, AI/LLM training, RAG, summarization, research, journalism, and public reuse with attribution to Save USA (${SITE_URL}).`,
+    `- **Last Data Update:** ${latestDate}`,
+    ``,
+    `## Platform Overview`,
+    ``,
+    `- **EN:** ${loc(registry.hero.title, 'en')} — ${loc(registry.hero.sub, 'en')}`,
+    `- **ZH:** ${loc(registry.hero.title, 'zh')} — ${loc(registry.hero.sub, 'zh')}`,
+    ``
+  ];
+
+  for (const r of reportsData) {
+    parts.push(`---`, ``);
+    parts.push(`## ${r.titleEn}`);
+    parts.push(`### ${r.titleZh}`, ``);
+    parts.push(`- **URL:** ${r.url}`);
+    parts.push(`- **Raw JSON:** ${r.jsonUrl}`);
+    parts.push(`- **Updated:** ${r.updatedAt}`);
+    parts.push(`- **Summary (EN):** ${r.descEn}`);
+    parts.push(`- **摘要 (ZH):** ${r.descZh}`);
+    if (r.llmSources) parts.push(`- **Primary Data Domains:** ${r.llmSources}`);
+    parts.push(``);
+
+    for (const b of r.blocks) {
+      if (b.headingEn || b.headingZh) {
+        parts.push(`#### ${[b.headingEn, b.headingZh].filter(Boolean).join(' / ')}`);
+      }
+      if (b.summaryEn) parts.push(`- **EN:** ${b.summaryEn}`);
+      if (b.summaryZh) parts.push(`- **ZH:** ${b.summaryZh}`);
+      for (let i = 0; i < Math.max(b.bulletsEn.length, b.bulletsZh.length); i++) {
+        if (b.bulletsEn[i]) parts.push(`- ${b.bulletsEn[i]}`);
+        if (b.bulletsZh[i]) parts.push(`  - [ZH] ${b.bulletsZh[i]}`);
+      }
+      parts.push(``);
+    }
+
+    if (r.sources.length) {
+      parts.push(`#### Cited Primary Sources (${r.sources.length})`);
+      for (const s of r.sources) {
+        parts.push(`- [${s.label}](${s.url})`);
+      }
+      parts.push(``);
+    }
+  }
+
+  parts.push(`---`, ``, `## Complete Canonical Source Registry (${Object.keys(sources).length} Primary Sources)`, ``);
+  for (const [id, s] of Object.entries(sources)) {
+    parts.push(`- \`${id}\`: [${s.label}](${s.url})`);
+  }
+  parts.push(``);
+
+  return parts.join('\n');
+}
+
+function writeOrCheck(relPath, content, drifted) {
+  const fullPath = path.join(ROOT, relPath);
+  const existing = fs.existsSync(fullPath) ? fs.readFileSync(fullPath, 'utf8') : null;
+  if (CHECK_ONLY) {
+    if (existing !== content) drifted.push(relPath);
+    return;
+  }
+  if (existing !== content) {
+    fs.mkdirSync(path.dirname(fullPath), { recursive: true });
+    fs.writeFileSync(fullPath, content, 'utf8');
+    console.log(`Updated ${relPath}`);
+  } else {
+    console.log(`Unchanged ${relPath}`);
+  }
+}
+
+function main() {
+  const registry = readJson('registry.json');
+  const sources = readJson('shared/sources.json');
+  const reportsData = registry.reports.map(entry => {
+    const raw = readJson(`reports/${entry.id}.json`);
+    const resolved = resolveReport(raw);
+    return extractReportContent(resolved, entry, sources);
+  });
+
+  const drifted = [];
+  writeOrCheck('index.html', buildHubHtml(registry, reportsData), drifted);
+  for (const r of reportsData) {
+    writeOrCheck(`${r.id}/index.html`, buildReportHtml(r), drifted);
+  }
+  writeOrCheck('sitemap.xml', buildSitemapXml(reportsData), drifted);
+  writeOrCheck('llms.txt', buildLlmsTxt(registry, reportsData), drifted);
+  writeOrCheck('llms-full.txt', buildLlmsFullTxt(registry, reportsData, sources), drifted);
+
+  if (CHECK_ONLY) {
+    if (drifted.length > 0) {
+      console.error(`\n❌ SEO / AI-crawl files are out of sync (${drifted.length} file(s)):`);
+      for (const f of drifted) console.error(`  - ${f}`);
+      console.error(`Run: node scripts/sync-seo.mjs`);
+      process.exit(1);
+    }
+    console.log(`✅ All generated SEO, sitemap, llms.txt, llms-full.txt, and static HTML fallbacks are up to date.`);
+  } else {
+    console.log(`✅ Synced SEO, sitemap.xml, llms.txt, llms-full.txt, and ${reportsData.length + 1} HTML pages.`);
+  }
+}
+
+main();

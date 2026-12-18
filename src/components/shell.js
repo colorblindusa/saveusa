@@ -90,11 +90,18 @@ export function renderHeader(ctx, { mode = 'report' } = {}) {
 export function renderFooter(ctx) {
   const { lang, ui, report } = ctx;
   const note = report?.footerNote ? t(report.footerNote, lang) : 'Published on GitHub Pages · colorblindusa/saveusa';
+  const llmsHref = new URL('llms.txt', REPO_ROOT_URL).href;
   return `
     <footer class="border-t border-slate-200 dark:border-slate-800 bg-white/90 dark:bg-slate-950/90 backdrop-blur-sm transition-colors mt-4">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 py-5 flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-slate-600 dark:text-slate-400">
         <span>${escapeHtml(note)}</span>
-        <span>${escapeHtml(t(ui.footerMeta, lang))}</span>
+        <span class="flex flex-wrap items-center gap-x-2 gap-y-1">
+          <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer" class="underline hover:text-slate-950 dark:hover:text-white transition">${escapeHtml(t(ui.footerLicense, lang) || 'CC BY 4.0')}</a>
+          <span>·</span>
+          <a href="${escapeHtml(llmsHref)}" class="underline hover:text-slate-950 dark:hover:text-white transition">llms.txt</a>
+          <span>·</span>
+          <span>${escapeHtml(t(ui.footerMeta, lang))}</span>
+        </span>
       </div>
     </footer>
   `;

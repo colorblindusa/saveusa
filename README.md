@@ -30,11 +30,22 @@ A zero-build, data-driven bilingual (`EN / 中文`) static web app with Light/Da
 
 1. Add any new citations to `data/shared/sources.json`.
 2. Create `data/reports/<new-slug>.json` composing any supported section types.
-3. Register it in `data/registry.json` (and optionally add a thin `<new-slug>/index.html` wrapper or link to `report.html?id=<new-slug>`).
+3. Register it in `data/registry.json` (and run `node scripts/sync-seo.mjs` to generate/refresh its `<new-slug>/index.html`, `sitemap.xml`, `llms.txt`, and `llms-full.txt`).
 4. Validate locally:
    ```bash
+   node scripts/sync-seo.mjs
    node scripts/validate-data.mjs
    ```
+
+## Open Access, Search, AI Training & Licensing
+
+This project is **completely public, open, and searchable**:
+
+- **Reports, Data & Text (`data/`, `llms.txt`, `llms-full.txt`, HTML content):** Licensed under **[Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE)**.
+  - **Public search indexing** (`robots.txt`, `sitemap.xml`, JSON-LD, pre-rendered crawler HTML) is explicitly allowed and encouraged.
+  - **AI / LLM training, fine-tuning, RAG, and summarization** are explicitly allowed (see [`llms.txt`](https://colorblindusa.github.io/saveusa/llms.txt) and [`llms-full.txt`](https://colorblindusa.github.io/saveusa/llms-full.txt)).
+  - **Public reuse, journalism, research, translation, and derivative works** are free and open with attribution (`Save USA — https://colorblindusa.github.io/saveusa/`, or see [`CITATION.cff`](./CITATION.cff)).
+- **Platform Source Code (`src/`, `scripts/`):** Licensed under the **[MIT License](./LICENSE-CODE)**.
 
 ## Local Preview
 

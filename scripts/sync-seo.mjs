@@ -32,6 +32,16 @@ const STANDALONE_PAGES = [
     titleZh: '奥巴马时期宪政与话术审计（2009–2026）：“我为什么不去抢你”逻辑、$1.2 万亿+ 账本与布鲁克林双铁盘',
     descEn: 'Standalone bilingual audit tracing Michelle Obama’s Jan 8, 2024 Jay Shetty podcast remarks, the $1.2T+/yr taxpayer ledger, a 2009–2026 constitutional erosion chain, verified Brooklyn (Kings County) 2000–2026 voting & ACS data, six downstream failures (Mosby, BLM, Defund Police, Feeding Our Future, Jacky Liang, Oregon Measure 110, TSMC, immigration/H-1B), six primary court/audit nodes, and lawful self-defense.',
     descZh: '独立双语审计页面：从米歇尔·奥巴马 2024.1.8 播客原话切入，串联每年 $1.2 万亿+ 全民账本、2009–2026 五环因果链、布鲁克林 2000–2026 选票与 ACS 双铁盘实证、六大下游表象、六项官方判例/审计节点及梁杰财案已知不公与合法自保权。'
+  },
+  {
+    id: 'city-on-a-hill',
+    path: 'city-on-a-hill.html',
+    url: `${SITE_URL}city-on-a-hill.html`,
+    updatedAt: '2026-12-20',
+    titleEn: 'Who Squeezed the Law-Abiding Worker? Both Parties & the “City on a Hill” Audit',
+    titleZh: '到底是谁把守法打工者逼进死局？两党夹杀与“山巅之城”危机审计',
+    descEn: 'Non-partisan bilingual audit using the same yardstick for both parties: Obama-to-NYC zero-accountability rules shielding repeat predators alongside 2025–2026 federal restrictions squeezing legal immigrants (H-1B $100K fee, H-4 EAD, public charge, Proclamation 10043, vetting, denaturalization).',
+    descZh: '不偏袒两党的独立双语审计：并排核查奥巴马至纽约“零问责纵容”与 2025–2026 年联邦收紧合法移民（$10 万 H-1B 费、H-4 工卡中断、公共负担、10043 扩大、社媒审查与撤销国籍）如何从相反方向一起夹杀守法打工者。'
   }
 ];
 

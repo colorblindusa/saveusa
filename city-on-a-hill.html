@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230f172a'/><text x='50' y='67' text-anchor='middle' fill='white' font-family='monospace' font-size='48' font-weight='900'>US</text></svg>" />
+  <title>Who Squeezed the Law-Abiding Worker? Both Parties &amp; the “City on a Hill” | Save USA</title>
+  <meta name="description" content="Bilingual non-partisan audit examining how both sides squeeze the honest immigrant worker: Obama-to-NYC zero-accountability policing/juvenile rules on one side, and 2025–2026 federal restrictions on legal immigrants (H-1B fees, H-4 EAD, public charge, Proclamation 10043, vetting) on the other." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="license" content="CC-BY-4.0" />
+  <link rel="canonical" href="https://colorblindusa.github.io/saveusa/city-on-a-hill.html" />
+  <link rel="license" href="https://creativecommons.org/licenses/by/4.0/" />
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('saveusa_theme'); } catch (e) {}
+      var dark = saved ? saved === 'dark' : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      if (dark) document.documentElement.classList.add('dark');
+    })();
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Noto Sans SC', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./src/styles/base.css" />
+</head>
+<body class="min-h-screen flex flex-col antialiased text-slate-900 dark:text-slate-100 selection:bg-sky-200 dark:selection:bg-sky-900">
+  <div id="app" class="min-h-screen flex flex-col"></div>
+
+  <script>
+    const LANG_KEY = 'saveusa_lang';
+    const THEME_KEY = 'saveusa_theme';
+
+    const state = {
+      lang: (function () {
+        const q = new URLSearchParams(window.location.search).get('lang');
+        if (q === 'en' || q === 'zh') return q;
+        try { const s = localStorage.getItem(LANG_KEY); if (s === 'en' || s === 'zh') return s; } catch (e) {}
+        return 'en';
+      })(),
+      theme: document.documentElement.classList.contains('dark') ? 'dark' : 'light',
+      side: 'both'
+    };
+
+    const COPY = {
+      backHub: { en: '← Save USA Hub', zh: '← 返回 Save USA 总览' },
+      badge: { en: 'SAVE USA · NON-PARTISAN DUAL-SQUEEZE AUDIT', zh: 'SAVE USA · 不偏袒两党的双向夹杀审计' },
+      heroPill: { en: 'SAME YARDSTICK FOR BOTH PARTIES · 2009–2026', zh: '同一把尺子衡量两党 · 2009–2026' },
+      heroTitle: {
+        en: 'Who Squeezed the Law-Abiding Worker? Both Parties & the Eroding “City on a Hill”',
+        zh: '到底是谁把守法打工者逼进死局？两党夹杀与“山巅之城”危机'
+      },
+      heroSub: {
+        en: 'When Brooklyn chef Jacky Liang (42, exhausted after an 11-hour shift, with a flight booked home to China) was killed on Nov 25, 2026, the trap wasn’t built by one party alone. This standalone audit examines both walls of the vise using primary public records: (1) Obama-to-NYC zero-accountability rules that shielded repeat predators, and (2) 2025–2026 federal restrictions that made legal-immigrant status ever more fragile, costly, and fearful.',
+        zh: '2026 年 11 月 25 日，42 岁的布鲁克林厨师梁杰财在结束 11 小时后厨工作、已订好回中国机票后遇害于地铁车厢。这个死局并非由单一政党造成。本页用同一把尺子并排核查两堵围墙：① 从奥巴马时期到纽约现行制度的“零问责流水线”如何纵容暴力惯犯；② 2025–2026 年联邦政策如何让合法移民的身份愈发脆弱、昂贵且不敢自卫。'
+      },
+      tabLabels: {
+        both: { en: 'Both Walls Side by Side', zh: '两堵围墙并排对照' },
+        left: { en: 'Left Wall: Zero Accountability', zh: '左侧围墙：零问责纵容' },
+        right: { en: 'Right Wall: Legal-Immigrant Chokehold', zh: '右侧围墙：卡死合法移民' }
+      },
+      leftBadge: { en: 'WALL 1 · OBAMA-ERA → NYC LOCAL RULES', zh: '左侧围墙 · 奥巴马时期 → 纽约地方制度' },
+      leftTitle: { en: 'Shielding Repeat Predators & Disarming Commuters', zh: '保护暴力惯犯、同时收走守法者的现实退路' },
+      leftSub: {
+        en: 'Critics trace a 17-year arc where ideology and closed bureaucracy replaced individual accountability on the street.',
+        zh: '批评方指出，过去 17 年里，意识形态与闭门官僚逐步取代了街头的个体问责底线。'
+      },
+      leftItems: [
+        {
+          stat: '2009–2014',
+          title: { en: 'Constitutional Guardrails Eroded', zh: '宪政护栏与校纪红线被拆解' },
+          desc: {
+            en: 'Executive bypasses (NLRB 9–0 voided, DACA/DAPA 4–4 blocked), the 2013 Senate nuclear option, and Chevron-backed 2014 OCR school-discipline guidance pushed districts to hide violent warnings over race-gap metrics.',
+            zh: '行政绕行（休会任命 9–0 违宪、DACA/DAPA 禁令维持）、2013 参议院“核选项”及 2014 OCR 校纪指导信，施压学校按族裔指标压低处分、隐瞒危险记录。'
+          }
+        },
+        {
+          stat: 'NOV–DEC 2026',
+          title: { en: 'Jacky Liang’s Sealed-Record Pipeline', zh: '梁杰财案：档案隐瞒与释放循环' },
+          desc: {
+            en: '12yo suspect (6 arrests since April; concealed age-10 3-inch knife threat) fell 8 days shy of NY’s age-13 murder cliff, was placed in an unlocked ACS home, and excused Dec 17. 15yo released to CT; formal Order of Protection denied. NYPD: 70% of subway felony arrestees have 3+ priors.',
+            zh: '12 岁嫌犯（4 月起 6 次被捕、10 岁 3 英寸持刀威胁被隐瞒）距 13 岁重罪线仅差 8 天，未上锁安置并于 12.17 免出庭；15 岁释回康州且正式保护令被驳回。NYPD：70% 地铁重罪嫌犯有 3 次以上前科。'
+          }
+        },
+        {
+          stat: 'FY2021–FY2026',
+          title: { en: 'Defund Boomerang & Asymmetric Self-Defense', zh: '“砍警力”反噬与不对称自卫风险' },
+          desc: {
+            en: 'NYC’s FY21 “$1B” NYPD shift drove attrition 4.8%→8.7% and record uniformed overtime ($960M FY25; $890M FY26 proj.). Under gun-free subway rules, strict retreat duty, and the Daniel Penny prosecution precedent, workers face arrest if they fight back.',
+            zh: '纽约 FY21 账面砍警力导致流失率 4.8%→8.7%、加班费破纪录达 $9.60 亿（FY25）。而在地铁禁枪、严苛退让义务与 Daniel Penny 寒蝉先例下，打工者动手还击反而面临官司风险。'
+          }
+        }
+      ],
+      leftDefense: {
+        en: 'Defenders’ Counter: Supporters argue juvenile sealing, discipline reform, and bail limits aimed to reduce racial disparities and over-incarceration — not to excuse murder — and note that post-2020 crime swings also reflected pandemic disruption, firearms, and staffing gaps.',
+        zh: '辩护方视角：支持者称未成年封存、校纪与保释改革初衷在于减少族裔差异与过度监禁，而非纵容暴力；并认为 2020 年后的治安波动也与疫情冲击、枪支泛滥和警力空缺有关。'
+      },
+      rightBadge: { en: 'WALL 2 · TRUMP ADMINISTRATION (2025–2026)', zh: '右侧围墙 · 川普政府对合法移民的收紧（2025–2026）' },
+      rightTitle: { en: '“Legal & Rule-Following” No Longer Means Secure', zh: '“合法、守规矩、老实交税”不再换来稳定与尊严' },
+      rightSub: {
+        en: 'While border enforcement targets illegal entry, critics across immigration law, universities, and business warn 2025–2026 federal rules disproportionately squeeze legal workers, students, and families who followed every rule.',
+        zh: '尽管加强边境执法针对非法入境，但移民律师界、高校与企业界普遍警告：2025–2026 年多项联邦新规反而重击了守规矩排队、老实交税的合法工签、留学生与家庭。'
+      },
+      rightItems: [
+        {
+          stat: '$100,000 H-1B FEE',
+          title: { en: 'H-1B $100K Fee, Wage Hikes & H-4 EAD End', zh: '$10 万 H-1B 费用、高薪门槛与配偶工卡中断' },
+          desc: {
+            en: 'A Sept 2025 proclamation imposed a $100,000 fee on new H-1B petitions (extended Sept 22, 2026; blocked by federal court Oct 1, 2026). DOL raised H-1B prevailing wages (Dec 14, 2026). DHS ended automatic extensions for H-4 spouse EAD renewals (Oct 30, 2025; finalized Oct 14, 2026), forcing legal spouses off the job.',
+            zh: '2025.9 总统公告对新 H-1B 征收 $10 万费用（2026.9.22 延长，2026.10.1 被联邦法院叫停）。劳工部 2026.12.14 上调 H-1B 现行工资标准。DHS 终止 H-4 配偶工卡自动延期（2025.10.30 起，2026.10.14 定稿），迫使合法配偶在等待审批期间被迫停工。'
+          }
+        },
+        {
+          stat: 'DEC 14, 2026',
+          title: { en: 'Public Charge, Visa Pauses & Proclamation 10043', zh: '公共负担收紧、签证暂停与 10043 扩大' },
+          desc: {
+            en: 'The 2022 public-charge rule was rescinded (new I-485 effective Sept 18, 2026), weighing family means-tested benefits. On Dec 14, 2026, State expanded Proclamation 10043 impacting Chinese F-1 graduate students & J-1 scholars. A Jan 2026 75-country immigrant visa pause was struck down Aug 21, 2026 (appeal pending).',
+            zh: '联邦废除 2022 年公共负担规则（2026.9.18 新版 I-485 生效），将家人领取的福利一并纳入审查。2026.12.14 国务院扩大 10043 公告范围，波及中国 F-1 研究生与 J-1 学者。2026.1 的 75 国移民签证暂停令于 2026.8.21 被法院裁定违法（上诉中）。'
+          }
+        },
+        {
+          stat: '10-YR HISTORY',
+          title: { en: 'Surveillance Vetting & Denaturalization Push', zh: '全面社媒审查与扩大撤销国籍诉讼' },
+          desc: {
+            en: 'Expanded vetting requires public social-media profiles across F/J/H-1B/H-4/TN/TD/I visas; revised citizenship applications seek 10 years of emails and 5 years of phone & social-media history. DOJ also ramped up denaturalization filings — prompting legal warnings over due-process overreach beyond egregious fraud or terrorism.',
+            zh: '扩大审查要求 F/J/H-1B/H-4/TN/TD/I 等签证申请人公开社交媒体；新版入籍申请甚至要求填写 10 年电子邮箱与 5 年电话及社媒记录。DOJ 亦扩大撤销国籍诉讼，引发法律界对正当程序边界被扩张的担忧。'
+          }
+        }
+      ],
+      rightDefense: {
+        en: 'Administration’s Rationale: USCIS and DHS state heightened vetting, weighted H-1B wage selection (effective Feb 27, 2026), and stricter public-charge reviews protect national security, raise wages for American workers, curb outsourcing fraud, and ensure newcomers are self-sufficient.',
+        zh: '当局理由：USCIS 与 DHS 表示，加强审查、按工资等级加权抽签（2026.2.27 生效）及收紧公共负担标准，旨在维护国家安全、保护本土劳工薪资、遏制外包欺诈并确保新移民经济独立。'
+      },
+      tableBadge: { en: 'THE UNSPOKEN CONVERGENCE · SAME VICTIM, TWO SQUEEZES', zh: '没人愿意直面的合流 · 同一个受害者，两头受压' },
+      tableTitle: { en: 'How Opposite Policies Converge on the Quiet Rule-Follower', zh: '截然相反的两套政治路线，如何同时碾压安静的守法者' },
+      tableHeaders: [
+        { en: 'Dimension', zh: '关键维度' },
+        { en: 'Predator / Rule-Breaker', zh: '暴力惯犯 / 钻漏洞者' },
+        { en: 'Law-Abiding Immigrant Worker', zh: '守法打工者 / 合法移民' }
+      ],
+      tableRows: [
+        {
+          d: { en: 'Street Safety & Courts', zh: '街头安全与司法' },
+          p: { en: 'Protected by sealed juvenile dockets, age-13 cliff, unlocked ACS homes & dropped charges.', zh: '受封存档案、13 岁悬崖、未上锁安置与免出庭保护。' },
+          w: { en: 'Disarmed on subways; fighting back risks arrest, prosecution & loss of livelihood (Daniel Penny risk).', zh: '地铁禁枪无出口；还击反面临逮捕、重罪起诉与毁掉一生风险。' }
+        },
+        {
+          d: { en: 'Legal Status & Vetting', zh: '身份与审查成本' },
+          p: { en: 'Often indifferent to visa status, credit scores, or 10-year employment records.', zh: '通常不在乎签证、信用或十年合法工作记录。' },
+          w: { en: 'One arrest, layoff, or missed renewal can erase a decade of taxes, study & green-card waiting.', zh: '一次被捕、裁员或工卡断档，就能抹掉十年交税、求学与排期。' }
+        },
+        {
+          d: { en: 'Political Representation', zh: '政治代表性' },
+          p: { en: 'Amplified by activist coalitions, “no justice, no peace” rhetoric & donor-funded NGOs.', zh: '有激进社运、“no justice no peace” 声浪与 NGO 背书。' },
+          w: { en: 'Ignored by left (“not enough politics/votes”) & squeezed by right (fees, bans & suspicion).', zh: '左派怪其“不参政、没票仓”，右派卡其“高收费、严审查、被怀疑”。' }
+        }
+      ],
+      hillBadge: { en: 'THE “SHINING CITY ON A HILL” TEST', zh: '“山巅之城”的真正试金石' },
+      hillTitle: { en: 'What Still Defines a Great Constitutional Republic?', zh: '什么才真正决定美国能否守住“山巅之城”？' },
+      hillBody: {
+        en: 'America’s promise — from the 14th Amendment’s “any person within its jurisdiction” to Reagan’s “Shining City on a Hill” — was never that one party would always rule. It was a simple covenant: obey the law, work hard, pay your way, and the Constitution protects you equally without forcing you to riot, lobby, or live in fear of bureaucracy. When the Left refuses to punish violent repeat offenders and the Right treats honest legal immigrants like suspects, both parties break that covenant from opposite ends.',
+        zh: '美国从第十四修正案“管辖范围内任何人”到里根“山巅之城”的立国承诺，从来不是某一个党永远执政，而是一句极朴素的契约：只要你守法、努力、自食其力，宪法就平等保护你——不需要你去砸街施压，不需要你讨好官僚，也不必每天提心吊胆怕身份被折腾没了。当左派拒绝严惩暴力惯犯、右派把守法合法移民当成防范对象时，两党正在从相反的方向一起拆毁这座山巅之城。'
+      },
+      sourcesBadge: { en: 'VERIFIED PRIMARY SOURCES (2025–2026)', zh: '核心官方与权威信源（2025–2026）' },
+      sourcesList: [
+        { label: 'Dartmouth OVIS — Federal Immigration Law & Policy Changes (Dec 2026)', url: 'https://ovis-intl.dartmouth.edu/taxes-legal/federal-immigration-law-and-policy-changes' },
+        { label: 'USCIS — Strengthened Screening & Vetting (Mar 2026)', url: 'https://www.uscis.gov/newsroom/alerts/update-on-uscis-strengthened-screening-and-vetting' },
+        { label: 'ILRC — Public Charge Latest (Dec 14, 2026)', url: 'https://www.ilrc.org/public-charge/latest' },
+        { label: 'Migration Policy Institute — Legal Immigration Restrictions (2026)', url: 'https://www.migrationpolicy.org/commentary/trump-restrictions-legal-immigration-could-sharply-reduce-us-population-growth' },
+        { label: 'NYC Comptroller — NYPD Overtime Reform Report (June 5, 2026)', url: 'https://comptroller.nyc.gov/reports/a-framework-for-structural-nypd-overtime-reform/' },
+        { label: 'Lehigh Valley Immigration Tracker — 2026 Policy Status', url: 'https://www.lehighvalleyimmigrationlawyers.com/immigration-policy-tracker-2026' }
+      ],
+      footerNote: {
+        en: 'Licensed under CC BY 4.0 · Open for public search, citation, and reuse with attribution to Save USA.',
+        zh: '本页内容采用 CC BY 4.0 协议开放共享，欢迎注明 Save USA 出处公开检索、引用与传播。'
+      }
+    };
+
+    function t(obj) {
+      if (!obj) return '';
+      if (typeof obj === 'string') return obj;
+      return obj[state.lang] || obj.en || '';
+    }
+
+    function esc(str) {
+      return String(str || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    }
+
+    function applyTheme(theme) {
+      state.theme = theme;
+      document.documentElement.classList.toggle('dark', theme === 'dark');
+      try { localStorage.setItem(THEME_KEY, theme); } catch (e) {}
+    }
+
+    function setLang(lang) {
+      state.lang = lang;
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+      try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+      render();
+    }
+
+    function render() {
+      const showLeft = state.side === 'both' || state.side === 'left';
+      const showRight = state.side === 'both' || state.side === 'right';
+
+      document.getElementById('app').innerHTML = `
+        <header class="sm:sticky sm:top-0 z-40 bg-white/90 dark:bg-slate-950/90 backdrop-blur border-b border-slate-200 dark:border-slate-800">
+          <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3 min-w-0">
+              <a href="./" class="px-3 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-800 text-white font-mono text-xs font-bold hover:opacity-90 transition whitespace-nowrap">
+                ${esc(t(COPY.backHub))}
+              </a>
+              <span class="hidden md:inline font-mono text-[11px] font-bold text-slate-500 dark:text-slate-400 truncate">
+                ${esc(t(COPY.badge))}
+              </span>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <button data-action="toggle-theme" class="px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 font-mono text-xs font-bold hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                ${state.theme === 'dark' ? '☀️ Light' : '🌙 Dark'}
+              </button>
+              <button data-action="toggle-lang" class="px-3 py-1.5 rounded-lg bg-sky-500 hover:bg-sky-600 text-white font-mono text-xs font-extrabold transition">
+                ${state.lang === 'en' ? '中文' : 'EN'}
+              </button>
+            </div>
+          </div>
+        </header>
+
+        <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 space-y-8">
+          <section class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-sky-600 dark:border-t-sky-400 space-y-4">
+            <span class="inline-block px-3 py-1 rounded-full bg-sky-100 dark:bg-sky-950/70 text-sky-900 dark:text-sky-300 font-mono text-xs font-extrabold">
+              ${esc(t(COPY.heroPill))}
+            </span>
+            <h1 class="text-2xl sm:text-3xl font-black text-slate-950 dark:text-white leading-tight">
+              ${esc(t(COPY.heroTitle))}
+            </h1>
+            <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed max-w-4xl">
+              ${esc(t(COPY.heroSub))}
+            </p>
+            <div class="flex flex-wrap gap-2 pt-2">
+              ${['both', 'left', 'right'].map(s => `
+                <button data-action="set-side" data-side="${s}"
+                        class="px-3.5 py-2 rounded-xl font-mono text-xs font-extrabold transition ${
+                          state.side === s
+                            ? 'bg-slate-950 dark:bg-sky-500 text-white dark:text-slate-950'
+                            : 'bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-300 dark:border-slate-700 hover:bg-slate-200 dark:hover:bg-slate-800'
+                        }">
+                  ${esc(t(COPY.tabLabels[s]))}
+                </button>
+              `).join('')}
+            </div>
+          </section>
+
+          <section class="grid grid-cols-1 ${state.side === 'both' ? 'lg:grid-cols-2' : ''} gap-6">
+            ${showLeft ? `
+              <div class="su-card rounded-2xl p-6 border-t-4 border-t-rose-600 dark:border-t-rose-500 space-y-4">
+                <div class="space-y-1.5">
+                  <span class="inline-block px-2.5 py-1 rounded-md bg-rose-600 text-white font-mono text-[11px] font-extrabold">${esc(t(COPY.leftBadge))}</span>
+                  <h2 class="text-xl font-black text-slate-950 dark:text-white">${esc(t(COPY.leftTitle))}</h2>
+                  <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400">${esc(t(COPY.leftSub))}</p>
+                </div>
+                <div class="space-y-3">
+                  ${COPY.leftItems.map(item => `
+                    <article class="p-4 rounded-xl bg-rose-50/70 dark:bg-rose-950/30 border border-rose-200 dark:border-rose-900/70 space-y-1.5">
+                      <span class="inline-block px-2 py-0.5 rounded bg-slate-900 dark:bg-slate-800 text-amber-400 font-mono text-[10px] font-extrabold">${esc(item.stat)}</span>
+                      <h3 class="text-sm sm:text-base font-black text-slate-950 dark:text-white">${esc(t(item.title))}</h3>
+                      <p class="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">${esc(t(item.desc))}</p>
+                    </article>
+                  `).join('')}
+                </div>
+                <div class="p-3.5 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-700/80 text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
+                  ${esc(t(COPY.leftDefense))}
+                </div>
+              </div>
+            ` : ''}
+
+            ${showRight ? `
+              <div class="su-card rounded-2xl p-6 border-t-4 border-t-amber-500 space-y-4">
+                <div class="space-y-1.5">
+                  <span class="inline-block px-2.5 py-1 rounded-md bg-amber-500 text-slate-950 font-mono text-[11px] font-extrabold">${esc(t(COPY.rightBadge))}</span>
+                  <h2 class="text-xl font-black text-slate-950 dark:text-white">${esc(t(COPY.rightTitle))}</h2>
+                  <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400">${esc(t(COPY.rightSub))}</p>
+                </div>
+                <div class="space-y-3">
+                  ${COPY.rightItems.map(item => `
+                    <article class="p-4 rounded-xl bg-amber-50/75 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800/70 space-y-1.5">
+                      <span class="inline-block px-2 py-0.5 rounded bg-slate-900 dark:bg-slate-800 text-amber-400 font-mono text-[10px] font-extrabold">${esc(item.stat)}</span>
+                      <h3 class="text-sm sm:text-base font-black text-slate-950 dark:text-white">${esc(t(item.title))}</h3>
+                      <p class="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">${esc(t(item.desc))}</p>
+                    </article>
+                  `).join('')}
+                </div>
+                <div class="p-3.5 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-700/80 text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
+                  ${esc(t(COPY.rightDefense))}
+                </div>
+              </div>
+            ` : ''}
+          </section>
+
+          <section class="su-card rounded-2xl p-6 sm:p-7 space-y-4">
+            <div class="space-y-1">
+              <span class="inline-block px-2.5 py-1 rounded-md bg-slate-900 dark:bg-slate-800 text-amber-400 font-mono text-[11px] font-extrabold">${esc(t(COPY.tableBadge))}</span>
+              <h2 class="text-lg sm:text-xl font-black text-slate-950 dark:text-white">${esc(t(COPY.tableTitle))}</h2>
+            </div>
+            <div class="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-700/80">
+              <table class="w-full min-w-[640px] text-left border-collapse text-xs sm:text-sm">
+                <thead>
+                  <tr class="bg-slate-950 text-white font-mono text-xs">
+                    ${COPY.tableHeaders.map(h => `<th class="py-3 px-4">${esc(t(h))}</th>`).join('')}
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 dark:divide-slate-800 bg-white dark:bg-slate-900">
+                  ${COPY.tableRows.map(r => `
+                    <tr>
+                      <td class="py-3.5 px-4 font-bold text-slate-900 dark:text-white">${esc(t(r.d))}</td>
+                      <td class="py-3.5 px-4 text-rose-900 dark:text-rose-300 bg-rose-50/40 dark:bg-rose-950/20 leading-relaxed">${esc(t(r.p))}</td>
+                      <td class="py-3.5 px-4 text-amber-900 dark:text-amber-200 bg-amber-50/40 dark:bg-amber-950/20 leading-relaxed">${esc(t(r.w))}</td>
+                    </tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-slate-900 dark:border-t-white space-y-3 bg-gradient-to-br from-slate-50 to-sky-50/60 dark:from-slate-900 dark:to-slate-950">
+            <span class="inline-block px-2.5 py-1 rounded-md bg-slate-900 dark:bg-white text-white dark:text-slate-950 font-mono text-[11px] font-extrabold">${esc(t(COPY.hillBadge))}</span>
+            <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">${esc(t(COPY.hillTitle))}</h2>
+            <p class="text-sm sm:text-base text-slate-800 dark:text-slate-200 leading-relaxed max-w-4xl">${esc(t(COPY.hillBody))}</p>
+          </section>
+
+          <section class="su-card rounded-2xl p-5 sm:p-6 space-y-3">
+            <span class="inline-block px-2.5 py-1 rounded-md bg-blue-600 text-white font-mono text-[11px] font-extrabold">${esc(t(COPY.sourcesBadge))}</span>
+            <ul class="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs sm:text-[13px]">
+              ${COPY.sourcesList.map(s => `
+                <li>
+                  <a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" class="text-blue-700 dark:text-blue-300 hover:underline font-medium">
+                    🔗 ${esc(s.label)}
+                  </a>
+                </li>
+              `).join('')}
+            </ul>
+          </section>
+
+          <section class="su-card rounded-2xl p-5 flex flex-wrap items-center justify-between gap-3">
+            <div class="text-sm font-bold text-slate-800 dark:text-slate-200">
+              ${state.lang === 'zh' ? '继续阅读相关审计专页：' : 'Explore Connected Save USA Audits:'}
+            </div>
+            <div class="flex flex-wrap gap-2 font-mono text-xs font-bold">
+              <a href="./obama.html" class="px-3 py-2 rounded-lg bg-amber-500 hover:bg-amber-600 text-slate-950 transition">
+                ${state.lang === 'zh' ? '⚖️ 奥巴马宪政与双铁盘 →' : '⚖️ Obama & Brooklyn Audit →'}
+              </a>
+              <a href="./hidden-zero-accountability-machine/" class="px-3 py-2 rounded-lg bg-red-600 hover:bg-red-700 text-white transition">
+                ${state.lang === 'zh' ? '🚨 隐形零问责机器 →' : '🚨 Zero-Accountability Machine →'}
+              </a>
+              <a href="./jackie-liang-funded-from-florida/" class="px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                ${state.lang === 'zh' ? '🗽 佛州供养纽约地铁案 →' : '🗽 FL → NY Case Audit →'}
+              </a>
+            </div>
+          </section>
+        </main>
+
+        <footer class="border-t border-slate-200 dark:border-slate-800 bg-white/70 dark:bg-slate-950/70 py-5">
+          <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600 dark:text-slate-400">
+            <span>${esc(t(COPY.footerNote))}</span>
+            <a href="./" class="font-mono font-bold hover:underline">${esc(t(COPY.backHub))}</a>
+          </div>
+        </footer>
+      `;
+    }
+
+    document.getElementById('app').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-action]');
+      if (!btn) return;
+      const action = btn.dataset.action;
+      if (action === 'toggle-theme') {
+        applyTheme(state.theme === 'dark' ? 'light' : 'dark');
+        render();
+      } else if (action === 'toggle-lang') {
+        setLang(state.lang === 'en' ? 'zh' : 'en');
+      } else if (action === 'set-side') {
+        state.side = btn.dataset.side;
+        render();
+      }
+    });
+
+    render();
+  </script>
+</body>
+</html>

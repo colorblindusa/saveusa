@@ -88,23 +88,43 @@ export async function mountHub(rootEl) {
         </p>
       </section>
 
-      <a href="${escapeHtml(new URL('obama.html', REPO_ROOT_URL).href)}" class="su-card su-card-hover rounded-2xl p-5 sm:p-6 border-l-4 border-l-amber-500 flex flex-col sm:flex-row sm:items-center justify-between gap-4 no-underline group">
-        <div class="space-y-1.5">
-          <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-100 dark:bg-amber-950/70 text-amber-900 dark:text-amber-300 font-mono text-[11px] font-extrabold">
-            <span>⚖️</span>
-            <span>${lang === 'zh' ? '独立审计专页 · 2009–2026' : 'STANDALONE AUDIT · 2009–2026'}</span>
+      <section class="grid grid-cols-1 lg:grid-cols-2 gap-4" aria-label="Standalone Audits">
+        <a href="${escapeHtml(new URL('obama.html', REPO_ROOT_URL).href)}" class="su-card su-card-hover rounded-2xl p-5 border-l-4 border-l-amber-500 flex flex-col justify-between gap-3 no-underline group">
+          <div class="space-y-1.5">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-100 dark:bg-amber-950/70 text-amber-900 dark:text-amber-300 font-mono text-[11px] font-extrabold">
+              <span>⚖️</span>
+              <span>${lang === 'zh' ? '独立审计专页 · 2009–2026' : 'STANDALONE AUDIT · 2009–2026'}</span>
+            </span>
+            <h3 class="text-base sm:text-lg font-black text-slate-950 dark:text-white group-hover:text-amber-700 dark:group-hover:text-amber-300 transition leading-snug">
+              ${lang === 'zh' ? '从“我为什么不去抢你”到宪政根基受损：布鲁克林双铁盘实证' : 'From “Why Wouldn’t I Rob You?” to Constitutional Erosion & Brooklyn U-Shape'}
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+              ${lang === 'zh' ? '米歇尔·奥巴马原话、$1.2 万亿+ 账本、2009–2026 因果链、布鲁克林选票与 ACS 普查数据、Mosby / 砍警力 / Feeding Our Future 及梁杰财死局。' : 'Michelle Obama’s quote, $1.2T+/yr ledger, 2009–2026 causality chain, Brooklyn voting & ACS data, Mosby / Defund Police / Feeding Our Future, and Jacky Liang.'}
+            </p>
+          </div>
+          <span class="font-mono text-xs font-extrabold text-amber-700 dark:text-amber-400">
+            ${lang === 'zh' ? '打开专页 →' : 'Open Audit →'}
           </span>
-          <h3 class="text-base sm:text-lg font-black text-slate-950 dark:text-white group-hover:text-amber-700 dark:group-hover:text-amber-300 transition">
-            ${lang === 'zh' ? '从“我为什么不去抢你”到宪政根基受损：完整证据链与布鲁克林双铁盘实证' : 'From “Why Wouldn’t I Rob You?” to Constitutional Erosion: Full Evidence Chain & Brooklyn U-Shape'}
-          </h3>
-          <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed max-w-3xl">
-            ${lang === 'zh' ? '串联米歇尔·奥巴马原话、$1.2 万亿+ 账本、2009–2026 因果链、布鲁克林 2000–2026 选票与 ACS 数据、Mosby / 砍警力 / Feeding Our Future、梁杰财案已知不公与合法自保权。' : 'Connects Michelle Obama’s Jan 2024 quote, $1.2T+/yr ledger, 2009–2026 causality chain, Brooklyn 2000–2026 voting & ACS data, Mosby / Defund Police / Feeding Our Future, Jacky Liang injustices, and lawful self-defense.'}
-          </p>
-        </div>
-        <span class="whitespace-nowrap self-start sm:self-center px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 font-mono text-xs sm:text-sm font-extrabold shadow-sm transition">
-          ${lang === 'zh' ? '打开专页 →' : 'Open Audit →'}
-        </span>
-      </a>
+        </a>
+
+        <a href="${escapeHtml(new URL('city-on-a-hill.html', REPO_ROOT_URL).href)}" class="su-card su-card-hover rounded-2xl p-5 border-l-4 border-l-sky-600 dark:border-l-sky-400 flex flex-col justify-between gap-3 no-underline group">
+          <div class="space-y-1.5">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-sky-100 dark:bg-sky-950/70 text-sky-900 dark:text-sky-300 font-mono text-[11px] font-extrabold">
+              <span>🗽</span>
+              <span>${lang === 'zh' ? '独立双向审计 · 同一把尺子' : 'NON-PARTISAN DUAL AUDIT · 2009–2026'}</span>
+            </span>
+            <h3 class="text-base sm:text-lg font-black text-slate-950 dark:text-white group-hover:text-sky-700 dark:group-hover:text-sky-300 transition leading-snug">
+              ${lang === 'zh' ? '到底是谁把守法打工者逼进死局？两党夹杀与“山巅之城”危机' : 'Who Squeezed the Law-Abiding Worker? Both Parties & the “City on a Hill”'}
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+              ${lang === 'zh' ? '并排核查奥巴马→纽约零问责纵容惯犯，以及 2025–2026 年联邦收紧合法移民（$10 万 H-1B 费、H-4 工卡中断、公共负担、10043 扩大与全面审查）。' : 'Side-by-side: Obama-to-NYC zero accountability shielding predators vs. 2025–2026 federal rules squeezing legal immigrants ($100K H-1B fee, H-4 EAD, public charge, 10043, vetting).'}
+            </p>
+          </div>
+          <span class="font-mono text-xs font-extrabold text-sky-700 dark:text-sky-400">
+            ${lang === 'zh' ? '打开专页 →' : 'Open Audit →'}
+          </span>
+        </a>
+      </section>
 
       <section class="grid grid-cols-1 md:grid-cols-2 gap-6" aria-label="Interactive Reports">
         ${cardsHtml}

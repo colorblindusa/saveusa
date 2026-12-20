@@ -88,6 +88,24 @@ export async function mountHub(rootEl) {
         </p>
       </section>
 
+      <a href="${escapeHtml(new URL('obama.html', REPO_ROOT_URL).href)}" class="su-card su-card-hover rounded-2xl p-5 sm:p-6 border-l-4 border-l-amber-500 flex flex-col sm:flex-row sm:items-center justify-between gap-4 no-underline group">
+        <div class="space-y-1.5">
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-100 dark:bg-amber-950/70 text-amber-900 dark:text-amber-300 font-mono text-[11px] font-extrabold">
+            <span>⚖️</span>
+            <span>${lang === 'zh' ? '独立审计专页 · 2009–2026' : 'STANDALONE AUDIT · 2009–2026'}</span>
+          </span>
+          <h3 class="text-base sm:text-lg font-black text-slate-950 dark:text-white group-hover:text-amber-700 dark:group-hover:text-amber-300 transition">
+            ${lang === 'zh' ? '从“我为什么不去抢你”到宪政根基受损：完整证据链与布鲁克林双铁盘实证' : 'From “Why Wouldn’t I Rob You?” to Constitutional Erosion: Full Evidence Chain & Brooklyn U-Shape'}
+          </h3>
+          <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed max-w-3xl">
+            ${lang === 'zh' ? '串联米歇尔·奥巴马原话、$1.2 万亿+ 账本、2009–2026 因果链、布鲁克林 2000–2026 选票与 ACS 数据、Mosby / 砍警力 / Feeding Our Future、梁杰财案已知不公与合法自保权。' : 'Connects Michelle Obama’s Jan 2024 quote, $1.2T+/yr ledger, 2009–2026 causality chain, Brooklyn 2000–2026 voting & ACS data, Mosby / Defund Police / Feeding Our Future, Jacky Liang injustices, and lawful self-defense.'}
+          </p>
+        </div>
+        <span class="whitespace-nowrap self-start sm:self-center px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 font-mono text-xs sm:text-sm font-extrabold shadow-sm transition">
+          ${lang === 'zh' ? '打开专页 →' : 'Open Audit →'}
+        </span>
+      </a>
+
       <section class="grid grid-cols-1 md:grid-cols-2 gap-6" aria-label="Interactive Reports">
         ${cardsHtml}
       </section>

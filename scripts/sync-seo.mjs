@@ -22,6 +22,19 @@ const ROBOTS_CONTENT = 'index, follow, max-snippet:-1, max-image-preview:large, 
 
 const CHECK_ONLY = process.argv.includes('--check');
 
+const STANDALONE_PAGES = [
+  {
+    id: 'obama-audit',
+    path: 'obama.html',
+    url: `${SITE_URL}obama.html`,
+    updatedAt: '2026-12-20',
+    titleEn: 'Obama Era & Rhetoric Audit (2009–2026): “Why Wouldn’t I Rob You?”, $1.2T+ Ledger & Brooklyn U-Shape',
+    titleZh: '奥巴马时期宪政与话术审计（2009–2026）：“我为什么不去抢你”逻辑、$1.2 万亿+ 账本与布鲁克林双铁盘',
+    descEn: 'Standalone bilingual audit tracing Michelle Obama’s Jan 8, 2024 Jay Shetty podcast remarks, the $1.2T+/yr taxpayer ledger, a 2009–2026 constitutional erosion chain, verified Brooklyn (Kings County) 2000–2026 voting & ACS data, six downstream failures (Mosby, BLM, Defund Police, Feeding Our Future, Jacky Liang, Oregon Measure 110, TSMC, immigration/H-1B), six primary court/audit nodes, and lawful self-defense.',
+    descZh: '独立双语审计页面：从米歇尔·奥巴马 2024.1.8 播客原话切入，串联每年 $1.2 万亿+ 全民账本、2009–2026 五环因果链、布鲁克林 2000–2026 选票与 ACS 双铁盘实证、六大下游表象、六项官方判例/审计节点及梁杰财案已知不公与合法自保权。'
+  }
+];
+
 function readJson(relPath) {
   return JSON.parse(fs.readFileSync(path.join(DATA_DIR, relPath), 'utf8'));
 }
@@ -384,13 +397,22 @@ function buildHubHtml(registry, reportsData) {
     ]
   };
 
-  const fallbackCards = reportsData.map(r => `
+  const fallbackCards = [
+    ...reportsData.map(r => `
         <li>
           <h2><a href="./${escapeHtml(r.id)}/">${escapeHtml(r.titleEn)}</a></h2>
           <p lang="zh-CN">${escapeHtml(r.titleZh)}</p>
           <p>${escapeHtml(r.descEn)}</p>
           <p lang="zh-CN">${escapeHtml(r.descZh)}</p>
-        </li>`).join('\n');
+        </li>`),
+    ...STANDALONE_PAGES.map(p => `
+        <li>
+          <h2><a href="./${escapeHtml(p.path)}">${escapeHtml(p.titleEn)}</a></h2>
+          <p lang="zh-CN">${escapeHtml(p.titleZh)}</p>
+          <p>${escapeHtml(p.descEn)}</p>
+          <p lang="zh-CN">${escapeHtml(p.descZh)}</p>
+        </li>`)
+  ].join('\n');
 
   return `<!DOCTYPE html>
 <html lang="en">
@@ -636,10 +658,11 @@ ${sourcesFallback}
 }
 
 function buildSitemapXml(reportsData) {
-  const latestDate = reportsData.map(r => r.updatedAt).sort().at(-1) || '2026-12-18';
+  const latestDate = [...reportsData, ...STANDALONE_PAGES].map(r => r.updatedAt).sort().at(-1) || '2026-12-18';
   const urls = [
     { loc: SITE_URL, lastmod: latestDate, priority: '1.0' },
     ...reportsData.map(r => ({ loc: r.url, lastmod: r.updatedAt, priority: '0.9' })),
+    ...STANDALONE_PAGES.map(p => ({ loc: p.url, lastmod: p.updatedAt, priority: '0.9' })),
     { loc: `${SITE_URL}llms.txt`, lastmod: latestDate, priority: '0.8' },
     { loc: `${SITE_URL}llms-full.txt`, lastmod: latestDate, priority: '0.8' },
     { loc: `${SITE_URL}data/registry.json`, lastmod: latestDate, priority: '0.7' },
@@ -664,6 +687,9 @@ function buildLlmsTxt(registry, reportsData) {
   const reportLines = reportsData.map(r =>
     `- [${r.titleEn}](${r.url}) ([Raw JSON](${r.jsonUrl})) — ${r.descEn} | 中文：${r.titleZh}`
   ).join('\n');
+  const standaloneLines = STANDALONE_PAGES.map(p =>
+    `- [${p.titleEn}](${p.url}) — ${p.descEn} | 中文：${p.titleZh}`
+  ).join('\n');
 
   return `# Save USA — Data-Driven Policy & Causal Analysis Platform
 
@@ -680,6 +706,10 @@ function buildLlmsTxt(registry, reportsData) {
 ## Interactive Reports (Bilingual EN / 中文)
 
 ${reportLines}
+
+## Standalone Audits (Bilingual EN / 中文)
+
+${standaloneLines}
 
 ## Machine-Readable Datasets & Full Text Corpus
 

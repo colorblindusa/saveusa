@@ -102,6 +102,45 @@
           }
         }
       ],
+      whatIfBadge: { en: 'WHAT IF · 2018 NAIL SALON WITHOUT FULL CCTV', zh: '反向推演（WHAT IF）· 如果 2018 美甲店没有完整监控' },
+      whatIfTitle: {
+        en: 'What If the Salon Only Had the Viral Phone Clip — No Full Surveillance?',
+        zh: '推演：如果当年店主拿不出完整监控，只剩那段病毒手机片段，结局会怎样？'
+      },
+      whatIfSub: {
+        en: 'Remember what ALREADY happened WITH full CCTV in 2018: even after the salon waived the $5 eyebrow fee (+ $3), called 911 five times, waited 23 minutes, had an employee hospitalized, and police confirmed customer Christina Thomas struck first — Thomas’s charges were dropped, employee Huiyue Zheng remained charged, and the store closed permanently. Now remove the store’s only objective defense.',
+        zh: '先看【有完整监控】的真实结局：即使店主已免掉 $5 修眉费并再减 $3、报警 5 次等了 23 分钟、有店员面部受伤送医、且警方确认顾客 Christina Thomas 先动手——最终仍是顾客被撤诉、女店员郑惠月继续受审、店铺永久关门。现在把“完整监控”这块唯一的客观证据抽掉：'
+      },
+      whatIfCards: [
+        {
+          stat: 'OUTCOME 1 · CRIMINAL CHARGES',
+          title: { en: 'One-Sided Arrest & Hate-Crime Pressure', zh: '一边倒抓捕，甚至升级为“仇恨犯罪”重罪压力' },
+          desc: {
+            en: 'Without CCTV showing Thomas throwing the first punch or knocking items off the desk, the viral Facebook caption (“cops only arrested Black people”) and the elected official’s “hate crime” label would stand unchallenged. Thomas likely would not have been arrested at all, while Zheng and more staff faced harsher felony or hate-crime counts.',
+            zh: '没有监控证明顾客先挥拳、推倒物品，网上那句失实配文（“警察只抓黑人”）加上民选官员的“仇恨犯罪”定性就会成为唯一真相。顾客大概率根本不会被捕，而郑惠月及更多店员可能直接面临更重的重罪甚至“仇恨犯罪”加控。'
+          }
+        },
+        {
+          stat: 'OUTCOME 2 · STATUS & LIVELIHOOD',
+          title: { en: 'Forced Plea, Legal Ruin & Immigration Risk', zh: '被迫认罪、破产与身份毁灭' },
+          desc: {
+            en: 'With no video proof to contradict a hostile viral narrative — and language barriers plus costly defense fees — small-shop employees often accept plea deals just to survive. For any worker on a pending or fragile legal status, a violent-assault or weapon plea can destroy years of lawful life and risk removal.',
+            zh: '面对语言障碍、高额律师费和一边倒的舆论压力，拿不出录像的小店员工很难扛到无罪审判，往往只能被迫认罪止损。对于任何身份尚在排期或脆弱阶段的打工者，哪怕一次持械/伤人认罪都足以毁掉数年合法积累。'
+          }
+        },
+        {
+          stat: 'OUTCOME 3 · PERMANENT RECORD',
+          title: { en: 'History Written Solely by the First Clip', zh: '公共记忆被第一段剪辑片段永久锁死' },
+          desc: {
+            en: 'Not even the 911 wait, the $31 bill, or the hospitalized worker would have reached Politics NY or CBS NY. The salon would be sealed into memory as an unprovoked “racist attack over $5” — mirroring Step 1’s invisible majority: small law-abiding workers without HD cameras have zero margin of error.',
+            zh: '报警 5 次等 23 分钟、$31 账单争议、受伤店员这些事实，连小众媒体都不一定有机会核实报道。这起案子会被永久钉死成“为 $5 无端种族暴打”。它与第一步梁杰财案的推论完全同构：在没有高清监控、没有公关与律师护体的角落里，守法普通人几乎没有容错空间。'
+          }
+        }
+      ],
+      whatIfNote: {
+        en: 'Core Takeaway: This counterfactual is not speculation about motive — it measures evidentiary fragility. When a case requires full multi-angle HD video just to survive halfway in public opinion, any worker caught off-camera is presumed guilty by default.',
+        zh: '核心结论：这里的 What-If 并非揣测他人动机，而是在检验“证据脆弱性”。如果一家小店连拿出完整监控都保不住生计与对等起诉，那么在没有摄像头覆盖的地方，守法普通人一旦陷入冲突，几乎等于自动失去自证清白的可能。'
+      },
       tabLabels: {
         both: { en: 'Both Extremes Side by Side', zh: '两个极端并排对照' },
         left: { en: 'Left Wall: Zero Accountability', zh: '左侧极端：零问责纵容' },
@@ -358,6 +397,26 @@
                   <p class="text-xs sm:text-[13px] text-slate-700 dark:text-slate-300 leading-relaxed">${esc(t(c.desc))}</p>
                 </article>
               `).join('')}
+            </div>
+          </section>
+
+          <section class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-orange-600 dark:border-t-orange-500 space-y-5">
+            <div class="space-y-2">
+              <span class="inline-block px-2.5 py-1 rounded-md bg-orange-600 text-white font-mono text-[11px] font-extrabold">${esc(t(COPY.whatIfBadge))}</span>
+              <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white leading-tight">${esc(t(COPY.whatIfTitle))}</h2>
+              <p class="text-sm sm:text-[15px] text-slate-700 dark:text-slate-300 leading-relaxed max-w-4xl">${esc(t(COPY.whatIfSub))}</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+              ${COPY.whatIfCards.map(c => `
+                <article class="p-4 sm:p-5 rounded-2xl bg-orange-50/70 dark:bg-orange-950/25 border border-orange-200 dark:border-orange-900/70 space-y-2">
+                  <span class="inline-block px-2 py-0.5 rounded bg-slate-900 dark:bg-slate-800 text-amber-400 font-mono text-[10px] font-extrabold">${esc(c.stat)}</span>
+                  <h3 class="text-sm sm:text-base font-black text-slate-950 dark:text-white leading-snug">${esc(t(c.title))}</h3>
+                  <p class="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">${esc(t(c.desc))}</p>
+                </article>
+              `).join('')}
+            </div>
+            <div class="p-4 rounded-xl bg-amber-50 dark:bg-amber-950/35 border border-amber-200 dark:border-amber-800/70 text-xs sm:text-sm text-slate-800 dark:text-slate-200 leading-relaxed">
+              ${esc(t(COPY.whatIfNote))}
             </div>
           </section>
 

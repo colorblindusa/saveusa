@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230f172a'/><text x='50' y='67' text-anchor='middle' fill='white' font-family='monospace' font-size='48' font-weight='900'>US</text></svg>" />
+  <title>Obama Era &amp; Rhetoric Audit (2009–2026) | Save USA</title>
+  <meta name="description" content="Bilingual factual audit of Obama-era constitutional milestones (NFIB v. Sebelius, NLRB v. Noel Canning, U.S. v. Texas, TIGTA IRS audits, PolitiFact 2013) and Michelle Obama's Jan 8, 2024 Jay Shetty podcast remarks on alienation and property crime." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="license" content="CC-BY-4.0" />
+  <link rel="canonical" href="https://colorblindusa.github.io/saveusa/obama.html" />
+  <link rel="license" href="https://creativecommons.org/licenses/by/4.0/" />
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('saveusa_theme'); } catch (e) {}
+      var dark = saved ? saved === 'dark' : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      if (dark) document.documentElement.classList.add('dark');
+    })();
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Noto Sans SC', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./src/styles/base.css" />
+</head>
+<body class="min-h-screen flex flex-col antialiased text-slate-900 dark:text-slate-100 selection:bg-amber-200 dark:selection:bg-amber-900">
+  <div id="app" class="min-h-screen flex flex-col"></div>
+
+  <script>
+    const LANG_KEY = 'saveusa_lang';
+    const THEME_KEY = 'saveusa_theme';
+
+    const state = {
+      lang: (function () {
+        const q = new URLSearchParams(window.location.search).get('lang');
+        if (q === 'en' || q === 'zh') return q;
+        try { const s = localStorage.getItem(LANG_KEY); if (s === 'en' || s === 'zh') return s; } catch (e) {}
+        return 'en';
+      })(),
+      theme: document.documentElement.classList.contains('dark') ? 'dark' : 'light',
+      quoteTab: 'both',
+      filter: 'all'
+    };
+
+    const COPY = {
+      backHub: { en: '← Save USA Hub', zh: '← 返回 Save USA 总览' },
+      badge: { en: 'SAVE USA · STANDALONE CONSTITUTIONAL & RHETORIC AUDIT', zh: 'SAVE USA · 独立宪政与言论逻辑审计' },
+      heroPill: { en: 'FACTUAL TIMELINE · 2009–2026', zh: '官方判例与审计节点 · 2009–2026' },
+      heroTitle: {
+        en: 'Obama Era & Rhetoric Audit: Executive Boundaries, Official Audits & the “None of This Belongs to Me” Logic',
+        zh: '奥巴马时期宪政与话术审计：行政权边界、官方核查与“不属于我就能抢”的逻辑剖析'
+      },
+      heroSub: {
+        en: 'Two things side by side, anchored strictly in primary sources: (1) Michelle Obama’s resurfaced Jan 8, 2024 Jay Shetty podcast remarks on alienation and property crime — examining why that logic collides with basic property law and common sense alongside the speaker’s stated context; and (2) the six core Supreme Court rulings, federal audits, and Senate precedents from 2009–2016 that shaped today’s executive-power debate.',
+        zh: '基于官方原始出处，并排拆解两件事：① 米歇尔·奥巴马 2024 年 1 月 8 日在 Jay Shetty 播客上的争议原话（2026 年 12 月再度引爆舆论）——剖析这套逻辑为何撞碎基本财产权与常识，并客观并列各方语境解读；② 2009–2016 年影响至今的 6 个最高法院判例、联邦审计与参议院节点。'
+      },
+      quoteBadge: { en: 'FEATURED QUOTE · JAN 8, 2024 PODCAST (RESURFACED DEC 2026)', zh: '核心原话 · 2024 年 1 月 8 日播客（2026 年 12 月再度疯传）' },
+      quoteTitle: {
+        en: '“Why Wouldn’t I Break Down Your House or Rob You or Try to Take Your Car?”',
+        zh: '“我为什么不去砸开你家门、抢劫你或者抢你的车？”'
+      },
+      quoteSource: {
+        en: 'Source: Michelle Obama (Harvard Law J.D., former First Lady), interview on “On Purpose with Jay Shetty,” published January 8, 2024. The clip resurfaced widely in December 2026 following the fatal Brooklyn D-train attack on chef Jacky Liang.',
+        zh: '出处：米歇尔·奥巴马（哈佛法学院法学博士、前第一夫人），2024 年 1 月 8 日播出的《On Purpose with Jay Shetty》播客访谈。该片段在 2026 年 12 月纽约布鲁克林 D 线厨师梁杰财遇害后再度广泛传播。'
+      },
+      quoteExactEn: '“When I think about kids from communities that are underinvested in, their anger, their lack of — like, ‘None of this belongs to me. So, why would I protect it? Why wouldn’t I break down your house or rob you or try to take your car? Because I don’t own any of this. This country is not mine. They don’t see me.’”',
+      quoteExactZh: '“当我想到那些缺乏投资的社区里的孩子们，他们的愤怒、他们的匮乏——就像在说：‘这里没有一样东西属于我，我为什么要保护它？我为什么不去砸开你家门、抢劫你或者抢你的车？因为这些都不是我拥有的，这个国家不是我的，他们看不见我。’”',
+      tabLabels: {
+        both: { en: 'Side-by-Side Analysis', zh: '双视角并排对照' },
+        critique: { en: 'Rule-of-Law Critique', zh: '法治与常识反驳' },
+        context: { en: 'Speaker Context & Defense', zh: '语境与辩护方视角' }
+      },
+      critiqueTitle: { en: 'Why Critics & Ordinary Citizens Find This Logic Unacceptable', zh: '为什么法律常识与普通守法者难以接受这套逻辑' },
+      critiqueItems: [
+        {
+          en: 'Property Law 101 (You Don’t Need to “Own” Your Neighbor’s Car to Respect It): In Anglo-American common law, the legal duty not to steal, rob, or break into a home is universal and unconditional. A law-school graduate knows “I don’t own this” is the exact reason a thing is NOT yours to take — never an explanation or excuse for taking it.',
+          zh: '最基本的财产权铁律：在英美海洋法系中，“不偷、不抢、不入室”是无条件的普适义务。对于受过完整法学训练的人而言，“这不是我的”恰恰说明你绝不能动它，而绝不是拿走它的理由。'
+        },
+        {
+          en: 'The Living Counter-Example (Working Immigrants & Low-Income Families): Millions of poor legal immigrants — like Brooklyn chef Jacky Liang and Flushing worker Shao Ling Huang — arrive with near-zero assets, no political connections, and language barriers, yet work 11-hour shifts and obey the law without ever robbing anyone.',
+          zh: '最响亮的现实反证：无数一贫如洗的普通移民——例如每天后厨工作 11 小时的厨师梁杰财、两次脑梗仍独自打工的黄少玲——刚来美国时同样一无所有、无人脉、语言不通，却从未以此为由去抢劫任何人。'
+        },
+        {
+          en: 'Perverse Incentive (“Pay or Be Robbed”): Critics (e.g., Washington Times & Victor Davis Hanson, Dec 2026) argue that framing violent property crime as the natural byproduct of insufficient government “investment” shifts moral responsibility from the offender onto taxpayers — creating an implicit extortion logic where law-abiding families are blamed for failing to buy peace.',
+          zh: '扭曲的社会激励（《华盛顿时报》、维克多·戴维斯·汉森等 2026 年 12 月评论指出）：把暴力侵财犯罪归结为政府“投资不够”，等于把道德与法律责任从施暴者身上挪到纳税人头上——变相制造出“不给钱就砸抢”的勒索逻辑。'
+        }
+      ],
+      contextTitle: { en: 'Context & How Defenders Interpret the Remarks', zh: '原话语境与辩护方的解读' },
+      contextItems: [
+        {
+          en: 'Describing a Mindset, Not Endorsing a Statute: Defenders note that the quote is framed in quotes as the internal voice of alienated youth (“their anger, their lack of — like, ‘None of this belongs to me…’”), arguing she was attempting to describe a sociological feeling of disconnection rather than offering a legal defense of burglary or robbery.',
+          zh: '辩护方指出，这段话使用了引述口吻来模仿边缘化青少年的心理独白（“他们的愤怒……就像在说：‘这里没有一样属于我’”），认为其本意是描述部分人的疏离感，而非在法律上替入室盗窃或抢劫背书。'
+        },
+        {
+          en: 'Timing Note (2024 vs. 2026): The interview aired on January 8, 2024 — nearly three years before the November 25, 2026 killing of Jacky Liang — and was not made in direct response to that Brooklyn subway case.',
+          zh: '时间线说明：该播客发布于 2024 年 1 月 8 日，早于 2026 年 11 月 25 日梁杰财遇害案近三年，并非针对布鲁克林地铁案的直接回应。'
+        },
+        {
+          en: 'Why It Still Backfires Politically: Even when meant as empathy, analysts point out that a former First Lady and attorney giving voice to “why wouldn’t I rob you?” without immediately adding “and yet right and wrong still apply to every individual” reinforces public frustration over elite rhetoric that sounds soft on accountability.',
+          zh: '为何依然引发强烈反弹：不少分析者认为，即便初衷是表达共情，作为前第一夫人与执业律师，在说出“我为什么不去抢你”之后没有立刻补上一句“但无论多穷、是非底线依然适用于每一个人”，极易加剧公众对精英话术“淡化个人责任”的反感。'
+        }
+      ],
+      timelineBadge: { en: '6 VERIFIED CONSTITUTIONAL & AUDIT NODES · 2009–2026', zh: '6 个可核查宪政与审计节点 · 2009–2026' },
+      timelineTitle: {
+        en: 'Clarifying the Obama-Era Record: Supreme Court Rulings, Official Audits & Senate Precedents',
+        zh: '理清奥巴马时期关键事实节点：最高法院判例、联邦审计与参议院先例'
+      },
+      timelineSub: {
+        en: 'Each card separates verified court rulings or official audit findings from how critics and defenders interpret them — same evidence standard applied to both parties.',
+        zh: '每张卡片均严格区分“最高法院裁定 / 官方审计结论”与“批评方 / 辩护方观点”，用同一把尺子核查两党。'
+      },
+      filters: [
+        { id: 'all', en: 'All 6 Nodes', zh: '全部 6 个节点' },
+        { id: 'scotus', en: 'Supreme Court Rulings', zh: '最高法院判例' },
+        { id: 'audit', en: 'Official Audits & Fact-Checks', zh: '官方审计与核查' },
+        { id: 'congress', en: 'Congress & Agency Power', zh: '国会与行政扩张' }
+      ],
+      tableBadge: { en: 'LOGIC CHECK · TWO MODELS OF CIVIC ORDER', zh: '逻辑对照 · 两种截然不同的社会契约观' },
+      tableTitle: { en: 'Common-Law Personal Responsibility vs. “Underinvestment” Excuse Logic', zh: '海洋法系个人责任底线 vs “投资不足所以犯罪”逻辑' },
+      tableHeaders: [
+        { en: 'Question', zh: '核心问题' },
+        { en: 'Common Law & Equal Citizenship', zh: '海洋法系与平等公民常识' },
+        { en: '“None of This Belongs to Me” Framing', zh: '“这里不属于我”归因逻辑' }
+      ],
+      tableRows: [
+        {
+          q: { en: 'Why shouldn’t someone steal a neighbor’s car?', zh: '为什么不该去抢邻居的车？' },
+          a: { en: 'Because it violates another individual’s equal right to property and safety — regardless of income, race, or background.', zh: '因为这侵犯了另一个独立公民的财产权与人身安全——无论自身贫富、族裔或背景。' },
+          b: { en: 'Frames theft as an understandable reaction if the offender feels society hasn’t “invested” enough in them.', zh: '把偷抢包装成“如果社会没有对我投入足够多，不去抢才奇怪”的情绪反应。' }
+        },
+        {
+          q: { en: 'Who bears responsibility for a crime?', zh: '犯罪的责任归属于谁？' },
+          a: { en: 'The specific individual who committed the act (and, in juvenile cases, parental/guardian accountability where applicable).', zh: '实施犯罪的具体个人（未成年案件中依法叠加监护人管教责任）。' },
+          b: { en: 'Shifts blame upward onto abstract “society,” “underinvestment,” or taxpayers who obeyed the law.', zh: '把责任向上甩给抽象的“社会”“投资不足”以及老实交税的守法普通人。' }
+        },
+        {
+          q: { en: 'How do you build a safer community?', zh: '如何真正建设安全社区？' },
+          a: { en: 'Consistent rule enforcement, intact families, strict schools, equal law, and real opportunity tied to effort.', zh: '一视同仁的执法、完整家庭管教、严格校园纪律，以及与努力挂钩的公平机会。' },
+          b: { en: 'Endless taxpayer spending without behavioral conditions, often paired with weaker discipline and accountability.', zh: '无条件追加纳税人拨款，却同步弱化校纪、保释与个人问责。' }
+        }
+      ],
+      footerNote: {
+        en: 'Licensed under CC BY 4.0 · Open for public search, citation, and reuse with attribution to Save USA.',
+        zh: '本页内容采用 CC BY 4.0 协议开放共享，欢迎注明 Save USA 出处公开检索、引用与传播。'
+      }
+    };
+
+    const NODES = [
+      {
+        id: 'nfib',
+        cat: 'scotus',
+        year: '2012',
+        tag: { en: 'SCOTUS · 7–2 / 5–4', zh: '最高法院 · 7–2 / 5–4' },
+        title: { en: 'NFIB v. Sebelius — Medicaid Coercion & Spending Power', zh: 'NFIB v. Sebelius（2012）—— 联邦白卡拨款胁迫各州被裁违宪' },
+        fact: {
+          en: 'A 7–2 Supreme Court majority ruled that the ACA’s threat to pull ALL existing Medicaid funding from states that refused to expand was unconstitutionally coercive — Chief Justice Roberts called it “a gun to the head.” Separately, a 5–4 majority rejected the individual mandate under the Commerce Clause and upheld it only as a tax.',
+          zh: '最高法院以 7–2 裁定：奥巴马医改（ACA）威胁“不扩张白卡就砍掉该州全部既有 Medicaid 经费”构成违宪胁迫，罗伯茨首席大法官称其为“拿枪顶着各州的头”。另以 5–4 否决强制参保的商业条款依据，仅改按“征税权”勉强维持。'
+        },
+        critique: {
+          en: 'Critics note this marked the first time in history the Court struck down a federal Spending Clause condition as unduly coercive — while leaving behind the 90% federal FMAP match that still fuels interstate fiscal transfers.',
+          zh: '批评方指出：这是美国历史上最高法院首次因“过度胁迫各州”叫停联邦拨款附加条件，且留下的 90% 联邦白卡配套仍持续驱动跨州财政抽血。'
+        },
+        defense: {
+          en: 'Defenders note the Court preserved the ACA overall and made Medicaid expansion optional, allowing participating states to extend health coverage to millions of low-income adults.',
+          zh: '辩护方强调：法院最终保留了 ACA 整体框架，并将扩张改为各州自选，使参与州得以覆盖数百万低收入成年人。'
+        },
+        url: 'https://supreme.justia.com/cases/federal/us/567/519/',
+        sourceLabel: 'Justia · 567 U.S. 519 (2012)'
+      },
+      {
+        id: 'politifact',
+        cat: 'audit',
+        year: '2013',
+        tag: { en: 'FACT-CHECK · LIE OF THE YEAR', zh: '事实核查 · 年度最大谎言' },
+        title: { en: '“If You Like Your Health Care Plan, You Can Keep It”', zh: '“如果你喜欢原来的医保计划，你就可以保留它”' },
+        fact: {
+          en: 'PolitiFact named President Obama’s repeated ACA promise the 2013 “Lie of the Year” after millions of Americans in the individual insurance market received cancellation notices because existing plans did not meet new federal mandates.',
+          zh: '在数百万个人医保投保人因旧保单不符合 ACA 强制新规而收到取消通知后，独立核查机构 PolitiFact 将奥巴马反复作出的这一承诺评为 2013 年“年度最大谎言”。'
+        },
+        critique: {
+          en: 'Critics point out that administration officials knew many individual-market policies would lose “grandfathered” status, eroding public trust in both the White House and federal legislation.',
+          zh: '批评方指出：白宫内部早已清楚大量个人保单无法保留“祖父条款”豁免，却仍持续重复绝对化承诺，重创了公众信任。'
+        },
+        defense: {
+          en: 'President Obama later apologized for not being clearer and supporters argued canceled plans were often skimpy policies replaced by broader ACA coverage (sometimes with subsidies).',
+          zh: '奥巴马事后就表述不够准确致歉；支持者辩称被取消的多为保障不全的旧保单，新计划取消了既有病史拒保且部分人可获补贴。'
+        },
+        url: 'https://www.politifact.com/article/2013/dec/12/lie-year-if-you-like-your-health-care-plan-keep-it/',
+        sourceLabel: 'PolitiFact (Dec 12, 2013)'
+      },
+      {
+        id: 'noel_canning',
+        cat: 'scotus',
+        year: '2014',
+        tag: { en: 'SCOTUS · 9–0 UNANIMOUS', zh: '最高法院 · 9–0 全票否决' },
+        title: { en: 'NLRB v. Noel Canning — Unconstitutional Recess Appointments', zh: 'NLRB v. Noel Canning（2014）—— 绕过参议院“休会任命”全票违宪' },
+        fact: {
+          en: 'In a rare 9–0 unanimous ruling, the Supreme Court invalidated President Obama’s 2012 recess appointments to the National Labor Relations Board (NLRB) because the Senate was holding pro forma sessions every three days and was not legally in recess.',
+          zh: '在极其罕见的 9–0 全票一致判决中，最高法院宣布奥巴马 2012 年强行作出的国家劳资关系委员会（NLRB）休会任命违宪——因为参议院每三天仍召开形式会议，并未进入法定休会期。'
+        },
+        critique: {
+          en: 'Even liberal justices appointed by Obama joined the judgment, drawing a hard bipartisan line against the Executive Branch unilaterally bypassing the Senate’s Advice and Consent power.',
+          zh: '就连奥巴马亲自任命的自由派大法官也一致投下反对票，划下了行政权不得单方面绕过参议院“建议与同意”权的硬红线。'
+        },
+        defense: {
+          en: 'The administration argued it acted out of necessity because Senate opposition had stalled NLRB confirmations and threatened to leave the agency without a quorum.',
+          zh: '白宫辩称当时是因参议院反对党长期拖延提名，导致机构濒临停摆才被迫援引休会任命惯例。'
+        },
+        url: 'https://supreme.justia.com/cases/federal/us/573/513/',
+        sourceLabel: 'Justia · 573 U.S. 513 (2014)'
+      },
+      {
+        id: 'irs_tigta',
+        cat: 'audit',
+        year: '2013–2017',
+        tag: { en: 'TREASURY IG AUDIT · TIGTA', zh: '财政部监察长审计 · TIGTA' },
+        title: { en: 'IRS Tax-Exempt Screening Audits (Tea Party & Progressive Terms)', zh: '国税局（IRS）免税审查风波（2013 & 2017 双份审计）' },
+        fact: {
+          en: 'TIGTA’s May 2013 audit confirmed the IRS Cincinnati office used inappropriate political keywords (“Tea Party,” “Patriot,” “9/12”) to flag and delay conservative tax-exempt applications (292 groups). A 2017 follow-up TIGTA audit also found progressive keywords (“Progressive,” “Occupy”) appeared on screening lists (20 groups, 6 selected) and found no evidence of a White House directive.',
+          zh: '财政部税务监察长（TIGTA）2013 年 5 月审计证实，IRS 辛辛那提办公室使用“Tea Party / Patriot / 9/12”等不当政治关键词筛选并延误 292 个保守派组织申请。2017 年补充审计同时查明“Progressive / Occupy”等词亦曾出现在名单中（20 个组织中 6 个被抽查），但均未发现白宫直接下令的证据。'
+        },
+        critique: {
+          en: 'Critics stress the massive asymmetry (292 conservative groups vs. 20 progressive groups) and argue vague IRS rules invited partisan bureaucratic abuse that chilled First Amendment organizing.',
+          zh: '批评方强调审查规模的悬殊不对称（292 个保守派 vs 20 个进步派），指出官僚标准模糊导致针对第一修正案政治结社的寒蝉效应。'
+        },
+        defense: {
+          en: 'Defenders point to both TIGTA’s finding of no White House coordination and the 2017 report showing progressive terms were also flagged, characterizing the episode as bureaucratic mismanagement rather than an executive plot.',
+          zh: '辩护方援引两份审计均未发现白宫授意且进步派关键词同样被列入名单，认为事件属于官僚管理失当而非白宫阴谋。'
+        },
+        url: 'https://www.treasury.gov/tigta/',
+        sourceLabel: 'TIGTA Reports (2013 & 2017)'
+      },
+      {
+        id: 'daca_dapa',
+        cat: 'scotus',
+        year: '2012–2016',
+        tag: { en: 'SCOTUS · 4–4 INJUNCTION UPHELD', zh: '最高法院 · 4–4 维持禁令' },
+        title: { en: 'DACA / DAPA & United States v. Texas — “Pen & Phone” Limits', zh: 'DACA / DAPA 与 U.S. v. Texas（2016）—— “一支笔一部电话”边界' },
+        fact: {
+          en: 'After Congress declined to pass the DREAM Act, the administration created DACA (2012) and expanded it with DAPA (2014). Twenty-six states sued; the Fifth Circuit blocked DAPA for exceeding executive authority, and in June 2016 the Supreme Court deadlocked 4–4, leaving the injunction in place.',
+          zh: '在国会未通过《梦想法案》后，行政部门先后推出 DACA（2012）与扩大的 DAPA（2014）。26 个州提起违宪诉讼，第五巡回法院以越权叫停 DAPA；2016 年 6 月最高法院 4–4 平票，维持了全国禁令。'
+        },
+        critique: {
+          en: 'Critics argue that creating sweeping work-authorization and deferred-action programs by memo contradicts Article I lawmaking power — especially after President Obama had repeatedly said earlier he could not unilaterally change immigration law.',
+          zh: '批评方指出：以部委备忘录设立大规模合法工作与暂缓遣返机制侵犯了宪法第一条国会立法权，且奥巴马本人早年亦多次公开表示无权单方修改移民法。'
+        },
+        defense: {
+          en: 'Supporters contend deferred action falls within longstanding executive “prosecutorial discretion” to prioritize limited enforcement resources toward serious offenders rather than long-settled families.',
+          zh: '支持者辩称暂缓遣返属于行政部门长期拥有的“检控裁量权”，意在把有限执法资源优先用于严重犯罪分子。'
+        },
+        url: 'https://supreme.justia.com/cases/federal/us/579/547/',
+        sourceLabel: 'Justia · 579 U.S. 547 (2016)'
+      },
+      {
+        id: 'senate_agencies',
+        cat: 'congress',
+        year: '2013–2024',
+        tag: { en: 'CONGRESS & AGENCIES · 2013 → 2024', zh: '国会与行政机构 · 2013 → 2024' },
+        title: { en: 'Senate “Nuclear Option”, 2014 OCR Guidance & Loper Bright Comeback', zh: '参议院“核选项”、2014 校园指导信与 Loper Bright 宪政纠偏' },
+        fact: {
+          en: 'In 2013, Senate Majority Leader Harry Reid invoked the “nuclear option” to eliminate the 60-vote filibuster for executive and lower-court nominees (expanded to Supreme Court nominees by GOP Leader Mitch McConnell in 2017). Under Chevron deference, agencies like Education OCR issued 2014 “Dear Colleague” school-discipline guidance backed by grant-cutoff threats — until the Supreme Court overruled Chevron in Loper Bright (2024).',
+          zh: '2013 年民主党领袖里德启动“核选项”取消行政官员与下级法官提名的 60 票门槛（2017 年共和党领袖麦康奈尔将其扩至最高法院大法官）。在雪佛龙尊让护航下，教育部 OCR 于 2014 年发出以断供为威胁的校纪指导信——直至 2024 年最高法院在 Loper Bright 案中正式推翻雪佛龙尊让。'
+        },
+        critique: {
+          en: 'Constitutional scholars across the spectrum note that gutting the 60-vote filter and deferring to agency memos hollowed out bipartisan guardrails — making accountability depend on who holds the White House.',
+          zh: '多位宪政学者指出：两党先后拆掉 60 票共识门槛并纵容部委“靠指导信治国”，掏空了三权分立安全阀。'
+        },
+        defense: {
+          en: 'Proponents of the 2013 change argued Senate filibusters were being used to block routine executive staffing; defenders of agency guidance say agencies need flexibility to enforce civil-rights laws nationwide.',
+          zh: '支持 2013 年改制者称反对党滥用阻挠议事瘫痪了政府正常任命；指导信支持者则认为部委需要灵活工具在全美落实民权法。'
+        },
+        url: 'https://www.supremecourt.gov/opinions/23pdf/22-451_7m58.pdf',
+        sourceLabel: 'SCOTUS · Loper Bright (2024)'
+      }
+    ];
+
+    function t(obj) {
+      if (!obj) return '';
+      if (typeof obj === 'string') return obj;
+      return obj[state.lang] || obj.en || '';
+    }
+
+    function esc(str) {
+      return String(str || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    }
+
+    function applyTheme(theme) {
+      state.theme = theme;
+      document.documentElement.classList.toggle('dark', theme === 'dark');
+      try { localStorage.setItem(THEME_KEY, theme); } catch (e) {}
+    }
+
+    function setLang(lang) {
+      state.lang = lang;
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+      try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+      render();
+    }
+
+    function render() {
+      const visibleNodes = state.filter === 'all' ? NODES : NODES.filter(n => n.cat === state.filter);
+      const showCritique = state.quoteTab === 'both' || state.quoteTab === 'critique';
+      const showContext = state.quoteTab === 'both' || state.quoteTab === 'context';
+
+      const nodeCards = visibleNodes.map(n => `
+        <article class="su-card rounded-2xl p-5 sm:p-6 border border-slate-200 dark:border-slate-800 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-1 rounded-md bg-slate-900 dark:bg-slate-800 text-amber-400 font-mono text-xs font-extrabold">${esc(n.year)}</span>
+              <span class="px-2.5 py-1 rounded-md bg-rose-100 dark:bg-rose-950/70 text-rose-800 dark:text-rose-300 font-mono text-[11px] font-bold">${esc(t(n.tag))}</span>
+            </div>
+            <a href="${esc(n.url)}" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-blue-50 hover:bg-blue-100 dark:bg-blue-950/80 dark:hover:bg-blue-900 border border-blue-200 dark:border-blue-800 text-blue-800 dark:text-blue-200 font-mono text-[11px] font-bold transition">
+              <span>🔗</span><span>${esc(n.sourceLabel)}</span>
+            </a>
+          </div>
+          <h3 class="text-base sm:text-lg font-black text-slate-950 dark:text-white leading-snug">${esc(t(n.title))}</h3>
+          <p class="text-sm text-slate-800 dark:text-slate-200 leading-relaxed">${esc(t(n.fact))}</p>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3 pt-1">
+            <div class="p-3.5 rounded-xl bg-rose-50/80 dark:bg-rose-950/35 border border-rose-200 dark:border-rose-900/70 text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">
+              <div class="font-mono text-[11px] font-extrabold text-rose-800 dark:text-rose-300 mb-1">${state.lang === 'zh' ? '批评方 / 宪政警醒' : 'CRITICS / CONSTITUTIONAL CONCERN'}</div>
+              ${esc(t(n.critique))}
+            </div>
+            <div class="p-3.5 rounded-xl bg-slate-100 dark:bg-slate-900/90 border border-slate-200 dark:border-slate-700/80 text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">
+              <div class="font-mono text-[11px] font-extrabold text-slate-700 dark:text-slate-300 mb-1">${state.lang === 'zh' ? '辩护方 / 当局理由' : 'DEFENDERS / STATED RATIONALE'}</div>
+              ${esc(t(n.defense))}
+            </div>
+          </div>
+        </article>
+      `).join('');
+
+      document.getElementById('app').innerHTML = `
+        <header class="sm:sticky sm:top-0 z-40 bg-white/90 dark:bg-slate-950/90 backdrop-blur border-b border-slate-200 dark:border-slate-800">
+          <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3 min-w-0">
+              <a href="./" class="px-3 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-800 text-white font-mono text-xs font-bold hover:opacity-90 transition whitespace-nowrap">
+                ${esc(t(COPY.backHub))}
+              </a>
+              <span class="hidden md:inline font-mono text-[11px] font-bold text-slate-500 dark:text-slate-400 truncate">
+                ${esc(t(COPY.badge))}
+              </span>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <button data-action="toggle-theme" class="px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 font-mono text-xs font-bold hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                ${state.theme === 'dark' ? '☀️ Light' : '🌙 Dark'}
+              </button>
+              <button data-action="toggle-lang" class="px-3 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-600 text-slate-950 font-mono text-xs font-extrabold transition">
+                ${state.lang === 'en' ? '中文' : 'EN'}
+              </button>
+            </div>
+          </div>
+        </header>
+
+        <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 space-y-8">
+          <section class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-amber-500 space-y-4">
+            <span class="inline-block px-3 py-1 rounded-full bg-amber-100 dark:bg-amber-950/70 text-amber-900 dark:text-amber-300 font-mono text-xs font-extrabold">
+              ${esc(t(COPY.heroPill))}
+            </span>
+            <h1 class="text-2xl sm:text-3xl font-black text-slate-950 dark:text-white leading-tight">
+              ${esc(t(COPY.heroTitle))}
+            </h1>
+            <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed max-w-4xl">
+              ${esc(t(COPY.heroSub))}
+            </p>
+          </section>
+
+          <section class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-red-600 dark:border-t-red-500 space-y-5">
+            <div class="space-y-2">
+              <span class="inline-block px-2.5 py-1 rounded-md bg-red-600 text-white font-mono text-[11px] font-extrabold">
+                ${esc(t(COPY.quoteBadge))}
+              </span>
+              <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">
+                ${esc(t(COPY.quoteTitle))}
+              </h2>
+            </div>
+
+            <blockquote class="p-5 sm:p-6 rounded-2xl bg-slate-950 text-slate-100 border border-slate-800 space-y-3">
+              <p class="text-base sm:text-lg font-semibold leading-relaxed text-amber-200">${esc(COPY.quoteExactEn)}</p>
+              ${state.lang === 'zh' ? `<p class="text-sm sm:text-base text-slate-200 leading-relaxed border-t border-slate-800 pt-3">${esc(COPY.quoteExactZh)}</p>` : ''}
+              <footer class="font-mono text-xs text-slate-400 pt-1">
+                ${esc(t(COPY.quoteSource))}
+              </footer>
+            </blockquote>
+
+            <div class="flex flex-wrap gap-2">
+              ${['both', 'critique', 'context'].map(tab => `
+                <button data-action="quote-tab" data-tab="${tab}"
+                        class="px-3.5 py-2 rounded-xl font-mono text-xs font-extrabold transition ${
+                          state.quoteTab === tab
+                            ? 'bg-slate-950 dark:bg-amber-500 text-white dark:text-slate-950'
+                            : 'bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-300 dark:border-slate-700 hover:bg-slate-200 dark:hover:bg-slate-800'
+                        }">
+                  ${esc(t(COPY.tabLabels[tab]))}
+                </button>
+              `).join('')}
+            </div>
+
+            <div class="grid grid-cols-1 ${state.quoteTab === 'both' ? 'lg:grid-cols-2' : ''} gap-4">
+              ${showCritique ? `
+                <div class="p-5 rounded-2xl bg-rose-50 dark:bg-rose-950/35 border border-rose-200 dark:border-rose-900/70 space-y-3">
+                  <h3 class="text-sm sm:text-base font-black text-rose-900 dark:text-rose-200">${esc(t(COPY.critiqueTitle))}</h3>
+                  <ul class="space-y-2.5 text-sm text-slate-800 dark:text-slate-200 leading-relaxed list-disc pl-5">
+                    ${COPY.critiqueItems.map(item => `<li>${esc(t(item))}</li>`).join('')}
+                  </ul>
+                </div>
+              ` : ''}
+              ${showContext ? `
+                <div class="p-5 rounded-2xl bg-slate-100 dark:bg-slate-900/85 border border-slate-200 dark:border-slate-700/80 space-y-3">
+                  <h3 class="text-sm sm:text-base font-black text-slate-900 dark:text-slate-100">${esc(t(COPY.contextTitle))}</h3>
+                  <ul class="space-y-2.5 text-sm text-slate-800 dark:text-slate-200 leading-relaxed list-disc pl-5">
+                    ${COPY.contextItems.map(item => `<li>${esc(t(item))}</li>`).join('')}
+                  </ul>
+                </div>
+              ` : ''}
+            </div>
+          </section>
+
+          <section class="space-y-5">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+              <div class="space-y-1.5">
+                <span class="inline-block px-2.5 py-1 rounded-md bg-slate-900 dark:bg-slate-800 text-amber-400 font-mono text-[11px] font-extrabold">
+                  ${esc(t(COPY.timelineBadge))}
+                </span>
+                <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">${esc(t(COPY.timelineTitle))}</h2>
+                <p class="text-sm text-slate-600 dark:text-slate-400">${esc(t(COPY.timelineSub))}</p>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                ${COPY.filters.map(f => `
+                  <button data-action="filter-nodes" data-filter="${f.id}"
+                          class="px-3 py-1.5 rounded-lg font-mono text-xs font-bold transition ${
+                            state.filter === f.id
+                              ? 'bg-red-600 text-white'
+                              : 'bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'
+                          }">
+                    ${esc(state.lang === 'zh' ? f.zh : f.en)}
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+            <div class="space-y-4">
+              ${nodeCards}
+            </div>
+          </section>
+
+          <section class="su-card rounded-2xl p-5 sm:p-7 space-y-4">
+            <div class="space-y-1">
+              <span class="inline-block px-2.5 py-1 rounded-md bg-blue-600 text-white font-mono text-[11px] font-extrabold">
+                ${esc(t(COPY.tableBadge))}
+              </span>
+              <h2 class="text-lg sm:text-xl font-black text-slate-950 dark:text-white">${esc(t(COPY.tableTitle))}</h2>
+            </div>
+            <div class="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-700/80">
+              <table class="w-full min-w-[640px] text-left border-collapse text-xs sm:text-sm">
+                <thead>
+                  <tr class="bg-slate-950 text-white font-mono text-xs">
+                    ${COPY.tableHeaders.map(h => `<th class="py-3 px-4">${esc(t(h))}</th>`).join('')}
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 dark:divide-slate-800 bg-white dark:bg-slate-900">
+                  ${COPY.tableRows.map(r => `
+                    <tr>
+                      <td class="py-3.5 px-4 font-bold text-slate-900 dark:text-white">${esc(t(r.q))}</td>
+                      <td class="py-3.5 px-4 text-emerald-900 dark:text-emerald-300 bg-emerald-50/40 dark:bg-emerald-950/20 leading-relaxed">${esc(t(r.a))}</td>
+                      <td class="py-3.5 px-4 text-rose-900 dark:text-rose-300 bg-rose-50/40 dark:bg-rose-950/20 leading-relaxed">${esc(t(r.b))}</td>
+                    </tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="su-card rounded-2xl p-5 flex flex-wrap items-center justify-between gap-3">
+            <div class="text-sm font-bold text-slate-800 dark:text-slate-200">
+              ${state.lang === 'zh' ? '继续阅读相关深度报告：' : 'Explore Related Save USA Audits:'}
+            </div>
+            <div class="flex flex-wrap gap-2 font-mono text-xs font-bold">
+              <a href="./hidden-zero-accountability-machine/" class="px-3 py-2 rounded-lg bg-red-600 hover:bg-red-700 text-white transition">
+                ${state.lang === 'zh' ? '🚨 隐形零问责机器 →' : '🚨 Zero-Accountability Machine →'}
+              </a>
+              <a href="./white-guilt-colorblind-constitution/" class="px-3 py-2 rounded-lg bg-slate-900 dark:bg-slate-800 hover:opacity-90 text-white transition">
+                ${state.lang === 'zh' ? '🏛️ 白人负罪感与色盲宪法 →' : '🏛️ White Guilt & Colorblind Law →'}
+              </a>
+              <a href="./jackie-liang-funded-from-florida/" class="px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                ${state.lang === 'zh' ? '🗽 佛州供养纽约地铁案 →' : '🗽 FL → NY Case Audit →'}
+              </a>
+            </div>
+          </section>
+        </main>
+
+        <footer class="border-t border-slate-200 dark:border-slate-800 bg-white/70 dark:bg-slate-950/70 py-5">
+          <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600 dark:text-slate-400">
+            <span>${esc(t(COPY.footerNote))}</span>
+            <a href="./" class="font-mono font-bold hover:underline">${esc(t(COPY.backHub))}</a>
+          </div>
+        </footer>
+      `;
+    }
+
+    document.getElementById('app').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-action]');
+      if (!btn) return;
+      const action = btn.dataset.action;
+      if (action === 'toggle-theme') {
+        applyTheme(state.theme === 'dark' ? 'light' : 'dark');
+        render();
+      } else if (action === 'toggle-lang') {
+        setLang(state.lang === 'en' ? 'zh' : 'en');
+      } else if (action === 'quote-tab') {
+        state.quoteTab = btn.dataset.tab;
+        render();
+      } else if (action === 'filter-nodes') {
+        state.filter = btn.dataset.filter;
+        render();
+      }
+    });
+
+    render();
+  </script>
+</body>
+</html>

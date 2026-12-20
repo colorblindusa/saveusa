@@ -23,7 +23,7 @@ export function renderTrendLedger(sec, secIdx, ctx) {
       ${area}
       <polyline fill="none" stroke="${s.color}" stroke-width="${s.dashed ? '2.4' : '3'}" ${s.dashed ? 'stroke-dasharray="6 4"' : ''} points="${pts}" />
       ${dots}
-      <text x="${s.endLabel.x}" y="${s.endLabel.y}" text-anchor="end" fill="${s.endLabel.color}" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="800">${escapeHtml(s.endLabel.text)}</text>
+      <text x="${s.endLabel.x}" y="${s.endLabel.y}" text-anchor="end" fill="${s.endLabel.color}" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="800">${escapeHtml(t(s.endLabel.text, lang))}</text>
     `;
   }).join('');
 
@@ -130,8 +130,8 @@ export function renderTrendLedger(sec, secIdx, ctx) {
                   return `
                     <tr class="${isTaker ? 'bg-rose-50/50 dark:bg-rose-950/25' : 'bg-emerald-50/40 dark:bg-emerald-950/25'}">
                       <td class="py-3.5 px-4 font-black ${isTaker ? 'text-rose-900 dark:text-rose-300' : 'text-emerald-950 dark:text-emerald-300'}">${escapeHtml(t(row.state, lang))}</td>
-                      <td class="py-3.5 px-4 font-mono whitespace-nowrap text-slate-700 dark:text-slate-300">${escapeHtml(row.y2006)}</td>
-                      <td class="py-3.5 px-4 font-mono whitespace-nowrap font-extrabold ${isTaker ? 'text-rose-700 dark:text-rose-400' : 'text-slate-900 dark:text-slate-100'}">${escapeHtml(row.y2026)}</td>
+                      <td class="py-3.5 px-4 font-mono text-slate-700 dark:text-slate-300">${escapeHtml(t(row.y2006, lang))}</td>
+                      <td class="py-3.5 px-4 font-mono font-extrabold ${isTaker ? 'text-rose-700 dark:text-rose-400' : 'text-slate-900 dark:text-slate-100'}">${escapeHtml(t(row.y2026, lang))}</td>
                       <td class="py-3.5 px-4 font-mono font-bold ${isTaker ? 'text-rose-700 dark:text-rose-400' : 'text-emerald-700 dark:text-emerald-400'}">${escapeHtml(t(row.net, lang))}</td>
                       <td class="py-3.5 px-4 font-sans text-slate-700 dark:text-slate-300 leading-relaxed">${escapeHtml(t(row.mechanism, lang))}</td>
                     </tr>

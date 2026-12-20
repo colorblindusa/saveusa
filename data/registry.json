@@ -28,12 +28,12 @@
       "zh": "中英双语交互式数据与因果审计平台 (EN / 中文)"
     },
     "title": {
-      "en": "Eleven Interactive Reports Tracing Taxes, ObamaCare, Insurance, Utilities, Transit, Dependency, 60-Year History, Political Correctness, White Guilt & Follow-the-Money Beneficiaries",
-      "zh": "十一份交互式报告：追踪税收、医保、保费、水电、通勤、多代依赖、60 年历史、政治正确、白人负罪感与幕后终极受益人"
+      "en": "Twelve Interactive Reports Tracing Taxes, Zero-Accountability Justice, ObamaCare, Insurance, Utilities, Transit, Dependency, 60-Year History, Political Correctness, White Guilt & Follow-the-Money Beneficiaries",
+      "zh": "十二份交互式报告：追踪税收、隐形零问责司法机器、医保、保费、水电、通勤、多代依赖、60 年历史、政治正确、白人负罪感与幕后终极受益人"
     },
     "sub": {
-      "en": "Follow the complete paycheck-to-system causal chain below — from taxes and major household bills, to the 60-year dependency arc (1965–2026), how Political Correctness & institutional White Guilt overrode colorblind law in the details, and who actually pockets the trillions.",
-      "zh": "沿着下方完整的“工资单→幕后金库”十一步因果链条逐层深入：从税单与四大刚需账单，到 1965–2026 六十年依赖沉沦史，再到政治正确与“白人负罪感”如何从细节架空色盲宪法，最终直击收割万亿的 6 大终极受益人。"
+      "en": "Follow the complete paycheck-to-system causal chain below — from taxes, the hidden zero-accountability school/court/parole machine, and major household bills, to the 60-year dependency arc (1965–2026), how Political Correctness & institutional White Guilt overrode colorblind law in the details, and who actually pockets the trillions.",
+      "zh": "沿着下方完整的“工资单→幕后金库”十二步因果链条逐层深入：从税单、隐形“零问责”公校/法庭/假释机器与四大刚需账单，到 1965–2026 六十年依赖沉沦史，再到政治正确与“白人负罪感”如何从细节架空色盲宪法，最终直击收割万亿的 6 大终极受益人。"
     }
   },
   "reports": [
@@ -79,6 +79,28 @@
       "desc": {
         "en": "Trace interstate federal transfers, hidden bills, and decades-long funding shares from monthly Florida & NYC taxes to the Brooklyn D-Train tragedy and all-class fallout.",
         "zh": "从佛州与纽约的联邦税单、保费和电费出发，测算几十年累计供养份额如何传导至布鲁克林 D 线悲剧并反噬每一个阶层。"
+      }
+    },
+    {
+      "id": "hidden-zero-accountability-machine",
+      "path": "hidden-zero-accountability-machine/",
+      "icon": "🚨",
+      "accent": "red",
+      "dataTag": {
+        "en": "6 Insulated Valves · Jacky Liang & Shao Ling Huang · Quiz",
+        "zh": "6 大免责阀门 · 梁杰财与黄少玲案 · 审计核验"
+      },
+      "badge": {
+        "en": "INSTITUTIONAL IMMUNITY AUDIT",
+        "zh": "隐形“零问责机器”审计"
+      },
+      "title": {
+        "en": "The Hidden Zero-Accountability Machine: How Laws, Schools, Courts & Parole Silently Produce Repeat-Offender Tragedies",
+        "zh": "隐形的“零问责机器”：法律、学校、法庭与假释系统如何批量制造并掩盖累犯悲剧"
+      },
+      "desc": {
+        "en": "Audit the 6 insulated valves behind Jacky Liang (Nov 25) & Shao Ling Huang (Nov 6): DOE's 20x school violence undercount, Penal Law § 30.00's age-13 cliff (+182% ages 13–15 serious violence), unelected sealed-docket judges, NY's unique dangerousness ban (70% subway repeat offenders), Less Is More parole blackouts, and $2.83B/yr outcome-free ACS budgets.",
+        "zh": "深度解剖梁杰财（11.25）与黄少玲（11.06）案背后的 6 大免责阀门：公校 20 倍暴力瞒报新规、刑法 §30.00 十三岁悬崖（13–15 岁严重暴力 +182%）、非民选封存法官、全美唯一禁审危险性（地铁 70% 累犯）、《少即是多》假释失联真空与 $28.3 亿零绩效 ACS 外包。"
       }
     },
     {

@@ -478,5 +478,69 @@
   "u_s_constitution_corruption_of_blood": {
     "label": "U.S. Constitution — Article III, Section 3, Clause 2 (Ban on Corruption of Blood / Hereditary Guilt)",
     "url": "https://constitution.congress.gov/browse/article-3/section-3/clause-2/"
+  },
+  "nys_comptroller_school_violence_2026": {
+    "label": "NYS Comptroller DiNapoli — Violent & Disruptive Incidents and Bullying in NY Schools (Feb 2026)",
+    "url": "https://www.osc.ny.gov/reports"
+  },
+  "nyc_comptroller_safe_schools_2018": {
+    "label": "NYC Comptroller — Safe & Supportive Schools Audit (VADIR Underreporting)",
+    "url": "https://comptroller.nyc.gov/reports/safe-and-supportive-schools-a-plan-to-improve-school-climate-and-safety-in-nyc/"
+  },
+  "nycja_youth_crime_recidivism_2025": {
+    "label": "NYC Criminal Justice Agency (NYCJA) — NYC Youth Crime in Context: Arrest & Recidivism (2018–2025)",
+    "url": "https://www.nycja.org/insights/nyc-youth-crime-in-context-arrest-recidivism"
+  },
+  "ny_penal_law_30_infancy": {
+    "label": "New York Penal Law § 30.00 — Defense of Infancy & Age-13 Murder Cutoff",
+    "url": "https://www.nysenate.gov/legislation/laws/PEN/30.00"
+  },
+  "ny_family_court_act_352": {
+    "label": "NY Family Court Act §§ 301.2 & 352.2 — Non-Secure Detention & Least Restrictive Alternative",
+    "url": "https://www.nysenate.gov/legislation/laws/FCT/352.2"
+  },
+  "ny_cjc_judicial_discipline": {
+    "label": "NYS Commission on Judicial Conduct — Jurisdiction & Limits on Bail/Sentencing Review",
+    "url": "https://cjc.ny.gov/"
+  },
+  "manhattan_inst_restoring_safety_2022": {
+    "label": "Manhattan Institute — Restoring Public Safety (NY's Unique Ban on Dangerousness at Bail)",
+    "url": "https://manhattan.institute/article/restoring-public-safety"
+  },
+  "manhattan_inst_less_is_more_2022": {
+    "label": "Manhattan Institute — Audit of New York's 2021 Less Is More Parole Reform Act",
+    "url": "https://manhattan.institute/article/is-less-always-more-the-unintended-consequences-of-new-york-states-parole-reform"
+  },
+  "dcj_discovery_crossroads_2025": {
+    "label": "Data Collaborative for Justice — Justice at a Crossroads & Discovery Reform in NYC (2025)",
+    "url": "https://datacollaborativeforjustice.org/wp-content/uploads/2025/05/Crossroads_Report.5.1.pdf"
+  },
+  "nyc_council_acs_fy26_budget": {
+    "label": "NYC Council Finance — FY 2026 ACS Budget Overview ($2.83B)",
+    "url": "https://council.nyc.gov/budget/wp-content/uploads/sites/54/2025/03/Administration-for-Childrens-Services-1.pdf"
+  },
+  "nys_senate_jacobes_law_s16": {
+    "label": "New York State Senate — Jacobe's Law (S.16): Mandatory Parent Notification of School Violence",
+    "url": "https://www.nysenate.gov/legislation/bills/2025/S16"
+  },
+  "aei_expel_students_2026": {
+    "label": "AEI — Sometimes, You Have to Expel Students (Dec 2026 NYC DOE Discipline Analysis)",
+    "url": "https://www.aei.org/commentary/sometimes-you-have-to-expel-students/"
+  },
+  "scmp_jacky_liang_funeral_2026": {
+    "label": "South China Morning Post — Jacky Liang Brooklyn Funeral & Subway Safety Response (Dec 2026)",
+    "url": "https://www.scmp.com/news/us/article/3378669/father-and-brother-family-prepares-bid-farewell-jacky-liang-jiecai"
+  },
+  "cnn_jacky_liang_charges_2026": {
+    "label": "CNN — Jacky Liang Case: Prior Arrests, Age-13 Cutoff & Court Proceedings (Dec 2026)",
+    "url": "https://www.cnn.com/2026/12/08/us/brooklyn-chef-subway-death-charges"
+  },
+  "cbs_tessa_majors_parole_2026": {
+    "label": "CBS News NY — Tessa Majors Case: 18-Month Juvenile Sentence & Nov 2026 Parole Release",
+    "url": "https://www.cbsnews.com/newyork/news/luchiano-lewis-released-on-parole-tessa-majors-killing/"
+  },
+  "queens_da_flushing_case_2026": {
+    "label": "Queens District Attorney — Flushing Homicide & Parole Supervision Press Archive",
+    "url": "https://queensda.org/"
   }
 }

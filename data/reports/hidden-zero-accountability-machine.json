@@ -1,0 +1,1477 @@
+{
+  "id": "hidden-zero-accountability-machine",
+  "meta": {
+    "version": "2026.1",
+    "updatedAt": "2026-12-19",
+    "llmSources": "NYS Comptroller DiNapoli School Violence Audit (Feb 2026), NYC Comptroller VADIR Audit, NYCJA Youth Crime & Recidivism Report (2018–2025), NYPD CompStat & Subway Felony Recidivism Data (Dec 2026), NY Penal Law § 30.00, NY Family Court Act §§ 301.2 & 352.2, NYS Commission on Judicial Conduct, NY Office of Court Administration (OCA) Bail Data (2021–2025), Data Collaborative for Justice (2025), Manhattan Institute (Bail & Less Is More Act Audits), NYC Council FY26 ACS Budget ($2.83B), NYS Senate Jacobe's Law (S.16)"
+  },
+  "theme": {
+    "accent": "red",
+    "icon": "🚨"
+  },
+  "badge": {
+    "en": "INSTITUTIONAL IMMUNITY & HIDDEN REPEAT-OFFENDER AUDIT (2012–2026)",
+    "zh": "隐形“零问责机器”与累犯制造体制审计 (2012–2026)"
+  },
+  "title": {
+    "en": "THE HIDDEN ZERO-ACCOUNTABILITY MACHINE: HOW LAWS, SCHOOLS, COURTS & PAROLE SILENTLY PRODUCE REPEAT-OFFENDER TRAGEDIES",
+    "zh": "隐形的“零问责机器”：法律、学校、法庭与假释系统如何批量制造并掩盖累犯悲剧"
+  },
+  "footerNote": {
+    "en": "Primary Sources: NYS Comptroller (Feb 2026) · NYCJA (2025) · NYPD (Dec 2026) · NY OCA (2021–2025) · DCJ (2025) · NY Penal Law § 30.00 · Family Court Act § 352.2 · Manhattan Institute · NYC Council ACS Budget",
+    "zh": "官方权威数据源：纽约州主计长(2026年2月) · NYCJA(2025) · NYPD(2026年12月) · 纽约州法院管理局 OCA(2021–2025) · DCJ(2025) · 纽约刑法 §30.00 · 家庭法院法 §352.2 · 曼哈顿研究所 · 纽约市议会 ACS 预算"
+  },
+  "views": {
+    "default": "machine",
+    "options": [
+      {
+        "id": "machine",
+        "label": {
+          "en": "⚙️ Inside the Machine",
+          "zh": "⚙️ 拆解零问责机器"
+        }
+      },
+      {
+        "id": "reform",
+        "label": {
+          "en": "⚖️ How to Shut It Down",
+          "zh": "⚖️ 关停与重建问责"
+        }
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "showViewSwitcher": true,
+      "headline": {
+        "en": "It Isn't Just Street Violence — It's an Insulated Legal, School & Judicial Machine Built to Remove Consequence and Hide the Toll",
+        "zh": "这绝不只是偶发的街头暴行——这是一台运转十余年、把立法、学校、法庭与假释官彻底免责并掩盖代价的隐形机器"
+      },
+      "sub": {
+        "en": "Jacky Liang's Nov 25, 2026 subway killing shocked the world only because a cellphone clip accidentally leaked. Nineteen days earlier (Nov 6), Flushing massage worker Shao Ling Huang (39, supporting 3 children after two strokes) was sexually assaulted and stabbed ~77 times by a convicted armed rapist of a Flushing massage worker who was paroled early and vanished from NY supervision for an entire month—met with near-total national silence. Add veteran Richard Williams (83, 15 prior arrests on suspect) and retired teacher Ross Falzone (76, 4 arrests in 3 months): these are not freak outliers. Every valve—DOE schools, Raise the Age, sealed Family Court judges, NY's unique dangerousness ban, and Less Is More parole—is designed so decision-makers pay zero career, legal, or public cost while innocent taxpayers bleed.",
+        "zh": "2026 年 11 月 25 日梁杰财（Jacky Liang）地铁遇害案轰动全球，纯属一段手机视频意外流出。就在 19 天前（11 月 6 日），在法拉盛按摩店独自打工、两次脑梗后仍拼命养活 3 个孩子的 39 岁华裔母亲黄少玲（Shao Ling Huang），遭一名 2012 年就曾持枪强奸法拉盛按摩女工、2024 年提前假释、案发前已脱离纽约州假释监管整整一个月的惯犯性侵并狂刺约 77 刀——全美主流政媒却几乎鸦雀无声。再加上 2026 年遇害的 83 岁空军老兵理查德·威廉姆斯（嫌犯 15 次前科、4 次遣返）与 76 岁退休教师罗斯·法尔宗（嫌犯 3 个月被捕 4 次）：这不是孤例，而是一套让公校、立法者、非民选法官与假释系统彻底零问责、零羞耻、零代价的隐形机器。"
+      }
+    },
+    {
+      "type": "trend-ledger",
+      "id": "accountability-collapse-ledger",
+      "badge": {
+        "en": "OFFICIAL AUDIT LEDGER (2018–2026)",
+        "zh": "官方审计与累犯失控总账 (2018–2026)"
+      },
+      "subTag": {
+        "en": "NYCJA · NYPD · NYS COMPTROLLER DINAPOLI · NY OCA · DCJ DATA",
+        "zh": "NYCJA · NYPD · 纽约州主计长审计 · 法院管理局 OCA · DCJ 官方实证"
+      },
+      "title": {
+        "en": "Massive & Hidden: Serious Youth Violence Surged +182% While 70% of Subway Felony Arrestees Are Repeat Offenders",
+        "zh": "冰山之下的惊人规模：13–15 岁严重暴力重罪暴涨 +182%，地铁重罪嫌犯 70% 为多次前科惯犯"
+      },
+      "desc": {
+        "en": "Toggle between the official multi-year surge indicators (2018–2026) and the verified repeat-offender case ledger showing how the exact same statutory loopholes repeated across Tessa Majors (2019), Long Island (2024), Richard Williams, Ross Falzone, Shao Ling Huang, and Jacky Liang (2026).",
+        "zh": "切换查看 2018–2026 官方多项核心恶化曲线，以及 2019–2026 真实累犯大案总账——看清同一套法律豁免与监管黑洞如何在泰莎·梅杰斯（2019）、长岛碎尸免保（2024）到 2026 年黄少玲与梁杰财案中反复上演。"
+      },
+      "tabs": {
+        "trend": {
+          "en": "📈 Official Surge Curves (2018–2026)",
+          "zh": "📈 官方恶化趋势曲线 (2018–2026)"
+        },
+        "states": {
+          "en": "📂 Repeat-Offender Case & Statute Ledger",
+          "zh": "📂 真实累犯大案与法律漏洞总账"
+        }
+      },
+      "chart": {
+        "header": {
+          "en": "VERIFIED NYC/NYS INDEXED SURGE (% CHANGE FROM BASELINE) ACROSS YOUTH VIOLENCE, GUNS & SCHOOL BULLYING",
+          "zh": "纽约官方指标相对基线暴涨幅度（%）：低龄严重暴力、未成年持枪与校园欺凌"
+        },
+        "yLabels": [
+          { "y": 34, "label": "+200%", "color": "#fda4af" },
+          { "y": 84, "label": "+130%", "color": "#fdba74" },
+          { "y": 134, "label": "+65%", "color": "#94a3b8" },
+          { "y": 184, "label": "Base 0%", "color": "#e2e8f0", "bold": true },
+          { "y": 229, "label": "-30%", "color": "#34d399" }
+        ],
+        "xLabels": [
+          { "x": 85, "label": "2018 (RTA)" },
+          { "x": 205, "label": "2019 (Bail)" },
+          { "x": 325, "label": "2021 (LIM)" },
+          { "x": 445, "label": "2023" },
+          { "x": 565, "label": "2024" },
+          { "x": 685, "label": "2025–26", "highlight": true }
+        ],
+        "series": [
+          {
+            "id": "age13_15_svfo",
+            "name": {
+              "en": "Ages 13–15 Serious VFO (+182%)",
+              "zh": "13–15 岁严重暴力重罪 (+182%)"
+            },
+            "color": "#fb7185",
+            "areaFill": "rgba(244, 63, 94, 0.16)",
+            "points": [
+              [85, 180],
+              [205, 165],
+              [325, 150],
+              [445, 92],
+              [565, 42],
+              [685, 36]
+            ],
+            "endLabel": {
+              "x": 698,
+              "y": 21,
+              "color": "#fda4af",
+              "text": {
+                "en": "Ages 13–15 VFO: +182%",
+                "zh": "13–15 岁严重暴力：+182%"
+              }
+            }
+          },
+          {
+            "id": "doe_bullying",
+            "name": {
+              "en": "NYC School Bullying (+146%)",
+              "zh": "NYC 公校欺凌报告 (+146%)"
+            },
+            "color": "#f59e0b",
+            "points": [
+              [85, 180],
+              [205, 180],
+              [325, 144],
+              [445, 108],
+              [565, 74],
+              [685, 70]
+            ],
+            "endLabel": {
+              "x": 698,
+              "y": 60,
+              "color": "#fde68a",
+              "text": {
+                "en": "NYC Bullying: +146%",
+                "zh": "公校欺凌：+146% (仍瞒报 20 倍)"
+              }
+            }
+          },
+          {
+            "id": "u18_gun_arrests",
+            "name": {
+              "en": "Under-18 Gun Arrests (+136%)",
+              "zh": "18 岁以下持枪被捕 (+136%)"
+            },
+            "color": "#38bdf8",
+            "dashed": true,
+            "points": [
+              [85, 180],
+              [205, 162],
+              [325, 136],
+              [445, 118],
+              [565, 102],
+              [685, 100]
+            ],
+            "endLabel": {
+              "x": 698,
+              "y": 119,
+              "color": "#7dd3fc",
+              "text": {
+                "en": "Under-18 Guns: +136%",
+                "zh": "18 岁以下持枪：+136%"
+              }
+            }
+          }
+        ]
+      },
+      "takeaways": [
+        {
+          "tone": "rose",
+          "title": {
+            "en": "1. 70% of Subway Felony Arrestees Are Repeat Offenders",
+            "zh": "1. 地铁重罪嫌犯 70% 为三次以上前科惯犯"
+          },
+          "body": {
+            "en": "NYPD Commissioner Jessica Tisch revealed on Dec 10, 2026 that 70% of NYC subway felony arrestees have 3+ prior arrests. By Dec 2026, subway homicides hit 10 (highest since 1997) with 20 riders shoved onto tracks.",
+            "zh": "纽约市警察局长杰西卡·蒂施于 2026 年 12 月 10 日公开证实：纽约地铁重罪被捕者中 70% 已有 3 次及以上前科。2026 年地铁命案达 10 起（1997 年以来新高），20 名乘客被推下铁轨。"
+          }
+        },
+        {
+          "tone": "amber",
+          "title": {
+            "en": "2. ~300,000 Pretrial Rearrests (2021–2025)",
+            "zh": "2. 约 30 万起审前保释期再犯 (2021–2025)"
+          },
+          "body": {
+            "en": "NY Office of Court Administration records across 1.5M arraignments show 20% of defendants released without bail were rearrested on a new charge BEFORE their initial case even concluded—and only ~6% of early-2026 arrestees were detained.",
+            "zh": "纽约州法院管理局统计 150 万起过堂记录显示：免保释释放者中 20% 在原案尚未结案前就因新罪再次被捕；2026 年初约 4.4 万名被捕者中仅约 6% 被羁押。"
+          }
+        },
+        {
+          "tone": "dark",
+          "title": {
+            "en": "3. 20x School Violence Undercount (Feb 2026 Audit)",
+            "zh": "3. 公校暴力 20 倍瞒报黑洞 (2026年2月审计)"
+          },
+          "body": {
+            "en": "NYS Comptroller DiNapoli's Feb 2026 audit exposed a 20-fold gap (51% student survey vs. 2.6% official SSEC)—and showed 2021–22 NYSED rules erase school weapons/assaults from state stats whenever schools skip calling police.",
+            "zh": "纽约州主计长 2026 年 2 月审计揭露 20 倍统计黑洞（51% 学生自报遭遇欺凌 vs 官方仅记 2.6%），并指出州教育厅 2021–22 新规规定“未报警就不计入暴力/武器统计”，直接纵容学校瞒报。"
+          }
+        }
+      ],
+      "tableHeaders": [
+        { "en": "Case / Victim (Year)", "zh": "受害者 / 案例 (年份)" },
+        { "en": "Prior System Record", "zh": "案发前系统已有案底" },
+        { "en": "Insulated Legal Loophole", "zh": "放行嫌犯的法定漏洞" },
+        { "en": "Outcome & Visibility", "zh": "悲剧后果与舆论可见度" },
+        { "en": "Accountability Gap", "zh": "决策者零问责机制" }
+      ],
+      "tableRows": [
+        {
+          "tone": "taker",
+          "state": {
+            "en": "Jacky Liang, 42 · Brooklyn Chef (Nov 25, 2026)",
+            "zh": "梁杰财，42 岁 · 布鲁克林厨师 (2026.11.25)"
+          },
+          "y2006": {
+            "en": "12yo: 6 arrests since Apr + age-10 knife; 17yo: 6–7 violent arrests",
+            "zh": "12 岁：4 月以来 6 次被捕 + 10 岁带刀；17 岁：6–7 次暴力前科"
+          },
+          "y2026": {
+            "en": "Penal Law § 30.00 (8 days shy of 13) + Family Court § 352.2",
+            "zh": "刑法 §30.00（差 8 天满 13 岁）+ 家庭法院法 §352.2"
+          },
+          "net": {
+            "en": "18-mo max · Unlocked group home ('model resident')",
+            "zh": "最高 18 个月 · 住无锁宿舍被评“模范住户”"
+          },
+          "mechanism": {
+            "en": "Only went viral because 15yo's mother leaked cellphone video; DOE hid age-10 knife threat from police & victim's parents; appointed judge kept 13yo in unlocked home and excused him from Dec 17 hearing.",
+            "zh": "仅因 15 岁嫌犯母亲意外泄露视频才引爆全球；公校隐瞒 10 岁带刀威胁且未告知警方与受害女生家长；非民选法官将其留在无锁宿舍并准许缺席 12 月 17 日庭审。"
+          }
+        },
+        {
+          "tone": "taker",
+          "state": {
+            "en": "Shao Ling Huang, 39 · Flushing Worker (Nov 6, 2026)",
+            "zh": "黄少玲，39 岁 · 法拉盛按摩女工 (2026.11.06)"
+          },
+          "y2006": {
+            "en": "2012 gunpoint rape of 55yo Flushing worker (paroled Oct 2024)",
+            "zh": "2012 年法拉盛按摩店持枪强奸 55 岁女工（2024.10 提前假释）"
+          },
+          "y2026": {
+            "en": "2021 Less Is More Act · Missing from parole 1 full month",
+            "zh": "2021《少即是多法案》· 脱离假释监管整整 1 个月"
+          },
+          "net": {
+            "en": "Stabbed ~77 times · Near-zero national U.S. coverage",
+            "zh": "遭性侵并刺约 77 刀 · 全美主流政媒几乎噤声"
+          },
+          "mechanism": {
+            "en": "Parole supposed to run until 2034, yet he vanished in Oct 2026 with no dragnet. Because she was killed alone behind closed doors without a viral clip, no Governor or Mayor held a press conference.",
+            "zh": "假释监管本应持续至 2034 年，嫌犯 2026 年 10 月失联整整一个月却无人抓捕。因独守店内无爆款视频，州长与市长均未现身，暴露“无视频即隐形”的残酷现实。"
+          }
+        },
+        {
+          "tone": "taker",
+          "state": {
+            "en": "Richard Williams, 83 & Ross Falzone, 76 · NYC Subway (Mar & May 2026)",
+            "zh": "理查德·威廉姆斯 (83 岁老兵) & 罗斯·法尔宗 (76 岁退休教师) (2026)"
+          },
+          "y2006": {
+            "en": "Williams: 15 arrests & 4 deportations; Falzone: 4 arrests in 3 mos",
+            "zh": "威廉姆斯案：15 次前科/4 次遣返；法尔宗案：3 个月 4 次被捕"
+          },
+          "y2026": {
+            "en": "NY No-Dangerousness Bail Ban + 1-hr Psych ER Release",
+            "zh": "纽约禁审“社会危险性”保释法 + 1 小时精神急诊放人"
+          },
+          "net": {
+            "en": "Both killed on NYC subway (part of 10 subway homicides in 2026)",
+            "zh": "双双惨死纽约地铁（2026 地铁 10 起命案缩影）"
+          },
+          "mechanism": {
+            "en": "Falzone's accused killer assaulted a cop and stranger, was released 4 times, discharged from a psych ER in ~1 hour, and killed Falzone 5 hours later still wearing his hospital wristband.",
+            "zh": "法尔宗案嫌犯 3 个月内袭警、打路人被捕 4 次全放，案发当天精神急诊仅 1 小时放人，5 小时后戴着医院手环将 76 岁老人推下地铁楼梯致死。"
+          }
+        },
+        {
+          "tone": "taker",
+          "state": {
+            "en": "Tessa Majors, 18 (Dec 2019 → Nov 2026) & Long Island Dismemberment (Feb 2024)",
+            "zh": "泰莎·梅杰斯 (2019→2026) & 长岛碎尸免保案 (2024)"
+          },
+          "y2006": {
+            "en": "Majors: 13yo & two 14yos; Long Island: 4 charged with dismembering 2 bodies",
+            "zh": "梅杰斯案：13/14 岁三嫌犯；长岛案：4 人涉碎尸抛尸两具遗体"
+          },
+          "y2026": {
+            "en": "18-mo Family Court cap (2020) + 2019 Bail Law (no dangerousness)",
+            "zh": "家庭法院 18 月封顶（2020）+ 2019 保释法禁审危险性"
+          },
+          "net": {
+            "en": "13yo got 18 mos (parents cited 'no remorse'); 14yo killer paroled Nov 23, 2026",
+            "zh": "13 岁仅关 18 月且毫无悔意；14 岁谋杀犯于 2026.11.23 假释"
+          },
+          "mechanism": {
+            "en": "Tessa Majors' murderer Luchiano Lewis was paroled 48 hours before Jacky Liang was attacked. In Feb 2024, four Long Island body-dismemberment suspects walked without bail because NY bans considering dangerousness.",
+            "zh": "梅杰斯案 14 岁谋杀犯在梁杰财遇袭前 48 小时获释；2024 年 2 月长岛 4 名涉碎尸抛尸嫌犯当庭免保释走人，只因纽约是全美唯一禁止保释考量“社会危险性”的州。"
+          }
+        },
+        {
+          "tone": "donor",
+          "state": {
+            "en": "Accountability Benchmark (Other 49 States · NJ / FL / WI)",
+            "zh": "问责对照基准（全美其余 49 州 · 新泽西 / 佛州 / 威斯康星）"
+          },
+          "y2006": {
+            "en": "49 of 50 states allow pretrial detention for public-safety danger",
+            "zh": "全美 50 州中有 49 州允许按公共安全风险审前羁押"
+          },
+          "y2026": {
+            "en": "U.S. v. Salerno (1987) · Public-Safety Detention + Homicide Transfer",
+            "zh": "U.S. v. Salerno (1987) · 公共安全羁押 + 低龄谋杀移交"
+          },
+          "net": {
+            "en": "Dangerous repeat offenders held; victims protected",
+            "zh": "高危惯犯可审前羁押 · 暴力重罪有实质威慑"
+          },
+          "mechanism": {
+            "en": "Even New Jersey eliminated cash bail in 2017 ONLY AFTER passing a constitutional amendment empowering judges to detain dangerous defendants—while Florida & Wisconsin allow adult homicide prosecution below age 13.",
+            "zh": "连隔壁新泽西 2017 年取消现金保释时，都先修宪赋予法官按“公共安全风险”直接羁押权；佛州与威斯康星更允许对 13 岁以下恶性谋杀依法移交成人法庭。"
+          }
+        }
+      ],
+      "sourceIds": [
+        "nycja_youth_crime_recidivism_2025",
+        "nys_comptroller_school_violence_2026",
+        "manhattan_inst_restoring_safety_2022",
+        "cbs_tessa_majors_parole_2026",
+        "cnn_jacky_liang_charges_2026"
+      ]
+    },
+    {
+      "type": "radial-xray",
+      "defaultRayId": "doe_paper_erasure",
+      "badge": {
+        "en": "6-VALVE INSTITUTIONAL X-RAY // WHY DECISION-MAKERS PAY ZERO COST",
+        "zh": "六大免责阀门 X 光解剖 // 为什么体制内的每一个放行者都零成本、零羞耻？"
+      },
+      "title": {
+        "en": "Six Interlocking Valves That Manufacture Repeat Offenders & Hide the Consequences From Taxpayers",
+        "zh": "六个严丝合缝的体制阀门：如何批量制造累犯、把真相藏在黑箱里、让无辜纳税人用命买单"
+      },
+      "subtitle": {
+        "en": "Toggle above between 'Inside the Machine' and 'How to Shut It Down', then click any of the 6 institutional valves below to inspect verified statutes, official audits, and real cases:",
+        "zh": "上方可切换“拆解零问责机器”与“如何关停重建问责”，点击下方任意一个体制阀门，立即查阅法定条文、官方审计报告与真实血案证据："
+      },
+      "hint": {
+        "en": "CLICK ANY OF THE 6 INSULATED INSTITUTIONAL VALVES BELOW TO INSPECT AUDITED RECEIPTS 👇",
+        "zh": "点击下方任意 6 大免责阀门，逐项核查官方审计、法条漏洞与真实案卷 👇"
+      },
+      "resetLabel": {
+        "en": "Show All 6 Valves",
+        "zh": "显示全部 6 大免责阀门"
+      },
+      "hub": {
+        "top": { "en": "ZERO-ACCOUNTABILITY", "zh": "零问责体制黑箱" },
+        "mid": { "en": "6 INSULATED VALVES", "zh": "6 大免责阀门" },
+        "sub": { "en": "2012 → 2026", "zh": "2012 → 2026" },
+        "bot": { "en": "MASSIVE & HIDDEN", "zh": "规模庞大 · 系统隐形" }
+      },
+      "geometry": [
+        { "id": "doe_paper_erasure", "stroke": "#ef4444", "fill": "#2b1117", "tagFill": "#fca5a5", "bodyFill": "#fecaca", "statFill": "#f87171", "line": [550, 225, 550, 145, 5], "rect": [390, 18, 320, 114], "pct": 18 },
+        { "id": "age13_rta_cliff", "stroke": "#f97316", "fill": "#2a160c", "tagFill": "#fdba74", "bodyFill": "#ffedd5", "statFill": "#fb923c", "line": [550, 310, 215, 125, 5], "rect": [25, 42, 330, 122], "pct": 17 },
+        { "id": "judicial_immunity_sealed", "stroke": "#a855f7", "fill": "#1e1530", "tagFill": "#d8b4fe", "bodyFill": "#e9d5ff", "statFill": "#c084fc", "line": [550, 310, 885, 125, 5], "rect": [745, 42, 330, 122], "pct": 17 },
+        { "id": "bail_discovery_downgrades", "stroke": "#f59e0b", "fill": "#291d0e", "tagFill": "#fde68a", "bodyFill": "#fef3c7", "statFill": "#fbbf24", "line": [550, 310, 885, 495, 5], "rect": [745, 456, 330, 122], "pct": 16 },
+        { "id": "less_is_more_parole", "stroke": "#ec4899", "fill": "#2a1226", "tagFill": "#f9a8d4", "bodyFill": "#fbcfe8", "statFill": "#f472b6", "line": [550, 310, 215, 495, 5], "rect": [25, 456, 330, 122], "pct": 16 },
+        { "id": "double_curtain_invisibility", "stroke": "#06b6d4", "fill": "#0b222c", "tagFill": "#67e8f9", "bodyFill": "#cffafe", "statFill": "#22d3ee", "line": [550, 395, 550, 475, 5.5], "rect": [390, 486, 320, 114], "pct": 16 }
+      ],
+      "rays": {
+        "doe_paper_erasure": {
+          "stage": "VALVE 1 · NYC DOE SCHOOL COVER-UPS & THE 2021–22 'PAPER ERASURE' REPORTING RULE",
+          "title": {
+            "en": "How NYC Schools Hide Weapons & Assaults on Paper—and Keep Even Victim Parents in the Dark",
+            "zh": "阀门 1：纽约公校如何在纸面上“擦除”持刀与校园暴力——连受害孩子家长都被蒙在鼓里"
+          },
+          "svgLabel": {
+            "tag": { "en": "VALVE 1 · DOE PAPER ERASURE", "zh": "阀门 1 · 公校纸面擦除暴力" },
+            "title": { "en": "20x Undercount · No Police Called", "zh": "20 倍瞒报 · 缴刀不报警" },
+            "line1": { "en": "• 2021–22 rule: skip cops = 0.0 stat", "zh": "• 2021–22 新规：不报警就不计数" },
+            "line2": { "en": "• Age-10 knife hidden from parents", "zh": "• 10 岁带刀威胁隐瞒受害女生家长" },
+            "stat": { "en": "▶ Jacobe's Law Stalled in Assembly", "zh": "▶ 强制通知家长法案屡遭众议院压死" }
+          },
+          "views": {
+            "machine": {
+              "nums": {
+                "en": [
+                  "2021–22 NYSED 'Paper Erasure' Rule (Feb 2026 DiNapoli Audit): State education officials revised serious-incident reporting (assault, weapons, sex offenses) to require felony-level conduct, age 10+, AND police referral—turning statewide weapon/assault stats 'near zero' as a pure methodological artifact.",
+                  "20-Fold Reality Gap: In 2023–24, 51% of NYC students reported bullying/harassment on NYC DOE's own survey, while official SSEC state data logged just 2.6%—continuing a decade-long pattern first audited in 2015 (400+ unreported incidents in just 10 NYC schools).",
+                  "Jacky Liang's Youngest Suspect (NY Post / DOE Files): At age 10 (Jan 2024), he smuggled a 3-inch knife into 4th grade and threatened a 10-year-old girl → 10-day suspension, NO police call, and the girl's parents say DOE NEVER told them. In Feb–Mar 2026, after threatening to kill a teacher and putting a plastic bag over a classmate's head → 15-day suspension, STILL no police.",
+                  "Jacobe's Law (S.16) Blocked: Named for a 13-year-old who died by suicide in 2015 after hidden school bullying, a basic bill requiring schools to notify parents of both victim and bully passed the NY Senate twice and was stalled in the NY Assembly."
+                ],
+                "zh": [
+                  "2021–22 州教育厅“纸面擦除”新规（2026年2月主计长审计）：州教育厅改写严重事件（暴力攻击、携武器、性侵）上报定义，要求同时满足重罪级别、年满 10 岁且已移交警方——直接把全州校园武器与暴力率在纸面上“归零”，主计长明确痛批这是统计魔术。",
+                  "20 倍现实瞒报黑洞：2023–24 学年纽约市公校自有问卷显示 51% 学生报告校园存在欺凌恐吓，而官方 SSEC 仅记录 2.6%——延续了 2015 年州审计揭露的传统（仅抽查 10 所学校就瞒报 400+ 起事件）。",
+                  "梁杰财案最小嫌犯档案（纽约邮报 / DOE 文件）：10 岁四年级（2024年1月）偷带 3 英寸刀具威胁 10 岁女同学 → 仅停学 10 天、未报警、且女生家长证实校方从未通知他们；2026 年 2–3 月威胁杀害老师、拿塑料袋套同学头 → 停学 15 天，依然不报警。",
+                  "《雅各布法案》（S.16）屡遭扼杀：以 2015 年因校园隐瞒欺凌而自杀的 13 岁男孩命名，仅要求学校必须通知受害者与施暴者双方家长——两度通过州参议院却屡屡被州众议院卡死。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Disparity-driven discipline caps reward principals for showing zero suspensions and zero police referrals.",
+                  "2. Skipping the police call erases a 10-year-old's knife threat from state violence reports and keeps victim parents blind.",
+                  "3. Unchecked violence escalates from classrooms to subway platforms while DOE bureaucrats keep spotless safety ratings."
+                ],
+                "zh": [
+                  "1. 指标化压降停学率与报警率，直接奖励校长把暴力事件压在校园内部消化。",
+                  "2. 只要不报警，10 岁带刀威胁就会在州暴力报表里彻底清零，连受害同学家长都被蒙在鼓里。",
+                  "3. 毫无纠偏的暴力从教室一路升级到地铁站台，而教育局官员的账面安全评分却光鲜亮丽。"
+                ]
+              },
+              "sourceIds": [
+                "nys_comptroller_school_violence_2026",
+                "nyc_comptroller_safe_schools_2018",
+                "nys_senate_jacobes_law_s16",
+                "aei_expel_students_2026"
+              ]
+            },
+            "reform": {
+              "nums": {
+                "en": [
+                  "Pass Jacobe's Law (S.16) Immediately: Mandate written parent notification within 24 hours for both victim and aggressor in every weapon, threat, or assault incident.",
+                  "Repeal the 2021–22 NYSED Reporting Loophole: Require every weapon possession, credible death threat, and physical assault to be logged directly with state auditors AND referred to law enforcement regardless of age.",
+                  "Restore Principal Expulsion & Alternative-Placement Authority: Protect the 99% of students trying to learn by removing repeat violent offenders to structured alternative schools at the first weapon offense."
+                ],
+                "zh": [
+                  "立即通过《雅各布法案》（S.16）：强制要求一切携武器、死亡威胁与肢体袭击必须在 24 小时内书面通知受害者与施暴者双方家长。",
+                  "废除 2021–22 州教育厅瞒报漏洞：无论年龄，凡校园携带凶器、死亡威胁与肢体伤害一律强制直报州审计署并移交警方。",
+                  "恢复校长开除与强制分流权：首次携凶器或恶性伤人即移出普通教室进入严格矫正分流校，保护 99% 守法孩子的受教育权与安全。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. End bureaucratic incentives to hide violence by auditing raw school incident logs against student surveys.",
+                  "2. Intervene formally at age 10 when behavioral correction can still prevent homicide at age 12.",
+                  "3. Hold principals and district officials legally accountable for deliberate concealment."
+                ],
+                "zh": [
+                  "1. 用原始校纪台账对账学生问卷，彻底终结“靠不报警刷出零暴力”的官僚激励。",
+                  "2. 在 10 岁首次亮刀时即启动刚性司法与家庭干预，避免 12 岁演变成地铁谋杀。",
+                  "3. 对蓄意瞒报校园凶器与暴力的校方负责人建立明确行政与法律追责。"
+                ]
+              },
+              "sourceIds": [
+                "nys_comptroller_school_violence_2026",
+                "nys_senate_jacobes_law_s16",
+                "aei_expel_students_2026"
+              ]
+            }
+          }
+        },
+        "age13_rta_cliff": {
+          "stage": "VALVE 2 · NY PENAL LAW § 30.00 AGE-13 CLIFF & RAISE THE AGE PROXY ARBITRAGE",
+          "title": {
+            "en": "The 8-Day Murder Cliff & Statutory Arbitrage: How Legal Cliffs Shift Serious Violence Down to Ages 12–15",
+            "zh": "阀门 2：差 8 天满 13 岁的生死悬崖与法律套利——僵化年龄红线如何把恶性暴力压向 12–15 岁"
+          },
+          "svgLabel": {
+            "tag": { "en": "VALVE 2 · AGE-13 & RTA CLIFF", "zh": "阀门 2 · 13 岁悬崖与法律套利" },
+            "title": { "en": "8 Days Shy of 13 = 18-Mo Cap", "zh": "差 8 天满 13 岁 = 封顶 18 月" },
+            "line1": { "en": "• Ages 13–15 Serious VFO: +182%", "zh": "• 13–15 岁重度暴力暴涨 +182%" },
+            "line2": { "en": "• 12yo had 6 arrests since April", "zh": "• 12 岁嫌犯 4 月以来已 6 次被捕" },
+            "stat": { "en": "▶ Under-18 Gun Arrests: +136%", "zh": "▶ 18 岁以下持枪被捕暴增 +136%" }
+          },
+          "views": {
+            "machine": {
+              "nums": {
+                "en": [
+                  "Binary Cliff in NY Penal Law § 30.00(2): At 12 years and 357 days (Nov 25, 2026—8 days before his Dec 3 birthday), adult murder court is legally barred (18-month Family Court initial cap, sealed record). One week later at age 13, second-degree murder carries up to life in prison.",
+                  "Repeat Arrests Without Consequence (CNN, Dec 2026): Multiple law-enforcement sources confirmed the 12-year-old had 6 additional arrests since April—including a gang assault on a 63-year-old, beating a sleeping homeless man on the Coney Island boardwalk, and kicking a classmate in the head. The 17-year-old had 6–7 prior violent arrests (gun possession, robberies, assaulting a senior citizen) yet stayed free under NY's Raise the Age / Family Court routing.",
+                  "NYCJA Official Surge Data (July 2025): From 2018 to 2024, under-18 gun arrests jumped +136% (youth shooting suspects +92%); arrests of ages 13–15 for Most Serious Violent Felonies (murder, attempted murder, assault 1) exploded +182% (44 → 124), pushing under-18 share from 9.8% (2018) to 23.3% (mid-2025).",
+                  "Street Arbitrage Documented by Prosecutors: NYPD and Bronx DA Darcel Clark (June 2025) warned on the record that younger teens are acting out—and exploited by older offenders—because 'the mentality is that there's no consequences.'"
+                ],
+                "zh": [
+                  "纽约刑法 §30.00(2) 的二元生死悬崖：12 岁零 357 天（2026.11.25，距 12 月 3 日生日仅差 8 天）依法绝对禁止移交成人谋杀法庭，只能走家庭法院、案底封存、初始羁押封顶 18 个月；晚 8 天满 13 岁即可按二级谋杀面临最高终身监禁。",
+                  "零后果连环前科（CNN 2026年12月）：多方执法消息证实，该 12 岁男童自 4 月以来已被捕 6 次（含围殴 63 岁老人、康尼岛木板道殴打熟睡游民、在学校脚踹女同学头部）；17 岁嫌犯亦有 6–7 次暴力前科（非法持枪、抢劫、殴打老人），却在《提高刑责年龄法》分流下继续自由出入地铁。",
+                  "NYCJA 官方暴涨实证（2025年7月）：2018–2024 年 18 岁以下持枪被捕暴增 +136%（少年枪击嫌犯 +92%）；13–15 岁涉最严重暴力重罪（谋杀、谋杀未遂、一级袭击）狂飙 +182%（44 → 124），18 岁以下占全市最严重暴力重罪比重从 9.8% 飙升至 2025 年中的 23.3%。",
+                  "检察官公开点破“街头法律套利”：纽约警方与布朗克斯检察官达塞尔·克拉克（2025年6月）公开警告，年长帮派分子利用低龄未成年人顶包持枪行凶，低龄群体普遍形成“干了也没后果”的心态。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Law creates an extreme 20x punishment cliff at arbitrary birthdays (12 vs. 13; 17 vs. 18) with sealed records below.",
+                  "2. Repeat juvenile offenders and older peers rapidly learn through direct arrest-and-release cycles who holds legal immunity.",
+                  "3. Serious violence concentrates downward into ages 12–15 while official rhetoric calls every homicide a 'rare outlier.'"
+                ],
+                "zh": [
+                  "1. 法律在僵化生日线（12 vs 13、17 vs 18）制造超 20 倍刑罚落差，并全面封存低龄案底。",
+                  "2. 多次被捕当场释放的亲身经历，让惯犯与年长同伙迅速掌握谁拥有“法律免死金牌”。",
+                  "3. 最恶性暴力持续向 12–15 岁下沉，政客却仍把每一起命案轻描淡写为“罕见个案”。"
+                ]
+              },
+              "sourceIds": [
+                "ny_penal_law_30_infancy",
+                "nycja_youth_crime_recidivism_2025",
+                "cnn_jacky_liang_charges_2026",
+                "nys_raise_the_age_law_overview"
+              ]
+            },
+            "reform": {
+              "nums": {
+                "en": [
+                  "Replace Rigid Age Cliffs With Serious-Felony Transfer Hearings: Follow states like Florida and Wisconsin by allowing prosecutors to seek judicial transfer to criminal court for homicide and repeated violent felonies regardless of a 12-vs-13 birthday technicality.",
+                  "Reform Raise the Age for Guns & Repeat Violent Offenders: Restore presumption of adult Youth Part retention for 16- and 17-year-olds charged with illegal firearm possession, gang violence, or repeat violent felonies.",
+                  "Enhanced Penalties for Adult/Older-Teen Proxy Recruitment: Impose mandatory consecutive prison sentences on older offenders who recruit or act alongside under-15 minors in violent crimes."
+                ],
+                "zh": [
+                  "废除僵化生日免责悬崖，引入重罪移交听证：参照佛州与威斯康星做法，对恶性谋杀与多次暴力累犯允许检方申请法官裁定移交刑事法庭，不再因差几天过生日而硬性封顶 18 个月。",
+                  "修订《提高刑责年龄法》枪支与惯犯条款：对 16–17 岁非法持枪、帮派暴力与累犯恢复刑事法庭默认管辖。",
+                  "严打利用未成年人顶包：对教唆、纠集 15 岁以下未成年人实施暴力犯罪的成年人或大龄同伙，强制追加连续实刑。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Remove the binary cliff so no minor or gang can arbitrage a birthday loophole.",
+                  "2. Base secure placement and charging on conduct severity and prior violent history—not calendar technicalities.",
+                  "3. Deter proxy recruitment by punishing older instigators severely."
+                ],
+                "zh": [
+                  "1. 消除二元刑罚断崖，堵死帮派与累犯利用生日漏洞套利的空间。",
+                  "2. 以犯罪恶性程度与既往暴力前科而非机械生日决定羁押与起诉层级。",
+                  "3. 对教唆低龄行凶的年长同伙实施翻倍重罚，斩断街头“工具人”链条。"
+                ]
+              },
+              "sourceIds": [
+                "ny_penal_law_30_infancy",
+                "manhattan_inst_restoring_safety_2022",
+                "nycja_youth_crime_recidivism_2025"
+              ]
+            }
+          }
+        },
+        "judicial_immunity_sealed": {
+          "stage": "VALVE 3 · UNELECTED 10-YEAR JUDGES, SEALED DOCKETS & ABSOLUTE DISCIPLINARY IMMUNITY",
+          "title": {
+            "en": "Zero Consequence on the Bench: Appointed Judges, Sealed Files & 'Model Resident' Unlocked Group Homes",
+            "zh": "阀门 3：法槌背后的零问责黑箱——非民选 10 年任期法官、封存卷宗与“模范住户”无锁宿舍"
+          },
+          "svgLabel": {
+            "tag": { "en": "VALVE 3 · JUDICIAL IMMUNITY", "zh": "阀门 3 · 法官绝对免责黑箱" },
+            "title": { "en": "Unelected · Sealed · Unreviewable", "zh": "非民选 · 卷宗封存 · 拒绝审查" },
+            "line1": { "en": "• CJC refuses bail/safety review", "zh": "• 司法操守委明文不审低保释/放人" },
+            "line2": { "en": "• Unlocked home perks + excused", "zh": "• 住无锁宿舍享出游且准许缺席庭审" },
+            "stat": { "en": "▶ Zero Public Judge Scorecard", "zh": "▶ 公众无法查询任何法官的放人再犯率" }
+          },
+          "views": {
+            "machine": {
+              "nums": {
+                "en": [
+                  "Unelected 10-Year Appointments: NYC Family Court judges (including Judge Raymi Ramseur-Usher, appointed by Mayor Adams in early 2023) serve 10-year terms with zero voter ballot or recall accountability.",
+                  "Explicitly Exempt From Discipline (NYS Commission on Judicial Conduct): The Commission's own jurisdiction rules state it DOES NOT review 'whether bail in a particular case is grossly inadequate or whether a judge took into account the protection of the public in sentencing a convicted felony offender.'",
+                  "Family Court Act §§ 301.2 & 352.2 ('Least Restrictive Alternative'): Statutory text defines non-secure detention by the ABSENCE of physically restricting hardware/locks and provides field trips, museum visits, concerts, and sporting events. Citing 'model resident' reports, Judge Ramseur-Usher rejected secure detention for the 13-year-old murder suspect and excused him from attending his Dec 17 hearing.",
+                  "One-Sided Career Risk: Releasing a repeat offender carries ZERO career penalty if the offender hurts someone next week (sealed records shield the judge's name); ordering secure detention triggers immediate defense/advocacy backlash and appellate scrutiny. On Dec 17, the judge even denied a formal Order of Protection for Jacky Liang's family when releasing the 15-year-old."
+                ],
+                "zh": [
+                  "非民选 10 年铁饭碗任命制：纽约市家庭法院法官（包括 2023 年初由亚当斯市长任命的 Raymi Ramseur-Usher 法官）由市长任命、任期长达 10 年，选民既不能投票罢免，也无权审计其表现。",
+                  "纪律机构明文免责（纽约州司法操守委员会 CJC）：该委员会明文规定，不审查“某案保释金是否严重过低”，也不审查“法官量刑时是否考量了保护公众安全”。再加上法官绝对司法豁免权，放走高危累犯零法律与职业代价。",
+                  "《家庭法院法》§301.2 与 §352.2（“最小限制原则”）：法条明确将“非封闭式羁押”定义为无物理限制锁具与设施，并提供郊游、博物馆、音乐会与体育赛事等活动。法官以机构报告称其为“模范住户”为由，拒绝检方将 13 岁谋杀嫌犯关入封闭设施的请求，并准许其缺席 12 月 17 日庭审。",
+                  "彻底单边扭曲的职业激励：放走惯犯若下周闹出人命，封存卷宗替法官挡住一切追责；但若下令严格羁押，反而立刻招致辩护团体抗议与上诉审查。12 月 17 日释放 15 岁嫌犯时，法官甚至驳回了为梁杰财家属签发正式保护令的申请。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Sealed juvenile/Family Court dockets sever public feedback—citizens never see which judges repeatedly release violent offenders.",
+                  "2. Statutory 'least restrictive' defaults + CJC non-review make leniency the path of least resistance for judges.",
+                  "3. The bench operates in total insulation from street reality while ordinary families absorb the fatal risk."
+                ],
+                "zh": [
+                  "1. 家庭法院卷宗全面封存，彻底切断公众监督——市民根本无从得知哪位法官屡屡放走暴力惯犯。",
+                  "2. “最小限制”法定默认项叠加司法操守委拒绝审查，让“从宽放人”成为法官阻力最小的安全选择。",
+                  "3. 法官在完全隔绝的象牙塔里敲法槌，却由每天坐地铁的普通家庭承担致命风险。"
+                ]
+              },
+              "sourceIds": [
+                "ny_family_court_act_352",
+                "ny_cjc_judicial_discipline",
+                "scmp_jacky_liang_funeral_2026",
+                "cnn_jacky_liang_charges_2026"
+              ]
+            },
+            "reform": {
+              "nums": {
+                "en": [
+                  "Publish Anonymized Judge-by-Judge Release Scorecards: Protect juvenile names while legally requiring OCA to publish every judge's and DA's release-to-rearrest rate for violent felonies annually.",
+                  "Amend Family Court Act § 352.2 for Homicide & Repeat Violence: Make public safety and victim protection CO-EQUAL primary criteria alongside youth welfare—mandating secure detention for pending murder charges and 3+ violent arrests.",
+                  "Tie Judicial Reappointment to Public-Safety Audits: Require transparent public confirmation hearings reviewing each judge's violent-recidivism release track record before any reappointment."
+                ],
+                "zh": [
+                  "公开脱敏的“法官与检方放人再犯率记分卡”：在隐去未成年人姓名的前提下，立法强制法院管理局每年按法官与检方公布暴力重罪释放后再犯率。",
+                  "修订《家庭法院法》§352.2 重罪条款：将“保护公众与受害者安全”提升为与未成年人福利同等首要标准，对涉谋杀及 3 次以上暴力前科者强制封闭羁押。",
+                  "把公共安全审计绑定法官续任审查：任何法官续任前必须召开公开听证，公开核查其任内放人再犯记录。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Shine sunlight into sealed dockets via aggregate judge-level outcome metrics (zero juvenile privacy violation).",
+                  "2. Rebalance statutory defaults so violent felonies trigger secure holding instead of unlocked group homes.",
+                  "3. Restore real institutional accountability to judicial reappointment."
+                ],
+                "zh": [
+                  "1. 用脱敏的法官级统计数据照亮封存黑箱，既保护隐私又彻底恢复监督。",
+                  "2. 纠偏“最小限制”默认项，让谋杀与暴力惯犯依法封闭羁押而非入住无锁宿舍。",
+                  "3. 让法官续任重新与社会安全结果挂钩。"
+                ]
+              },
+              "sourceIds": [
+                "ny_family_court_act_352",
+                "ny_cjc_judicial_discipline"
+              ]
+            }
+          }
+        },
+        "bail_discovery_downgrades": {
+          "stage": "VALVE 4 · NY'S UNIQUE 'DANGEROUSNESS' BAN, FELONY DOWNGRADES & TECHNICAL DISMISSALS",
+          "title": {
+            "en": "The Only State That Bans Considering Public Danger: 20% Pretrial Rearrests, 54% Felony Downgrades & 55% Dismissals",
+            "zh": "阀门 4：全美唯一禁止考量“社会危险性”的州——20% 审前再犯、54% 重罪降轻罪、55% 撤案"
+          },
+          "svgLabel": {
+            "tag": { "en": "VALVE 4 · BAIL & DISMISSAL SIEVE", "zh": "阀门 4 · 保释与撤案大筛子" },
+            "title": { "en": "Only State Banning 'Danger' Test", "zh": "全美唯一禁审“社会危险性”" },
+            "line1": { "en": "• 20% released rearrested (~300k)", "zh": "• 免保放人 20% 审前再犯(约 30 万)" },
+            "line2": { "en": "• 52–54% felonies downgraded", "zh": "• 52–54% 重罪被降格为轻罪" },
+            "stat": { "en": "▶ Only ~6% Arrestees Detained (2026)", "zh": "▶ 2026 年初仅约 6% 被捕者被羁押" }
+          },
+          "views": {
+            "machine": {
+              "nums": {
+                "en": [
+                  "New York Is the ONLY State Out of 50 That Bans Judges From Considering 'Dangerousness': Even though the U.S. Supreme Court upheld public-safety pretrial detention in U.S. v. Salerno (1987), NY's 2019 bail law strictly limits judges to 'flight risk.' Result (Feb 2024, Suffolk County): Four suspects charged with dismembering two human bodies walked out without bail because concealment of a corpse was not bail-eligible.",
+                  "Massive Revolving Door (NY OCA, 2021–2025): Across 1.5 million arraignments, 20% of defendants released without bail were rearrested on a new charge BEFORE their first case was resolved (~300,000 pretrial rearrests). In early 2026, only 2,652 of ~44,091 arrestees (~6%) were detained.",
+                  "52%–54% Felony Downgrades & Discovery Dismissals (DCJ 2025): Manhattan DA data confirmed 52% (2022) to 54% (2023) of screened felonies were downgraded to misdemeanors (with 3 other NYC boroughs downgrading at even higher rates). Meanwhile, after NY's 2020 Discovery Reform imposed rigid paperwork clocks (<5% prosecutor 20-day compliance), NYC lower-court dismissal rates jumped from 43% (2019) to 55% (2024).",
+                  "Chilling Turnstile Enforcement: In Jan 2020, NY AG Letitia James launched an official investigation into NYPD for enforcing subway fares—subway fare evasion tripled (~$1B/yr in fare & toll losses), and all three of Jacky Liang's attackers jumped the turnstile."
+                ],
+                "zh": [
+                  "全美 50 州唯一禁止法官在保释时考量“社会危险性”：尽管美国最高法院早在 1987 年 U.S. v. Salerno 判例即确认基于公共安全的审前羁押完全合宪，纽约 2019 保释法却死锁“仅看潜逃风险”。荒唐结局（2024年2月长岛）：4 名涉碎尸抛尸两具遗体的嫌犯竟当庭免保释放，只因“藏匿尸体”不在可设保清单内。",
+                  "30 万起审前再犯旋转门（纽约州法院管理局 2021–2025）：150 万起过堂记录中，免保放人者 20% 在原案结案前就再次涉案被捕（约 30 万起）；2026 年初约 4.4 万名被捕者中仅 2,652 人（约 6%）被羁押。",
+                  "52%–54% 重罪降格与程序性批量撤案（DCJ 2025）：曼哈顿检方官方数据证实 52%（2022）至 54%（2023）重罪被降格为轻罪（纽约另三个区比例甚至更高）；2020 证据开示改革设下严苛文书倒计时（20 天达标率不足 5%），导致纽约市轻罪撤案率从 43%（2019）飙升至 55%（2024）。",
+                  "寒蝉效应瘫痪前端执法：2020 年 1 月纽约州总检察长詹姆斯启动对 NYPD 查处地铁逃票的官方调查，随后地铁逃票暴增三倍（逃票逃费年损约 $10 亿）——而梁杰财案三名嫌犯正是跳闸机进站。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. NY bans judges from considering danger, forces mass release, and tosses cases on technical discovery paperwork.",
+                  "2. Repeat offenders stack 4, 15, or 100+ arrests knowing arraignment is a revolving door.",
+                  "3. Police arrest the same chronic predators over and over until an innocent rider like Richard Williams or Ross Falzone is killed."
+                ],
+                "zh": [
+                  "1. 立法禁审危险性、强制免保释放，并靠苛刻文书期限批量撤案。",
+                  "2. 惯犯轻松刷出 4 次、15 次甚至 100+ 次前科，深知过堂只是走过场。",
+                  "3. 警察抓了放、放了抓，直到像 83 岁老兵威廉姆斯或 76 岁教师法尔宗这样的无辜乘客丧命。"
+                ]
+              },
+              "sourceIds": [
+                "manhattan_inst_restoring_safety_2022",
+                "dcj_discovery_crossroads_2025",
+                "nypd_compstat_citywide_crime_data",
+                "mta_blue_ribbon_fare_evasion_report"
+              ]
+            },
+            "reform": {
+              "nums": {
+                "en": [
+                  "Adopt the 49-State Public-Safety ('Dangerousness') Standard: Empower NY judges—just like New Jersey and federal courts under U.S. v. Salerno—to detain defendants who pose a documented danger to the community.",
+                  "Fix Discovery Reform Technical Dismissals: Replace automatic case dismissal for harmless clerical delays with proportionate remedies so violent and repeat cases are decided on the merits, not paperwork traps.",
+                  "Restore Broken-Windows Transit Enforcement: Enforce turnstile fares consistently every day instead of waiting for fatalities to announce $350M emergency hardware spend."
+                ],
+                "zh": [
+                  "回归其余 49 州的“公共安全危险性标准”：效仿新泽西与联邦法院，授权纽约法官对存在明确社会危险性的累犯直接审前羁押。",
+                  "修补证据开示程序撤案漏洞：废除因非实质文书延误自动一刀切撤案，让暴力与累犯案件回到事实审理而非程序逃生门。",
+                  "恢复日常“破窗”地铁执法：常态严抓跳闸机与轻罪失序，而不是等出人命后才花 $3.5 亿搞事后亡羊补牢。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Let judges weigh public danger and prior arrest history at arraignment.",
+                  "2. Close technical dismissal loopholes that dump 55% of lower-court cases without trial.",
+                  "3. Enforce front-end order at turnstiles to screen out armed repeat offenders before they board trains."
+                ],
+                "zh": [
+                  "1. 允许法官在过堂时正大光明权衡社会危险性与累犯历史。",
+                  "2. 堵住让 55% 案件未经实质审理便撤案的程序漏洞。",
+                  "3. 在闸机口恢复前端低成本威慑，把惯犯拦在列车之外。"
+                ]
+              },
+              "sourceIds": [
+                "manhattan_inst_restoring_safety_2022",
+                "dcj_discovery_crossroads_2025",
+                "mta_blue_ribbon_fare_evasion_report"
+              ]
+            }
+          }
+        },
+        "less_is_more_parole": {
+          "stage": "VALVE 5 · 2021 'LESS IS MORE' PAROLE ACT & SUPERVISION VACUUM",
+          "title": {
+            "en": "The Parole Blackout: How 'Less Is More' Gutted Supervision & Let Shao Ling Huang's Killer Vanish for a Month",
+            "zh": "阀门 5：《少即是多法案》掏空假释监管——黄少玲案持枪强奸惯犯失联整月无人问津"
+          },
+          "svgLabel": {
+            "tag": { "en": "VALVE 5 · LESS IS MORE PAROLE", "zh": "阀门 5 · 假释监管真空" },
+            "title": { "en": "Parole Cuts -40% · Violent 3x", "zh": "假释执法骤降 40% · 暴力获释翻 3 倍" },
+            "line1": { "en": "• Missing parolee killed S. Huang", "zh": "• 失联一月假释犯杀害黄少玲" },
+            "line2": { "en": "• Violent parole approvals 8%→27%", "zh": "• 暴力重罪假释率 8% 飙至 27%" },
+            "stat": { "en": "▶ Tessa Majors Killer Paroled Nov 23", "zh": "▶ 梅杰斯案谋杀犯 11.23 获假释" }
+          },
+          "views": {
+            "machine": {
+              "nums": {
+                "en": [
+                  "Shao Ling Huang Murder (Nov 6, 2026 — 19 Days Before Jacky Liang): 54-year-old Zhordrack Blodywon had raped a 55-year-old Asian woman at gunpoint inside a Flushing massage parlor in 2012 (12-year sentence in 2016), was paroled early in Oct 2024 with supervision through 2034, and LOST CONTACT with his parole officer in Oct 2026—a full month before sexually assaulting and stabbing Shao Ling Huang ~77 times.",
+                  "The 2021 'Less Is More Act' (Signed by Gov. Hochul): Abolished automatic detention for most technical parole violations (3-strike ladder / zero jail for curfew & reporting lapses), granted 30-for-30 earned time credits, heightened revocation proof burdens, slashed NY's parole enforcement/population by ~40%, and led to closing 6 state prisons.",
+                  "Manhattan Institute Audit Findings: Contrary to promises that only minor technical violators were freed, Less Is More sharply reduced detention of CRIMINAL parole violators accused of new violent offenses as well.",
+                  "Violent Felony Parole Tripled (DCJ May 2025): NY parole approval rates for people convicted of VIOLENT felonies more than tripled from 8% (2008) to 27% (2023). On Nov 23, 2026—just 48 hours before Jacky Liang was beaten—Tessa Majors' convicted murderer Luchiano Lewis was released on parole."
+                ],
+                "zh": [
+                  "黄少玲遇害案（2026年11月6日——梁杰财案前 19 天）：54 岁嫌犯布洛迪旺早在 2012 年就在法拉盛按摩店持枪强奸 55 岁亚裔女工（2016 年判 12 年），2024 年 10 月提前假释（监管期至 2034 年），2026 年 10 月彻底脱离假释官失联整整一个月无人抓捕——直到他走进另一家法拉盛按摩店将黄少玲性侵并狂刺约 77 刀。",
+                  "2021 年《少即是多法案》（霍楚尔州长签署）：取消绝大多数技术性违规自动羁押（设三振门槛或干脆禁止因宵禁/报到违规收押），推行“守规 30 天抵 30 天”减期，大幅抬高撤销假释举证门槛，令纽约假释监管人口骤降约 40%，并关闭 6 座州立监狱。",
+                  "曼哈顿研究所实证审计：与政客宣称“只放轻微技术违规者”完全相反，该法案连带大幅减少了因涉嫌新发暴力犯罪而被收押的刑事假释违规者。",
+                  "暴力重罪假释率暴涨三倍（DCJ 2025年5月）：纽约州暴力重罪犯的假释获批率从 2008 年的 8% 飙升至 2023 年的 27%。就在梁杰财遇袭前 48 小时（2026年11月23日），2019 年刺死巴纳德女大学生泰莎·梅杰斯的二级谋杀犯路奇亚诺·刘易斯刚刚获准假释。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. State parole boards triple violent-felony approvals while Less Is More strips parole officers of swift detention tools.",
+                  "2. High-risk sex/violent offenders stop checking in—and vanish for weeks into the exact neighborhoods they previously preyed on.",
+                  "3. Nobody inside DOCCS or Albany is fired or sued when an absconded parolee murders an innocent worker."
+                ],
+                "zh": [
+                  "1. 假释委员会把暴力重罪获释率拉高三倍，《少即是多法案》又缴了假释官迅速收押违规者的械。",
+                  "2. 高危性侵与暴力惯犯干脆失联，堂而皇之溜回曾经作案的同一片社区。",
+                  "3. 失联假释犯酿成血案后，州惩教署与奥尔巴尼立法者无一人被解雇、无一人担责。"
+                ]
+              },
+              "sourceIds": [
+                "manhattan_inst_less_is_more_2022",
+                "dcj_discovery_crossroads_2025",
+                "queens_da_flushing_case_2026",
+                "cbs_tessa_majors_parole_2026"
+              ]
+            },
+            "reform": {
+              "nums": {
+                "en": [
+                  "Carve Out Violent & Sex Offenders From Less Is More: Restore immediate warrant issuance, GPS tracking, and detention without bail when any violent or sex-offense parolee misses check-ins or absconds.",
+                  "Mandatory 48-Hour Absconder Alert & Task Force Dispatch: Require automatic NYPD/U.S. Marshals warrant alerts within 48 hours of missed supervision by any Level 2/3 sex offender or violent felon.",
+                  "Publish Parole Board Recidivism Accountability Reports: Track and publish reoffense rates tied directly to parole-board release votes and end early earned-time credits for violent felonies."
+                ],
+                "zh": [
+                  "将暴力与性犯罪彻底移出《少即是多法案》豁免范围：凡暴力重罪或性侵假释犯失联、脱管或违反限制令，立即签发逮捕令、强制 GPS 追踪并不得保释收押。",
+                  "建立 48 小时高危脱管强制联动机制：暴力重罪与性犯罪假释犯失联满 48 小时，自动推送警局与联邦法警联合抓捕。",
+                  "公开假释委员会投票再犯账本：取消暴力重罪“30 天抵 30 天”自动减期，公开追责假释表决结果。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Restore immediate teeth to parole supervision for violent and sex-offense convictions.",
+                  "2. Replace month-long 'lost contact' vacuums with 48-hour automated fugitive alerts.",
+                  "3. Require full sentence completion for repeat violent predators."
+                ],
+                "zh": [
+                  "1. 恢复对暴力与性侵假释犯的即时收押牙齿。",
+                  "2. 用 48 小时自动协查取代长达一个月的失联真空。",
+                  "3. 对重复作案的暴力惯犯执行实打实的完整刑期。"
+                ]
+              },
+              "sourceIds": [
+                "manhattan_inst_less_is_more_2022",
+                "queens_da_flushing_case_2026"
+              ]
+            }
+          }
+        },
+        "double_curtain_invisibility": {
+          "stage": "VALVE 6 · THE DOUBLE CURTAIN OF INVISIBILITY & $2.83B INSULATED CONTRACTORS",
+          "title": {
+            "en": "Why It Stays Massive & Hidden: The Viral-Video Lottery, Silent Victims & $2.83B/Yr Outcome-Free Budgets",
+            "zh": "阀门 6：双重隐形帷幕与 $28.3 亿免责预算——为何没有爆款视频就无人问津，而机构照拿巨款？"
+          },
+          "svgLabel": {
+            "tag": { "en": "VALVE 6 · DOUBLE INVISIBILITY", "zh": "阀门 6 · 双重隐形与 $28 亿金库" },
+            "title": { "en": "No Viral Video = Total Silence", "zh": "无爆款视频 = 彻底消音" },
+            "line1": { "en": "• Predators target silent workers", "zh": "• 惯犯专挑不敢报警的底层移民" },
+            "line2": { "en": "• NYC ACS: $2.83B/yr (no clawback)", "zh": "• 纽约 ACS 年烧 $28.3 亿零绩效扣回" },
+            "stat": { "en": "▶ $350M Turnstiles Only After Viral Clip", "zh": "▶ 闹出爆款视频才肯花 $3.5 亿换闸机" }
+          },
+          "views": {
+            "machine": {
+              "nums": {
+                "en": [
+                  "The Viral-Video Lottery: Jacky Liang's case forced Gov. Hochul, Mayor Mamdani, and AG James to attend his Dec 18 funeral and announce $350M in turnstiles ONLY because the 15-year-old's mother leaked the cellphone video. Shao Ling Huang was stabbed ~77 times 19 days earlier behind a closed Flushing shop door—no video, no dignitaries, near-total U.S. media silence.",
+                  "Before Jacky Liang, Five Other Victims Stayed Invisible: The 10-year-old girl threatened with a knife (hidden from her own parents), the classmate with a broken nose, the 63-year-old beaten in a gang assault, the sleeping homeless man on Coney Island boardwalk, and the Lenox Hill senior citizen—NONE made national news behind sealed dockets.",
+                  "Predator Targeting of Isolated Immigrant Workers: Investigations across NYC and suburban Seattle (where a suspect accused of robbing over a dozen Asian massage parlors told police he targeted them because the women wouldn't dare call police) show predators actively exploit language barriers and non-enforcement.",
+                  "$2.83B/Yr ACS & Nonprofit Ecosystem With Zero Recidivism Clawback (NYC Council FY26 Budget): NYC spends $2.83B/yr on ACS and contracted nonprofits (such as Close to Home non-secure group homes and supervision vendors like Good Shepherd Services, assigned Dec 17 to monitor the released 15-year-old)—paid in full whether youth reoffend 0 times or 6 times in 8 months."
+                ],
+                "zh": [
+                  "残酷的“爆款视频彩票”：梁杰财案之所以逼出州长霍楚尔、市长马姆达尼与总检察长詹姆斯出席 12 月 18 日葬礼并宣布 $3.5 亿换闸机，全靠 15 岁嫌犯母亲意外泄露视频；19 天前黄少玲在法拉盛关门店内身中约 77 刀却无视频流出，于是政要零现身、全美主流媒体几乎彻底消音。",
+                  "在梁杰财之前，同一对嫌犯的五名受害者全部隐身：10 岁被持刀威胁的女生（连家长都被隐瞒）、被打断鼻梁的女同学、遭围殴的 63 岁老人、康尼岛木板道熟睡游民、以及莱诺克斯山遇袭老人——全被封存在黑箱档案里无人知晓。",
+                  "惯犯精准收割沉默的底层劳动者：跨州调查（含西雅图郊区连抢十余家亚裔按摩店的嫌犯向警方供述“算准她们不敢报警”）证明，职业惯犯正专门猎杀语言不通、孤立无援、不敢报案的底层移民劳动者。",
+                  "年烧 $28.3 亿却零结果问责的机构与外包生态（纽约市议会 2026 财年预算）：纽约市仅儿童服务局（ACS）年预算即高达 $28.3 亿，养活庞大的 Close to Home 无锁宿舍与外包非营利机构（如 12 月 17 日被指定监管获释 15 岁少女的 Good Shepherd Services）——无论监管对象 8 个月被捕 0 次还是 6 次，财政拨款一分不少照付。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Sealed files + DOE non-reporting + silent immigrant victims bury thousands of repeat-offender cases out of public sight.",
+                  "2. Politicians react with funeral speeches and $350M hardware announcements only when a leaked clip forces cameras on.",
+                  "3. Meanwhile, $2.83B/yr agencies and contracted nonprofits keep collecting taxpayer checks with zero performance clawbacks."
+                ],
+                "zh": [
+                  "1. 封存卷宗 + 公校瞒报 + 沉默弱势受害者，把成千上万起累犯伤害彻底埋在公众视野之外。",
+                  "2. 政客只在视频泄露躲不过镜头时才去葬礼致辞、宣布 $3.5 亿事后买硬件。",
+                  "3. 与此同时，年耗 $28.3 亿的机构与外包 NGO 无论再犯率多高，财政支票照样一张不落照单全收。"
+                ]
+              },
+              "sourceIds": [
+                "nyc_council_acs_fy26_budget",
+                "scmp_jacky_liang_funeral_2026",
+                "queens_da_flushing_case_2026",
+                "nys_comptroller_school_violence_2026"
+              ]
+            },
+            "reform": {
+              "nums": {
+                "en": [
+                  "Outcome-Based Clawbacks on Every Justice & ACS Nonprofit Contract: Require independent Comptroller audits of rearrest and AWOL rates for every non-secure group home and supervision vendor—automatic contract termination for chronic failure.",
+                  "Unified Public Repeat-Offender Transparency Dashboard: Publish monthly anonymized counts of pretrial rearrests, juvenile serious-felony recidivism, parole absconders, and school weapon confiscations by borough.",
+                  "Multilingual Victim-Protection & Direct-Reporting Hotlines: Guarantee zero immigration/licensing retaliation for working-class immigrant victims reporting violent crime, coupled with swift prosecution of serial predators targeting small shops."
+                ],
+                "zh": [
+                  "对所有司法与 ACS 外包 NGO 合同引入硬性绩效扣回：由主计长独立审计每家无锁宿舍与监管机构的逃逸率与再犯率，长期失职自动解约退钱。",
+                  "上线全市统一的累犯公开透明仪表盘：按区每月脱敏公布审前再犯数、低龄严重暴力累犯数、假释失联人数与校园收缴凶器总数。",
+                  "建立多语种受害者免恐惧直报通道：确保底层移民商户与女工报警免受语言与身份顾虑，并对专挑小店下手的连环惯犯快捕重判。"
+                ]
+              },
+              "trace": {
+                "en": [
+                  "1. Tear down the double curtain with mandatory public outcome dashboards.",
+                  "2. Pay contractors for verified safety reductions—not endless repeat-client billing.",
+                  "3. Protect quiet, law-abiding immigrant workers BEFORE a viral video is needed."
+                ],
+                "zh": [
+                  "1. 用强制公开的结果数据彻底撕开双重隐形帷幕。",
+                  "2. 按真实治安改善而非“累犯人头循环收费”来给外包机构结算。",
+                  "3. 在不需要爆款视频的前提下，提前保护每一个默默交税的普通劳动者。"
+                ]
+              },
+              "sourceIds": [
+                "nyc_council_acs_fy26_budget",
+                "nys_comptroller_school_violence_2026",
+                "u_s_constitution_14th_amendment"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "pipeline-tabs",
+      "badge": {
+        "en": "FORENSIC CASE WALKTHROUGH // TWO MURDERS IN 19 DAYS + THE FIX",
+        "zh": "19 天内两起血案全链路复盘 // 相同的体制失灵 + 关停蓝图"
+      },
+      "title": {
+        "en": "Compare Jacky Liang (Nov 25) & Shao Ling Huang (Nov 6) Side by Side—Then See the 4-Step Blueprint to Shut Down the Machine",
+        "zh": "并排对照梁杰财案（11.25）与黄少玲案（11.06）的完整失灵链路——再看 4 步彻底关停“零问责机器”的改革蓝图"
+      },
+      "tabs": [
+        {
+          "id": "jacky_liang_chain",
+          "tone": "rose",
+          "label": {
+            "en": "🚇 Case 1: Jacky Liang (Nov 25, 2026)",
+            "zh": "🚇 案卷一：梁杰财地铁案 (2026.11.25)"
+          },
+          "bannerBadge": {
+            "en": "PREVENTABLE 4-STAGE FAILURE // VIRAL VIDEO EXPOSED YEARS OF SEALED WARNINGS",
+            "zh": "四级防线全线失守 // 一段意外流出的视频撕开多年被封存的红灯警报"
+          },
+          "summary": {
+            "en": "42-year-old chef Jacky Liang worked 11 hours a day to support his 75-year-old mother, chronically ill wife, and 11-year-old son—and had tickets booked to fly home Dec 3. Every single institution had bright red warning lights years before Nov 25.",
+            "zh": "42 岁厨师梁杰财每天在后厨站立 11 小时供养 75 岁老母、患病妻子与 11 岁儿子，早已买好 12 月 3 日回国探亲机票。早在 11 月 25 日之前数年，每一道公共防线都已拉响刺耳红灯。"
+          },
+          "steps": [
+            {
+              "num": "01",
+              "title": { "en": "Hidden School Warnings (Jan 2024 – Mar 2026)", "zh": "第一环：公校连环瞒报 (2024.01 – 2026.03)" },
+              "desc": {
+                "en": "At age 10, the youngest suspect smuggled a 3-inch knife into 4th grade and threatened a classmate—NYC DOE gave a 10-day suspension, never called police, and never told the girl's parents. In Feb–Mar 2026, he threatened to kill a teacher and put a plastic bag over a classmate's head—15-day suspension, still no police.",
+                "zh": "最小嫌犯 10 岁四年级时偷带 3 英寸刀具威胁女同学，纽约公校仅停学 10 天、未报警、也未通知受害女生家长；2026 年 2–3 月又威胁杀害老师、用塑料袋套同学头部，仅停学 15 天仍不报警。"
+              },
+              "stat": { "en": "NYSED 2021–22 rule erased unreported school weapons from state stats", "zh": "州教育厅 2021–22 新规让“不报警的校园凶器”从官方暴力统计中彻底消失" }
+            },
+            {
+              "num": "02",
+              "title": { "en": "Revolving-Door Arrests & Turnstile Jump (Apr–Nov 2026)", "zh": "第二环：连环被捕全放与跳闸机 (2026.04 – 11)" },
+              "desc": {
+                "en": "The 12-year-old racked up 6 arrests since April (gang assault on a 63-year-old, breaking a girl's nose, beating a sleeping homeless man). The 17-year-old had 6–7 prior violent arrests (gun possession, robberies, assaulting a senior). The 15-year-old had run away 10 times in 6 months. On Nov 25, all three jumped the fare at Stillwell Ave.",
+                "zh": "12 岁嫌犯自 4 月以来被捕 6 次（围殴 63 岁老人、打断女生鼻梁、殴打熟睡游民）；17 岁嫌犯已有 6–7 次暴力前科（持枪、抢劫、殴打老人）；15 岁少女半年失踪 10 次。11 月 25 日三人直接跳闸机乘上 D 线。"
+              },
+              "stat": { "en": "12+ combined prior violent/delinquent contacts—all three walking free", "zh": "三人案发前合计十余次被捕与失踪记录——全部自由走在街头" }
+            },
+            {
+              "num": "03",
+              "title": { "en": "Attack 8 Days Before Age 13 (Nov 25 – Dec 4)", "zh": "第三环：满 13 岁前 8 天的致命暴行 (11.25 – 12.04)" },
+              "desc": {
+                "en": "After harassing Liang on the train, the 17- and 12-year-olds chased him onto the Fort Hamilton Pkwy platform, delivering 10+ severe head blows with the 12-year-old delivering the final head stomp—just 8 days before turning 13 (Dec 3). Liang died Dec 4; the case went viral only after the 15-year-old's mother leaked cellphone footage.",
+                "zh": "车厢挑衅后，17 岁与 12 岁嫌犯将梁杰财追至站台连续重击头部 10 余次，由差 8 天满 13 岁的男童实施最后踩头。梁杰财 12 月 4 日不治身亡，全案仅因 15 岁嫌犯母亲意外泄露视频才震动全国。"
+              },
+              "stat": { "en": "Penal Law § 30.00 locks age 12 into 18-mo max Family Court cap", "zh": "刑法 §30.00 将 12 岁死锁在家庭法院初始 18 个月封顶刑期" }
+            },
+            {
+              "num": "04",
+              "title": { "en": "'Model Resident' Ruling vs. $12.6M Self-Rescue (Dec 11–18)", "zh": "第四环：“模范住户”裁定 vs $1,260 万民间自救 (12.11–18)" },
+              "desc": {
+                "en": "Appointed Judge Ramseur-Usher kept the 13-year-old in an unlocked ACS group home ('model resident'), excused him from his Dec 17 hearing, and released the 15-year-old home the day before Jacky's funeral (denying a formal Order of Protection). On Dec 18, officials gave funeral speeches and announced $350M in turnstiles—while citizens raised $12.6M+ on GoFundMe.",
+                "zh": "非民选法官将 13 岁嫌犯留在无锁宿舍并称其“模范住户”、准许缺席 12 月 17 日庭审，并在葬礼前一天释放 15 岁少女（驳回正式保护令）。12 月 18 日政要出席葬礼并宣布 $3.5 亿换闸机，而遗属生活全靠全球民众自发捐款超 $1,260 万托底。"
+              },
+              "stat": { "en": "Zero judge/DOE accountability; $12.6M+ private charity replaced state justice", "zh": "法官与教育局零人担责；$1,260 万+ 民间善款替失职司法兜底" }
+            }
+          ]
+        },
+        {
+          "id": "shao_ling_huang_chain",
+          "tone": "amber",
+          "label": {
+            "en": "🕯️ Case 2: Shao Ling Huang (Nov 6, 2026)",
+            "zh": "🕯️ 案卷二：黄少玲法拉盛案 (2026.11.06)"
+          },
+          "bannerBadge": {
+            "en": "THE HIDDEN HALF OF THE ICEBERG // NO VIRAL VIDEO = TOTAL POLITICAL SILENCE",
+            "zh": "冰山之下更沉默的另一半 // 没有爆款视频 = 政客与主流媒体彻底消音"
+          },
+          "summary": {
+            "en": "Nineteen days before Jacky Liang, 39-year-old Guangxi mother Shao Ling Huang—who survived two strokes yet kept working solo in Flushing to feed her 12-year-old son and her brother's two kids—was murdered by an absconded parolee who had committed the exact same crime in Flushing 14 years earlier.",
+            "zh": "就在梁杰财遇害前 19 天，两次脑梗仍坚持在法拉盛独自打工养活 12 岁儿子与弟弟两个孩子的 39 岁广西母亲黄少玲，惨死在一名 14 年前就曾在法拉盛按摩店持枪强奸亚裔女工的脱管假释犯刀下。"
+          },
+          "steps": [
+            {
+              "num": "01",
+              "title": { "en": "2012 Blueprint Crime in Flushing", "zh": "第一环：2012 年同街区持枪强奸前科" },
+              "desc": {
+                "en": "In 2012, Zhordrack Blodywon entered a Flushing massage parlor, raped a 55-year-old Asian worker at gunpoint, and robbed another parlor days later. Convicted and sentenced in 2016 to 12 years in prison.",
+                "zh": "2012 年，布洛迪旺闯入法拉盛一家按摩店持枪强奸 55 岁亚裔女工，数日后又抢劫另一家店铺，2016 年被判处 12 年监禁。"
+              },
+              "stat": { "en": "Exact same neighborhood, victim profile & violent modus operandi", "zh": "完全相同的街区、受害者画像与作案手法" }
+            },
+            {
+              "num": "02",
+              "title": { "en": "Less Is More & Early Parole (2021 → Oct 2024)", "zh": "第二环：《少即是多》与提前假释 (2021 → 2024.10)" },
+              "desc": {
+                "en": "After NY's 2021 Less Is More Act cut parole enforcement ~40% and violent-felony parole approvals tripled (8% → 27%), Blodywon was paroled early in Oct 2024 after 8 years—supposed to remain under state supervision through 2034.",
+                "zh": "纽约 2021 年《少即是多法案》削弱假释执法约 40%、全州暴力重罪假释率翻三倍（8% → 27%）后，该犯服刑 8 年便于 2024 年 10 月提前获释，法定假释监管本应持续至 2034 年。"
+              },
+              "stat": { "en": "Violent-felony parole approvals tripled from 8% (2008) to 27% (2023)", "zh": "纽约州暴力重罪假释获批率从 8% 暴增至 27%" }
+            },
+            {
+              "num": "03",
+              "title": { "en": "The One-Month Supervision Vacuum (Oct 2026)", "zh": "第三环：整整一个月的脱管真空 (2026.10)" },
+              "desc": {
+                "en": "Prosecutors revealed Blodywon lost contact with his state parole officer in Oct 2026—a full month before the murder. No rapid dragnet located or re-detained him despite his violent Flushing sex-offense history.",
+                "zh": "检方披露该犯于 2026 年 10 月即与州假释官彻底失联——整整一个月无人将其抓回，尽管其档案明确标注曾针对法拉盛亚裔女工持枪强奸。"
+              },
+              "stat": { "en": "30+ days off the grid in NYC without urgent recapture", "zh": "高危强奸惯犯在纽约脱管超 30 天无人紧急收网" }
+            },
+            {
+              "num": "04",
+              "title": { "en": "77 Stab Wounds & National Media Silence (Nov 6)", "zh": "第四环：身中约 77 刀与全美政媒消音 (2026.11.06)" },
+              "desc": {
+                "en": "On Nov 6, Blodywon walked into a 164th St Flushing massage shop where Shao Ling Huang was working alone, sexually assaulted, robbed, and stabbed her ~77 times. Without a viral video clip, state leaders never stood at her funeral—mirroring cross-state serial robberies targeting isolated Asian workers who fear calling police.",
+                "zh": "11 月 6 日下午，他走进法拉盛 164 街按摩店，对独自值守的黄少玲实施性侵、抢劫并狂刺约 77 刀。因缺乏爆款视频，州长与市长均未现身——印证跨州连环惯犯专挑不敢报警的底层亚裔女工下手的残酷现实。"
+              },
+              "stat": { "en": "Zero parole officials disciplined; hidden behind closed doors", "zh": "假释系统零人受罚；无镜头便被主流舆论迅速遗忘" }
+            }
+          ]
+        },
+        {
+          "id": "accountability_blueprint",
+          "tone": "rose",
+          "label": {
+            "en": "⚖️ The Fix: 4 Steps to Shut Down the Machine",
+            "zh": "⚖️ 破局蓝图：4 步彻底关停“零问责机器”"
+          },
+          "bannerBadge": {
+            "en": "RESTORING CAUSE, CONSEQUENCE & PUBLIC SUNLIGHT // STATUTES THAT ACTUALLY WORK",
+            "zh": "重建因果、问责与公众阳光 // 用可执行的硬法条取代葬礼作秀"
+          },
+          "summary": {
+            "en": "Speeches and $350M turnstiles change nothing while the 6 insulated valves remain open. Shutting down the Zero-Accountability Machine requires tying every school, judge, prosecutor, parole officer, and contractor back to measurable public safety.",
+            "zh": "只要六个免责阀门继续敞开，葬礼致辞和 $3.5 亿新闸机什么也改变不了。关停“零问责机器”必须把每一所学校、每一位法官、检方、假释官与外包 NGO 重新绑定到可核查的公共安全结果上。"
+          },
+          "steps": [
+            {
+              "num": "01",
+              "title": { "en": "Open the School Black Box (Jacobe's Law)", "zh": "第一步：砸开校园黑箱（通过《雅各布法案》）" },
+              "desc": {
+                "en": "Enact mandatory 24-hour parent notification for both victim and aggressor, repeal NYSED's 2021–22 'police referral required' reporting loophole, and mandate immediate police referral & alternative placement on the first school weapon offense.",
+                "zh": "立法强制 24 小时书面通知受害者与施暴者双方家长，废除州教育厅“不报警就不计数”漏洞，对首次校园携凶器强制报警并移出普通教室。"
+              },
+              "stat": { "en": "Closes the 20x NYC school violence undercount immediately", "zh": "立刻终结纽约公校 20 倍暴力瞒报黑洞" }
+            },
+            {
+              "num": "02",
+              "title": { "en": "End Age-13 & Bail Dangerousness Loopholes", "zh": "第二步：堵死 13 岁悬崖与危险性禁令" },
+              "desc": {
+                "en": "Join the other 49 states by authorizing public-safety ('dangerousness') pretrial detention under U.S. v. Salerno, allow judicial adult-transfer hearings for homicide/repeat violent youth under 13, and fix technical discovery dismissals.",
+                "zh": "向全美其余 49 州看齐恢复“社会危险性”审前羁押标准，允许对 13 岁以下恶性谋杀与暴力累犯举行移交听证，修补程序性撤案黑洞。"
+              },
+              "stat": { "en": "Stops the 70% repeat-offender subway cycle at arraignment", "zh": "从过堂源头截断 70% 地铁累犯旋转门" }
+            },
+            {
+              "num": "03",
+              "title": { "en": "Judge Scorecards & ACS Contract Clawbacks", "zh": "第三步：公开法官记分卡与 NGO 绩效扣回" },
+              "desc": {
+                "en": "Publish anonymized judge-by-judge and DA violent-recidivism release rates, tie judicial reappointment to public-safety reviews, and terminate any ACS/Close to Home nonprofit vendor with chronic AWOL or rearrest failures.",
+                "zh": "按法官与检方公开脱敏暴力再犯释放率，将法官续任绑定公共安全听证，对逃逸率与再犯率居高不下的 $28.3 亿 ACS 外包机构实行自动解约扣回。"
+              },
+              "stat": { "en": "Replaces absolute insulation with transparent public accountability", "zh": "用透明公共记分卡彻底打破绝对免责黑箱" }
+            },
+            {
+              "num": "04",
+              "title": { "en": "Repeal Violent Parole Loopholes & Protect Silent Workers", "zh": "第四步：补齐假释漏洞并保护沉默劳动者" },
+              "desc": {
+                "en": "Exclude violent and sex offenders from Less Is More exemptions, trigger 48-hour automated fugitive alerts on missed parole check-ins, enforce daily turnstile fares, and guarantee multilingual direct police protection for small immigrant shops.",
+                "zh": "将暴力与性犯罪彻底排除出《少即是多》豁免，失联 48 小时自动全城协查抓捕，常态严抓地铁逃票，并为弱势移民小店建立无障碍多语种直报保护。"
+              },
+              "stat": { "en": "Prevents the next Shao Ling Huang before tragedy strikes", "zh": "在悲剧发生前提前拦下下一个失联惯犯" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "slogan-auditor",
+      "badge": {
+        "en": "INSTITUTIONAL EXCUSES VS. OFFICIAL AUDITS // 5 NARRATIVES DISMANTLED",
+        "zh": "官方借口照妖镜 // 5 大体制免责话术逐条击穿"
+      },
+      "title": {
+        "en": "Click Any Official Excuse Below to Compare Politicians' Talking Points Against NYS Comptroller, NYPD & Court Data",
+        "zh": "点击下方任意一句政客与机构的免责话术，直接对照州主计长审计、NYPD 与法院原始数据"
+      },
+      "items": [
+        {
+          "id": "school_near_zero",
+          "icon": "🏫",
+          "tab": {
+            "en": "1. \"School Weapons & Assaults Are Near Zero\"",
+            "zh": "1. “公校武器与暴力率已接近零”"
+          },
+          "clause": {
+            "en": "Audited Reality: NYSED's 2021–22 Rule Erases Every Incident Where Schools Skip Calling Police",
+            "zh": "审计铁证：2021–22 新规把“校方不报警”的携刀与暴力从统计里直接抹零"
+          },
+          "lie": {
+            "en": "Official Spin: \"State school safety charts show weapons possession at just 0.9 per 1,000 and assaults at 0.5 per 1,000—proving restorative discipline made schools safer.\"",
+            "zh": "官方粉饰：“州教育厅图表显示校园持武器率仅千分之 0.9、暴力袭击仅千分之 0.5——证明减少停学与报警让校园更安全了。”"
+          },
+          "truth": {
+            "en": "NYS Comptroller DiNapoli's Feb 2026 Audit Exposed the Trick: In 2021–22, NYSED quietly rewrote reporting definitions to require felony-level conduct, age 10+, AND a police referral. DiNapoli explicitly called the 'near-zero' serious-violence rate a 'methodological artifact.' Meanwhile, 51% of NYC students reported bullying/harassment on DOE's own survey vs. just 2.6% in official state data—a 20x gap—and a 10-year-old's 3-inch knife threat vanished from both police logs and the victim's parents.",
+            "zh": "纽约州主计长 2026 年 2 月审计直接撕破戏法：2021–22 年州教育厅悄悄改写定义，必须同时满足重罪、10 岁以上且移交警方才计入统计，主计长明言所谓“趋近于零”纯属统计人为制造！现实是 51% 学生自报校园存在欺凌恐吓而官方仅记 2.6%（20 倍落差），连 10 岁带 3 英寸刀具威胁同学都被校方捂盖子、不报警也不告诉受害者家长。"
+          },
+          "nums": {
+            "en": [
+              "NYC reported school bullying jumped +146% (10.5 → 25.8 per 1,000) between 2019–20 and 2023–24—yet still captured only 1/20th of the 51% student survey rate.",
+              "A 2015 NYS Comptroller audit already caught 400+ unreported violent/disruptive incidents across just 10 audited NYC schools."
+            ],
+            "zh": [
+              "纽约市公校上报欺凌率 2019–20 至 2023–24 暴涨 +146%（每千人 10.5 → 25.8），仍只抓到 51% 学生问卷现实的二十分之一。",
+              "早在 2015 年州主计长审计就已查出仅 10 所纽约市公校便瞒报超 400 起暴力与失序事件。"
+            ]
+          },
+          "sourceIds": [
+            "nys_comptroller_school_violence_2026",
+            "nyc_comptroller_safe_schools_2018",
+            "aei_expel_students_2026"
+          ]
+        },
+        {
+          "id": "model_resident_myth",
+          "icon": "🏛️",
+          "tab": {
+            "en": "2. \"Unlocked Homes & Family Court Keep Us Safe\"",
+            "zh": "2. “无锁宿舍与最小限制兼顾公共安全”"
+          },
+          "clause": {
+            "en": "Statutory Reality: Family Court Act §§ 301.2 & 352.2 + Judicial Non-Review Create Zero Deterrence",
+            "zh": "法条真相：《家庭法院法》§301.2/§352.2 与司法操守委拒绝审查，令威慑彻底归零"
+          },
+          "lie": {
+            "en": "Institutional Line: \"Non-secure group homes provide structured rehabilitation for 'model residents,' and judges balance every case carefully.\"",
+            "zh": "体制话术：“非封闭式小组宿舍能为‘模范住户’提供关爱改造，法官在每个案子里都审慎平衡了各方利益。”"
+          },
+          "truth": {
+            "en": "Read the Actual Law & Record: NY Family Court Act § 301.2 defines non-secure detention by the ABSENCE of locks or physically restricting construction—offering museum outings, concerts, and sporting events. A suspect with 6 arrests since April (including gang-assaulting a 63-year-old and stomping a man's head on video) stayed in an unlocked group home and was excused from his Dec 17 hearing—while the NYS Commission on Judicial Conduct explicitly refuses to review grossly inadequate bail or failures to protect the public.",
+            "zh": "对照白纸黑字法条与记录：《家庭法院法》§301.2 明确规定非封闭宿舍不得装设物理限制锁具，还安排博物馆、音乐会和体育赛事活动。一名 4 月以来 6 次被捕（含围殴 63 岁老人）并涉视频铁证踩头杀人的嫌犯，竟被留在无锁宿舍并准许缺席 12 月 17 日庭审——而纽约州司法操守委员会明文拒绝审查法官放人或保释过低是否危及公众安全。"
+          },
+          "nums": {
+            "en": [
+              "NYC Family Court judges are appointed to 10-year terms (unelected), operate behind sealed records, and carry zero public release-to-rearrest scorecard.",
+              "In the 2019 Tessa Majors killing, the 13-year-old got the same 18-month Family Court sentence while victims' parents documented his 'complete lack of remorse.'"
+            ],
+            "zh": [
+              "纽约市家庭法院法官为非民选 10 年任命制，全程藏身封存卷宗之后，公众无法查询任何法官的放人再犯率。",
+              "2019 年巴纳德女生泰莎·梅杰斯遇害案中，13 岁嫌犯同样只获家庭法院 18 个月羁押，受害者父母在法庭声明中痛斥其“毫无悔意”。"
+            ]
+          },
+          "sourceIds": [
+            "ny_family_court_act_352",
+            "ny_cjc_judicial_discipline",
+            "cbs_tessa_majors_parole_2026"
+          ]
+        },
+        {
+          "id": "only_nonviolent_myth",
+          "icon": "🔓",
+          "tab": {
+            "en": "3. \"Bail & Parole Reforms Only Free Minor Offenders\"",
+            "zh": "3. “保释与假释改革只放轻微非暴力犯”"
+          },
+          "clause": {
+            "en": "Empirical Proof: NY's Dangerousness Ban & Less Is More Repeatedly Freed Dismemberment, Assault & Rape Suspects",
+            "zh": "铁证打脸：禁审危险性与《少即是多》屡屡放走碎尸、袭警与持枪强奸重犯"
+          },
+          "lie": {
+            "en": "Legislative Promise: \"Bail reform and Less Is More only protect low-level, non-violent people from unfair jail time—nobody dangerous walks free.\"",
+            "zh": "立法承诺：“保释改革和《少即是多法案》只是保护轻微非暴力群体免受不公关押——绝不会放走任何危险分子。”"
+          },
+          "truth": {
+            "en": "Disproven by Both Courts & Body Counts: Because NY is the ONLY state banning judges from weighing public danger, four Long Island body-dismemberment suspects walked without bail in Feb 2024; 20% of 1.5M bail-free releases were rearrested pretrial; Manhattan Institute audits showed Less Is More freed criminal parole violators accused of new violent crimes; violent-felony parole approvals tripled (8% → 27%); and a paroled 2012 Flushing armed rapist vanished for a month before stabbing Shao Ling Huang ~77 times.",
+            "zh": "法院记录与血淋淋的命案彻底击碎谎言：因纽约全美唯一禁止审前考量社会危险性，2024 年 2 月长岛 4 名涉碎尸嫌犯免保走人；150 万起免保过堂中 20% 审前再犯；曼哈顿研究所证实《少即是多》连带放走了涉新发暴力罪的假释犯；暴力重罪假释率从 8% 暴涨至 27%；2012 年法拉盛持枪强奸犯提前假释并失联一月，最终狂刺黄少玲约 77 刀。"
+          },
+          "nums": {
+            "en": [
+              "Ross Falzone's accused killer (May 2026) had 4 arrests in 3 months (including assaulting a police officer), walked free every time, and killed a 76-year-old 5 hours after a 1-hour psych ER discharge.",
+              "Richard Williams' accused killer (Mar 2026) had 15 prior arrests and 4 prior deportations before shoving the 83-year-old Air Force veteran onto subway tracks."
+            ],
+            "zh": [
+              "2026 年 5 月法尔宗案嫌犯 3 个月内被捕 4 次（含袭警）全放，精神急诊 1 小时放人后仅 5 小时就推死 76 岁退休教师。",
+              "2026 年 3 月威廉姆斯案嫌犯身背 15 次前科与 4 次遣返记录，依然大摇大摆将 83 岁空军老兵推下地铁铁轨。"
+            ]
+          },
+          "sourceIds": [
+            "manhattan_inst_restoring_safety_2022",
+            "manhattan_inst_less_is_more_2022",
+            "dcj_discovery_crossroads_2025",
+            "queens_da_flushing_case_2026"
+          ]
+        },
+        {
+          "id": "rare_outlier_myth",
+          "icon": "📊",
+          "tab": {
+            "en": "4. \"Jacky Liang Was Just a Rare Freak Outlier\"",
+            "zh": "4. “梁杰财只是极罕见的偶发孤例”"
+          },
+          "clause": {
+            "en": "Systemic Pattern: 70% Subway Repeat Offenders, +182% Ages 13–15 Serious Violence & Hidden Victims",
+            "zh": "规模铁证：70% 地铁累犯、13–15 岁严重暴力 +182%，以及无数无视频的隐形受害者"
+          },
+          "lie": {
+            "en": "Headline Spin: \"Overall citywide murders are near historic lows—Jacky Liang's killing was an unpredictable, one-in-a-million statistical outlier.\"",
+            "zh": "舆论降温话术：“全市总体谋杀率处于低位——梁杰财遇害只是不可预测的百万分之一极端孤例。”"
+          },
+          "truth": {
+            "en": "Look Underneath the Headline Average: NYC subway homicides hit 10 in 2026 (worst since 1997); 70% of subway felony arrestees have 3+ prior arrests; under-18 gun arrests jumped +136% and ages 13–15 Serious VFOs surged +182% (2018–2024), pushing under-18 share of the most severe violent felonies from 9.8% to 23.3% (mid-2025). And Shao Ling Huang's murder 19 days earlier proves how many repeat-offender tragedies stay invisible without a leaked video.",
+            "zh": "撕开全市均值看结构真相：2026 年纽约地铁命案达 10 起（1997 年以来最惨）；地铁重罪嫌犯 70% 为 3 次以上前科惯犯；18 岁以下持枪被捕暴增 +136%，13–15 岁最严重暴力重罪狂飙 +182%，占全市最严重暴力重罪份额从 9.8% 跃升至 2025 年中的 23.3%。19 天前黄少玲之死更证明：没有视频泄露，再多累犯血案也会被埋进沉默。"
+          },
+          "nums": {
+            "en": [
+              "NYCJA (July 2025): Ages 13–15 1-year felony recidivism climbed from 30.5% (2018) to 36.3% (2024) even while city officials insisted reforms had zero adverse impact.",
+              "Just the two male suspects in Jacky Liang's case had ALREADY left 5+ prior victims—none of whom received national media coverage."
+            ],
+            "zh": [
+              "NYCJA 官方数据（2025年7月）：13–15 岁一年内重罪再犯率从 30.5%（2018）攀升至 36.3%（2024），而官员仍在坚称改革毫无负面影响。",
+              "仅梁杰财案两名男嫌犯在 11 月 25 日前就已伤害 5 名以上无辜受害者——无一人登上全国头条。"
+            ]
+          },
+          "sourceIds": [
+            "nycja_youth_crime_recidivism_2025",
+            "nypd_compstat_citywide_crime_data",
+            "cnn_jacky_liang_charges_2026"
+          ]
+        },
+        {
+          "id": "turnstile_theater_myth",
+          "icon": "🎭",
+          "tab": {
+            "en": "5. \"$350M Turnstiles & Funeral Speeches Fix It\"",
+            "zh": "5. “花 $3.5 亿换闸机 + 葬礼致辞就算解决了”"
+          },
+          "clause": {
+            "en": "Back-End Theater: Spending Hundreds of Millions on Hardware While Leaving Every Statutory Valve Wide Open",
+            "zh": "事后表演经济学：砸数亿美元买硬件、在葬礼上掉眼泪，却死保六大免责法条纹丝不动"
+          },
+          "lie": {
+            "en": "PR Response: \"We attended the funeral, deployed extra National Guard patrols, and announced $350M for new MTA turnstiles—we are taking decisive action.\"",
+            "zh": "危机公关模板：“我们出席了葬礼、增派了国民警卫队、又宣布拨款 $3.5 亿更换地铁新闸机——我们已经采取了果断行动。”"
+          },
+          "truth": {
+            "en": "Classic Back-End Defensive Spending Loop: In Jan 2020, NY AG Letitia James investigated NYPD for enforcing subway fares; fare evasion tripled to ~$1B/yr; Albany blocked Jacobe's Law, kept NY's dangerousness ban, kept the age-13 cliff, and kept Less Is More intact. Spending $350M on taller turnstiles AFTER a viral murder is pure political theater—because turnstiles cannot stop a 12-year-old released after 6 arrests or a paroled rapist missing for a month.",
+            "zh": "教科书级“放弃前端执法 → 事后十倍烧钱演戏”闭环：2020 年 1 月州总检察长调查警察查逃票、放任逃票暴增三倍年损约 $10 亿；州议会照样压着《雅各布法案》、死守危险性禁令、死守 13 岁悬崖与《少即是多》。等闹出爆款命案再花纳税人 $3.5 亿换高闸机，纯属政治表演——再高的闸机也拦不住 6 次被捕照放的嫌犯，更拦不住脱管一月的持枪强奸假释犯。"
+          },
+          "nums": {
+            "en": [
+              "Citizens Budget Commission & MTA estimate fare/toll evasion costs ~$1B/yr—funded by higher commuter taxes, congestion tolls, and $350M emergency hardware upgrades.",
+              "None of the officials speaking at Jacky Liang's Dec 18 funeral committed to repealing NY's dangerousness ban, fixing Penal Law § 30.00, or passing Jacobe's Law."
+            ],
+            "zh": [
+              "公民预算委员会与 MTA 测算逃票逃费年损约 $10 亿——最终全部转嫁为通勤加税、拥堵费与 $3.5 亿应急换闸机。",
+              "12 月 18 日在梁杰财葬礼上慷慨致辞的政要中，无一人承诺废除危险性禁令、修订刑法 §30.00 或推动通过《雅各布法案》。"
+            ]
+          },
+          "sourceIds": [
+            "scmp_jacky_liang_funeral_2026",
+            "mta_blue_ribbon_fare_evasion_report",
+            "manhattan_inst_restoring_safety_2022"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "badge": {
+        "en": "ZERO-ACCOUNTABILITY MACHINE AUDIT // 6-QUESTION REALITY CHECK",
+        "zh": "零问责体制审计 // 6 题真相核验"
+      },
+      "title": {
+        "en": "Can You Spot All Six Ways the Legal, School & Judicial System Hides Repeat-Offender Risk?",
+        "zh": "你能精准识别学校、立法、法庭与假释系统掩盖累犯风险的 6 大机制吗？"
+      },
+      "restartLabel": {
+        "en": "Restart Institutional Audit Quiz",
+        "zh": "重新开始体制核验"
+      },
+      "completeSummary": {
+        "en": "You've audited every valve of the Zero-Accountability Machine: NYSED's 2021–22 school reporting loophole (20x undercount), Penal Law § 30.00's age-13 cliff (+182% ages 13–15 serious violence), unelected judges shielded by sealed dockets and CJC non-review, NY's unique dangerousness ban (20% pretrial rearrests), Less Is More's parole blackout (Shao Ling Huang), and the viral-video invisibility curtain.",
+        "zh": "你已彻底拆解“零问责机器”的全部六个阀门：州教育厅 2021–22 公校瞒报漏洞（20 倍落差）、刑法 §30.00 的 13 岁悬崖（13–15 岁严重暴力 +182%）、非民选法官的封存卷宗与操守委免责、全美唯一的危险性禁令（20% 审前再犯）、《少即是多》假释真空（黄少玲案），以及“无爆款视频即消音”的双重隐形帷幕。"
+      },
+      "items": [
+        {
+          "question": {
+            "en": "1. According to NYS Comptroller DiNapoli's Feb 2026 audit, how did NY's official school weapon & assault rates suddenly drop 'near zero' while student-reported harassment hit 51%?",
+            "zh": "1. 根据纽约州主计长 2026 年 2 月审计，为什么纽约公校官方武器与暴力率纸面上突然“趋近于零”，而 51% 学生自报遭遇欺凌恐吓？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "NYSED revised reporting rules in 2021–22 so serious incidents only count if they are felony-level, age 10+, AND referred to police—creating a 'methodological artifact' whenever schools skip calling police",
+                "zh": "州教育厅在 2021–22 年改写规则，规定严重事件必须同时达到重罪、年满 10 岁且移交警方才计入——只要学校不报警，持刀与暴力就在报表上直接清零"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Violent weapons disappeared completely from every NYC public school after 2021",
+                "zh": "2021 年之后纽约市所有公立学校里的刀具与暴力事件已彻底绝迹"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Exact! That perverse reporting rule directly explains why confiscating a 3-inch knife from a 10-year-old without calling police leaves a school's state violence stat at 0.0—while keeping even the victim's parents in the dark.",
+            "zh": "✅ 精准！这套扭曲规则直接解释了为什么公校没收 10 岁学生的 3 英寸刀具却不报警，就能让学校的州暴力数据保持 0.0——甚至连受害女生的家长都被蒙在鼓里。"
+          }
+        },
+        {
+          "question": {
+            "en": "2. Why did New York's Penal Law § 30.00(2) create a massive punishment cliff in the Jacky Liang case?",
+            "zh": "2. 为什么纽约刑法 §30.00(2) 在梁杰财案中制造了巨大的刑罚悬崖？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Because the youngest suspect was 8 days shy of turning 13 on Nov 25, locking him into Family Court (sealed record, 18-month initial cap) instead of adult Juvenile Offender murder court (up to life in prison) just one week later",
+                "zh": "因为最小嫌犯 11 月 25 日案发时距离满 13 岁仅差 8 天，依法被死锁在家庭法院（卷宗封存、初始封顶 18 个月），而晚 8 天满 13 岁就可能面临成人谋杀法庭最高终身监禁"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Because New York treats all 12-year-olds and 17-year-olds identically in adult criminal court",
+                "zh": "因为纽约法律在成人刑事法庭对所有 12 岁和 17 岁嫌犯实行完全相同的量刑"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Bullseye! Combined with Raise the Age, NYCJA data shows ages 13–15 Most Serious Violent Felony arrests surged +182% (2018–2024) as statutory cliffs concentrated extreme violence in younger cohorts.",
+            "zh": "✅ 命中要害！叠加《提高刑责年龄法》，NYCJA 数据显示 2018–2024 年 13–15 岁最严重暴力重罪被捕暴涨 +182%，僵化年龄悬崖正把极端暴力向低龄段集中。"
+          }
+        },
+        {
+          "question": {
+            "en": "3. What happens in New York if an appointed Family Court judge repeatedly releases violent repeat offenders who go on to injure or kill citizens?",
+            "zh": "3. 在纽约，如果一名由市长任命的家庭法院法官屡次放走高危暴力累犯并导致市民伤亡，该法官会面临什么追责？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Virtually zero accountability: 10-year unelected terms, sealed juvenile records hiding judge-by-judge rearrest rates, absolute judicial immunity, and a Judicial Conduct Commission that explicitly refuses to review bail or public-safety rulings",
+                "zh": "几乎零问责：非民选 10 年任期、封存卷宗遮蔽法官放人再犯率、绝对司法豁免权，且州司法操守委员会明文拒绝审查保释过低或忽视公众安全的裁定"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "The judge is automatically suspended by voters and fined whenever a released suspect reoffends",
+                "zh": "只要获释嫌犯再犯，选民便可自动罢免该法官并对其罚款"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Verified! That asymmetric insulation explains why judges default to 'least restrictive' unlocked group homes ('model resident') with zero career risk when violence spills back onto the streets.",
+            "zh": "✅ 核验无误！正是这种单边免疫结构，让法官默认选择“最小限制”无锁宿舍（“模范住户”），街头出再大血案也毫发无伤。"
+          }
+        },
+        {
+          "question": {
+            "en": "4. What makes New York unique among all 50 U.S. states in pretrial bail law?",
+            "zh": "4. 在全美 50 个州的审前保释法中，纽约州有什么独一无二的极端规定？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "New York is the ONLY state that prohibits judges from considering a defendant's 'dangerousness' (threat to public safety)—resulting in ~300,000 pretrial rearrests (20% of 1.5M bail-free releases) and even no-bail release for 2024 Long Island dismemberment suspects",
+                "zh": "纽约是全美唯一禁止法官在保释时考量“社会危险性”的州——导致 150 万起免保过堂中约 30 万起（20%）审前再犯，甚至让 2024 年长岛碎尸嫌犯当庭免保释放"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "New York detains 90% of arrestees without bail until trial",
+                "zh": "纽约在审前将 90% 的被捕者一律不得保释收押候审"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Spot on! Even neighboring New Jersey only eliminated cash bail AFTER passing a constitutional amendment authorizing judges to detain dangerous defendants.",
+            "zh": "✅ 一针见血！连隔壁新泽西取消现金保释时，都先修宪赋予法官按公共安全风险直接羁押高危嫌犯的权力。"
+          }
+        },
+        {
+          "question": {
+            "en": "5. What institutional failure preceded the Nov 6, 2026 murder of Flushing worker Shao Ling Huang—19 days before Jacky Liang?",
+            "zh": "5. 就在梁杰财案前 19 天（2026年11月6日），法拉盛华裔女工黄少玲遇害前发生了什么致命体制失灵？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "The suspect—already convicted of a 2012 gunpoint rape at a Flushing massage parlor—was paroled early in Oct 2024 (supervision due until 2034) and vanished from NY parole contact for an entire month under NY's weakened Less Is More parole regime",
+                "zh": "嫌犯早在 2012 年就因在法拉盛按摩店持枪强奸被判重刑，2024 年 10 月提前假释（本应监管至 2034 年），却在《少即是多》削弱后的假释体系中失联整整一个月无人抓捕"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "The suspect had a spotless criminal record and was never known to New York authorities",
+                "zh": "嫌犯此前毫无任何犯罪前科，纽约执法与惩教部门此前从未接触过他"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Verified! Because Shao Ling Huang was killed alone behind a closed shop door without a viral video, the state's parole failure drew almost zero national political attention.",
+            "zh": "✅ 核验无误！因为黄少玲在关门店内遇害没有爆款视频流出，这场赤裸裸的假释脱管失职几乎没有引发任何全美政坛关注。"
+          }
+        },
+        {
+          "question": {
+            "en": "6. Why do $350M subway turnstile upgrades and funeral speeches fail to stop the Zero-Accountability Machine?",
+            "zh": "6. 为什么事后花 $3.5 亿更换地铁闸机与政要葬礼致辞，根本无法关停这套“零问责机器”？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Because they treat symptoms AFTER a viral fatality while leaving all 6 insulated valves untouched—school non-reporting, age-13/RTA cliffs, sealed/unreviewable judges, the dangerousness ban, Less Is More parole gaps, and $2.83B/yr outcome-free ACS contracts",
+                "zh": "因为它们只是在爆款命案发生后搞事后硬件与公关表演，却让六大免责阀门纹丝不动——公校瞒报、13 岁悬崖、封存免责法官、危险性禁令、假释漏洞与 $28.3 亿零绩效外包预算照旧运转"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Because subway turnstiles automatically reform Family Court statutes and track absconded parolees",
+                "zh": "因为更换地铁闸机能自动修改家庭法院法条并抓回失联假释犯"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Complete mastery! Real public safety requires shutting down all 6 insulated valves—restoring sunlight, consequence, and measurable accountability for every official and agency funded by taxpayers.",
+            "zh": "✅ 彻底通透！真正的公共安全必须同时关掉六个免责阀门——把阳光透明、真实后果与可核查问责重新套回每一个拿纳税人薪水的官员与机构头上。"
+          }
+        }
+      ]
+    },
+    {
+      "type": "causal-bridge",
+      "targetReportId": "fair-share-unconstitutional",
+      "accent": "red",
+      "badge": {
+        "en": "NEXT LAYER · FOLLOW THE MONEY BEHIND THE INSULATED MACHINE",
+        "zh": "深挖幕后账本 · 谁靠这套免责机器和 $1.2 万亿危机预算发大财？"
+      },
+      "headline": {
+        "en": "Who Actually Profits From Keeping This Zero-Accountability System Running Forever?",
+        "zh": "谁是真正靠维持这套“零问责机器”与危机预算永远运转而发大财的 6 大幕后受益人？"
+      },
+      "desc": {
+        "en": "When schools hide violence, courts rotate repeat offenders, and $2.83B/yr agencies bill regardless of recidivism, trace the final money trail: the 6 entrenched institutional beneficiary groups and Iron Triangles pocketing $1.2T+/yr:",
+        "zh": "当公校瞒报、法庭循环放人、年耗 $28.3 亿的机构与外包 NGO 无论再犯率多高照样收钱——立即进入终极账本，追踪真正收割每年 $1.2 万亿+ 的 6 大利益集团与铁三角："
+      },
+      "ctaLabel": {
+        "en": "Follow the Money: Exposing the 6 Ultimate Beneficiaries ($1.2T+/Yr)",
+        "zh": "直击终极账本：扒皮收割 $1.2万亿+/年的 6 大终极受益人"
+      }
+    }
+  ],
+  "shareCard": {
+    "title": {
+      "en": "The Hidden Zero-Accountability Machine (2012–2026): Jacky Liang, Shao Ling Huang & 6 Insulated Valves",
+      "zh": "隐形的“零问责机器” (2012–2026)：梁杰财、黄少玲案与六大免责体制阀门"
+    },
+    "bullets": [
+      {
+        "label": {
+          "en": "1. Massive & Hidden Repeat-Offender Toll (2026)",
+          "zh": "1. 冰山之下的庞大累犯代价 (2026)"
+        },
+        "text": {
+          "en": "70% of NYC subway felony arrestees have 3+ prior arrests (NYPD Dec 2026); 20% of 1.5M bail-free releases were rearrested pretrial (~300k); ages 13–15 serious violent felonies surged +182% (NYCJA). Jacky Liang (Nov 25) went viral only from a leaked clip—while Shao Ling Huang (Nov 6, stabbed ~77 times by a paroled rapist missing from NY supervision for a month) drew near-total silence.",
+          "zh": "纽约地铁重罪被捕者 70% 有 3 次以上前科（NYPD 2026.12）；150 万起免保过堂中 20%（约 30 万）审前再犯；13–15 岁严重暴力重罪暴涨 +182%（NYCJA）。梁杰财案（11.25）因视频泄露震动全球，而 19 天前遭失联一月假释强奸犯刺约 77 刀的黄少玲案（11.06）却几乎无人问津。"
+        }
+      },
+      {
+        "label": {
+          "en": "2. How Schools, Judges & Parole Erase Accountability",
+          "zh": "2. 公校、法官与假释如何系统性免责"
+        },
+        "text": {
+          "en": "NYSED's 2021–22 rule erases school weapons from state stats whenever schools skip calling police (20x undercount per Feb 2026 Comptroller audit; age-10 knife threat hidden from victim's parents); unelected 10-year Family Court judges sit behind sealed records with a Judicial Conduct Commission that explicitly refuses to review bail/public-safety rulings; NY is the ONLY state banning judges from considering dangerousness at bail.",
+          "zh": "州教育厅 2021–22 新规令“不报警的校园凶器”在州报表清零（2026.02 州主计长审计证实 20 倍瞒报，10 岁带刀威胁连受害女生家长都被隐瞒）；非民选 10 年家庭法院法官藏身封存卷宗且司法操守委拒绝审查放人裁定；纽约更是全美唯一禁止保释考量社会危险性的州。"
+        }
+      },
+      {
+        "label": {
+          "en": "3. Shut Down the Machine—Not Just $350M Turnstile Theater",
+          "zh": "3. 关停六大阀门，而非事后 $3.5 亿换闸机作秀"
+        },
+        "text": {
+          "en": "Pass Jacobe's Law (mandatory parent & police reporting), adopt the 49-state dangerousness bail standard, allow homicide transfer hearings below age 13, publish anonymized judge/DA release-to-rearrest scorecards, carve violent/sex offenders out of Less Is More parole, and add recidivism clawbacks to $2.83B/yr ACS contracts.",
+          "zh": "通过《雅各布法案》强制校园报警与通知家长、回归 49 州危险性保释标准、放开 13 岁以下恶性谋杀移交听证、公开法官/检方放人再犯记分卡、将暴力性侵移出《少即是多》假释豁免，并对年烧 $28.3 亿的 ACS 外包合同实施再犯率绩效扣回。"
+        }
+      }
+    ]
+  }
+}

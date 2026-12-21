@@ -4,8 +4,9 @@ A zero-build, data-driven bilingual (`EN / 中文`) static web app with Light/Da
 
 - **Live Hub:** https://colorblindusa.github.io/saveusa/
 
-### Standalone Audits & Interactive Calculator (4)
+### Standalone Audits & Interactive Calculator (5)
 
+- **The Broken Merit Pipeline — Congress, Obama-Era OCR, HS Inflation & Post-SFFA (1990–2026):** https://colorblindusa.github.io/saveusa/education-pipeline-audit.html
 - **Obama Era & Rhetoric Audit (2009–2026):** https://colorblindusa.github.io/saveusa/obama.html
 - **Who Squeezed the Law-Abiding Worker? Both Parties & the “City on a Hill”:** https://colorblindusa.github.io/saveusa/city-on-a-hill.html
 - **“How Much Did Your Vote Cost?” — 4-Year Ledger Calculator:** https://colorblindusa.github.io/saveusa/price-of-a-vote.html

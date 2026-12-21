@@ -62,6 +62,16 @@ const STANDALONE_PAGES = [
     titleZh: '医学院录取深度拆解（2026）：评分公式、历年族群比例与硬指标名校对照',
     descEn: 'Forensic bilingual audit documenting how 8 cited U.S. medical schools measure applicants inside 2026 DOJ/HHS OCR Title VI files (Ohio State 12/16/8 & side door, UCSD A/B/C batches, Davis Scale, Duke essay proxies), 2011–2026 historical racial ratio & admit-rate records, benchmarks vs. metrics-driven MD/DO schools (USF Morsani, NYU Grossman, Vanderbilt, UPenn, Einstein, UT Southwestern, Johns Hopkins), USMLE/LCME/PNAS context, and 6 free official doctor-vetting tools.',
     descZh: '深度双语取证报告：拆解 2026 年 DOJ/HHS OCR 认定信中 8 所美国医学院的评分权重与绕道机制（OSU 12/16/8 与侧门、UCSD 分档限额、Davis Scale、杜克文书透出等）、2011–2026 历年族群比例与录取率变化、与硬指标名校（USF Morsani、NYU Grossman、范德堡、宾大、爱因斯坦、UT Southwestern、霍普金斯及 DO）横向对比，及 6 步医生核验工具。'
+  },
+  {
+    id: 'education-pipeline-audit',
+    path: 'education-pipeline-audit.html',
+    url: `${SITE_URL}education-pipeline-audit.html`,
+    updatedAt: '2026-12-21',
+    titleEn: 'The Broken Merit Pipeline (1990–2026): Congress, Obama-Era OCR, HS Grade Inflation & Post-SFFA',
+    titleZh: '被扭曲的晋升漏斗（1990–2026）：国会、奥巴马时期 OCR、高中成绩注水与 SFFA 后全局审计',
+    descEn: 'Keystone bilingual audit linking bipartisan Congress (NCLB 2001 / ESSA 2015), Bush-era ACGR (2008), Obama-era executive expansion (34 OCR guidance docs, 42-state waivers, disparate impact, DACA/DAPA), 35 years of HS grade inflation & UC San Diego 2025 remedial math, 2026 SAT 1400+/1500+ baselines, post-SFFA colleges (MIT vs. Duke/Yale), and medical-school findings.',
+    descZh: '串联全局的核心双语审计：打通两党国会（NCLB 2001 / ESSA 2015）、小布什统一 ACGR（2008）、奥巴马行政放大器（34 份 OCR 指引、42 州豁免、差别影响、DACA/DAPA）、高中 35 年成绩注水与 UCSD 2025 报告、2026 SAT 1400+/1500+ 硬基线、SFFA 后名校分化及医学院终端后果。'
   }
 ];
 

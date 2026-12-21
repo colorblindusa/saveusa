@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230f172a'/><text x='50' y='67' text-anchor='middle' fill='white' font-family='monospace' font-size='48' font-weight='900'>US</text></svg>" />
+  <title>The Broken Merit Pipeline (1990–2026): Congress, Obama-Era OCR, HS Grade Inflation &amp; Post-SFFA | Save USA</title>
+  <meta name="description" content="Bilingual end-to-end audit connecting Congress (NCLB 2001 / ESSA 2015), Bush-era ACGR (2008), Obama-era executive expansion (34 OCR guidance docs, waivers, disparate impact, DACA/DAPA), 35 years of HS grade inflation & UC San Diego's 2025 remedial math report, 2026 SAT 1400+/1500+ baselines, and post-SFFA college & medical-school admissions." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="license" content="CC-BY-4.0" />
+  <link rel="canonical" href="https://colorblindusa.github.io/saveusa/education-pipeline-audit.html" />
+  <link rel="license" href="https://creativecommons.org/licenses/by/4.0/" />
+  <meta property="og:title" content="The Broken Merit Pipeline (1990–2026): Congress, Obama-Era OCR, HS Inflation &amp; Post-SFFA | Save USA" />
+  <meta property="og:description" content="Full-chain bilingual audit from Capitol Hill & Obama-era OCR to HS GPA inflation, UC San Diego 2025, 2026 SAT baselines, post-SFFA colleges, and 2026 medical-school findings." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://colorblindusa.github.io/saveusa/education-pipeline-audit.html" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('saveusa_theme');
+        if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark');
+        }
+        var l = localStorage.getItem('saveusa_lang');
+        if (l === 'zh') document.documentElement.lang = 'zh-CN';
+      } catch (e) {}
+    })();
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Noto Sans SC', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./src/styles/base.css" />
+</head>
+<body class="min-h-screen flex flex-col antialiased text-slate-900 dark:text-slate-100 selection:bg-indigo-200 dark:selection:bg-indigo-900">
+  <div id="app" class="min-h-screen flex flex-col"></div>
+
+  <script>
+    const LANG_KEY = 'saveusa_lang';
+    const THEME_KEY = 'saveusa_theme';
+
+    const state = {
+      lang: (function () {
+        try { return localStorage.getItem(LANG_KEY) === 'zh' ? 'zh' : 'en'; } catch (e) { return 'en'; }
+      })(),
+      theme: document.documentElement.classList.contains('dark') ? 'dark' : 'light',
+      activeStage: 's2',
+      ocrFilter: 'all',
+      satView: 'topband'
+    };
+
+    const COPY = {
+      brandSub: { en: 'MASTER PIPELINE & GOVERNANCE AUDIT', zh: '联邦治理与教育晋升漏斗全局审计' },
+      backHub: { en: '← Save USA Hub', zh: '← 返回主页' },
+      badge: { en: 'SAVE USA · MASTER KEYSTONE AUDIT (1990–2026)', zh: 'SAVE USA · 串联全局核心审计（1990–2026）' },
+      heroPill: { en: 'CAPITOL HILL → OCR → K–12 → SAT → COLLEGE → MED SCHOOL', zh: '国会 → 民权办公室 → 高中 → 标化 → 大学 → 医学院' },
+      heroTitle: {
+        en: 'From Historic Mandate to Institutional Division: The Full Pipeline Audit (1990–2026)',
+        zh: '从历史契机到制度分裂：国会、奥巴马时期 OCR 与晋升漏斗全局审计（1990–2026）'
+      },
+      heroSub: {
+        en: 'America’s first Black president held a once-in-a-generation mandate to unite the nation around colorblind citizenship. Instead, primary federal records show how pre-existing statutory exceptions were scaled through 34 sub-regulatory guidance letters, universal data mandates, conditional waivers, and disparate-impact enforcement — reshaping K–12 grading, elite college admissions, and medical-school gates. This keystone page connects every verified link across Save USA.',
+        zh: '作为美国历史上第一位非裔总统，奥巴马曾手握一代人难遇的历史契机去弥合族群、重建色盲宪政共识。然而，梳理联邦公报、国会投票记录、法院裁定与教育部原件可见：一套原本存在的狭窄历史例外，在 2009–2016 年间被放大成 34 份亚法规指引、全量数据普查、行政豁免施压与“差别影响”执法体系——一路传导至高中成绩注水、顶尖大学分化与 2026 年医学院被联邦调查。本页把全站所有证据链彻底串联起来。'
+      },
+      honestyTitle: {
+        en: 'Constitutional & Historical Honesty: Bipartisan Roots vs. Executive Escalation',
+        zh: '事实边界说明：两党历史源头 vs. 2009–2016 行政放大器'
+      },
+      honestyBody: {
+        en: 'Neither grade inflation nor affirmative action began in 2009. HSTS GPAs rose from 2.68 (1990) to 2.94 (2000). Congress passed NCLB (2001) and ESSA (2015) with huge bipartisan majorities. The Bush Education Department finalized the uniform ACGR formula in Oct 2008. What changed qualitatively in 2009–2016 was the systematic scaling of pre-existing exceptions via “Dear Colleague” letters, waivers, and disparate-impact enforcement — an executive playbook later wielded by both Biden and Trump administrations.',
+        zh: '无论是成绩通胀还是平权优惠（Affirmative Action），都不是 2009 年才凭空出现的：HSTS 非加权 GPA 在 1990–2000 年就已从 2.68 涨至 2.94；NCLB（2001）与 ESSA（2015）都是国会两党高票通过；统一 ACGR 四年毕业率公式也是小布什教育部于 2008 年 10 月定稿。2009–2016 年真正的质变在于：把原本狭窄的历史例外打包放大为绕开国会与 APA 评议的行政工具——而此后拜登与川普政府也都继续使用了高强度行政手段。'
+      },
+      balanceTitle: {
+        en: 'Two Competing Readings — Both Recorded Openly',
+        zh: '正反双方立场透明呈现'
+      },
+      balanceBody: {
+        en: 'Supporters (e.g., U.S. Commission on Civil Rights 2019 majority, EdTrust, Brookings, Obama-era DOJ/ED) argue these policies addressed entrenched racial gaps, campus sexual assault, bullying, excessive suspensions, and LGBTQ student safety. Critics (e.g., Cambridge Univ. Press scholarship, FIRE, AEI, federal courts in Texas v. U.S. & SFFA v. Harvard, and 2018/2026 DOJ/ED letters) document how sub-regulatory mandates bypassed APA rulemaking, pressured schools into leniency and demographic balancing, weakened speech/due process, and eroded objective merit benchmarks.',
+        zh: '支持方（如美国民权委员会 2019 多数意见、EdTrust、Brookings 及奥巴马时期 DOJ/ED）主张这些举措旨在纠正历史不公、校园性侵、霸凌、过度停学以及弱势与跨性别学生处境。批评方（如剑桥大学出版社研究、FIRE、AEI、Texas v. U.S. 与 SFFA 判例法院，以及 2018/2026 年 DOJ/ED 文件）则记录了亚法规指引如何绕开 APA 立法评议、迫使学校放松纪律与变相按比例配额、挤压言论自由与正当程序，并削弱客观学力标尺。'
+      },
+      footerNote: {
+        en: 'Save USA · Public-interest constitutional & policy audit · CC BY 4.0 (content) / MIT (code). Every claim cites verified public records.',
+        zh: 'Save USA · 公共利益宪政与政策审计 · CC BY 4.0（内容）/ MIT（代码）。全部数据与节点均引用公开原始记录。'
+      }
+    };
+
+    const STAGES = [
+      {
+        id: 's1',
+        num: '01',
+        span: '2001–2015',
+        color: 'slate',
+        title: { en: 'Bipartisan Congress', zh: '两党国会立法' },
+        kpi: '381–41 / 359–64',
+        short: { en: 'NCLB (2001) tied funding to metrics; ESSA (2015) removed federal AYP guardrails.', zh: 'NCLB 把经费绑指标；ESSA 又拆掉联邦硬闸门。' },
+        detail: {
+          en: 'Congress set the incentive trap with NCLB (House 381–41, Senate 87–10, signed Jan 2002), demanding universal 2014 proficiency and subgroup graduation targets. In Oct 2008, Bush ED finalized the uniform ACGR formula (34 C.F.R. § 200.19). In Dec 2015, fed up with NCLB and unilateral waivers, Congress passed ESSA (House 359–64, Senate 85–12), stripping federal AYP and restricting the Education Secretary’s waiver coercion — leaving states free to drop exit exams while keeping the pressure to post high graduation rates.',
+          zh: '2001 年两党国会高票通过 NCLB（众院 381–41、参院 87–10），把 Title I 经费与关停风险直接绑死在考试与毕业率上。2008 年 10 月小布什教育部敲定统一 ACGR 公式（34 C.F.R. § 200.19）。2015 年 12 月国会因不满僵化问责与行政豁免扩权，以 359–64 / 85–12 通过 ESSA，废除联邦 AYP 并限制部长豁免权——客观上留下“指标惯性还在、硬闸门没了”的真空。'
+        },
+        jump: '#pattern',
+        jumpLabel: { en: 'See Federal Pattern ↓', zh: '查看联邦传导表 ↓' }
+      },
+      {
+        id: 's2',
+        num: '02',
+        span: '2009–2016',
+        color: 'indigo',
+        title: { en: 'Executive Amplification', zh: '奥巴马行政放大器' },
+        kpi: '34 Guidance Docs',
+        short: { en: 'OCR DCLs, 42-state waivers, universal CRDC census & disparate-impact pressure.', zh: '34 份指引、42 州豁免、CRDC 全量普查与差别影响。' },
+        detail: {
+          en: 'Rather than passing new statutes through Congress, the Obama Education Department & DOJ scaled pre-existing exceptions across four arenas: (1) 2011 race-conscious admissions DCLs reversing Bush’s 2008 guidance; (2) 2011/2014 Title IX & Jan 2014 disparate-impact school discipline DCLs + May 2016 transgender DCL; (3) ESEA conditional waivers imposing state graduation-rate trajectories on 42 states; and (4) turning CRDC from a sample survey into a universal public-school census feeding enforcement and litigation.',
+          zh: '在国会未修法的情况下，奥巴马教育部与司法部把四类旧机制规模化放大：① 2011 年种族招生指引推翻 2008 年小布什版；② 2011/2014 Title IX、2014.1 校园纪律“差别影响”与 2016.5 跨性别指引；③ 用 ESEA 豁免绑定 42 个州年度毕业率达标曲线；④ 将 CRDC 从抽样改为全美公立学校强制普查，为外部诉讼与施压批量造弹药。'
+        },
+        jump: '#ocr',
+        jumpLabel: { en: 'Inspect OCR Machine ↓', zh: '拆解 OCR 机器 ↓' }
+      },
+      {
+        id: 's3',
+        num: '03',
+        span: '1990–2025',
+        color: 'amber',
+        title: { en: 'HS Grade Inflation', zh: '高中成绩与毕业率注水' },
+        kpi: 'GPA 2.68 → 3.36',
+        short: { en: 'GPAs & grad rates hit highs while NAEP 12th-grade math hit its lowest since 2005.', zh: 'GPA 与毕业率连创新高，12 年级数学却创 2005 新低。' },
+        detail: {
+          en: 'Unweighted HS GPA climbed 2.68 (1990) → 3.11 (2019, NAEP HSTS); ACT-taker GPA jumped 3.17 (2010) → 3.36 (2021). ACGR rose 79.0% → 86.6% aided by online credit recovery (~75% of HS). Meanwhile exit-exam states fell from over half (2002) to ~12–13 (2017), California repealed CAHSEE (2015), Oregon suspended basic-skills testing (SB 744, through 2027–28), and districts rolled out “Grading for Equity” (no zeros / 50% floor). Result: UC San Diego (2025) found >25% of remedial middle/elementary math freshmen held a 4.0 HS math GPA.',
+          zh: 'NAEP 成绩单显示非加权 GPA 从 2.68（1990）升至 3.11（2019）；ACT 考生 GPA 从 3.17（2010）飙至 3.36（2021）。在线补学分覆盖约 75% 高中，推动毕业率从 79.0% 升至 86.6%。毕业会考州从 2002 年逾半数跌至约 12–13 州（加州 2015 SB 172、俄勒冈 SB 744 延至 2027–28）。结果 2025 年 UCSD 报告发现：补习小学/初中数学的新生中，逾 25% 高中数学拿了满分 4.0。'
+        },
+        jump: '#inflation',
+        jumpLabel: { en: 'See Inflation & UCSD ↓', zh: '查看注水与 UCSD ↓' }
+      },
+      {
+        id: 's4',
+        num: '04',
+        span: '2026 Cohort',
+        color: 'sky',
+        title: { en: 'Proctored Hard Baseline', zh: '全国闭卷标化硬基线' },
+        kpi: '29 : 1 at 1500+',
+        short: { en: '2026 SAT 1400–1600 share: Asian 28%, White 7%, Hispanic 2%, Black 2%.', zh: '2026 SAT 1400–1600：亚 28% · 白 7% · 西 2% · 黑 2%。' },
+        detail: {
+          en: 'Unlike local GPAs, proctored national exams cannot easily be inflated away. In the 2026 SAT Suite Annual Report (1,954,833 takers, mean 1045), means stood at Asian 1237, Two+ 1094, White 1087, Hispanic 936, Black 917. In the 1400–1600 band (~132k named-group scorers), Asian accounts for ~45.9% vs. Black ~3.5%. Kane (2026) estimates the 1500+ pool is 1.3% Black (95% CI 0.7%–2.2%) with a 29:1 Asian-to-Black ratio (95% CI 17–51). Meanwhile “No Response” mean scores leaped 949 (2024) → 1105 (2026).',
+          zh: '不同于校内 GPA，全国闭卷统考难以本地注水。2026 届 SAT（1,954,833 考生，均分 1045）：亚裔 1237、多元族裔 1094、白人 1087、西裔 936、非裔 917。具名 1400–1600 高分池（约 13.2 万人）中亚裔占约 45.9%、非裔约 3.5%。Kane (2026) 模型估计 1500+ 中非裔仅 1.3%（95% CI 0.7%–2.2%），亚非比 29:1（95% CI 17–51）。同时“拒填族裔”群体均分两年暴涨 +156 分（949 → 1105）。'
+        },
+        jump: '#funnel',
+        jumpLabel: { en: 'View Full Funnel ↓', zh: '查看 4 阶段漏斗 ↓' }
+      },
+      {
+        id: 's5',
+        num: '05',
+        span: 'Class of ’27–’29',
+        color: 'purple',
+        title: { en: 'Post-SFFA Divergence', zh: 'SFFA 后高校“照妖镜”' },
+        kpi: 'MIT vs. Duke/Yale',
+        short: { en: 'MIT Black 15%→5% (test-mandatory); Duke/Yale Asian DROPPED 6 pp.', zh: 'MIT 恢复标化非裔 15%→5%；杜克/耶鲁亚裔反降 6%。' },
+        detail: {
+          en: 'Drawing from the exact same high-school cohort, post-SFFA outcomes split sharply. Schools that restored testing or realigned (MIT Black 15%→5%, Asian 41%→47%; Amherst 19%→9%; Brown 15%→9%; Harvard 18%→11.5%; Stanford Black −49.4%, Asian +14.5%) diverged from schools where Asian share unexpectedly dropped in the first post-SFFA class (Duke 35%→29%, Yale 30%→24%, Princeton 26%→23.8%) — signaling the power of non-test levers and rising “Unknown” non-reporting.',
+          zh: '面对完全同一批高中生源，SFFA 判决后各校分化剧烈：恢复标化或明显向分数端回归的学校（MIT 非裔 15%→5%、亚裔 41%→47%；Amherst 19%→9%；Brown 15%→9%；Harvard 18%→11.5%；Stanford 非裔 −49.4%、亚裔 +14.5%），与亚裔占比反而下降的学校（Duke 35%→29%、Yale 30%→24%、Princeton 26%→23.8%）形成鲜明反差。'
+        },
+        jump: '#sffa',
+        jumpLabel: { en: 'Compare 8 Colleges ↓', zh: '对比 8 所名校 ↓' }
+      },
+      {
+        id: 's6',
+        num: '06',
+        span: '2026 Outcome',
+        color: 'teal',
+        title: { en: 'Medical Schools & Patients', zh: '医学院与患者风险' },
+        kpi: '8 Cited + 20 Probes',
+        short: { en: 'Duke & Yale reappear in 2026 DOJ/HHS Title VI medical-school findings.', zh: '杜克与耶鲁同时再现于 2026 联邦医学院认定名单。' },
+        detail: {
+          en: 'At the end of the pipeline sit 2025–26 U.S. medical-school matriculants (AAMC: 8.4% Black, 32.0% Asian alone-or-combo) — more than 6× the estimated SAT 1500+ Black share. Between May–Oct 2026, DOJ/HHS OCR cited 8 medical schools (including Duke & Yale, plus UCLA, UCSF, UCSD, UC Davis, Ohio State, GWU) for alleged post-SFFA scoring workarounds. Combined with Pass/Fail Step 1 and ABMS risk asymmetry, patients face real blind spots — see the dedicated medical audit.',
+          zh: '整条管道的终点就是看病与手术台：2025–26 全美医学院新生非裔占 8.4%、亚裔 32.0%（是 SAT 1500+ 非裔估计占比的 6 倍以上）。2026 年 5–10 月 DOJ/HHS OCR 点名 8 所医学院（含杜克、耶鲁及 UCLA、UCSF、UCSD、UC Davis、OSU、GWU）。叠加 Step 1 改 P/F 与专科发证风险不对称，最终承担盲盒风险的是每个普通患者。'
+        },
+        jump: './medical-quality-audit.html',
+        jumpLabel: { en: 'Open Medical Audit →', zh: '打开医学院审计 →' },
+        external: true
+      }
+    ];
+
+    const PATTERN_ROWS = [
+      {
+        domain: { en: '1. Race-Conscious Admissions\n(Affirmative Action)', zh: '1. 种族因素招生\n（Affirmative Action）' },
+        loophole: {
+          en: 'LBJ EO 11246 (1965), Bakke (1978), Grutter (2003) permitted narrow tailoring. In Aug 2008, Bush ED issued guidance emphasizing race-neutral alternatives.',
+          zh: '1965 行政令及 Bakke (1978)、Grutter (2003) 容许“窄幅裁剪”例外。2008 年 8 月小布什教育部发信强调优先采用种族中立替代方案。'
+        },
+        shift: {
+          en: '2011 joint DOJ/ED DCLs replaced Bush’s 2008 guidance, broadened permissible race use in K–12 & higher ed, backed UT Austin in Fisher, and reinforced with 2013/2014/2016 letters.',
+          zh: '2011 年 DOJ/ED 联合发信推翻 2008 年指引，扩大 K–12 与高校使用种族因素空间；在 Fisher 案支持校方，并于 2013/2014/2016 年持续发信强化。'
+        },
+        outcome: {
+          en: 'Rescinded July 2018 (“beyond the requirements of the Constitution”); Supreme Court ended race-based college admissions in SFFA v. Harvard (6–3, 2023).',
+          zh: '2018 年 7 月被撤销（官方理由：“超出宪法与 1964 民权法要求”）；2023 年最高法院 SFFA v. Harvard（6–3）终结高校种族优先招生。'
+        },
+        url: 'https://www.edweek.org/policy-politics/trump-rescinds-obama-era-guidance-on-diversity-at-schools/2018/07',
+        linkLabel: 'EdWeek (2018)'
+      },
+      {
+        domain: { en: '2. Title VI “Disparate Impact” & Title IX', zh: '2. Title VI “差别影响”与 Title IX 执法' },
+        loophole: {
+          en: 'Post-1964 Title VI agency regulations included disparate-impact language, yet Alexander v. Sandoval (2001) held private plaintiffs have NO right to sue under them. Older 1997/2001 Title IX guidance saw modest enforcement.',
+          zh: '1964 年后行政规章已含 Title VI“差别影响”条款，但 2001 年 Alexander v. Sandoval 裁定私人无权据此起诉。1997/2001 年 Title IX 指引执法力度较弱。'
+        },
+        shift: {
+          en: 'Used “non-binding” DCLs (bypassing APA notice-and-comment) backed by publicized OCR probes & funding threats: 2011/2014 Title IX, 2013 Montana “Blueprint,” Jan 2014 discipline DCL, May 2016 transgender DCL.',
+          zh: '绕开 APA 立法评议，用“非约束性致同事信”配高调 OCR 调查与断资威慑：2011/2014 Title IX、2013 蒙大拿蓝图、2014.1 校园纪律与 2016.5 跨性别指引。'
+        },
+        outcome: {
+          en: 'Transgender DCL enjoined Aug 2016 (N.D. Tex.), rescinded Feb 2017. Title IX DCL rescinded Sept 2017. Discipline DCL rescinded 2018 → restored 2023 → DOJ Dec 2025 & ED July–Aug 2026 final rules eliminated disparate-impact regs.',
+          zh: '跨性别信 2016.8 被法院全国禁令拦停、2017.2 撤回；Title IX 信 2017 撤回；纪律信 2018 撤回→2023 恢复→2025.12 DOJ 及 2026.7–8 ED 最终规则正式废除 60 余年差别影响条款。'
+        },
+        url: 'https://www.ed.gov/media/document/dear-colleague-letter-guidance-pupil-discipline-and-compliance-title-vi-august-18-2026-114385.pdf',
+        linkLabel: 'ED Aug 18, 2026 PDF'
+      },
+      {
+        domain: { en: '3. ESEA / NCLB Conditional Waivers', zh: '3. 教育豁免权（NCLB / ESEA Waivers）' },
+        loophole: {
+          en: 'ESEA waiver authority existed in statute for narrow technical relief from federal rules.',
+          zh: '原法条仅允许教育部在狭窄技术情形下批给小范围豁免。'
+        },
+        shift: {
+          en: 'While Congress deadlocked on reauthorization, ED granted waivers to 42 states contingent on sweeping reforms: common standards, teacher evals, and rigid annual subgroup graduation-rate trajectories (e.g., DC 62.7% → 85%, DE 78.4% → 89.2%).',
+          zh: '趁国会未修法，用行政豁免捆绑 42 个州接受一整套全国改革：共同标准、教师评估、以及刚性年度分群体毕业率指标（如 DC 62.7%→85%、特拉华 78.4%→89.2%）。'
+        },
+        outcome: {
+          en: 'Bipartisan Congress pushed back in ESSA (Dec 2015: House 359–64, Senate 85–12), stripping federal AYP and explicitly restricting the Education Secretary’s conditional waiver power.',
+          zh: '两党国会于 2015 年 12 月通过 ESSA（359–64 / 85–12），废除联邦 AYP 并明确写入条款限制教育部长借豁免扩权。'
+        },
+        url: 'https://www.ed.gov/policy/elsec/guid/esea-flexibility/gradrate/gr-goals-targets.doc',
+        linkLabel: 'ED Waiver Targets (.doc)'
+      },
+      {
+        domain: { en: '4. Immigration Deferred Action\n(DACA / DAPA)', zh: '4. 移民暂缓遣返\n（DACA / DAPA）' },
+        loophole: {
+          en: 'Prior administrations used prosecutorial discretion for narrow, case-by-case humanitarian relief.',
+          zh: '历任总统曾在极小范围、逐案人道情形下动用检方自由裁量权。'
+        },
+        shift: {
+          en: 'After Congress rejected the DREAM Act, launched categorical DACA (2012) and DAPA (2014, multi-million scale) granting lawful-presence designation and work authorization without statutory amendment.',
+          zh: '国会否决 DREAM Act 后，推出大规模类别化的 DACA（2012）与 DAPA（2014，数百万级），直接附带合法居留与工作许可。'
+        },
+        outcome: {
+          en: 'DAPA blocked by federal courts (Texas v. U.S., 4–4 SCOTUS 2016). On Jan 17, 2025, the 5th Circuit ruled DACA (incl. work auth) unlawful; Dec 8, 2026 motion seeks nationwide termination.',
+          zh: 'DAPA 被联邦法院拦停（2016 最高法院 4–4 维持）；2025.1.17 第五巡回裁定 DACA（含工作许可）违法，2026.12.8 原告州动议全国立即终止。'
+        },
+        url: 'https://www.fwd.us/news/daca-court-case/',
+        linkLabel: 'FWD.us (Dec 2026)'
+      }
+    ];
+
+    const OCR_ACTIONS = [
+      {
+        cat: 'title6',
+        date: '2010.10.26',
+        tag: 'TITLE VI / IX · BULLYING',
+        title: { en: 'Anti-Bullying “Dear Colleague” Letter', zh: '反霸凌与民权连带追责 DCL' },
+        what: {
+          en: 'Told schools that enforcing neutral anti-bullying codes may be insufficient — failing to treat race-, sex-, or disability-linked bullying as discriminatory harassment triggers federal civil-rights violations.',
+          zh: '要求学校不能只按普通校规处理霸凌；只要牵涉种族、性别或残障属性且未“妥善处置”，直接构成违反联邦民权法。'
+        },
+        status: { en: 'Active precedent framework', zh: '将常规校规问题升级为联邦民权执法' },
+        url: 'https://www.ed.gov/sites/ed/files/about/reports/annual/ocr/achieving-simple-justice.pdf'
+      },
+      {
+        cat: 'title9',
+        date: '2011.04.04 & 2014.04',
+        tag: 'TITLE IX · SEXUAL VIOLENCE',
+        title: { en: 'Campus Sexual Violence DCL + Q&A & Public Lists', zh: 'Title IX 校园性侵指引、Q&A 与公开点名清单' },
+        what: {
+          en: 'Pushed colleges to build insulated Title IX compliance bureaucracies and lower internal adjudication thresholds; backed by 250+ active investigations across 200+ campuses by Aug 2016.',
+          zh: '推动高校建立独立庞大的内部 Title IX 合规官体系并压低举证门槛；截至 2016.8 累计积压 250+ 起活跃调查、覆盖 200+ 所高校。'
+        },
+        status: { en: 'Rescinded Sept 2017; sparked 100s of due-process suits', zh: '2017.9 撤回；引发全美大量正当程序诉讼' },
+        url: 'https://obamawhitehouse.archives.gov/sites/default/files/dear_colleague_sexual_violence.pdf'
+      },
+      {
+        cat: 'title9',
+        date: '2013.05.09',
+        tag: 'TITLE IX · SPEECH BLUEPRINT',
+        title: { en: 'Univ. of Montana Agreement (“National Blueprint”)', zh: '蒙大拿大学和解协议（“全国高校蓝图”）' },
+        what: {
+          en: 'DOJ & ED proclaimed the settlement a “blueprint for colleges and universities throughout the country,” defining sexual harassment as “any unwelcome conduct of a sexual nature.”',
+          zh: 'DOJ/ED 宣布该协议为“全美高校蓝图”，将性骚扰定义为“任何不受欢迎的性相关言行”，取消传统“严重且普遍”门槛。'
+        },
+        status: { en: 'Criticized by FIRE & AAUP for chilling campus speech', zh: '遭 FIRE 与 AAUP 批评挤压言论与学术自由' },
+        url: 'https://www.fire.org/research-learn/faq-federal-blueprint-sexual-harassment-policies-campus'
+      },
+      {
+        cat: 'title6',
+        date: '2014.01.08',
+        tag: 'TITLE VI · DISCIPLINE',
+        title: { en: 'School Discipline Disparate-Impact DCL', zh: '校园纪律“差别影响” DCL' },
+        what: {
+          en: 'Applied disparate-impact theory to K–12 discipline: even race-neutral rules applied evenly could trigger OCR probes if suspension/expulsion ratios differed across racial groups.',
+          zh: '把“差别影响”引入中小学纪律：即使规则完全中立且一视同仁，只要不同族裔停学/开除比例不均即可能触发 OCR 调查。'
+        },
+        status: { en: 'Rescinded 2018 → restored 2023 → regs repealed 2026', zh: '2018 撤回 → 2023 恢复 → 2026 规则废除' },
+        url: 'https://www.ed.gov/laws-and-policy/civil-rights-laws/title-vi/dear-colleague-letter-nondiscriminatory-administration-of-school-discipline-rescinded'
+      },
+      {
+        cat: 'title9',
+        date: '2016.05.13',
+        tag: 'TITLE IX · GENDER IDENTITY',
+        title: { en: 'Transgender Restrooms, Locker Rooms & Pronouns DCL', zh: '跨性别学生厕所 / 更衣室 / 代词 DCL' },
+        what: {
+          en: 'Extended “sex” under Title IX to gender identity, barring schools from requiring medical diagnosis or ID documents and rejecting other students’/parents’ objections as a defense.',
+          zh: '将 Title IX 中的 sex 扩展为性别认同，要求开放对应厕所与更衣室及使用偏好代词，不得要求医疗证明或身份证件。'
+        },
+        status: { en: 'Enjoined Aug 2016 (N.D. Tex.); rescinded Feb 22, 2017', zh: '2016.8 联邦法院全国禁令拦停；2017.2.22 撤回' },
+        url: 'https://www.ed.gov/media/document/colleague-2017-title-ix-35085.pdf'
+      },
+      {
+        cat: 'data',
+        date: '2011–2016',
+        tag: 'DATA + DISABILITY (BALANCED RECORD)',
+        title: { en: 'CRDC Universal Census & Conventional Section 504 Cases', zh: 'CRDC 全量普查与常规残障反歧视执法' },
+        what: {
+          en: 'Converted CRDC from a sample (2010) to a near-universal census of U.S. public schools tracking suspensions, AP access & credit recovery (lowering discovery costs for outside suits). Also handled routine, low-controversy disability cases (e.g., Shenendehowa NY grading downgrade & OHSAA wheelchair track access, 2014).',
+          zh: '将 CRDC 从抽样升级为全美公立学校全量普查（停学、AP、补学分），显著降低外部维权取证成本；同期也处理常规争议较小的残障个案（如 2014 纽约学区下调残障生评分案、俄亥俄轮椅学生田径参赛案）。'
+        },
+        status: { en: 'Universal CRDC architecture persists today', zh: 'CRDC 全量普查机制一直沿用至今' },
+        url: 'https://www.cambridge.org/core/books/rights-revolution-revisited/implementing-the-rights-revolution/38C37A852D26C09F8D05EDD6941AB3FD'
+      }
+    ];
+
+    const INFLATION_TIMELINE = [
+      {
+        era: '1990s',
+        title: { en: 'Slow Inflation & “Texas Miracle”', zh: '慢通胀起步与休斯顿辍学造假' },
+        body: {
+          en: 'NAEP HSTS unweighted GPA rose 2.68 (1990) → 2.94 (2000). Under 1-year principal contracts & cash bonuses, Houston reported a 1.5% dropout rate while true studies showed 25%–50%; whistleblower Robert Kimball exposed 463 hidden dropouts (won $90,000 settlement).',
+          zh: 'NAEP 成绩单非加权 GPA 从 2.68（1990）涨至 2.94（2000）。休斯顿在校长一年一签与奖金压力下上报 1.5% 辍学率（实际估计 25%–50%）；吹哨人揭发本校报“零辍学”实际 463 人辍学获赔 $90,000。'
+        }
+      },
+      {
+        era: '2002–2011',
+        title: { en: 'NCLB Pressure, Atlanta RICO & ACGR Rollout', zh: 'NCLB 问责、亚特兰大 RICO 案与 ACGR 落地' },
+        body: {
+          en: 'High-stakes NCLB targets triggered the Atlanta Public Schools cheating scandal (44 schools, 178 educators incl. 38 principals altered 2009 CRCT answers; 11 convicted under RICO in 2015). Uniform ACGR started SY 2010–11, catalyzing rapid growth in online credit recovery (~75% of U.S. high schools).',
+          zh: '高风险问责逼出亚特兰大特大舞弊案（44 所学校、178 名教职人员含 38 名校长篡改答题卡，2015 年 11 人依 RICO 定罪）。2010–11 学年 ACGR 落地后，在线学分补修迅速普及至约 75% 的美国高中。'
+        }
+      },
+      {
+        era: '2015–2018',
+        title: { en: 'Exit Exams Repealed, DC Ballou & “Grading for Equity”', zh: '废除毕业考、DC Ballou 丑闻与“公平评分”' },
+        body: {
+          en: 'States requiring exit exams fell from over half (2002) to ~12–13 (2017). California’s SB 172 (Oct 2015) suspended CAHSEE retroactively back to 2003–04. In 2017–18, a DC probe found ~1/3 of its record 73% graduate class shouldn’t have graduated (Ballou HS). In 2018, Joe Feldman published Grading for Equity (50% floor / no zeros / unlimited retakes / no late penalties).',
+          zh: '要求毕业会考的州从 2002 年逾半数跌至 2017 年约 12–13 州；加州 2015.10 签 SB 172 暂停 CAHSEE 并溯及至 2003–04。DC 调查发现 2017 年 73% 毕业率里约 1/3 不应毕业（Ballou 高中）。2018 年《Grading for Equity》将最低 50 分、禁给 0 分、无限重考推向全美。'
+        }
+      },
+      {
+        era: '2020–2022',
+        title: { en: 'COVID, Equitable Grading & Test-Optional Wave', zh: '疫情、公平评分落地与取消标化潮' },
+        body: {
+          en: 'San Diego Unified (Oct 2020, AR 5121) stripped attendance/late work/behavior from grades; Clark County (2021) later rolled back parts after union backlash over artificial inflation. Oregon SB 744 (2021) suspended basic-skills graduation exams (extended to 2027–28). Colleges simultaneously adopted test-optional / test-blind policies, removing the external ruler.',
+          zh: '圣地亚哥学区（2020.10 AR 5121）剥离考勤、迟交与行为扣分；Clark County（2021）因工会抗议“人为注水”于 2023 部分回调。俄勒冈 SB 744 暂停基本技能考核并延至 2027–28。高校同步取消标化要求，拆掉了唯一照出水分的外部标尺。'
+        }
+      },
+      {
+        era: '2023–2026',
+        title: { en: 'The Bill Comes Due: Credit Recovery & NAEP Lows', zh: '账单到期：补学分飙升与 NAEP 跌谷' },
+        body: {
+          en: 'Credit recovery surged +13% nationally (2017–18 → 2023–24 CRDC), exploding +122% in Houston ISD (12,202 → 27,074) and +173% in North Carolina (16,882 → 46,133 alongside a record 88.8% grad rate). NAEP 2024 12th-grade math fell to 22% proficient (lowest since 2005); UCSD (2025) exposed 4.0 HS GPAs paired with elementary/middle-school math skills.',
+          zh: '2017–18 至 2023–24 全美补学分人数再涨 13%，休斯顿 ISD 暴涨 +122%（12,202 → 27,074），北卡州暴涨 +173%（16,882 → 46,133，同时宣布破纪录 88.8% 毕业率）。NAEP 2024 12 年级数学跌至 22%（2005 以来最低），UCSD 2025 坐实高中 4.0 与中小学水平并存。'
+        }
+      }
+    ];
+
+    const SAT_GROUPS = [
+      { id: 'asian', en: 'Asian', zh: '亚裔', n: '216,504', namedPct: 12.4, mean: 1237, bands: [0, 3, 12, 24, 33, 28], est1400: 60621, pool1400: 45.9, color: 'bg-indigo-600 dark:bg-indigo-500' },
+      { id: 'two', en: 'Two or more', zh: '多元族裔', n: '76,490', namedPct: 4.4, mean: 1094, bands: [1, 8, 26, 31, 24, 10], est1400: 7649, pool1400: 5.8, color: 'bg-sky-600 dark:bg-sky-500' },
+      { id: 'white', en: 'White', zh: '白人', n: '695,904', namedPct: 39.9, mean: 1087, bands: [1, 7, 26, 35, 24, 7], est1400: 48713, pool1400: 36.9, color: 'bg-slate-600 dark:bg-slate-400' },
+      { id: 'nhpi', en: 'Pacific Isl.', zh: '太平洋岛民', n: '3,031', namedPct: 0.2, mean: 940, bands: [4, 22, 38, 24, 10, 2], est1400: 61, pool1400: 0.05, color: 'bg-cyan-600 dark:bg-cyan-500' },
+      { id: 'hisp', en: 'Hispanic / Latino', zh: '西语裔', n: '510,961', namedPct: 29.3, mean: 936, bands: [4, 22, 38, 24, 10, 2], est1400: 10219, pool1400: 7.7, color: 'bg-amber-600 dark:bg-amber-500' },
+      { id: 'black', en: 'Black', zh: '非裔', n: '233,864', namedPct: 13.4, mean: 917, bands: [4, 24, 39, 22, 8, 2], est1400: 4677, pool1400: 3.5, color: 'bg-rose-600 dark:bg-rose-500' },
+      { id: 'aian', en: 'Am. Indian', zh: '原住民', n: '7,112', namedPct: 0.4, mean: 882, bands: [6, 29, 40, 18, 6, 1], est1400: 71, pool1400: 0.05, color: 'bg-stone-500' }
+    ];
+
+    const SFFA_ALIGNED = [
+      { school: 'MIT', note: { en: 'Restored mandatory SAT/ACT (’27 → ’28)', zh: '恢复强制 SAT/ACT（’27 → ’28）' }, black: '15% → 5%', asian: '41% → 47%', extra: { en: 'Closest to SAT 1500+ distribution', zh: '最接近 SAT 1500+ 客观分布' } },
+      { school: 'Amherst College', note: { en: 'Class of ’27 → ’28', zh: '’27 届 → ’28 届' }, black: '19% → 9%', asian: '32% → 33%', extra: { en: 'Hispanic 14%→10% · Unknown 1.8%→7.7%', zh: '西裔 14%→10% · 拒填 1.8%→7.7%' } },
+      { school: 'Brown University', note: { en: 'Class of ’27 → ’28', zh: '’27 届 → ’28 届' }, black: '15% → 9%', asian: '29% → 33%', extra: { en: 'Hispanic 14%→10% · Unknown 4%→7%', zh: '西裔 14%→10% · 拒填 4%→7%' } },
+      { school: 'Harvard University', note: { en: 'Class of ’27 → ’28 → ’29', zh: '’27 → ’28 → ’29 届' }, black: '18% → 14% → 11.5%', asian: '37% → 37% → 41%', extra: { en: 'Hispanic 14%→16%→11% · Unknown 4%→8%', zh: '西裔 14%→16%→11% · 拒填 4%→8%' } },
+      { school: 'Stanford University', note: { en: 'Headcount Δ (’27 → ’28)', zh: '入学人数变化（’27 → ’28）' }, black: '−49.4% (4.5% fed.)', asian: '+14.5% (33% fed.)', extra: { en: 'Latino −14.4% · White +10%', zh: '拉美裔 −14.4% · 白人 +10%' } }
+    ];
+
+    const SFFA_REVERSE = [
+      { school: 'Duke University ★', note: { en: '’27 → ’28 (SFFA preservation letter)', zh: '’27 → ’28（SFFA 证据保全函）' }, black: '12% → 13%', asian: '35% → 29%', extra: { en: '★ Also cited in 2026 DOJ/HHS Med School findings', zh: '★ 杜克医学院亦在 2026 联邦点名名单中' } },
+      { school: 'Yale University ★', note: { en: '’27 → ’28 (SFFA preservation letter)', zh: '’27 → ’28（SFFA 证据保全函）' }, black: '14% → 14%', asian: '30% → 24%', extra: { en: '★ Also cited in 2026 DOJ/HHS Med School findings', zh: '★ 耶鲁医学院亦在 2026 联邦点名名单中' } },
+      { school: 'Princeton University', note: { en: '’27 → ’28 (SFFA preservation letter)', zh: '’27 → ’28（SFFA 证据保全函）' }, black: '9% → 8.9%', asian: '26% → 23.8%', extra: { en: 'Asian dropped while national top-band rose', zh: '全国高分池未降，亚裔占比反而下滑' } }
+    ];
+
+    function t(obj) {
+      if (typeof obj === 'string') return obj;
+      return (obj && (obj[state.lang] || obj.en)) || '';
+    }
+
+    function esc(s) {
+      return String(s ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function applyTheme(next) {
+      state.theme = next;
+      document.documentElement.classList.toggle('dark', next === 'dark');
+      try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
+    }
+
+    function setLang(next) {
+      state.lang = next;
+      document.documentElement.lang = next === 'zh' ? 'zh-CN' : 'en';
+      try { localStorage.setItem(LANG_KEY, next); } catch (e) {}
+      render();
+    }
+
+    function stageColorCls(color, active) {
+      const map = {
+        slate: active ? 'bg-slate-900 dark:bg-white text-white dark:text-slate-950 border-slate-900 dark:border-white' : 'border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800',
+        indigo: active ? 'bg-indigo-600 text-white border-indigo-600' : 'border-indigo-200 dark:border-indigo-800 hover:bg-indigo-50 dark:hover:bg-indigo-950/50',
+        amber: active ? 'bg-amber-500 text-slate-950 border-amber-500' : 'border-amber-200 dark:border-amber-800 hover:bg-amber-50 dark:hover:bg-amber-950/50',
+        sky: active ? 'bg-sky-600 text-white border-sky-600' : 'border-sky-200 dark:border-sky-800 hover:bg-sky-50 dark:hover:bg-sky-950/50',
+        purple: active ? 'bg-purple-600 text-white border-purple-600' : 'border-purple-200 dark:border-purple-800 hover:bg-purple-50 dark:hover:bg-purple-950/50',
+        teal: active ? 'bg-teal-600 text-white border-teal-600' : 'border-teal-200 dark:border-teal-800 hover:bg-teal-50 dark:hover:bg-teal-950/50'
+      };
+      return map[color] || map.slate;
+    }
+
+    function render() {
+      const zh = state.lang === 'zh';
+      const activeStage = STAGES.find(s => s.id === state.activeStage) || STAGES[1];
+      const ocrVisible = state.ocrFilter === 'all' ? OCR_ACTIONS : OCR_ACTIONS.filter(a => a.cat === state.ocrFilter);
+
+      document.getElementById('app').innerHTML = `
+        <header class="sm:sticky sm:top-0 z-40 bg-white/90 dark:bg-slate-950/90 backdrop-blur border-b border-slate-200 dark:border-slate-800">
+          <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3 min-w-0">
+              <a href="./" class="px-3 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-800 text-white font-mono text-xs font-bold hover:opacity-90 transition whitespace-nowrap">
+                ${esc(t(COPY.backHub))}
+              </a>
+              <span class="hidden sm:inline font-mono text-[11px] font-bold text-slate-500 dark:text-slate-400 truncate">${esc(t(COPY.brandSub))}</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <button data-action="toggle-lang" class="px-3 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 text-xs font-mono font-bold transition whitespace-nowrap">
+                ${zh ? 'English' : '中文'}
+              </button>
+              <button data-action="toggle-theme" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-sm transition" aria-label="Toggle Theme">
+                ${state.theme === 'dark' ? '☀️' : '🌙'}
+              </button>
+            </div>
+          </div>
+        </header>
+
+        <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-10 space-y-8">
+          <section class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-indigo-600 dark:border-t-indigo-400 space-y-4">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-2.5 py-1 rounded-md bg-slate-900 dark:bg-indigo-500 text-indigo-300 dark:text-slate-950 font-mono text-[11px] font-extrabold">${esc(t(COPY.badge))}</span>
+              <span class="px-2.5 py-1 rounded-md bg-indigo-100 dark:bg-indigo-950/70 text-indigo-900 dark:text-indigo-300 font-mono text-[11px] font-bold">${esc(t(COPY.heroPill))}</span>
+            </div>
+            <h1 class="text-2xl sm:text-4xl font-black text-slate-950 dark:text-white leading-tight">${esc(t(COPY.heroTitle))}</h1>
+            <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed max-w-4xl">${esc(t(COPY.heroSub))}</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 pt-1">
+              <div class="p-4 sm:p-5 rounded-xl bg-amber-50/85 dark:bg-amber-950/35 border border-amber-300 dark:border-amber-800/80 space-y-1.5">
+                <div class="font-mono text-xs font-extrabold text-amber-900 dark:text-amber-300">⚖️ ${esc(t(COPY.honestyTitle))}</div>
+                <p class="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">${esc(t(COPY.honestyBody))}</p>
+              </div>
+              <div class="p-4 sm:p-5 rounded-xl bg-indigo-50/80 dark:bg-indigo-950/35 border border-indigo-200 dark:border-indigo-800/70 space-y-1.5">
+                <div class="font-mono text-xs font-extrabold text-indigo-900 dark:text-indigo-300">🧭 ${esc(t(COPY.balanceTitle))}</div>
+                <p class="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">${esc(t(COPY.balanceBody))}</p>
+              </div>
+            </div>
+
+            <nav aria-label="Section Navigation" class="flex flex-wrap gap-2 pt-1 font-mono text-[11px] font-extrabold">
+              <a href="#bridge" class="px-3 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-950 hover:opacity-90 transition no-underline">${zh ? '1. 六环总链 ↓' : '1. 6-Stage Chain ↓'}</a>
+              <a href="#pattern" class="px-3 py-1.5 rounded-lg bg-indigo-100 dark:bg-indigo-950/70 text-indigo-900 dark:text-indigo-300 hover:opacity-90 transition no-underline">${zh ? '2. 旧口子放大模式 ↓' : '2. 4-Domain Pattern ↓'}</a>
+              <a href="#ocr" class="px-3 py-1.5 rounded-lg bg-rose-100 dark:bg-rose-950/70 text-rose-900 dark:text-rose-300 hover:opacity-90 transition no-underline">${zh ? '3. OCR 34 份指引 ↓' : '3. Obama OCR (34) ↓'}</a>
+              <a href="#inflation" class="px-3 py-1.5 rounded-lg bg-amber-100 dark:bg-amber-950/70 text-amber-900 dark:text-amber-300 hover:opacity-90 transition no-underline">${zh ? '4. 高中 GPA 注水史 ↓' : '4. HS Grade Inflation ↓'}</a>
+              <a href="#ucsd" class="px-3 py-1.5 rounded-lg bg-orange-100 dark:bg-orange-950/70 text-orange-900 dark:text-orange-300 hover:opacity-90 transition no-underline">${zh ? '5. UCSD 2025 实证 ↓' : '5. UCSD 2025 ↓'}</a>
+              <a href="#funnel" class="px-3 py-1.5 rounded-lg bg-sky-100 dark:bg-sky-950/70 text-sky-900 dark:text-sky-300 hover:opacity-90 transition no-underline">${zh ? '6. SAT 2026 漏斗 ↓' : '6. SAT 2026 Funnel ↓'}</a>
+              <a href="#sffa" class="px-3 py-1.5 rounded-lg bg-purple-100 dark:bg-purple-950/70 text-purple-900 dark:text-purple-300 hover:opacity-90 transition no-underline">${zh ? '7. SFFA 高校照妖镜 ↓' : '7. Post-SFFA Colleges ↓'}</a>
+            </nav>
+          </section>
+
+          <!-- 1. INTERACTIVE 6-STAGE BRIDGE -->
+          <section id="bridge" class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-slate-900 dark:border-t-slate-300 space-y-5 scroll-mt-20">
+            <div class="space-y-1">
+              <span class="inline-block px-2.5 py-0.5 rounded bg-slate-900 dark:bg-slate-200 text-white dark:text-slate-950 font-mono text-[11px] font-extrabold">
+                ${zh ? '总览 · 1990–2026 全链路传导图（点击切换节点）' : 'OVERVIEW · 1990–2026 MASTER CHAIN (CLICK ANY STAGE)'}
+              </span>
+              <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">
+                ${zh ? '华盛顿的政治激励，怎样一步步变成手术台与大学校门的失真？' : 'How Capitol Hill Incentives Travel All the Way to College & Medical-School Gates'}
+              </h2>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-2.5">
+              ${STAGES.map(s => `
+                <button data-action="stage" data-stage="${s.id}" class="text-left p-3 rounded-xl border transition flex flex-col justify-between gap-2 ${stageColorCls(s.color, state.activeStage === s.id)}">
+                  <div class="flex items-center justify-between gap-1 font-mono text-[10px] font-extrabold opacity-85">
+                    <span>#${s.num}</span>
+                    <span>${esc(s.span)}</span>
+                  </div>
+                  <div class="space-y-1">
+                    <div class="text-xs font-black leading-snug">${esc(t(s.title))}</div>
+                    <div class="font-mono text-[10px] font-bold opacity-90">${esc(s.kpi)}</div>
+                  </div>
+                </button>
+              `).join('')}
+            </div>
+
+            <div class="p-4 sm:p-5 rounded-xl bg-slate-50 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-700/80 space-y-2.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-2 py-0.5 rounded bg-indigo-600 text-white font-mono text-[11px] font-extrabold">#${activeStage.num} · ${esc(activeStage.span)}</span>
+                  <h3 class="text-base sm:text-lg font-black text-slate-950 dark:text-white">${esc(t(activeStage.title))}</h3>
+                </div>
+                <span class="font-mono text-xs font-extrabold text-indigo-700 dark:text-indigo-300">${esc(activeStage.kpi)}</span>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">${esc(t(activeStage.detail))}</p>
+              <a href="${esc(activeStage.jump)}" class="inline-flex items-center gap-1 font-mono text-xs font-extrabold text-indigo-700 dark:text-indigo-300 hover:underline">
+                ${esc(t(activeStage.jumpLabel))}
+              </a>
+            </div>
+          </section>
+
+          <!-- 2. 4-DOMAIN PATTERN -->
+          <section id="pattern" class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-indigo-600 dark:border-t-indigo-400 space-y-5 scroll-mt-20">
+            <div class="space-y-1.5 max-w-4xl">
+              <span class="inline-block px-2.5 py-0.5 rounded bg-indigo-600 text-white font-mono text-[11px] font-extrabold">
+                ${zh ? '模块 1 · 核心机制：历史旧口子如何被放大成质变？' : 'MODULE 1 · THE PATTERN: PREEXISTING EXCEPTIONS → QUALITATIVE SHIFT'}
+              </span>
+              <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">
+                ${zh ? '四个领域的同一套剧本：先借旧例外，再绕开国会与法院，最后引发反弹' : 'Four Arenas, One Playbook: Leveraged Exceptions, Bypassed Rulemaking & Pushback'}
+              </h2>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                ${zh
+                  ? '正如剑桥大学出版社《The Rights Revolution Revisited》第 6 章总结：“庞大的联邦监管建立在狭窄、模糊的成文法基础之上……奥巴马时期 OCR 的多封致同事信，核心目的在于弱化最高法院既有判例的限制效果。”'
+                  : 'As Cambridge University Press (“The Rights Revolution Revisited,” Ch. 6) notes: “Extensive regulation rests on a slender and ambiguous statutory foundation… The principal purpose of its DCLs… is to minimize the effects of Supreme Court decisions.”'}
+              </p>
+            </div>
+
+            <div class="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-800">
+              <table class="w-full min-w-[780px] text-left text-xs sm:text-[13px] border-collapse">
+                <thead class="bg-slate-900 text-white font-mono text-[11px]">
+                  <tr>
+                    <th class="p-3 border-r border-slate-700 w-44">${zh ? '政策领域' : 'Policy Arena'}</th>
+                    <th class="p-3 border-r border-slate-700">${zh ? '奥巴马之前的“旧口子”' : 'Preexisting Exception / Rule'}</th>
+                    <th class="p-3 border-r border-slate-700">${zh ? '2009–2016 如何放大至质变' : '2009–2016 Qualitative Shift'}</th>
+                    <th class="p-3">${zh ? '国会 / 司法 / 后续裁定' : 'Congress / Court / Later Action'}</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 dark:divide-slate-800 bg-white dark:bg-slate-950/60">
+                  ${PATTERN_ROWS.map(r => `
+                    <tr class="align-top hover:bg-slate-50 dark:hover:bg-slate-900/60 transition">
+                      <td class="p-3 border-r border-slate-200 dark:border-slate-800 font-black text-slate-950 dark:text-white whitespace-pre-line">${esc(t(r.domain))}</td>
+                      <td class="p-3 border-r border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 leading-relaxed">${esc(t(r.loophole))}</td>
+                      <td class="p-3 border-r border-slate-200 dark:border-slate-800 text-slate-800 dark:text-slate-200 leading-relaxed font-medium">${esc(t(r.shift))}</td>
+                      <td class="p-3 text-slate-700 dark:text-slate-300 leading-relaxed space-y-1.5">
+                        <div>${esc(t(r.outcome))}</div>
+                        <a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-mono text-[11px] font-bold text-indigo-700 dark:text-indigo-300 hover:underline">🔗 ${esc(r.linkLabel)}</a>
+                      </td>
+                    </tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 font-mono text-xs">
+              <div class="p-3.5 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                <div class="text-[10px] font-extrabold text-slate-500 dark:text-slate-400">JAN 8, 2002 · BUSH</div>
+                <div class="font-black text-sm text-slate-950 dark:text-white mt-0.5">NCLB: 381–41 / 87–10</div>
+                <div class="font-sans text-[11px] text-slate-600 dark:text-slate-400 mt-1">${zh ? '两党高票设立联邦考试/毕业率问责' : 'Bipartisan federal AYP & testing mandate'}</div>
+              </div>
+              <div class="p-3.5 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                <div class="text-[10px] font-extrabold text-slate-500 dark:text-slate-400">OCT 2008 · BUSH ED</div>
+                <div class="font-black text-sm text-slate-950 dark:text-white mt-0.5">34 C.F.R. § 200.19</div>
+                <div class="font-sans text-[11px] text-slate-600 dark:text-slate-400 mt-1">${zh ? '定稿 ACGR 统一毕业率公式（2010–11 起）' : 'Finalized uniform ACGR rule (SY 2010–11)'}</div>
+              </div>
+              <div class="p-3.5 rounded-xl bg-indigo-50 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-800">
+                <div class="text-[10px] font-extrabold text-indigo-700 dark:text-indigo-300">2009–2012 · OBAMA ED</div>
+                <div class="font-black text-sm text-slate-950 dark:text-white mt-0.5">74 FR 59688 &amp; 42 States</div>
+                <div class="font-sans text-[11px] text-slate-600 dark:text-slate-300 mt-1">${zh ? '毕业率 <60% 划最差；豁免绑年度曲线' : '<60% = lowest tier; waivers set targets'}</div>
+              </div>
+              <div class="p-3.5 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                <div class="text-[10px] font-extrabold text-slate-500 dark:text-slate-400">DEC 10, 2015 · OBAMA</div>
+                <div class="font-black text-sm text-slate-950 dark:text-white mt-0.5">ESSA: 359–64 / 85–12</div>
+                <div class="font-sans text-[11px] text-slate-600 dark:text-slate-400 mt-1">${zh ? '废除 AYP、限制部长豁免权、放权各州' : 'Repealed AYP; curbed Sec. waiver power'}</div>
+              </div>
+            </div>
+          </section>
+
+          <!-- 3. OBAMA OCR MACHINE -->
+          <section id="ocr" class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-rose-600 dark:border-t-rose-500 space-y-5 scroll-mt-20">
+            <div class="flex flex-wrap items-end justify-between gap-4">
+              <div class="space-y-1.5 max-w-3xl">
+                <span class="inline-block px-2.5 py-0.5 rounded bg-rose-600 text-white font-mono text-[11px] font-extrabold">
+                  ${zh ? '模块 2 · 奥巴马时期教育部民权办公室（OCR，FY 2009–2016）' : 'MODULE 2 · INSIDE THE OBAMA-ERA OCR MACHINE (FY 2009–2016)'}
+                </span>
+                <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">
+                  ${zh ? '34 份指引 + 全美学校数据普查 + 公开点名调查 = 事实上的“准立法机器”' : '34 Guidance Docs + Universal School Census + Public Probes'}
+                </h2>
+              </div>
+              <div class="flex flex-wrap gap-1.5 font-mono text-xs font-bold">
+                ${[
+                  { id: 'all', en: 'All (6)', zh: '全部 (6)' },
+                  { id: 'title6', en: 'Title VI Race', zh: 'Title VI 种族' },
+                  { id: 'title9', en: 'Title IX Sex/Speech', zh: 'Title IX 性别/言论' },
+                  { id: 'data', en: 'CRDC & Disability', zh: '普查与残障' }
+                ].map(f => `
+                  <button data-action="ocr-filter" data-filter="${f.id}" class="px-3 py-1.5 rounded-lg border transition ${
+                    state.ocrFilter === f.id
+                      ? 'bg-slate-900 dark:bg-white text-white dark:text-slate-950 border-slate-900 dark:border-white'
+                      : 'bg-white dark:bg-slate-900 border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'
+                  }">${esc(zh ? f.zh : f.en)}</button>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+              <div class="p-4 rounded-xl bg-rose-50 dark:bg-rose-950/30 border border-rose-200 dark:border-rose-900/60">
+                <div class="font-mono text-2xl sm:text-3xl font-black text-rose-700 dark:text-rose-400">34</div>
+                <div class="text-xs text-slate-700 dark:text-slate-300 mt-1">${zh ? 'FY 2009–2016 政策指引文件（OCR 官方报告）' : 'Policy guidance docs, FY 2009–2016 (ED report)'}</div>
+              </div>
+              <div class="p-4 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                <div class="font-mono text-2xl sm:text-3xl font-black text-slate-950 dark:text-white">23,000+</div>
+                <div class="text-xs text-slate-700 dark:text-slate-300 mt-1">${zh ? '受联邦资金监管的教育机构总数' : 'Regulated institutions receiving federal funds'}</div>
+              </div>
+              <div class="p-4 rounded-xl bg-rose-50 dark:bg-rose-950/30 border border-rose-200 dark:border-rose-900/60">
+                <div class="font-mono text-2xl sm:text-3xl font-black text-rose-700 dark:text-rose-400">250+</div>
+                <div class="text-xs text-slate-700 dark:text-slate-300 mt-1">${zh ? '活跃 Title IX 性侵调查（200+ 高校，2016.8）' : 'Active Title IX probes (200+ schools, Aug 2016)'}</div>
+              </div>
+              <div class="p-4 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                <div class="font-mono text-2xl sm:text-3xl font-black text-slate-950 dark:text-white">50 → 146</div>
+                <div class="text-xs text-slate-700 dark:text-slate-300 mt-1">${zh ? '高校种族骚扰投诉（FY05→FY15，近 3 倍）' : 'College racial harassment complaints (FY05→FY15)'}</div>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              ${ocrVisible.map(a => `
+                <article class="p-4 sm:p-5 rounded-xl bg-slate-50 dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800 flex flex-col justify-between gap-2.5">
+                  <div class="space-y-2">
+                    <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-[10px] font-extrabold">
+                      <span class="px-2 py-0.5 rounded bg-slate-900 dark:bg-slate-800 text-amber-400">${esc(a.date)}</span>
+                      <span class="text-rose-700 dark:text-rose-300">${esc(a.tag)}</span>
+                    </div>
+                    <h3 class="text-sm sm:text-base font-black text-slate-950 dark:text-white">${esc(t(a.title))}</h3>
+                    <p class="text-xs sm:text-[13px] text-slate-700 dark:text-slate-300 leading-relaxed">${esc(t(a.what))}</p>
+                  </div>
+                  <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-200 dark:border-slate-800 font-mono text-[11px]">
+                    <span class="font-bold text-slate-600 dark:text-slate-400">${esc(t(a.status))}</span>
+                    <a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer" class="font-extrabold text-rose-700 dark:text-rose-300 hover:underline">${zh ? '原件 ↗' : 'Source ↗'}</a>
+                  </div>
+                </article>
+              `).join('')}
+            </div>
+
+            <p class="text-[11px] font-mono text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-900 p-3 rounded-lg border border-slate-200 dark:border-slate-800 leading-relaxed">
+              ${zh
+                ? '注：据 FIRE 说明，尽管 OCR 当时从未真正因 Title IX 切断任何高校经费，但“公开调查清单 + 强制上报 CRDC 全量数据 + 断资威胁”足以促使全美大学与学区普遍建起庞大的内部 DEI / Title IX 合规部门，一直沿用至今。同期 K–12 种族骚扰年均投诉由前 10 年均值 210 件升至 347 件，EL 投诉 FY09→FY15 由 54 件升至 82 件（+51%）。'
+                : 'Note: As FIRE documents, even though ED had never terminated federal funding over Title IX, publicized probe lists + mandatory universal CRDC reporting + funding threats propelled widespread internal DEI/Title IX bureaucracies that outlived the letters themselves. K–12 racial harassment complaints rose from a 210/yr prior avg to 347/yr; EL complaints climbed +51% (54→82, FY09→FY15).'}
+            </p>
+          </section>
+
+          <!-- 4. HS GRADE INFLATION -->
+          <section id="inflation" class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-amber-500 space-y-5 scroll-mt-20">
+            <div class="space-y-1.5 max-w-4xl">
+              <span class="inline-block px-2.5 py-0.5 rounded bg-amber-500 text-slate-950 font-mono text-[11px] font-extrabold">
+                ${zh ? '模块 3 · 高中端成绩与毕业率注水证据链（1990–2026）' : 'MODULE 3 · HIGH SCHOOL GRADE INFLATION VS. PROCTORED REALITY (1990–2026)'}
+              </span>
+              <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">
+                ${zh ? 'GPA 与毕业率一路飙高，联邦闭卷 12 年级数学却创 2005 年以来新低' : 'Local GPAs & Grad Rates Soared While Proctored 12th-Grade Math Hit a 19-Year Low'}
+              </h2>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+              <div class="p-4 sm:p-5 rounded-xl bg-amber-50/70 dark:bg-amber-950/20 border border-amber-200 dark:border-amber-800/70 space-y-3">
+                <div class="font-mono text-xs font-extrabold text-amber-900 dark:text-amber-300">
+                  ${zh ? '▲ 一直在涨的“校内 / 本地指标”（可被规则通胀）' : '▲ RISING LOCAL METRICS (VULNERABLE TO INFLATION)'}
+                </div>
+                <div class="space-y-2.5 text-xs">
+                  ${[
+                    { label: zh ? 'NAEP HSTS 非加权 GPA (1990)' : 'NAEP HSTS Unweighted GPA (1990)', val: '2.68', pct: 67, cls: 'bg-amber-400' },
+                    { label: zh ? 'NAEP HSTS 非加权 GPA (2000)' : 'NAEP HSTS Unweighted GPA (2000)', val: '2.94', pct: 73.5, cls: 'bg-amber-500' },
+                    { label: zh ? 'NAEP HSTS 非加权 GPA (2009)' : 'NAEP HSTS Unweighted GPA (2009)', val: '3.00', pct: 75, cls: 'bg-amber-500' },
+                    { label: zh ? 'NAEP HSTS 非加权 GPA (2019)' : 'NAEP HSTS Unweighted GPA (2019)', val: '3.11', pct: 77.8, cls: 'bg-amber-600' },
+                    { label: zh ? 'ACT 考生平均 GPA (2010 → 2021)' : 'ACT-Taker Mean GPA (2010 → 2021)', val: '3.17 → 3.36', pct: 84, cls: 'bg-orange-600' },
+                    { label: zh ? 'NCES 毕业率 ACGR (2010–11 → 2021–22)' : 'NCES ACGR Grad Rate (2010–11 → 2021–22)', val: '79.0% → 86.6%', pct: 86.6, cls: 'bg-emerald-600' }
+                  ].map(b => `
+                    <div class="space-y-1">
+                      <div class="flex justify-between font-mono text-[11px]"><span class="text-slate-800 dark:text-slate-200">${esc(b.label)}</span><strong class="text-slate-950 dark:text-white">${esc(b.val)}</strong></div>
+                      <div class="h-2.5 rounded-full bg-white dark:bg-slate-900 overflow-hidden"><div class="h-full ${b.cls}" style="width:${b.pct}%"></div></div>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+
+              <div class="p-4 sm:p-5 rounded-xl bg-rose-50/70 dark:bg-rose-950/20 border border-rose-200 dark:border-rose-900/70 space-y-3">
+                <div class="font-mono text-xs font-extrabold text-rose-900 dark:text-rose-300">
+                  ${zh ? '▼ 同步恶化的“联邦闭卷硬考”（NAEP 12 年级）' : '▼ FALLING PROCTORED BENCHMARK (NAEP 12TH GRADE)'}
+                </div>
+                <div class="space-y-2.5 text-xs">
+                  ${[
+                    { label: zh ? '12 年级数学达标率 Proficient+ (2013)' : '12th-Grade Math Proficient+ (2013)', val: '26%', pct: 26, cls: 'bg-sky-500' },
+                    { label: zh ? '12 年级数学达标率 Proficient+ (2015)' : '12th-Grade Math Proficient+ (2015)', val: '25%', pct: 25, cls: 'bg-sky-600' },
+                    { label: zh ? '12 年级数学达标率 Proficient+ (2019)' : '12th-Grade Math Proficient+ (2019)', val: '24%', pct: 24, cls: 'bg-amber-600' },
+                    { label: zh ? '12 年级数学达标率 Proficient+ (2024)' : '12th-Grade Math Proficient+ (2024)', val: zh ? '22% (2005 以来最低)' : '22% (lowest since 2005)', pct: 22, cls: 'bg-rose-600' },
+                    { label: zh ? '12 年级阅读“低于基础” Below Basic (2013)' : '12th-Grade Reading Below Basic (2013)', val: '25%', pct: 25, cls: 'bg-slate-500' },
+                    { label: zh ? '12 年级阅读“低于基础” Below Basic (2024)' : '12th-Grade Reading Below Basic (2024)', val: '32%', pct: 32, cls: 'bg-rose-700' }
+                  ].map(b => `
+                    <div class="space-y-1">
+                      <div class="flex justify-between font-mono text-[11px]"><span class="text-slate-800 dark:text-slate-200">${esc(b.label)}</span><strong class="text-slate-950 dark:text-white">${esc(b.val)}</strong></div>
+                      <div class="h-2.5 rounded-full bg-white dark:bg-slate-900 overflow-hidden"><div class="h-full ${b.cls}" style="width:${b.pct}%"></div></div>
+                    </div>
+                  `).join('')}
+                </div>
+                <p class="text-[11px] font-mono text-slate-600 dark:text-slate-400 pt-1">
+                  ${zh
+                    ? '另据 ACT (2022)：400 万+ 考生中 2016 后通胀加速，2018–2021 跳涨最猛；高贫困学校、非裔、低收入及女生 GPA 涨幅最大。'
+                    : 'ACT (2022, 4M+ takers): inflation accelerated post-2016, peaked 2018–2021, and rose steepest in high-poverty schools and among female, Black & low-income students.'}
+                </p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-3">
+              ${INFLATION_TIMELINE.map(item => `
+                <article class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800 space-y-1.5">
+                  <div class="font-mono text-xs font-black text-amber-700 dark:text-amber-400">${esc(item.era)}</div>
+                  <h3 class="text-xs font-black text-slate-950 dark:text-white leading-snug">${esc(t(item.title))}</h3>
+                  <p class="text-[11px] text-slate-700 dark:text-slate-300 leading-relaxed">${esc(t(item.body))}</p>
+                </article>
+              `).join('')}
+            </div>
+          </section>
+
+          <!-- 5. UCSD 2025 SMOKING GUN -->
+          <section id="ucsd" class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-orange-600 dark:border-t-orange-500 space-y-4 scroll-mt-20">
+            <div class="space-y-1.5 max-w-4xl">
+              <span class="inline-block px-2.5 py-0.5 rounded bg-orange-600 text-white font-mono text-[11px] font-extrabold">
+                ${zh ? '模块 4 · 2025 现实撞墙实证：UC San Diego 教务委员会报告' : 'MODULE 4 · 2025 REALITY CHECK: UC SAN DIEGO ACADEMIC SENATE REPORT'}
+              </span>
+              <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">
+                ${zh ? '当高校拆掉 SAT 后，高中数学 4.0 竟对应小学与初中数学水平' : 'After Dropping Standardized Tests, a 4.0 HS Math GPA Paired With Elementary/Middle-School Math'}
+              </h2>
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+              <div class="p-4 rounded-xl bg-orange-50 dark:bg-orange-950/30 border border-orange-200 dark:border-orange-900/60">
+                <div class="font-mono text-2xl sm:text-3xl font-black text-orange-700 dark:text-orange-400">32 → 921</div>
+                <div class="text-xs text-slate-700 dark:text-slate-300 mt-1">${zh ? '数学补习新生（2020 秋 0.5% → 2025 秋 11.8%，近 30 倍）' : 'Remedial math freshmen (Fall ’20 0.5% → Fall ’25 11.8%)'}</div>
+              </div>
+              <div class="p-4 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                <div class="font-mono text-2xl sm:text-3xl font-black text-slate-950 dark:text-white">~70%</div>
+                <div class="text-xs text-slate-700 dark:text-slate-300 mt-1">${zh ? '未达初中数学标准（约占全校新生 1/12）' : 'Fell below middle-school math (~1 in 12 freshmen)'}</div>
+              </div>
+              <div class="p-4 rounded-xl bg-orange-50 dark:bg-orange-950/30 border border-orange-200 dark:border-orange-900/60">
+                <div class="font-mono text-2xl sm:text-3xl font-black text-orange-700 dark:text-orange-400">3.65</div>
+                <div class="text-xs text-slate-700 dark:text-slate-300 mt-1">${zh ? 'Math 2（中小学数学补习班）学生高中数学平均 GPA（2024）' : 'Avg HS math GPA of Math 2 remedial students (2024)'}</div>
+              </div>
+              <div class="p-4 rounded-xl bg-rose-50 dark:bg-rose-950/30 border border-rose-200 dark:border-rose-900/60">
+                <div class="font-mono text-2xl sm:text-3xl font-black text-rose-700 dark:text-rose-400">&gt;25%</div>
+                <div class="text-xs text-slate-700 dark:text-slate-300 mt-1">${zh ? '掉进最低补习班的新生，高中数学拿了满分 4.0！' : 'Of lowest remedial math students had a 4.0 HS math GPA!'}</div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-3 p-3.5 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs text-slate-700 dark:text-slate-300">
+              <span>${zh ? 'UCSD 报告点名四大叠加原因：疫情 + 取消标化考试 + 高中成绩通胀 + 扩大招收资源薄弱高中。UCSD 被迫把 Math 2 改成补小学/初中数学，并另开 Math 3B 补高中数学。' : 'The UCSD workgroup cited four converging forces: COVID-19 + elimination of standardized tests + grade inflation + expanding admits from under-resourced schools. Math 2 was rebuilt for elementary/middle-school gaps; Math 3B was added for HS math.'}</span>
+              <div class="flex flex-wrap gap-3 font-mono text-[11px] font-bold shrink-0">
+                <a href="https://senate.ucsd.edu/media/740347/sawg-report-on-admissions-review-docs.pdf" target="_blank" rel="noopener noreferrer" class="text-orange-700 dark:text-orange-300 hover:underline">📄 UCSD PDF ↗</a>
+                <a href="https://www.insidehighered.com/news/quick-takes/2025/11/12/uc-san-diego-sees-students-math-skills-plummet" target="_blank" rel="noopener noreferrer" class="text-orange-700 dark:text-orange-300 hover:underline">Inside Higher Ed ↗</a>
+              </div>
+            </div>
+          </section>
+
+          <!-- 6. 2026 SAT & 4-STAGE FUNNEL -->
+          <section id="funnel" class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-sky-600 dark:border-t-sky-400 space-y-5 scroll-mt-20">
+            <div class="flex flex-wrap items-end justify-between gap-4">
+              <div class="space-y-1.5 max-w-3xl">
+                <span class="inline-block px-2.5 py-0.5 rounded bg-sky-600 text-white font-mono text-[11px] font-extrabold">
+                  ${zh ? '模块 5 · 高中毕业 → 2026 SAT → 大学 → 医学院四阶段硬对照' : 'MODULE 5 · 4-STAGE QUANTITATIVE PIPELINE (HS → 2026 SAT → MED SCHOOL)'}
+                </span>
+                <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">
+                  ${zh ? '剥掉成绩单水分之后，全美真实的 1400+ / 1500+ 生源池长什么样？' : 'Once Grade Inflation Is Stripped Away: What Does the 2026 High-Scoring Pool Look Like?'}
+                </h2>
+              </div>
+              <div class="flex gap-1.5 font-mono text-xs font-bold">
+                <button data-action="sat-view" data-view="topband" class="px-3 py-1.5 rounded-lg border transition ${state.satView === 'topband' ? 'bg-slate-900 dark:bg-white text-white dark:text-slate-950 border-slate-900 dark:border-white' : 'border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800'}">
+                  ${zh ? '组内 1400–1600%' : 'Within-Group 1400+'}
+                </button>
+                <button data-action="sat-view" data-view="pool" class="px-3 py-1.5 rounded-lg border transition ${state.satView === 'pool' ? 'bg-slate-900 dark:bg-white text-white dark:text-slate-950 border-slate-900 dark:border-white' : 'border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800'}">
+                  ${zh ? '具名 1400+ 池构成' : 'Share of 1400+ Pool'}
+                </button>
+              </div>
+            </div>
+
+            <div class="p-4 sm:p-5 rounded-xl bg-sky-50/70 dark:bg-sky-950/20 border border-sky-200 dark:border-sky-800/70 space-y-2.5">
+              <div class="flex flex-wrap justify-between gap-2 font-mono text-[11px] font-extrabold text-sky-900 dark:text-sky-300">
+                <span>${state.satView === 'topband'
+                  ? (zh ? '2026 届 SAT 组内考进 1400–1600 的比例（College Board 整数百分比）' : 'Class of 2026 % Scoring 1400–1600 Within Each Group (College Board)')
+                  : (zh ? '推算具名 1400–1600 高分池占比（合计 ≈ 132,011 人）' : 'Implied Share of Named-Group 1400–1600 Pool (~132,011 scorers)')}</span>
+                <span>${zh ? '全国总考生 1,954,833 · 均分 1045' : 'Total N = 1,954,833 · Mean 1045'}</span>
+              </div>
+              <div class="space-y-2">
+                ${SAT_GROUPS.map(g => {
+                  const val = state.satView === 'topband' ? g.bands[5] : g.pool1400;
+                  const maxScale = state.satView === 'topband' ? 32 : 52;
+                  return `
+                    <div class="grid grid-cols-12 items-center gap-2 text-xs font-mono">
+                      <div class="col-span-4 sm:col-span-3 truncate font-bold text-slate-900 dark:text-white">${esc(zh ? g.zh : g.en)} <span class="text-[10px] text-slate-500">(${g.mean})</span></div>
+                      <div class="col-span-6 sm:col-span-7 h-5 rounded bg-white dark:bg-slate-900 overflow-hidden">
+                        <div class="h-full ${g.color} transition-all" style="width:${Math.max(1.5, (val / maxScale) * 100)}%"></div>
+                      </div>
+                      <div class="col-span-2 text-right font-extrabold text-slate-950 dark:text-white">${state.satView === 'topband' ? val + '%' : '~' + val + '%'}</div>
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+
+            <div class="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-800">
+              <table class="w-full min-w-[740px] text-left text-xs sm:text-[13px] border-collapse">
+                <thead class="bg-slate-900 text-white font-mono text-[11px]">
+                  <tr>
+                    <th class="p-3 border-r border-slate-700">${zh ? '阶段 / 数据口径' : 'Pipeline Stage / Metric'}</th>
+                    <th class="p-3 border-r border-slate-700 text-right">${zh ? '亚裔' : 'Asian'}</th>
+                    <th class="p-3 border-r border-slate-700 text-right">${zh ? '白人' : 'White'}</th>
+                    <th class="p-3 border-r border-slate-700 text-right">${zh ? '西语裔' : 'Hispanic'}</th>
+                    <th class="p-3 text-right">${zh ? '非裔' : 'Black'}</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 dark:divide-slate-800 font-mono text-xs bg-white dark:bg-slate-950/60">
+                  <tr>
+                    <td class="p-3 border-r border-slate-200 dark:border-slate-800 font-sans font-bold">${zh ? '公立高中毕业生（WICHE 2023，342.9 万）' : 'Public HS Grads (WICHE 2023, 3.43M)'}</td>
+                    <td class="p-3 border-r border-slate-200 dark:border-slate-800 text-right">6.3%*</td>
+                    <td class="p-3 border-r border-slate-200 dark:border-slate-800 text-right">47.5%</td>
+                    <td class="p-3 border-r border-slate-200 dark:border-slate-800 text-right">27.5%</td>
+                    <td class="p-3 text-right">14.0%</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 border-r border-slate-200 dark:border-slate-800 font-sans font-bold">${zh ? 'AP 数理课程参与（NSF 2026，2020–21）' : 'AP STEM Share vs. HS Enroll (NSF 2026)'}</td>
+                    <td class="p-3 border-r border-slate-200 dark:border-slate-800 text-right">5% → 17%</td>
+                    <td class="p-3 border-r border-slate-200 dark:border-slate-800 text-right">—</td>
+                    <td class="p-3 border-r border-slate-200 dark:border-slate-800 text-right">—</td>
+                    <td class="p-3 text-right">15% → 6–8%</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 border-r border-slate-200 dark:border-slate-800 font-sans font-bold">${zh ? '2026 SAT 具名考生占比（1,743,866 人）' : '2026 SAT Named Test-Takers (1.74M)'}</td>
+                    <td class="p-3 border-r border-slate-200 dark:border-slate-800 text-right">12.4%</td>
+                    <td class="p-3 border-r border-slate-200 dark:border-slate-800 text-right">39.9%</td>
+                    <td class="p-3 border-r border-slate-200 dark:border-slate-800 text-right">29.3%</td>
+                    <td class="p-3 text-right">13.4%</td>
+                  </tr>
+                  <tr class="bg-sky-50/70 dark:bg-sky-950/25">
+                    <td class="p-3 border-r border-slate-200 dark:border-slate-800 font-sans font-black">${zh ? '推算具名 1400–1600 高分池（≈ 13.2 万）' : 'Implied Named 1400–1600 Pool (~132k)'}</td>
+                    <td class="p-3 border-r border-slate-200 dark:border-slate-800 text-right font-black text-indigo-700 dark:text-indigo-300">~45.9%</td>
+                    <td class="p-3 border-r border-slate-200 dark:border-slate-800 text-right font-bold">~36.9%</td>
+                    <td class="p-3 border-r border-slate-200 dark:border-slate-800 text-right">~7.7%</td>
+                    <td class="p-3 text-right font-black text-rose-700 dark:text-rose-400">~3.5%</td>
+                  </tr>
+                  <tr class="bg-indigo-50/70 dark:bg-indigo-950/30">
+                    <td class="p-3 border-r border-slate-200 dark:border-slate-800 font-sans font-black">${zh ? '1500+ 模型估计（Kane 2026，95% CI）' : '1500+ Bayesian Estimate (Kane 2026)'}</td>
+                    <td class="p-3 border-r border-slate-200 dark:border-slate-800 text-right font-black text-indigo-700 dark:text-indigo-300" colspan="3">${zh ? '亚裔∶非裔比 ≈ 29∶1（95% CI 17–51）' : 'Asian-to-Black Ratio: 29:1 (95% CI 17–51)'}</td>
+                    <td class="p-3 text-right font-black text-rose-700 dark:text-rose-400">1.3% (0.7–2.2%)</td>
+                  </tr>
+                  <tr class="bg-teal-50/80 dark:bg-teal-950/25">
+                    <td class="p-3 border-r border-slate-200 dark:border-slate-800 font-sans font-black">${zh ? '全美医学院新生（AAMC 2025–26 组合口径）' : 'U.S. Med School Matriculants (AAMC ’25–’26)'}</td>
+                    <td class="p-3 border-r border-slate-200 dark:border-slate-800 text-right font-black text-teal-700 dark:text-teal-300">32.0%</td>
+                    <td class="p-3 border-r border-slate-200 dark:border-slate-800 text-right font-bold">47.3%</td>
+                    <td class="p-3 border-r border-slate-200 dark:border-slate-800 text-right">11.5%</td>
+                    <td class="p-3 text-right font-black text-rose-700 dark:text-rose-400">8.4%</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-[11px] leading-relaxed">
+              <div class="p-3.5 rounded-xl bg-amber-50/85 dark:bg-amber-950/30 border border-amber-300 dark:border-amber-800 text-slate-800 dark:text-slate-200">
+                <strong class="font-mono text-amber-900 dark:text-amber-300 block mb-1">⚠️ ${zh ? '“拒填族裔（No Response）”异常暴涨 +156 分' : '“No Response” Anomaly: +156 Points in 2 Years'}</strong>
+                ${zh
+                  ? '2026 届共 210,967 人（10.8%）未报告族裔，其均分从 949（2024）跳至 1055（2025）再升至 1105（2026）。公开数据不能断定转入者是谁，但它说明 SFFA 后单靠自报族裔表正变得越来越模糊。'
+                  : 'In 2026, 210,967 SAT takers (10.8%) declined to report race. Their mean jumped 949 (2024) → 1055 (2025) → 1105 (2026). Public records cannot identify who shifted, but it clouds post-SFFA self-reported tables.'}
+              </div>
+              <div class="p-3.5 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300">
+                <strong class="font-mono text-slate-900 dark:text-white block mb-1">📐 ${zh ? '方法论与资源差距注记' : 'Rounding & K–12 Course-Access Caveat'}</strong>
+                ${zh
+                  ? 'WICHE 亚裔含 NHOPI；College Board 顶档为整数百分比（非裔/西裔均显示 2%，故 1400+ 亚非比区间约 10–17:1）；NSF 2026 显示完整数理/计算机课程覆盖率：亚 69%、白 55%、西 51%、非 47%。'
+                  : 'WICHE combines Asian & NHOPI; College Board rounds bands to whole integers (Black/Hispanic 2% = 1.5%–2.49%, so 1400+ A:B spans ~10–17:1). NSF 2026 full STEM-course access: Asian 69%, White 55%, Hispanic 51%, Black 47%.'}
+                <a href="https://icajournal.scholasticahq.com/article/175304-a-model-for-the-distribution-of-sat-total-scores" target="_blank" rel="noopener noreferrer" class="font-mono font-bold text-sky-700 dark:text-sky-300 hover:underline ml-1">Kane (2026) DOI ↗</a>
+              </div>
+            </div>
+          </section>
+
+          <!-- 7. POST-SFFA LITMUS TEST -->
+          <section id="sffa" class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-purple-600 dark:border-t-purple-400 space-y-5 scroll-mt-20">
+            <div class="space-y-1.5 max-w-4xl">
+              <span class="inline-block px-2.5 py-0.5 rounded bg-purple-600 text-white font-mono text-[11px] font-extrabold">
+                ${zh ? '模块 6 · SFFA 判决后的“照妖镜”：同一批高中生源，两种截然不同的结果' : 'MODULE 6 · POST-SFFA LITMUS TEST: SAME HIGH-SCHOOL POOL, OPPOSITE OUTCOMES'}
+              </span>
+              <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">
+                ${zh ? 'MIT 恢复标化后立现回归；杜克与耶鲁亚裔占比却不升反降 6 个百分点' : 'Test-Mandatory MIT Realigned Immediately — While Duke & Yale Dropped 6 pp in Asian Share'}
+              </h2>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+              <div class="space-y-2.5">
+                <div class="font-mono text-xs font-extrabold text-emerald-800 dark:text-emerald-300 px-1">
+                  ${zh ? 'A 组：向测试基线回归的学校（Class of ’27 → ’28 / ’29）' : 'GROUP A · REALIGNED / TEST-MANDATORY SHIFTS (’27 → ’28 / ’29)'}
+                </div>
+                ${SFFA_ALIGNED.map(s => `
+                  <div class="p-3.5 rounded-xl bg-emerald-50/70 dark:bg-emerald-950/20 border border-emerald-200 dark:border-emerald-900/60 space-y-1">
+                    <div class="flex flex-wrap justify-between gap-2 items-baseline">
+                      <span class="font-black text-sm text-slate-950 dark:text-white">${esc(s.school)}</span>
+                      <span class="font-mono text-[10px] text-slate-600 dark:text-slate-400">${esc(t(s.note))}</span>
+                    </div>
+                    <div class="flex flex-wrap gap-3 font-mono text-xs font-bold">
+                      <span class="text-rose-700 dark:text-rose-400">${zh ? '非裔' : 'Black'}: ${esc(s.black)}</span>
+                      <span class="text-indigo-700 dark:text-indigo-300">${zh ? '亚裔' : 'Asian'}: ${esc(s.asian)}</span>
+                    </div>
+                    <div class="text-[11px] text-slate-600 dark:text-slate-400">${esc(t(s.extra))}</div>
+                  </div>
+                `).join('')}
+              </div>
+
+              <div class="space-y-2.5">
+                <div class="font-mono text-xs font-extrabold text-rose-800 dark:text-rose-300 px-1">
+                  ${zh ? 'B 组：SFFA 后首届亚裔占比反向下降的学校（’27 → ’28）' : 'GROUP B · ASIAN SHARE DROPPED POST-SFFA (’27 → ’28)'}
+                </div>
+                ${SFFA_REVERSE.map(s => `
+                  <div class="p-3.5 rounded-xl bg-rose-50/70 dark:bg-rose-950/25 border border-rose-300 dark:border-rose-800/70 space-y-1">
+                    <div class="flex flex-wrap justify-between gap-2 items-baseline">
+                      <span class="font-black text-sm text-slate-950 dark:text-white">${esc(s.school)}</span>
+                      <span class="font-mono text-[10px] text-slate-600 dark:text-slate-400">${esc(t(s.note))}</span>
+                    </div>
+                    <div class="flex flex-wrap gap-3 font-mono text-xs font-bold">
+                      <span class="text-slate-800 dark:text-slate-200">${zh ? '非裔' : 'Black'}: ${esc(s.black)}</span>
+                      <span class="text-rose-700 dark:text-rose-400">${zh ? '亚裔' : 'Asian'}: ${esc(s.asian)}</span>
+                    </div>
+                    <div class="text-[11px] font-bold text-rose-800 dark:text-rose-300">${esc(t(s.extra))}</div>
+                  </div>
+                `).join('')}
+
+                <div class="p-4 rounded-xl bg-slate-900 text-white border border-slate-700 space-y-2">
+                  <div class="font-mono text-[10px] font-extrabold text-teal-300">${zh ? '闭环直连下一站' : 'FULL LOOP TO NEXT AUDIT'}</div>
+                  <p class="text-xs text-slate-200 leading-relaxed">
+                    ${zh
+                      ? '同一所杜克、同一所耶鲁，本科端在 SFFA 后第一年亚裔反降 6 个百分点；两年后它们的医学院双双出现在 2026 年 DOJ/HHS OCR Title VI 认定信名单上。点开右侧直达 8 所医学院评分公式与 6 步选医核验工具。'
+                      : 'The same Duke and Yale that dropped 6 pp in Asian undergrad share post-SFFA reappeared two years later in 2026 DOJ/HHS OCR medical-school Title VI findings. Open the medical audit to inspect the rubrics and 6 free doctor-vetting tools.'}
+                  </p>
+                  <a href="./medical-quality-audit.html" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-teal-400 hover:bg-teal-300 text-slate-950 font-mono text-xs font-extrabold transition no-underline">
+                    ${zh ? '🩺 进入医学院与选医审计 →' : '🩺 Open Medical Quality Audit →'}
+                  </a>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- CROSS-LINK ECOSYSTEM STRIP -->
+          <section class="su-card rounded-2xl p-5 flex flex-wrap items-center justify-between gap-3">
+            <div class="space-y-0.5 max-w-md">
+              <div class="text-sm font-bold text-slate-800 dark:text-slate-200">
+                ${zh ? '串联全站其他核心审计专页与报告：' : 'Explore Connected Save USA Audits & Reports:'}
+              </div>
+              <div class="text-[11px] font-mono text-slate-500 dark:text-slate-400 leading-snug">
+                ${zh
+                  ? '本页居中串联起“政治源头 → 规则放大 → 教育注水 → 医学院与患者”完整证据链。'
+                  : 'This keystone audit bridges political roots, rule amplification, K–12 inflation & medical outcomes.'}
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2 font-mono text-xs font-bold">
+              <a href="./obama.html" class="px-3 py-2 rounded-lg bg-amber-500 hover:bg-amber-600 text-slate-950 transition">
+                ${zh ? '⚖️ 奥巴马宪政与双铁盘 →' : '⚖️ Obama & Brooklyn →'}
+              </a>
+              <a href="./city-on-a-hill.html" class="px-3 py-2 rounded-lg bg-sky-600 hover:bg-sky-700 text-white transition">
+                ${zh ? '🗽 两党夹杀与山巅之城 →' : '🗽 City on a Hill →'}
+              </a>
+              <a href="./price-of-a-vote.html" class="px-3 py-2 rounded-lg bg-rose-600 hover:bg-rose-700 text-white transition">
+                ${zh ? '🧮 选票成本计算器 →' : '🧮 Vote Cost Calc →'}
+              </a>
+              <a href="./medical-quality-audit.html" class="px-3 py-2 rounded-lg bg-teal-600 hover:bg-teal-700 text-white transition">
+                ${zh ? '🩺 医学院与选医审计 →' : '🩺 Medical Quality Audit →'}
+              </a>
+              <a href="./white-guilt-colorblind-constitution/" class="px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                ${zh ? '🏛️ 白人负罪感与色盲宪法 →' : '🏛️ White Guilt Audit →'}
+              </a>
+              <a href="./ideological-shield-disparities/" class="px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                ${zh ? '🎭 意识形态盾牌 →' : '🎭 Ideological Shield →'}
+              </a>
+            </div>
+          </section>
+        </main>
+
+        <footer class="border-t border-slate-200 dark:border-slate-800 bg-white/70 dark:bg-slate-950/70 py-5">
+          <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600 dark:text-slate-400">
+            <span>${esc(t(COPY.footerNote))}</span>
+            <a href="./" class="font-mono font-bold hover:underline">${esc(t(COPY.backHub))}</a>
+          </div>
+        </footer>
+      `;
+    }
+
+    document.getElementById('app').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-action]');
+      if (!btn) return;
+      const action = btn.dataset.action;
+      if (action === 'toggle-theme') {
+        applyTheme(state.theme === 'dark' ? 'light' : 'dark');
+        render();
+      } else if (action === 'toggle-lang') {
+        setLang(state.lang === 'en' ? 'zh' : 'en');
+      } else if (action === 'stage') {
+        state.activeStage = btn.dataset.stage;
+        render();
+      } else if (action === 'ocr-filter') {
+        state.ocrFilter = btn.dataset.filter;
+        render();
+      } else if (action === 'sat-view') {
+        state.satView = btn.dataset.view;
+        render();
+      }
+    });
+
+    render();
+  </script>
+</body>
+</html>

@@ -88,10 +88,13 @@ export async function mountHub(rootEl) {
         </p>
         <nav aria-label="Quick Links" class="flex flex-wrap gap-2 pt-1 font-mono text-[11px] font-extrabold">
           <a href="#standalone-audits" class="px-3 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-950 hover:opacity-90 transition no-underline">
-            ${lang === 'zh' ? '🧭 独立专页与计算器 (4) ↓' : '🧭 Standalone Audits & Calc (4) ↓'}
+            ${lang === 'zh' ? '🧭 独立专页与计算器 (5) ↓' : '🧭 Standalone Audits & Calc (5) ↓'}
           </a>
           <a href="#reports" class="px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition no-underline">
             ${lang === 'zh' ? `📊 交互式报告 (${registry.reports.length}) ↓` : `📊 Interactive Reports (${registry.reports.length}) ↓`}
+          </a>
+          <a href="${escapeHtml(new URL('education-pipeline-audit.html', REPO_ROOT_URL).href)}" class="px-3 py-1.5 rounded-lg bg-indigo-100 dark:bg-indigo-950/70 text-indigo-900 dark:text-indigo-300 hover:opacity-90 transition no-underline">
+            🏛️ education-pipeline-audit.html
           </a>
           <a href="${escapeHtml(new URL('obama.html', REPO_ROOT_URL).href)}" class="px-3 py-1.5 rounded-lg bg-amber-100 dark:bg-amber-950/70 text-amber-900 dark:text-amber-300 hover:opacity-90 transition no-underline">
             ⚖️ obama.html
@@ -111,13 +114,31 @@ export async function mountHub(rootEl) {
       <section id="standalone-audits" class="space-y-3 scroll-mt-20" aria-label="Standalone Audits">
         <div class="flex flex-wrap items-baseline justify-between gap-2 px-1">
           <h3 class="text-sm sm:text-base font-black text-slate-950 dark:text-white tracking-tight">
-            ${lang === 'zh' ? '独立深度审计专页与交互计算器（4）' : 'Standalone Deep-Dive Audits & Calculator (4)'}
+            ${lang === 'zh' ? '独立深度审计专页与交互计算器（5）' : 'Standalone Deep-Dive Audits & Calculator (5)'}
           </h3>
           <span class="font-mono text-[11px] font-bold text-slate-500 dark:text-slate-400">
-            ${lang === 'zh' ? '奥巴马时期 · 两党双向夹杀 · 四年选票账本 · 医学院与选医审计' : 'Obama Era · Dual Squeeze · Vote Ledger · Medical Quality'}
+            ${lang === 'zh' ? '全局晋升漏斗 · 奥巴马时期 · 两党双向夹杀 · 四年选票账本 · 医学院与选医审计' : 'Master Pipeline · Obama Era · Dual Squeeze · Vote Ledger · Medical Quality'}
           </span>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <a href="${escapeHtml(new URL('education-pipeline-audit.html', REPO_ROOT_URL).href)}" class="md:col-span-2 su-card su-card-hover rounded-2xl p-5 sm:p-6 border-l-4 border-l-indigo-600 dark:border-l-indigo-400 flex flex-col sm:flex-row sm:items-center justify-between gap-4 no-underline group bg-indigo-50/40 dark:bg-indigo-950/20">
+          <div class="space-y-1.5 max-w-4xl">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-indigo-600 text-white font-mono text-[11px] font-extrabold">
+              <span>🏛️</span>
+              <span>${lang === 'zh' ? '串联全局核心审计 · 1990–2026' : 'KEYSTONE MASTER AUDIT · 1990–2026'}</span>
+            </span>
+            <h3 class="text-base sm:text-xl font-black text-slate-950 dark:text-white group-hover:text-indigo-700 dark:group-hover:text-indigo-300 transition leading-snug">
+              ${lang === 'zh' ? '从历史契机到制度分裂：国会、奥巴马时期 OCR、高中成绩注水与 SFFA 后晋升漏斗全局审计' : 'The Broken Merit Pipeline: Congress, Obama-Era OCR, HS Grade Inflation & Post-SFFA Admissions'}
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+              ${lang === 'zh' ? '一根主线打通全站：两党国会 NCLB/ESSA → 奥巴马 34 份 OCR 指引、42 州豁免与“差别影响” → 高中 GPA 注水与 UCSD 2025（满分 4.0 补习中小学数学）→ 2026 SAT 1400+/1500+ 硬基线 → MIT vs 杜克/耶鲁分化 → 医学院审计。' : 'Links the entire platform: NCLB/ESSA → Obama 34 OCR docs, 42-state waivers & disparate impact → HS GPA inflation & UCSD 2025 → 2026 SAT 1400+/1500+ baseline → MIT vs. Duke/Yale → Medical School Audit.'}
+            </p>
+          </div>
+          <span class="font-mono text-xs font-extrabold text-indigo-700 dark:text-indigo-300 whitespace-nowrap">
+            ${lang === 'zh' ? '打开全局主线 →' : 'Open Master Audit →'}
+          </span>
+        </a>
+
         <a href="${escapeHtml(new URL('obama.html', REPO_ROOT_URL).href)}" class="su-card su-card-hover rounded-2xl p-5 border-l-4 border-l-amber-500 flex flex-col justify-between gap-3 no-underline group">
           <div class="space-y-1.5">
             <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-100 dark:bg-amber-950/70 text-amber-900 dark:text-amber-300 font-mono text-[11px] font-extrabold">

@@ -202,11 +202,11 @@
       vetSteps: [
         {
           id: 'abms',
-          tag: 'STEP 1 · BOARD STATUS',
-          title: { en: 'Verify Active Specialty Board Certification (ABMS)', zh: '核查专科委员会认证（ABMS）是否有效' },
+          tag: 'STEP 1 · MINIMUM FLOOR ONLY',
+          title: { en: 'Verify Active ABMS Board Certification (Floor ≠ Guarantee)', zh: '核查专科委员会认证（ABMS：最低底线 ≠ 绝对保证）' },
           desc: {
-            en: '“Board eligible” is NOT board certified. Confirm the doctor holds an active ABMS certificate in the exact specialty treating you (and meets continuing Maintenance of Certification).',
-            zh: '注意区分“有资格报考”与“已通过认证”。确认该医生在你就诊的对应专科持有有效 ABMS 证书（非过期状态）。'
+            en: '“Board eligible” is NOT board certified. Confirm an active ABMS certificate in your exact specialty — but note it shows ONLY Certified / Not Certified (it hides 1st vs. repeat attempts, numeric score, and years delayed). Always pair it with Steps 2–6 below.',
+            zh: '注意区分“有资格报考”与“已通过认证”。确认持有对应专科的有效 ABMS 证书——但它只显示“通过 / 未通过”，隐藏了【首考还是重考多次】、【分数高低】及【是否拖延多年才考过】。务必叠加下面第 2–6 步交叉核验。'
           },
           url: 'https://www.certificationmatters.org/',
           cta: { en: 'Open CertificationMatters.org →', zh: '打开 CertificationMatters.org →' }
@@ -1244,6 +1244,58 @@
                 ${doneCount} / ${COPY.vetSteps.length} ${state.lang === 'zh' ? '已核查' : 'checked'}
               </span>
             </div>
+
+            <div class="rounded-2xl p-4 sm:p-5 bg-amber-50/80 dark:bg-amber-950/25 border border-amber-300 dark:border-amber-800/80 space-y-3">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="px-2 py-0.5 rounded bg-slate-900 dark:bg-amber-500 text-amber-300 dark:text-slate-950 font-mono text-[10px] font-extrabold">
+                  ${state.lang === 'zh' ? '诚实核查 · 不要盲信任何单一认证牌子' : 'HONEST AUDIT · HOW MUCH CAN YOU TRUST ABMS ALONE?'}
+                </span>
+                <div class="flex flex-wrap gap-2 font-mono text-[10px] font-bold">
+                  <a href="https://www.abos.org/certification/part-i/passing-standard/" target="_blank" rel="noopener noreferrer" class="text-blue-700 dark:text-blue-300 hover:underline">🔗 abos.org</a>
+                  <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6802249/" target="_blank" rel="noopener noreferrer" class="text-blue-700 dark:text-blue-300 hover:underline">🔗 PMC6802249</a>
+                  <a href="https://abms.org/newsroom/abms-member-boards-strive-to-remove-bias-promote-health-equity-in-their-exams-programs/" target="_blank" rel="noopener noreferrer" class="text-blue-700 dark:text-blue-300 hover:underline">🔗 abms.org</a>
+                  <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13128513/" target="_blank" rel="noopener noreferrer" class="text-blue-700 dark:text-blue-300 hover:underline">🔗 PMC13128513</a>
+                </div>
+              </div>
+              <div class="grid grid-cols-1 lg:grid-cols-3 gap-3 text-xs leading-relaxed">
+                <div class="p-3.5 rounded-xl bg-white/90 dark:bg-slate-900/90 border border-emerald-200 dark:border-emerald-900/60 space-y-1">
+                  <div class="font-mono text-[10px] font-extrabold text-emerald-800 dark:text-emerald-300">
+                    ${state.lang === 'zh' ? 'A. 机器阅卷笔试（仍具筛选力）' : 'A. MACHINE-GRADED WRITTEN EXAMS'}
+                  </div>
+                  <p class="text-slate-700 dark:text-slate-300">
+                    ${state.lang === 'zh'
+                      ? '初试笔试仍是匿名计算机选择题。骨科 ABOS Part I 达标率随考生表现剧烈波动（2022–25：83.4% → 92.8% → 83.6% → 74.6%）；普外 ABS 研究仍显示首考通过率存在群体差异，并与 USMLE / AOA / 排名高度相关。'
+                      : 'Initial written qualifying exams remain anonymous computerized tests. ABOS Part I rates moved strictly with candidates (2022–25: 83.4% → 92.8% → 83.6% → 74.6%), and ABS studies still show first-attempt gaps tied to USMLE, AOA & class rank.'}
+                  </p>
+                </div>
+                <div class="p-3.5 rounded-xl bg-white/90 dark:bg-slate-900/90 border border-amber-300 dark:border-amber-800/70 space-y-1">
+                  <div class="font-mono text-[10px] font-extrabold text-amber-800 dark:text-amber-300">
+                    ${state.lang === 'zh' ? 'B. 已公开的 DEI / 非盲审干预' : 'B. DOCUMENTED DEI & ORAL INTERVENTIONS'}
+                  </div>
+                  <p class="text-slate-700 dark:text-slate-300">
+                    ${state.lang === 'zh'
+                      ? 'ABMS 官网（2024.12）确认多家委员会推行 DEI 改造：急诊 ABEM 8 年分析 3,736 题，DIF 标出 597 题（16%）并建议删 62 题（53.2% 以“种族偏见”为由）；骨科/整形/眼科/放射均对非匿名【口试】考官强制开展偏见培训；ABPS/ABIM/ABP 在蓝图与续证中加入 DEI/健康公平内容。'
+                      : 'Per abms.org (Dec 2024): ABEM’s DIF panel flagged 597/3,736 items (16%) over 8 yrs and recommended deleting 62 (53.2% citing “racial bias”); ABOS, ABPS, ABO & ABR require bias training for non-anonymous oral examiners; ABPS/ABIM/ABP added DEI/health-equity items or credits.'}
+                  </p>
+                </div>
+                <div class="p-3.5 rounded-xl bg-white/90 dark:bg-slate-900/90 border border-rose-300 dark:border-rose-800/70 space-y-1">
+                  <div class="font-mono text-[10px] font-extrabold text-rose-800 dark:text-rose-300">
+                    ${state.lang === 'zh' ? 'C. 机构“激励不对称”（常识逻辑）' : 'C. STRUCTURAL RISK ASYMMETRY'}
+                  </div>
+                  <p class="text-slate-700 dark:text-slate-300">
+                    ${state.lang === 'zh'
+                      ? '在非匿名的住院医签字、口试与同行评议环节，“卡住不给过”会让管理者立刻面临投诉、诉讼或舆论 cancel；“放行/不质疑”的临床风险却被稀释进保险与医院团队。注：无公开统计证明“零追责”（诉讼与吊销仍发生），这是制度激励偏差，绝非给某个族群贴标签。'
+                      : 'In non-anonymous human gates (residency sign-offs, oral boards, peer review), failing someone carries immediate legal/PR/cancel risk on the evaluator, whereas passing diffuses downstream error risk into insurance & teams. Boundary: no dataset proves “zero accountability” — suits & sanctions still happen — so this describes an institutional incentive skew, not any group.'}
+                  </p>
+                </div>
+              </div>
+              <p class="text-[11px] font-mono font-bold text-slate-700 dark:text-slate-300">
+                ${state.lang === 'zh'
+                  ? '→ 实操结论：不要把“有没有 ABMS 牌子”当成终点；真正难注水的硬指标是：该手术年度亲自操作量（volume）、细分专科 Fellowship、医院 CMS 死亡率/再入院率、Leapfrog A/B 安全级与 FSMB 无处分记录。'
+                  : '→ Bottom line: Never stop at a Certified badge. Harder-to-game signals are exact annual procedure volume, subspecialty fellowship, CMS mortality/readmissions, Leapfrog A/B safety grades, and a clean FSMB disciplinary record.'}
+              </p>
+            </div>
+
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
               ${COPY.vetSteps.map(v => `
                 <article class="p-4 sm:p-5 rounded-2xl border flex flex-col justify-between gap-3 transition ${

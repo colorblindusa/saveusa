@@ -88,7 +88,7 @@ export async function mountHub(rootEl) {
         </p>
       </section>
 
-      <section class="grid grid-cols-1 lg:grid-cols-2 gap-4" aria-label="Standalone Audits">
+      <section class="grid grid-cols-1 lg:grid-cols-3 gap-4" aria-label="Standalone Audits">
         <a href="${escapeHtml(new URL('obama.html', REPO_ROOT_URL).href)}" class="su-card su-card-hover rounded-2xl p-5 border-l-4 border-l-amber-500 flex flex-col justify-between gap-3 no-underline group">
           <div class="space-y-1.5">
             <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-100 dark:bg-amber-950/70 text-amber-900 dark:text-amber-300 font-mono text-[11px] font-extrabold">
@@ -122,6 +122,24 @@ export async function mountHub(rootEl) {
           </div>
           <span class="font-mono text-xs font-extrabold text-sky-700 dark:text-sky-400">
             ${lang === 'zh' ? '打开专页 →' : 'Open Audit →'}
+          </span>
+        </a>
+
+        <a href="${escapeHtml(new URL('price-of-a-vote.html', REPO_ROOT_URL).href)}" class="su-card su-card-hover rounded-2xl p-5 border-l-4 border-l-rose-600 dark:border-l-rose-500 flex flex-col justify-between gap-3 no-underline group">
+          <div class="space-y-1.5">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-rose-100 dark:bg-rose-950/70 text-rose-900 dark:text-rose-300 font-mono text-[11px] font-extrabold">
+              <span>🧮</span>
+              <span>${lang === 'zh' ? '交互计算器 · 谁在买单' : 'INTERACTIVE CALCULATOR · 2026'}</span>
+            </span>
+            <h3 class="text-base sm:text-lg font-black text-slate-950 dark:text-white group-hover:text-rose-700 dark:group-hover:text-rose-300 transition leading-snug">
+              ${lang === 'zh' ? '你的良心卖得怎么样？！—— 选票成本与四年账单计算器' : '“How Much Did Your Vote Cost?” — 4-Year Ledger Calculator'}
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+              ${lang === 'zh' ? '一键套用 NY-08 / NY-10 / NY-11 / 净贡献州原型，算清年度福利、公校预算、税负、隐形账单平摊与四年选举周期净额。' : 'Model NY-08, NY-10, NY-11, and donor-state households to compare annual transfers, school spending, taxes, hidden bill surcharges & 4-year net totals.'}
+            </p>
+          </div>
+          <span class="font-mono text-xs font-extrabold text-rose-700 dark:text-rose-400">
+            ${lang === 'zh' ? '打开计算器 →' : 'Open Calculator →'}
           </span>
         </a>
       </section>

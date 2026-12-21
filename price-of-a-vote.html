@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Save USA · How Much Did Your Vote Cost? | 你的良心卖得怎么样？！计算器</title>
+  <meta name="description" content="Interactive bilingual civic & fiscal calculator comparing annualized public transfers, school budgets, taxes, hidden bill surcharges, and 4-year election-cycle trade-offs across Brooklyn’s U-shaped coalition and donor-state households." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="license" content="https://creativecommons.org/licenses/by/4.0/" />
+  <link rel="canonical" href="https://colorblindusa.github.io/saveusa/price-of-a-vote.html" />
+  <meta property="og:title" content="How Much Did Your Vote Cost? — Transfers, Taxes & Accountability Calculator | Save USA" />
+  <meta property="og:description" content="Interactive bilingual calculator modeling annualized public transfers, NYC-scale school budgets, taxes, and hidden bill surcharges across NY-08, NY-10, NY-11, and donor states." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://colorblindusa.github.io/saveusa/price-of-a-vote.html" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('saveusa_theme');
+        if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark');
+        }
+        var l = localStorage.getItem('saveusa_lang');
+        if (l === 'zh') document.documentElement.lang = 'zh-CN';
+      } catch (e) {}
+    })();
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { darkMode: 'class' };
+  </script>
+  <link rel="stylesheet" href="./src/styles/base.css" />
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 min-h-screen">
+  <div id="app" class="min-h-screen flex flex-col"></div>
+
+  <script>
+    const LANG_KEY = 'saveusa_lang';
+    const THEME_KEY = 'saveusa_theme';
+
+    const state = {
+      lang: (function () {
+        try { return localStorage.getItem(LANG_KEY) === 'zh' ? 'zh' : 'en'; } catch (e) { return 'en'; }
+      })(),
+      theme: document.documentElement.classList.contains('dark') ? 'dark' : 'light',
+      preset: 'ny08',
+      income: 66089,
+      size: 3,
+      kids: 1,
+      medicaid: true,
+      snap: true,
+      housing: false,
+      eitc: true,
+      commute: 'daily'
+    };
+
+    const PRESETS = {
+      ny08: {
+        label: { en: 'NY-08 · High-Transfer Base', zh: 'NY-08 · 高转移支付基本盘' },
+        note: { en: '80.0% D · $66k median · 20.8% pov.', zh: '80.0% D · 中位收入 $6.6万 · 贫困率 20.8%' },
+        income: 66089, size: 3, kids: 1, medicaid: true, snap: true, housing: false, eitc: true, commute: 'daily'
+      },
+      ny10: {
+        label: { en: 'NY-10 · Insulated Elite', zh: 'NY-10 · 顶层绝缘票仓' },
+        note: { en: '86.2% D · $119k median · 61% BA+', zh: '86.2% D · 中位收入 $11.9万 · 本科 61%' },
+        income: 119000, size: 2, kids: 0, medicaid: false, snap: false, housing: false, eitc: false, commute: 'wfh'
+      },
+      ny11: {
+        label: { en: 'NY-11 · S. Brooklyn Worker', zh: 'NY-11 · 南布鲁克林工薪家庭' },
+        note: { en: 'D+9.5 (was R+10.9) · $91k · 41% drive', zh: 'D+9.5（2024 为 R+10.9）· $9.1万 · 开车 41%' },
+        income: 90701, size: 3, kids: 1, medicaid: false, snap: false, housing: false, eitc: false, commute: 'daily'
+      },
+      donor: {
+        label: { en: 'FL / TX · Net-Donor Family', zh: '佛州/德州 · 净贡献州家庭' },
+        note: { en: 'Funds NY/CA FMAP · no local transit', zh: '远程补贴 NY/CA 联邦配套 · 靠工资交税' },
+        income: 115000, size: 3, kids: 1, medicaid: false, snap: false, housing: false, eitc: false, commute: 'daily'
+      }
+    };
+
+    const COPY = {
+      brandSub: { en: 'CIVIC & FISCAL CALCULATOR', zh: '公民与财政账本计算器' },
+      backHub: { en: '← Back to Hub', zh: '← 返回主页' },
+      badge: { en: 'SAVE USA · INTERACTIVE FISCAL TRADE-OFF MODEL', zh: 'SAVE USA · 交互式选票账本与转移支付测算' },
+      heroPill: { en: 'PUBLIC-CHOICE CRITIQUE VS. SAFETY-NET DEFENSE', zh: '公共选择批评 vs 社会安全网辩护 · 透明测算' },
+      heroTitle: {
+        en: '“How Much Did Your Vote Cost?” — The Transfers, Taxes & 4-Year Ledger Calculator',
+        zh: '你的良心卖得怎么样？！—— 选票成本、转移支付与四年账单计算器'
+      },
+      heroSub: {
+        en: 'Critics argue democratic majorities trade long-term civic norms for short-term fiscal transfers — or vote “luxury beliefs” from behind WFH insulation. Defenders counter that safety-net programs act as vital insurance, not bribes. Instead of slogans, plug in household numbers and inspect the actual annualized dollar flow.',
+        zh: '批评方直指：政客用转移支付与福利依赖锁定选票，高收入选民则躲在居家办公与安保背后投下“无需自付代价的信念票”；辩护方反驳：社会安全网是防贫保险，不是贿选。与其空喊口号，不如直接把家庭参数拉进来，算一笔看得见的年度与四年任期账。'
+      },
+      presetsLabel: { en: 'LOAD VERIFIED DISTRICT / HOUSEHOLD ARCHETYPE:', zh: '一键套用已核实选区 / 家庭原型：' },
+      calcBadge: { en: 'STEP 1 · ADJUST HOUSEHOLD INPUTS', zh: '第一步 · 调整家庭与补贴参数' },
+      calcTitle: { en: 'Interactive Annual & 4-Year Cycle Estimator', zh: '年度收支与四年选举周期净额测算' },
+      incomeLabel: { en: 'Annual Household Income (USD)', zh: '家庭年收入（美元）' },
+      sizeLabel: { en: 'Household Size', zh: '家庭人口' },
+      kidsLabel: { en: 'Children in NYC-Scale Public School (~$28k/pupil)', zh: '公校就读子女数（按纽约参考生均 ~$2.8万/年）' },
+      benefitsLabel: { en: 'Means-Tested Benefits Received (Illustrative Averages)', zh: '申领的福利项目（公开平均量级参考）' },
+      commuteLabel: { en: 'Daily Street / Subway Exposure', zh: '日常地铁与街头暴露度' },
+      dailyOpt: { en: 'Daily Commuter / In-Person Worker', zh: '每日通勤 / 线下打工' },
+      wfhOpt: { en: 'Mostly Remote / WFH (Insulated)', zh: '主要居家办公（低暴露）' },
+      bLabels: {
+        medicaid: { en: 'Medicaid (~$8,500 / adult-equiv./yr)', zh: '白卡 Medicaid（参考 ~$8,500/人/年）' },
+        snap: { en: 'SNAP Food Stamps (~$4,800 / household/yr)', zh: '食品券 SNAP（参考 ~$4,800/户/年）' },
+        housing: { en: 'HUD / Section 8 Voucher (~$14,000 / yr)', zh: '住房券 Section 8（参考 ~$14,000/年）' },
+        eitc: { en: 'EITC / Refundable Tax Credits (~$3,600 / yr)', zh: '退税现金补贴 EITC 等（参考 ~$3,600/年）' }
+      },
+      outBadge: { en: 'ESTIMATED RESULT · ILLUSTRATIVE ONLY', zh: '测算结果 · 仅作量级对照参考' },
+      outInflow: { en: 'Estimated Public Benefits & School Value / yr', zh: '估计获得公共福利 + 公校支出 / 年' },
+      outOutflow: { en: 'Estimated Taxes + Hidden Bill Surcharges / yr', zh: '估计承担税负 + 账单隐形平摊 / 年' },
+      outNetYr: { en: 'Annual Net Fiscal Position', zh: '年度净财政位置' },
+      outNet4Yr: { en: 'One 4-Year Election Cycle (× 4)', zh: '一个四年任期累计（× 4）' },
+      statusRecipient: { en: 'NET RECIPIENT', zh: '净受益方（财政净流入）' },
+      statusBalanced: { en: 'ROUGHLY EVEN', zh: '基本持平（±$5k）' },
+      statusDonor: { en: 'NET DONOR', zh: '净贡献方（持续买单）' },
+      outBreakdown: {
+        en: 'Includes rough effective federal/state/payroll tax estimate + illustrative hidden surcharges (~$2,400–$6,000/yr healthcare cost-shift & utility/transit bad-debt cross-subsidy scaled by income). Not official tax advice.',
+        zh: '包含粗略估算的联邦/州/工资税 + 隐形账单平摊（按收入缩放的医保商业加价与水电/公交呆账交叉补贴，约 $2,400–$6,000/年）。仅供公共政策量级参考，不构成税务建议。'
+      },
+      outNote: {
+        en: 'Important Reading Note: A “Net Recipient” position does NOT prove bad faith or “selling a conscience.” Many seniors, disabled Americans, and temporary low-wage workers legally rely on safety nets — while the critique targets structural incentives that lock entire voting blocs into permanent dependency alongside weak enforcement.',
+        zh: '理性阅读提示：“净受益方”并不等于给某个具体家庭贴上“出卖良心”的道德标签——老人、残障人士及短期困难打工者依法享有安全网保障。真正被批评的，是政客利用无上限转移支付叠加零问责执法，把短期救急异化为长期票仓绑定的制度激励。'
+      },
+      uBadge: { en: 'STEP 2 · WHY “WELFARE BRIBES” ALONE IS ONLY HALF THE STORY', zh: '第二步 · 为什么只说“福利买票”只看对了一半' },
+      uTitle: {
+        en: 'Two Voting Engines + One Squeezed Middle (Verified Brooklyn ACS Data)',
+        zh: '两个选票引擎 + 一个被夹杀的中间层（布鲁克林 ACS 实证）'
+      },
+      uCols: [
+        {
+          stat: 'NY-08 · 80.0% D',
+          cls: 'border-rose-300 dark:border-rose-900/70 bg-rose-50/70 dark:bg-rose-950/25',
+          title: { en: 'Engine 1: Transfer-Dependent Base', zh: '引擎一：转移支付依赖盘' },
+          facts: { en: 'Median income ~$66,089 · Poverty 20.8% · BA+ 36%.', zh: '中位收入约 $66,089 · 贫困率 20.8% · 本科 36%。' },
+          critic: { en: 'Critics (public-choice view): Cash/medical/housing transfers tied to party loyalty create a durable patronage bloc resistant to reform.', zh: '批评方（公共选择视角）：福利发放高度绑定党派执政，形成极难撬动的“财政依赖票仓”。' },
+          defender: { en: 'Defenders: Low-income voters rationally prioritize healthcare, housing, and anti-poverty programs vital to daily survival.', zh: '辩护方：低收入选民关注医保、住房与反贫困属于正常的切身民生诉求，不能简称为贿选。' }
+        },
+        {
+          stat: 'NY-10 · 86.2% D',
+          cls: 'border-indigo-300 dark:border-indigo-900/70 bg-indigo-50/70 dark:bg-indigo-950/25',
+          title: { en: 'Engine 2: Insulated High-Income Base', zh: '引擎二：顶层绝缘信念盘' },
+          facts: { en: 'Median income ~$117k–$121k · BA+ 61% · 7% drive / 17% WFH.', zh: '中位收入约 $11.7万–$12.1万 · 本科 61% · 开车仅 7% / 居家 17%。' },
+          critic: { en: 'Critics (“luxury beliefs” view): Not bought by welfare — insulated from subway crime and failing schools, voting ideology while others pay the price.', zh: '批评方（“奢侈信念”视角）：并非靠低保收买，而是因生活绝缘于地铁治安与薄弱公校，轻松投下低成本意识形态票。' },
+          defender: { en: 'Defenders: Educated urban voters emphasize civil rights, diversity, transit investment, and broad institutional stability.', zh: '辩护方：高学历城市选民更重视民权、多元、公共交通与长期公共投资，并非冷漠旁观。' }
+        },
+        {
+          stat: 'NY-11 · FL / TX',
+          cls: 'border-amber-300 dark:border-amber-800/70 bg-amber-50/70 dark:bg-amber-950/25',
+          title: { en: 'The Squeezed Middle & Net Donors', zh: '被夹杀的工薪中间层与净贡献州' },
+          facts: { en: 'NY-11: $90,701 · 13.3% pov. · 41% drive · 53% M married · D+9.5 (was R+10.9).', zh: 'NY-11：$90,701 · 贫困率 13.3% · 开车 41% · 已婚男 53% · D+9.5（2024 为 R+10.9）。' },
+          critic: { en: 'Critics: Working, married, commuting families and legal immigrants fund both the $1.2T+/yr pool and rising insurance/transit bills while absorbing street risk.', zh: '批评方：老实上班、通勤养家的工薪族与合法移民，一边替 $1.2 万亿+ 福利池和账单平摊买单，一边独自承受街头治安风险。' },
+          defender: { en: 'Defenders: Universal safety nets also cushion middle-class families during recessions, illness, and layoffs.', zh: '辩护方：公共安全网同样能在经济衰退、重病或失业时为中产家庭托底。' }
+        }
+      ],
+      macroBadge: { en: 'VERIFIED SAVE USA MACRO BENCHMARKS', zh: 'Save USA 已核实宏观账本基准' },
+      macroCards: [
+        { stat: '$1.2T+ / yr', label: { en: 'Federal/State means-tested welfare transfers (Medicaid, SNAP, HUD, EITC)', zh: '联邦与州福利转移支付总池（白卡/食品券/住房券/退税）' }, href: './fair-share-unconstitutional/' },
+        { stat: '~$192B / yr', label: { en: 'NY & CA uncapped federal matching grants funded partly by donor states', zh: '仅纽约与加州每年抽取的联邦无上限配套补助' }, href: './fair-share-unconstitutional/' },
+        { stat: '$28k–$38k', label: { en: 'NYC public-school spending per pupil (<25% NAEP math/reading proficiency)', zh: '纽约公校生均年预算（NAEP 统考达标率仍不足 25%）' }, href: './obama.html' },
+        { stat: '$960M / yr', label: { en: 'Record NYPD uniformed overtime in FY25 ($890M FY26 proj.) after FY21 cuts', zh: 'FY21 砍警力后 FY25 纽约警察加班费破纪录（FY26 预计 $8.9 亿）' }, href: './obama.html' },
+        { stat: '$700M+ / yr', label: { en: 'Annual MTA fare evasion (+ $350M emergency turnstiles Dec 2026)', zh: 'MTA 每年逃票黑洞（加 2026.12 宣布 $3.5 亿应急换闸机）' }, href: './commute-njtransit-mta-xray/' },
+        { stat: '$28,000 / yr', label: { en: 'Typical working-family health plan reference under 2.5x–3x cost-shifting', zh: '工薪家庭典型年医保保费参考（含 2.5–3 倍商业加价）' }, href: './nyc-la-healthcare-cost-xray/' }
+      ],
+      footerNote: {
+        en: 'Licensed under CC BY 4.0 · Illustrative civic-budget model built from Save USA verified benchmarks.',
+        zh: '本页内容采用 CC BY 4.0 协议开放共享 · 基于 Save USA 已核实基准搭建的交互式账本对照模型。'
+      }
+    };
+
+    function t(obj) {
+      if (!obj) return '';
+      if (typeof obj === 'string') return obj;
+      return obj[state.lang] || obj.en || '';
+    }
+
+    function esc(str) {
+      return String(str || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    }
+
+    function fmtMoney(n) {
+      const sign = n < 0 ? '-' : '';
+      return sign + '$' + Math.abs(Math.round(n)).toLocaleString('en-US');
+    }
+
+    function calc() {
+      const inc = Number(state.income) || 0;
+      const sz = Number(state.size) || 1;
+      const kids = Number(state.kids) || 0;
+
+      // Illustrative annual public transfers & school spending received
+      let inflow = 0;
+      if (state.medicaid) inflow += Math.min(sz, 4) * 8500;
+      if (state.snap) inflow += 4800 + Math.max(0, sz - 2) * 1100;
+      if (state.housing) inflow += 14000;
+      if (state.eitc) inflow += inc < 65000 ? 3600 : 1200;
+      inflow += kids * 28000;
+
+      // Illustrative effective combined taxes (federal + payroll + state/local)
+      let effRate = 0.09;
+      if (inc > 30000) effRate = 0.14;
+      if (inc > 60000) effRate = 0.19;
+      if (inc > 95000) effRate = 0.24;
+      if (inc > 150000) effRate = 0.29;
+      if (inc > 250000) effRate = 0.34;
+      const taxes = inc * effRate;
+
+      // Hidden bill surcharges (healthcare cost-shift, utility bad-debt EAP, transit loss share)
+      const hiddenBills = 1800 + Math.min(inc, 200000) * 0.02 + (state.commute === 'daily' ? 1200 : 300);
+
+      const outflow = taxes + hiddenBills;
+      const net = inflow - outflow; // positive = net recipient, negative = net donor
+      return { inflow, taxes, hiddenBills, outflow, net, net4: net * 4 };
+    }
+
+    function applyTheme(theme) {
+      state.theme = theme;
+      document.documentElement.classList.toggle('dark', theme === 'dark');
+      try { localStorage.setItem(THEME_KEY, theme); } catch (e) {}
+    }
+
+    function setLang(lang) {
+      state.lang = lang;
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+      try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+      render();
+    }
+
+    function applyPreset(key) {
+      const p = PRESETS[key];
+      if (!p) return;
+      state.preset = key;
+      state.income = p.income;
+      state.size = p.size;
+      state.kids = p.kids;
+      state.medicaid = p.medicaid;
+      state.snap = p.snap;
+      state.housing = p.housing;
+      state.eitc = p.eitc;
+      state.commute = p.commute;
+      render();
+    }
+
+    function updateResults() {
+      const r = calc();
+      const setTxt = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+      setTxt('res-inflow', fmtMoney(r.inflow));
+      setTxt('res-outflow', fmtMoney(r.outflow));
+      setTxt('res-sub', state.lang === 'zh'
+        ? `（税负约 ${fmtMoney(r.taxes)} + 隐形账单约 ${fmtMoney(r.hiddenBills)}）`
+        : `(Taxes ~${fmtMoney(r.taxes)} + hidden bills ~${fmtMoney(r.hiddenBills)})`);
+      setTxt('res-net', (r.net > 0 ? '+' : '') + fmtMoney(r.net));
+      setTxt('res-net4', (r.net4 > 0 ? '+' : '') + fmtMoney(r.net4));
+      setTxt('val-income', fmtMoney(state.income));
+      setTxt('val-size', String(state.size));
+      setTxt('val-kids', String(state.kids));
+
+      const badge = document.getElementById('res-badge');
+      const netEl = document.getElementById('res-net');
+      if (badge && netEl) {
+        if (r.net > 5000) {
+          badge.textContent = t(COPY.statusRecipient);
+          badge.className = 'inline-block px-2.5 py-1 rounded-md bg-rose-600 text-white font-mono text-[11px] font-extrabold';
+          netEl.className = 'text-3xl sm:text-4xl font-black font-mono text-rose-700 dark:text-rose-400';
+        } else if (r.net < -5000) {
+          badge.textContent = t(COPY.statusDonor);
+          badge.className = 'inline-block px-2.5 py-1 rounded-md bg-emerald-600 text-white font-mono text-[11px] font-extrabold';
+          netEl.className = 'text-3xl sm:text-4xl font-black font-mono text-emerald-700 dark:text-emerald-400';
+        } else {
+          badge.textContent = t(COPY.statusBalanced);
+          badge.className = 'inline-block px-2.5 py-1 rounded-md bg-amber-500 text-slate-950 font-mono text-[11px] font-extrabold';
+          netEl.className = 'text-3xl sm:text-4xl font-black font-mono text-amber-700 dark:text-amber-400';
+        }
+      }
+    }
+
+    function render() {
+      document.getElementById('app').innerHTML = `
+        <header class="sm:sticky sm:top-0 z-40 bg-white/90 dark:bg-slate-950/90 backdrop-blur border-b border-slate-200 dark:border-slate-800">
+          <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3 min-w-0">
+              <a href="./" class="flex items-center gap-2 no-underline shrink-0">
+                <span class="w-8 h-8 rounded-lg bg-slate-900 dark:bg-amber-500 text-amber-400 dark:text-slate-950 font-black text-sm flex items-center justify-center">S</span>
+                <span class="font-black text-slate-950 dark:text-white text-base tracking-tight hidden sm:inline">Save USA</span>
+              </a>
+              <span class="hidden md:inline text-slate-300 dark:text-slate-700">|</span>
+              <span class="hidden md:inline font-mono text-[11px] font-bold text-slate-500 dark:text-slate-400 truncate">${esc(t(COPY.brandSub))}</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <a href="./" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-xs font-bold text-slate-800 dark:text-slate-200 transition whitespace-nowrap">
+                ${esc(t(COPY.backHub))}
+              </a>
+              <button id="btn-lang" class="px-3 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 text-xs font-mono font-bold transition whitespace-nowrap">
+                ${state.lang === 'zh' ? 'English' : '中文'}
+              </button>
+              <button id="btn-theme" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-sm transition" aria-label="Toggle Theme">
+                ${state.theme === 'dark' ? '☀️' : '🌙'}
+              </button>
+            </div>
+          </div>
+        </header>
+
+        <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-10 space-y-8">
+          <section class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-amber-500 space-y-4">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-2.5 py-1 rounded-md bg-slate-900 dark:bg-amber-500 text-amber-400 dark:text-slate-950 font-mono text-[11px] font-extrabold">${esc(t(COPY.badge))}</span>
+              <span class="px-2.5 py-1 rounded-md bg-amber-100 dark:bg-amber-950/70 text-amber-900 dark:text-amber-300 font-mono text-[11px] font-bold">${esc(t(COPY.heroPill))}</span>
+            </div>
+            <h1 class="text-2xl sm:text-4xl font-black text-slate-950 dark:text-white leading-tight">${esc(t(COPY.heroTitle))}</h1>
+            <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed max-w-4xl">${esc(t(COPY.heroSub))}</p>
+            <div class="space-y-2 pt-2">
+              <div class="font-mono text-[11px] font-extrabold text-slate-500 dark:text-slate-400">${esc(t(COPY.presetsLabel))}</div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
+                ${Object.entries(PRESETS).map(([k, p]) => `
+                  <button data-preset="${k}" class="text-left p-3 rounded-xl border transition ${
+                    state.preset === k
+                      ? 'bg-slate-900 dark:bg-amber-500 text-white dark:text-slate-950 border-slate-900 dark:border-amber-500'
+                      : 'bg-slate-50 dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-900 dark:text-slate-100'
+                  }">
+                    <div class="text-xs font-black">${esc(t(p.label))}</div>
+                    <div class="text-[11px] opacity-80 font-mono mt-0.5">${esc(t(p.note))}</div>
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+          </section>
+
+          <section class="grid grid-cols-1 lg:grid-cols-5 gap-6">
+            <div class="lg:col-span-3 su-card rounded-2xl p-6 space-y-5 border-t-4 border-t-blue-600">
+              <div class="space-y-1">
+                <span class="inline-block px-2.5 py-1 rounded-md bg-blue-600 text-white font-mono text-[11px] font-extrabold">${esc(t(COPY.calcBadge))}</span>
+                <h2 class="text-xl font-black text-slate-950 dark:text-white">${esc(t(COPY.calcTitle))}</h2>
+              </div>
+
+              <div class="space-y-4">
+                <div>
+                  <div class="flex justify-between text-xs sm:text-sm font-bold mb-1">
+                    <label for="inp-income">${esc(t(COPY.incomeLabel))}</label>
+                    <span id="val-income" class="font-mono text-blue-700 dark:text-blue-300"></span>
+                  </div>
+                  <input id="inp-income" type="range" min="0" max="350000" step="1000" value="${state.income}" class="w-full accent-blue-600" />
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <div class="flex justify-between text-xs sm:text-sm font-bold mb-1">
+                      <label for="inp-size">${esc(t(COPY.sizeLabel))}</label>
+                      <span id="val-size" class="font-mono text-blue-700 dark:text-blue-300"></span>
+                    </div>
+                    <input id="inp-size" type="range" min="1" max="6" step="1" value="${state.size}" class="w-full accent-blue-600" />
+                  </div>
+                  <div>
+                    <div class="flex justify-between text-xs sm:text-sm font-bold mb-1">
+                      <label for="inp-kids">${esc(t(COPY.kidsLabel))}</label>
+                      <span id="val-kids" class="font-mono text-blue-700 dark:text-blue-300"></span>
+                    </div>
+                    <input id="inp-kids" type="range" min="0" max="4" step="1" value="${state.kids}" class="w-full accent-blue-600" />
+                  </div>
+                </div>
+
+                <div class="space-y-2">
+                  <div class="text-xs sm:text-sm font-bold">${esc(t(COPY.benefitsLabel))}</div>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs sm:text-[13px]">
+                    ${['medicaid', 'snap', 'housing', 'eitc'].map(k => `
+                      <label class="flex items-center gap-2 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 cursor-pointer">
+                        <input id="chk-${k}" type="checkbox" ${state[k] ? 'checked' : ''} class="w-4 h-4 accent-rose-600" />
+                        <span>${esc(t(COPY.bLabels[k]))}</span>
+                      </label>
+                    `).join('')}
+                  </div>
+                </div>
+
+                <div class="space-y-2">
+                  <div class="text-xs sm:text-sm font-bold">${esc(t(COPY.commuteLabel))}</div>
+                  <div class="flex flex-wrap gap-2 text-xs font-bold">
+                    <button data-commute="daily" class="px-3 py-2 rounded-lg border transition ${state.commute === 'daily' ? 'bg-slate-900 dark:bg-white text-white dark:text-slate-950 border-slate-900 dark:border-white' : 'bg-slate-50 dark:bg-slate-900 border-slate-200 dark:border-slate-700'}">
+                      ${esc(t(COPY.dailyOpt))}
+                    </button>
+                    <button data-commute="wfh" class="px-3 py-2 rounded-lg border transition ${state.commute === 'wfh' ? 'bg-slate-900 dark:bg-white text-white dark:text-slate-950 border-slate-900 dark:border-white' : 'bg-slate-50 dark:bg-slate-900 border-slate-200 dark:border-slate-700'}">
+                      ${esc(t(COPY.wfhOpt))}
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-2 su-card rounded-2xl p-6 space-y-4 border-t-4 border-t-slate-900 dark:border-t-amber-500 flex flex-col justify-between">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-mono text-[10px] font-extrabold text-slate-500 dark:text-slate-400">${esc(t(COPY.outBadge))}</span>
+                  <span id="res-badge"></span>
+                </div>
+
+                <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-1">
+                  <div class="text-[11px] font-mono font-bold text-slate-500 dark:text-slate-400">${esc(t(COPY.outNetYr))}</div>
+                  <div id="res-net" class="text-3xl sm:text-4xl font-black font-mono"></div>
+                  <div class="text-xs font-mono font-bold text-slate-600 dark:text-slate-300 pt-1">
+                    ${esc(t(COPY.outNet4Yr))}: <span id="res-net4" class="text-slate-950 dark:text-white"></span>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 gap-2.5 text-xs sm:text-sm">
+                  <div class="p-3 rounded-xl bg-rose-50/70 dark:bg-rose-950/25 border border-rose-200 dark:border-rose-900/60 flex justify-between items-center gap-2">
+                    <span class="text-slate-700 dark:text-slate-300 font-semibold">${esc(t(COPY.outInflow))}</span>
+                    <span id="res-inflow" class="font-mono font-black text-rose-700 dark:text-rose-300"></span>
+                  </div>
+                  <div class="p-3 rounded-xl bg-emerald-50/70 dark:bg-emerald-950/25 border border-emerald-200 dark:border-emerald-900/60 space-y-1">
+                    <div class="flex justify-between items-center gap-2">
+                      <span class="text-slate-700 dark:text-slate-300 font-semibold">${esc(t(COPY.outOutflow))}</span>
+                      <span id="res-outflow" class="font-mono font-black text-emerald-700 dark:text-emerald-300"></span>
+                    </div>
+                    <div id="res-sub" class="text-[11px] font-mono text-slate-500 dark:text-slate-400"></div>
+                  </div>
+                </div>
+
+                <p class="text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed">${esc(t(COPY.outBreakdown))}</p>
+              </div>
+
+              <div class="p-3.5 rounded-xl bg-amber-50 dark:bg-amber-950/35 border border-amber-200 dark:border-amber-800/70 text-xs text-slate-800 dark:text-slate-200 leading-relaxed">
+                ${esc(t(COPY.outNote))}
+              </div>
+            </div>
+          </section>
+
+          <section class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-indigo-600 dark:border-t-indigo-400 space-y-5">
+            <div class="space-y-2">
+              <span class="inline-block px-2.5 py-1 rounded-md bg-indigo-600 text-white font-mono text-[11px] font-extrabold">${esc(t(COPY.uBadge))}</span>
+              <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">${esc(t(COPY.uTitle))}</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+              ${COPY.uCols.map(c => `
+                <article class="p-4 sm:p-5 rounded-2xl border ${c.cls} space-y-2.5">
+                  <span class="inline-block px-2 py-0.5 rounded bg-slate-900 dark:bg-slate-800 text-amber-400 font-mono text-[10px] font-extrabold">${esc(c.stat)}</span>
+                  <h3 class="text-sm sm:text-base font-black text-slate-950 dark:text-white">${esc(t(c.title))}</h3>
+                  <p class="text-[11px] font-mono text-slate-600 dark:text-slate-400">${esc(t(c.facts))}</p>
+                  <p class="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">${esc(t(c.critic))}</p>
+                  <p class="text-xs text-slate-600 dark:text-slate-400 border-t border-slate-300/70 dark:border-slate-700 pt-2 leading-relaxed">${esc(t(c.defender))}</p>
+                </article>
+              `).join('')}
+            </div>
+          </section>
+
+          <section class="su-card rounded-2xl p-6 space-y-4">
+            <span class="inline-block px-2.5 py-1 rounded-md bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-950 font-mono text-[11px] font-extrabold">${esc(t(COPY.macroBadge))}</span>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              ${COPY.macroCards.map(m => `
+                <a href="${esc(m.href)}" class="p-4 rounded-xl bg-slate-50 hover:bg-slate-100 dark:bg-slate-900 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-800 no-underline transition space-y-1">
+                  <div class="text-lg font-black font-mono text-rose-700 dark:text-rose-400">${esc(m.stat)}</div>
+                  <div class="text-xs text-slate-700 dark:text-slate-300 leading-snug">${esc(t(m.label))}</div>
+                </a>
+              `).join('')}
+            </div>
+          </section>
+
+          <section class="su-card rounded-2xl p-5 flex flex-wrap items-center justify-between gap-3">
+            <div class="text-sm font-bold text-slate-800 dark:text-slate-200">
+              ${state.lang === 'zh' ? '继续阅读相关审计专页：' : 'Explore Connected Save USA Audits:'}
+            </div>
+            <div class="flex flex-wrap gap-2 font-mono text-xs font-bold">
+              <a href="./obama.html" class="px-3 py-2 rounded-lg bg-amber-500 hover:bg-amber-600 text-slate-950 transition">⚖️ obama.html →</a>
+              <a href="./city-on-a-hill.html" class="px-3 py-2 rounded-lg bg-sky-600 hover:bg-sky-700 text-white transition">🗽 city-on-a-hill.html →</a>
+              <a href="./fair-share-unconstitutional/" class="px-3 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 dark:bg-slate-100 dark:hover:bg-white text-white dark:text-slate-950 transition">
+                ${state.lang === 'zh' ? '$1.2 万亿+ 去向 →' : '$1.2T+ Transfers →'}
+              </a>
+            </div>
+          </section>
+        </main>
+
+        <footer class="border-t border-slate-200 dark:border-slate-800 py-6 text-center text-xs text-slate-500 dark:text-slate-400 px-4">
+          ${esc(t(COPY.footerNote))}
+        </footer>
+      `;
+
+      document.getElementById('btn-lang').onclick = () => setLang(state.lang === 'zh' ? 'en' : 'zh');
+      document.getElementById('btn-theme').onclick = () => { applyTheme(state.theme === 'dark' ? 'light' : 'dark'); render(); };
+      document.querySelectorAll('[data-preset]').forEach(btn => {
+        btn.onclick = () => applyPreset(btn.getAttribute('data-preset'));
+      });
+      document.querySelectorAll('[data-commute]').forEach(btn => {
+        btn.onclick = () => { state.commute = btn.getAttribute('data-commute'); state.preset = 'custom'; render(); };
+      });
+      document.getElementById('inp-income').oninput = e => { state.income = Number(e.target.value); state.preset = 'custom'; updateResults(); };
+      document.getElementById('inp-size').oninput = e => { state.size = Number(e.target.value); state.preset = 'custom'; updateResults(); };
+      document.getElementById('inp-kids').oninput = e => { state.kids = Number(e.target.value); state.preset = 'custom'; updateResults(); };
+      ['medicaid', 'snap', 'housing', 'eitc'].forEach(k => {
+        document.getElementById('chk-' + k).onchange = e => { state[k] = e.target.checked; state.preset = 'custom'; updateResults(); };
+      });
+
+      updateResults();
+    }
+
+    render();
+  </script>
+</body>
+</html>

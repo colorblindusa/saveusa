@@ -42,6 +42,16 @@ const STANDALONE_PAGES = [
     titleZh: '到底是谁把守法打工者逼进死局？两党夹杀与“山巅之城”危机审计',
     descEn: 'Non-partisan bilingual audit using the same yardstick for both parties: Obama-to-NYC zero-accountability rules shielding repeat predators alongside 2025–2026 federal restrictions squeezing legal immigrants (H-1B $100K fee, H-4 EAD, public charge, Proclamation 10043, vetting, denaturalization).',
     descZh: '不偏袒两党的独立双语审计：并排核查奥巴马至纽约“零问责纵容”与 2025–2026 年联邦收紧合法移民（$10 万 H-1B 费、H-4 工卡中断、公共负担、10043 扩大、社媒审查与撤销国籍）如何从相反方向一起夹杀守法打工者。'
+  },
+  {
+    id: 'price-of-a-vote',
+    path: 'price-of-a-vote.html',
+    url: `${SITE_URL}price-of-a-vote.html`,
+    updatedAt: '2026-12-20',
+    titleEn: '“How Much Did Your Vote Cost?” — Transfers, Taxes & 4-Year Ledger Calculator',
+    titleZh: '你的良心卖得怎么样？！—— 选票成本、转移支付与四年账单计算器',
+    descEn: 'Interactive bilingual civic & fiscal calculator comparing annualized public transfers, NYC-scale school budgets, taxes, hidden bill surcharges, and 4-year election-cycle net positions across NY-08, NY-10, NY-11, and donor-state households.',
+    descZh: '交互式双语选票账本计算器：对照 NY-08、NY-10、NY-11 与净贡献州家庭原型，实时测算福利与公校支出、税负及隐形账单平摊与四年任期净额。'
   }
 ];
 

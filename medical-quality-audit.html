@@ -86,6 +86,14 @@
         en: 'Even at a school under federal investigation, the vast majority of graduates are high-scoring, rigorously trained clinicians who passed the EXACT SAME national licensing exams (USMLE Steps 1, 2 CK, 3 or COMLEX), ACGME residency milestones, and specialty board exams. Rejecting a doctor because of race or diploma headline alone is both unfair and unscientific — it can actually steer you away from an extraordinary surgeon. Individual verification beats guessing every time.',
         zh: '即便在被联邦调查的医学院里，绝大多数毕业生依然是高分录取、通过严格筛选的优秀医生；而且全美每一位持牌医师都必须通过完全相同的 USMLE/COMLEX 国家执业考试、ACGME 住院医考核与专科认证。按肤色或单一校名标题直接“拉黑”医生既不公正也不科学，反而可能错过真正顶尖的专家。核查具体医生本人，永远比贴标签靠谱。'
       },
+      honestyTitle: {
+        en: 'Data-Integrity Warning: Why Public Figures Alone Can’t Measure This — Judge by Comparison',
+        zh: '数据可信度警示：严重道德滑坡与透明缺失下，公开数据无法单独衡量，只能靠横向对比判断'
+      },
+      honestyBody: {
+        en: 'Because institutional candor and grading standards have eroded, headline public numbers can no longer be taken at face value: (1) most schools omit annual race-disaggregated MCAT/GPA/admit tables (and Duke, UCSD produced incomplete responses to federal queries — “only 75 documents” at UCSD, zero explanation of score gaps at Duke); (2) blinded checkboxes can be bypassed via proxy essays (“Social Justice Advocacy”); (3) Step 1 went Pass/Fail (2022), <1/5 of MD schools keep tiered grades, and AAMC changed its 2025–26 race categories. Therefore, this audit NEVER relies on a single headline score — it judges only by relative comparison: across groups within the same school, pre- vs. post-SFFA time shifts, peers that kept transparent metrics, and independent individual-doctor databases.',
+        zh: '由于严重的机构道德滑坡与信息披露不透明，单看任何校方公开数字都已无法准确衡量真实标准：① 多数名校不在官网公开历年分族裔分数与录取率（杜克在 HHS 调查中未解释分差，UCSD 仅提交 75 份文件）；② 勾选框“盲审”后仍可能通过“社会正义倡导”等文书代理变量透出身份；③ Step 1 改为 P/F（2022）、不足 1/5 的 MD 校保留分级打分，AAMC 还在 2025–26 更改了统计口径。因此，本报告从不依赖单一绝对数字下结论，只通过“对比”做判断：同校内不同族群差距、SFFA 判决前后变化、保留硬指标的标杆校对照，以及独立于校方的个人执业数据库核查。'
+      },
       schoolsBadge: { en: 'OFFICIAL 2026 FEDERAL FINDINGS · 8 MEDICAL SCHOOLS', zh: '2026 官方联邦调查认定 · 8 所医学院名单' },
       schoolsTitle: {
         en: 'Medical Schools Cited by DOJ / HHS OCR Under Title VI & SFFA (May–Oct 2026)',
@@ -767,9 +775,15 @@
             </div>
             <h1 class="text-2xl sm:text-4xl font-black text-slate-950 dark:text-white leading-tight">${esc(t(COPY.heroTitle))}</h1>
             <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed max-w-4xl">${esc(t(COPY.heroSub))}</p>
-            <div class="p-4 sm:p-5 rounded-xl bg-teal-50/80 dark:bg-teal-950/35 border border-teal-200 dark:border-teal-800/70 space-y-1.5">
-              <div class="font-mono text-xs font-extrabold text-teal-900 dark:text-teal-300">🩺 ${esc(t(COPY.principleTitle))}</div>
-              <p class="text-xs sm:text-sm text-slate-800 dark:text-slate-200 leading-relaxed">${esc(t(COPY.principleBody))}</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+              <div class="p-4 sm:p-5 rounded-xl bg-teal-50/80 dark:bg-teal-950/35 border border-teal-200 dark:border-teal-800/70 space-y-1.5">
+                <div class="font-mono text-xs font-extrabold text-teal-900 dark:text-teal-300">🩺 ${esc(t(COPY.principleTitle))}</div>
+                <p class="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">${esc(t(COPY.principleBody))}</p>
+              </div>
+              <div class="p-4 sm:p-5 rounded-xl bg-amber-50/85 dark:bg-amber-950/35 border border-amber-300 dark:border-amber-800/80 space-y-1.5">
+                <div class="font-mono text-xs font-extrabold text-amber-900 dark:text-amber-300">⚠️ ${esc(t(COPY.honestyTitle))}</div>
+                <p class="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">${esc(t(COPY.honestyBody))}</p>
+              </div>
             </div>
             <nav aria-label="Section Navigation" class="flex flex-wrap gap-2 pt-1 font-mono text-[11px] font-extrabold">
               <a href="#federal-findings" class="px-3 py-1.5 rounded-lg bg-rose-100 dark:bg-rose-950/70 text-rose-900 dark:text-rose-300 hover:opacity-90 transition no-underline">

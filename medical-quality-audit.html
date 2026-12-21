@@ -775,6 +775,91 @@
             </div>
             <h1 class="text-2xl sm:text-4xl font-black text-slate-950 dark:text-white leading-tight">${esc(t(COPY.heroTitle))}</h1>
             <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed max-w-4xl">${esc(t(COPY.heroSub))}</p>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 pt-1">
+              <div class="rounded-2xl p-4 sm:p-5 bg-rose-50/85 dark:bg-rose-950/30 border border-rose-300 dark:border-rose-800/80 space-y-3">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="px-2 py-0.5 rounded bg-rose-600 text-white font-mono text-[10px] font-extrabold">
+                    ${state.lang === 'zh' ? '核心事实 1 · 制度铁证' : 'CORE STAKE 1 · DOCUMENTED RECORD'}
+                  </span>
+                  <span class="font-mono text-[10px] font-bold text-rose-800 dark:text-rose-300">
+                    ${state.lang === 'zh' ? '2026 联邦原件 (.gov)' : '2026 PRIMARY .GOV FILES'}
+                  </span>
+                </div>
+                <h2 class="text-sm sm:text-base font-black text-slate-950 dark:text-white leading-snug">
+                  ${state.lang === 'zh' ? '基于种族的差别对待，已不再是“猜测”，而是写进联邦认定信的硬数字' : 'Race-Based Differential Treatment Is Documented in Federal Enforcement Records'}
+                </h2>
+                <div class="grid grid-cols-2 gap-2.5">
+                  <div class="p-2.5 rounded-xl bg-white/90 dark:bg-slate-900/90 border border-rose-200 dark:border-rose-900/60">
+                    <div class="font-mono text-lg sm:text-xl font-black text-rose-700 dark:text-rose-400 leading-none">12.6× / 4.6×</div>
+                    <div class="text-[11px] text-slate-700 dark:text-slate-300 mt-1 leading-snug">
+                      ${state.lang === 'zh' ? 'UCSF 同分同家境赔率差（非裔/西语裔 vs 白人，DOJ 26-1092）' : 'UCSF equal-stats & SES odds vs. White (DOJ 26-1092)'}
+                    </div>
+                  </div>
+                  <div class="p-2.5 rounded-xl bg-white/90 dark:bg-slate-900/90 border border-rose-200 dark:border-rose-900/60">
+                    <div class="font-mono text-lg sm:text-xl font-black text-rose-700 dark:text-rose-400 leading-none">0</div>
+                    <div class="text-[11px] text-slate-700 dark:text-slate-300 mt-1 leading-snug">
+                      ${state.lang === 'zh' ? '俄亥俄州立“侧门”通道 2024–25 亚裔录取数（非裔为白人 4×）' : 'Asian admits via Ohio State “side door” (2024–25; Black 4× White)'}
+                    </div>
+                  </div>
+                  <div class="p-2.5 rounded-xl bg-white/90 dark:bg-slate-900/90 border border-rose-200 dark:border-rose-900/60">
+                    <div class="font-mono text-lg sm:text-xl font-black text-rose-700 dark:text-rose-400 leading-none">28 pp</div>
+                    <div class="text-[11px] text-slate-700 dark:text-slate-300 mt-1 leading-snug">
+                      ${state.lang === 'zh' ? 'UCLA 录取 MCAT 中位差（68% vs 96% 分位，DOJ 1439581）' : 'UCLA median MCAT gap (68th vs 96th %ile, DOJ 1439581)'}
+                    </div>
+                  </div>
+                  <div class="p-2.5 rounded-xl bg-white/90 dark:bg-slate-900/90 border border-rose-200 dark:border-rose-900/60">
+                    <div class="font-mono text-lg sm:text-xl font-black text-rose-700 dark:text-rose-400 leading-none">8 + 20</div>
+                    <div class="text-[11px] text-slate-700 dark:text-slate-300 mt-1 leading-snug">
+                      ${state.lang === 'zh' ? '半年内 8 份 Title VI 认定信 + 20 所新增联邦审查（DOJ/ED）' : '8 Title VI findings letters + 20 more active federal probes'}
+                    </div>
+                  </div>
+                </div>
+                <p class="text-[11px] font-mono text-slate-600 dark:text-slate-400 leading-snug">
+                  ${state.lang === 'zh'
+                    ? '注：上述为行政执法认定与指控（非法院终审），相关高校均否认违规；证据指向制度政策，而非个别医生。'
+                    : 'Note: Administrative enforcement findings/allegations (not final verdicts); schools deny wrongdoing. Evidence indicts institutional policies, not individual doctors.'}
+                </p>
+              </div>
+
+              <div class="rounded-2xl p-4 sm:p-5 bg-slate-900 dark:bg-slate-900/95 text-white border border-slate-700 dark:border-teal-800/70 flex flex-col justify-between gap-3">
+                <div class="space-y-3">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span class="px-2 py-0.5 rounded bg-teal-400 text-slate-950 font-mono text-[10px] font-extrabold">
+                      ${state.lang === 'zh' ? '核心事实 2 · 切身健康风险' : 'CORE STAKE 2 · DIRECT HEALTH IMPACT'}
+                    </span>
+                    <span class="font-mono text-[10px] font-bold text-teal-300">
+                      ${state.lang === 'zh' ? '从招生办 → 手术台' : 'ADMISSIONS DESK → OPERATING TABLE'}
+                    </span>
+                  </div>
+                  <h2 class="text-sm sm:text-base font-black text-white leading-snug">
+                    ${state.lang === 'zh' ? '为什么这不是“校园争议”，而是每个美国人看病时的直接风险？' : 'Why This Directly Hits Americans’ Health — Not Just College Admissions'}
+                  </h2>
+                  <ol class="space-y-2 text-xs text-slate-200 leading-snug">
+                    <li class="flex items-start gap-2">
+                      <span class="w-5 h-5 rounded-full bg-rose-500 text-white font-mono text-[10px] font-extrabold flex items-center justify-center shrink-0 mt-0.5">1</span>
+                      <span><strong class="text-white">${state.lang === 'zh' ? '入口标准倾斜：' : 'Skewed Entry Gate:'}</strong> ${state.lang === 'zh' ? 'OSU 初筛硬指标仅占 22.2%，多所名校现 11–28 个百分位差。' : 'Metrics hold just 22.2% weight in OSU’s screener; 11–28 pp gaps appear in cited files.'}</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <span class="w-5 h-5 rounded-full bg-amber-500 text-slate-950 font-mono text-[10px] font-extrabold flex items-center justify-center shrink-0 mt-0.5">2</span>
+                      <span><strong class="text-white">${state.lang === 'zh' ? '客观阀门被拆：' : 'Filters Removed:'}</strong> ${state.lang === 'zh' ? 'USMLE Step 1 于 2022 改 P/F；不足 1/5 的 MD 校保留分级打分。' : 'USMLE Step 1 went Pass/Fail (2022); fewer than 1/5 of MD schools keep tiered grades.'}</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <span class="w-5 h-5 rounded-full bg-sky-400 text-slate-950 font-mono text-[10px] font-extrabold flex items-center justify-center shrink-0 mt-0.5">3</span>
+                      <span><strong class="text-white">${state.lang === 'zh' ? '核心辩护未复现：' : 'Key Claim Failed Replication:'}</strong> ${state.lang === 'zh' ? 'PNAS（2024）控制极低出生体重（<1,500 g）后，“同肤色存活优势”趋近于零。' : 'PNAS (2024) controlling for <1,500 g birth weight erased the claimed concordance edge.'}</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <span class="w-5 h-5 rounded-full bg-emerald-400 text-slate-950 font-mono text-[10px] font-extrabold flex items-center justify-center shrink-0 mt-0.5">4</span>
+                      <span><strong class="text-white">${state.lang === 'zh' ? '患者身处信息黑箱：' : 'Patients Face a Blind Spot:'}</strong> ${state.lang === 'zh' ? '名额零和，患者却查不到医生考试分数或校内成绩——主动核验个人是唯一防线。' : 'Seats are zero-sum, yet patients never see exam scores — individual vetting is your defense.'}</span>
+                    </li>
+                  </ol>
+                </div>
+                <a href="#patient-checklist" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl bg-teal-400 hover:bg-teal-300 text-slate-950 font-mono text-xs font-extrabold transition no-underline">
+                  ${state.lang === 'zh' ? '🩺 立即核查我的医生（6 步免费官方工具）↓' : '🩺 Vet Any Doctor Now (6 Free Official Checks) ↓'}
+                </a>
+              </div>
+            </div>
+
             <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
               <div class="p-4 sm:p-5 rounded-xl bg-teal-50/80 dark:bg-teal-950/35 border border-teal-200 dark:border-teal-800/70 space-y-1.5">
                 <div class="font-mono text-xs font-extrabold text-teal-900 dark:text-teal-300">🩺 ${esc(t(COPY.principleTitle))}</div>
@@ -871,6 +956,11 @@
                 ${state.lang === 'zh'
                   ? '以下全部评分规则、分数段与内部引语均直接摘自 2026 年 DOJ / HHS OCR 官方认定信及联邦诉状；属行政执法指控与诉讼主张，并非法院终审判决，各校均主张其流程合法。'
                   : 'Every rubric, cutoff band, and internal quote below comes directly from 2026 DOJ/HHS OCR Letters of Findings or federal court filings — administrative allegations, NOT final court verdicts. Named schools assert lawful holistic review.'}
+              </p>
+              <p class="text-xs font-mono font-bold text-rose-800 dark:text-rose-300">
+                ${state.lang === 'zh'
+                  ? '→ 患者视角：医学院与住院医名额是严格的零和博弈。当硬指标权重被压缩到 22%，且“侧门”绕过评分与面试时，承担信息不对称风险的是走进急诊室和手术室的普通人。'
+                  : '→ Patient stakes: Medical-school and residency seats are strictly zero-sum. When academic weight shrinks to 22% or a “side door” skips screening, ordinary patients absorb the blind-spot risk.'}
               </p>
             </div>
 
@@ -1022,6 +1112,11 @@
                 ${state.lang === 'zh'
                   ? '关键洞察：光看“全校平均 MCAT”还不够——耶鲁（整体 522）与杜克（~520）整体均分很高，但在官方认定信内部仍出现显著族群分位差。真正的择优透明度必须同时看：① 入学硬门槛；② 盲审隔离；③ 分级打分（非全 P/F）；④ AOA 荣誉社；⑤ 公开住院医去向。'
                   : 'Critical nuance: a high overall median MCAT alone does NOT prove uniform standards (Yale ~522 and Duke ~520 both posted high overall medians alongside subgroup gaps in federal letters). True institutional rigor shows up across 5 signals: numeric standards, blinded review, tiered grading, active AOA honors, and transparent match/Step 2 CK outcomes.'}
+              </p>
+              <p class="text-xs font-mono font-bold text-teal-800 dark:text-teal-300">
+                ${state.lang === 'zh'
+                  ? '→ 患者视角：机构越敢保留分级打分、AOA 荣誉与透明去向，外部就越容易通过对比识别真正凭实力脱颖而出的医生，而非依赖黑箱背书。'
+                  : '→ Patient stakes: The more a school keeps tiered grades, AOA honors, and transparent match disclosures, the easier it is to identify merit by comparison rather than blind trust.'}
               </p>
             </div>
 
@@ -1175,8 +1270,15 @@
           </section>
 
           <section class="su-card rounded-2xl p-5 flex flex-wrap items-center justify-between gap-3">
-            <div class="text-sm font-bold text-slate-800 dark:text-slate-200">
-              ${state.lang === 'zh' ? '继续阅读相关专页与深度报告：' : 'Explore Connected Audits & Reports:'}
+            <div class="space-y-0.5 max-w-md">
+              <div class="text-sm font-bold text-slate-800 dark:text-slate-200">
+                ${state.lang === 'zh' ? '继续阅读相关专页与深度报告：' : 'Explore Connected Audits & Reports:'}
+              </div>
+              <div class="text-[11px] font-mono text-slate-500 dark:text-slate-400 leading-snug">
+                ${state.lang === 'zh'
+                  ? '本页是整条“问责缺失与标准侵蚀”证据链在医疗健康端的延伸（与 obama.html 宪政审计及医保账单报告互为印证）。'
+                  : 'Healthcare link in the broader accountability-erosion chain alongside obama.html & the healthcare cost X-ray.'}
+              </div>
             </div>
             <div class="flex flex-wrap gap-2 font-mono text-xs font-bold">
               <a href="./obama.html" class="px-3 py-2 rounded-lg bg-amber-500 hover:bg-amber-600 text-slate-950 transition">

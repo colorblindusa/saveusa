@@ -406,13 +406,21 @@ function buildHubHtml(registry, reportsData) {
       },
       {
         '@type': 'ItemList',
-        name: 'Save USA Interactive Policy & Causal Analysis Reports',
-        itemListElement: reportsData.map((r, i) => ({
-          '@type': 'ListItem',
-          position: i + 1,
-          name: r.titleEn,
-          url: r.url
-        }))
+        name: 'Save USA Interactive Policy Reports, Standalone Audits & Calculators',
+        itemListElement: [
+          ...STANDALONE_PAGES.map((p, i) => ({
+            '@type': 'ListItem',
+            position: i + 1,
+            name: p.titleEn,
+            url: p.url
+          })),
+          ...reportsData.map((r, i) => ({
+            '@type': 'ListItem',
+            position: STANDALONE_PAGES.length + i + 1,
+            name: r.titleEn,
+            url: r.url
+          }))
+        ]
       }
     ]
   };

@@ -3,11 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230f172a'/><text x='50' y='67' text-anchor='middle' fill='white' font-family='monospace' font-size='48' font-weight='900'>US</text></svg>" />
   <title>Save USA · How Much Did Your Vote Cost? | 你的良心卖得怎么样？！计算器</title>
   <meta name="description" content="Interactive bilingual civic & fiscal calculator comparing annualized public transfers, school budgets, taxes, hidden bill surcharges, and 4-year election-cycle trade-offs across Brooklyn’s U-shaped coalition and donor-state households." />
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
-  <meta name="license" content="https://creativecommons.org/licenses/by/4.0/" />
+  <meta name="license" content="CC-BY-4.0" />
   <link rel="canonical" href="https://colorblindusa.github.io/saveusa/price-of-a-vote.html" />
+  <link rel="license" href="https://creativecommons.org/licenses/by/4.0/" />
   <meta property="og:title" content="How Much Did Your Vote Cost? — Transfers, Taxes & Accountability Calculator | Save USA" />
   <meta property="og:description" content="Interactive bilingual calculator modeling annualized public transfers, NYC-scale school budgets, taxes, and hidden bill surcharges across NY-08, NY-10, NY-11, and donor states." />
   <meta property="og:type" content="article" />
@@ -26,11 +28,24 @@
   </script>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    tailwind.config = { darkMode: 'class' };
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Noto Sans SC', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace']
+          }
+        }
+      }
+    };
   </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./src/styles/base.css" />
 </head>
-<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 min-h-screen">
+<body class="min-h-screen flex flex-col antialiased text-slate-900 dark:text-slate-100 selection:bg-rose-200 dark:selection:bg-rose-900">
   <div id="app" class="min-h-screen flex flex-col"></div>
 
   <script>
@@ -527,20 +542,36 @@
 
           <section class="su-card rounded-2xl p-5 flex flex-wrap items-center justify-between gap-3">
             <div class="text-sm font-bold text-slate-800 dark:text-slate-200">
-              ${state.lang === 'zh' ? '继续阅读相关审计专页：' : 'Explore Connected Save USA Audits:'}
+              ${state.lang === 'zh' ? '继续阅读相关专页与深度报告：' : 'Explore Connected Audits & Reports:'}
             </div>
             <div class="flex flex-wrap gap-2 font-mono text-xs font-bold">
-              <a href="./obama.html" class="px-3 py-2 rounded-lg bg-amber-500 hover:bg-amber-600 text-slate-950 transition">⚖️ obama.html →</a>
-              <a href="./city-on-a-hill.html" class="px-3 py-2 rounded-lg bg-sky-600 hover:bg-sky-700 text-white transition">🗽 city-on-a-hill.html →</a>
-              <a href="./fair-share-unconstitutional/" class="px-3 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 dark:bg-slate-100 dark:hover:bg-white text-white dark:text-slate-950 transition">
-                ${state.lang === 'zh' ? '$1.2 万亿+ 去向 →' : '$1.2T+ Transfers →'}
+              <a href="./obama.html" class="px-3 py-2 rounded-lg bg-amber-500 hover:bg-amber-600 text-slate-950 transition">
+                ${state.lang === 'zh' ? '⚖️ 奥巴马宪政与双铁盘 →' : '⚖️ Obama & Brooklyn →'}
+              </a>
+              <a href="./city-on-a-hill.html" class="px-3 py-2 rounded-lg bg-sky-600 hover:bg-sky-700 text-white transition">
+                ${state.lang === 'zh' ? '🗽 两党夹杀与山巅之城 →' : '🗽 City on a Hill →'}
+              </a>
+              <a href="./hidden-zero-accountability-machine/" class="px-3 py-2 rounded-lg bg-slate-900 dark:bg-slate-800 hover:opacity-90 text-white transition">
+                ${state.lang === 'zh' ? '🚨 隐形零问责机器 →' : '🚨 Zero-Accountability →'}
+              </a>
+              <a href="./white-guilt-colorblind-constitution/" class="px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                ${state.lang === 'zh' ? '🏛️ 白人负罪感与色盲宪法 →' : '🏛️ White Guilt Audit →'}
+              </a>
+              <a href="./fair-share-unconstitutional/" class="px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                ${state.lang === 'zh' ? '⚖️ $1.2 万亿去向 →' : '⚖️ $1.2T+ Transfers →'}
+              </a>
+              <a href="./jackie-liang-funded-from-florida/" class="px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                ${state.lang === 'zh' ? '🚆 佛州供养纽约案 →' : '🚆 FL → NY Case →'}
               </a>
             </div>
           </section>
         </main>
 
-        <footer class="border-t border-slate-200 dark:border-slate-800 py-6 text-center text-xs text-slate-500 dark:text-slate-400 px-4">
-          ${esc(t(COPY.footerNote))}
+        <footer class="border-t border-slate-200 dark:border-slate-800 bg-white/70 dark:bg-slate-950/70 py-5">
+          <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600 dark:text-slate-400">
+            <span>${esc(t(COPY.footerNote))}</span>
+            <a href="./" class="font-mono font-bold hover:underline">${esc(t(COPY.backHub))}</a>
+          </div>
         </footer>
       `;
 

@@ -3,14 +3,26 @@
 A zero-build, data-driven bilingual (`EN / 中文`) static web app with Light/Dark theme switching, hosted on **GitHub Pages**:
 
 - **Live Hub:** https://colorblindusa.github.io/saveusa/
+
+### Standalone Audits & Interactive Calculator (3)
+
+- **Obama Era & Rhetoric Audit (2009–2026):** https://colorblindusa.github.io/saveusa/obama.html
+- **Who Squeezed the Law-Abiding Worker? Both Parties & the “City on a Hill”:** https://colorblindusa.github.io/saveusa/city-on-a-hill.html
+- **“How Much Did Your Vote Cost?” — 4-Year Ledger Calculator:** https://colorblindusa.github.io/saveusa/price-of-a-vote.html
+
+### Interactive Data Reports (12)
+
 - **Unified Social & Moral Causal Loop:** https://colorblindusa.github.io/saveusa/unified-social-moral-causal-loop/
 - **How You Funded the Murdering of Jackie Liang in NYC From Florida:** https://colorblindusa.github.io/saveusa/jackie-liang-funded-from-florida/
+- **The Hidden Zero-Accountability Machine:** https://colorblindusa.github.io/saveusa/hidden-zero-accountability-machine/
 - **NYC & LA Healthcare & ObamaCare Cost X-Ray:** https://colorblindusa.github.io/saveusa/nyc-la-healthcare-cost-xray/
 - **Auto, Home & Shop Insurance Cost X-Ray:** https://colorblindusa.github.io/saveusa/insurance-cost-xray/
 - **Power (Electric & Gas) & Water Bill X-Ray:** https://colorblindusa.github.io/saveusa/power-water-bill-xray/
 - **Commute & Transit Cost X-Ray (NJ Transit & MTA):** https://colorblindusa.github.io/saveusa/commute-njtransit-mta-xray/
 - **The Intergenerational Dependency Trap (Work Dignity & Zero Criticism):** https://colorblindusa.github.io/saveusa/intergenerational-dependency-trap/
+- **60 Years of Warnings Ignored (1965–2026):** https://colorblindusa.github.io/saveusa/sixty-year-dependency-history/
 - **The Ideological Shield (Political Correctness, Sowell & Constitution):** https://colorblindusa.github.io/saveusa/ideological-shield-disparities/
+- **White Guilt & the Erosion of Colorblind Law (1965–2026):** https://colorblindusa.github.io/saveusa/white-guilt-colorblind-constitution/
 - **Exposing Who Actually Profits ("Fair Share", 6 Beneficiaries & Iron Triangles):** https://colorblindusa.github.io/saveusa/fair-share-unconstitutional/
 
 ## Architecture (Code & Data Separated)
@@ -24,6 +36,7 @@ A zero-build, data-driven bilingual (`EN / 中文`) static web app with Light/Da
   - `src/core/` — Universal `{ en, zh }` i18n, Light/Dark theme tokens (`prefers-color-scheme` + `localStorage`), and data loader resolving `extends` and `sourceIds`.
   - `src/components/`, `src/visualizers/`, `src/calculators/` — Reusable UI components, SVG visualizers, and pure calculation models.
   - `src/app/` — Hub (`hub.js`) and Report (`report.js`) controllers.
+- **`scripts/sync-seo.mjs`** — Regenerates `index.html`, `<slug>/index.html`, `sitemap.xml`, `llms.txt`, and `llms-full.txt` from `data/` + `STANDALONE_PAGES`.
 - **`scripts/validate-data.mjs`** — Pre-deploy CI validator checking JSON schemas, `sourceIds` integrity, and 100% `EN / 中文` parity.
 
 ## Adding a New Report
@@ -35,6 +48,7 @@ A zero-build, data-driven bilingual (`EN / 中文`) static web app with Light/Da
    ```bash
    node scripts/sync-seo.mjs
    node scripts/validate-data.mjs
+   node scripts/sync-seo.mjs --check
    ```
 
 ## Open Access, Search, AI Training & Licensing

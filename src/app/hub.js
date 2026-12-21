@@ -86,9 +86,35 @@ export async function mountHub(rootEl) {
         <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed max-w-3xl">
           ${escapeHtml(t(registry.hero.sub, lang))}
         </p>
+        <nav aria-label="Quick Links" class="flex flex-wrap gap-2 pt-1 font-mono text-[11px] font-extrabold">
+          <a href="#standalone-audits" class="px-3 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-950 hover:opacity-90 transition no-underline">
+            ${lang === 'zh' ? '🧭 独立专页与计算器 (3) ↓' : '🧭 Standalone Audits & Calc (3) ↓'}
+          </a>
+          <a href="#reports" class="px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition no-underline">
+            ${lang === 'zh' ? `📊 交互式报告 (${registry.reports.length}) ↓` : `📊 Interactive Reports (${registry.reports.length}) ↓`}
+          </a>
+          <a href="${escapeHtml(new URL('obama.html', REPO_ROOT_URL).href)}" class="px-3 py-1.5 rounded-lg bg-amber-100 dark:bg-amber-950/70 text-amber-900 dark:text-amber-300 hover:opacity-90 transition no-underline">
+            ⚖️ obama.html
+          </a>
+          <a href="${escapeHtml(new URL('city-on-a-hill.html', REPO_ROOT_URL).href)}" class="px-3 py-1.5 rounded-lg bg-sky-100 dark:bg-sky-950/70 text-sky-900 dark:text-sky-300 hover:opacity-90 transition no-underline">
+            🗽 city-on-a-hill.html
+          </a>
+          <a href="${escapeHtml(new URL('price-of-a-vote.html', REPO_ROOT_URL).href)}" class="px-3 py-1.5 rounded-lg bg-rose-100 dark:bg-rose-950/70 text-rose-900 dark:text-rose-300 hover:opacity-90 transition no-underline">
+            🧮 price-of-a-vote.html
+          </a>
+        </nav>
       </section>
 
-      <section class="grid grid-cols-1 lg:grid-cols-3 gap-4" aria-label="Standalone Audits">
+      <section id="standalone-audits" class="space-y-3 scroll-mt-20" aria-label="Standalone Audits">
+        <div class="flex flex-wrap items-baseline justify-between gap-2 px-1">
+          <h3 class="text-sm sm:text-base font-black text-slate-950 dark:text-white tracking-tight">
+            ${lang === 'zh' ? '独立深度审计专页与交互计算器（3）' : 'Standalone Deep-Dive Audits & Calculator (3)'}
+          </h3>
+          <span class="font-mono text-[11px] font-bold text-slate-500 dark:text-slate-400">
+            ${lang === 'zh' ? '奥巴马时期 · 两党双向夹杀 · 四年选票账本' : 'Obama Era · Dual Squeeze · 4-Year Vote Ledger'}
+          </span>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
         <a href="${escapeHtml(new URL('obama.html', REPO_ROOT_URL).href)}" class="su-card su-card-hover rounded-2xl p-5 border-l-4 border-l-amber-500 flex flex-col justify-between gap-3 no-underline group">
           <div class="space-y-1.5">
             <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-100 dark:bg-amber-950/70 text-amber-900 dark:text-amber-300 font-mono text-[11px] font-extrabold">
@@ -99,7 +125,7 @@ export async function mountHub(rootEl) {
               ${lang === 'zh' ? '从“我为什么不去抢你”到宪政根基受损：布鲁克林双铁盘实证' : 'From “Why Wouldn’t I Rob You?” to Constitutional Erosion & Brooklyn U-Shape'}
             </h3>
             <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
-              ${lang === 'zh' ? '米歇尔·奥巴马原话、$1.2 万亿+ 账本、2009–2026 因果链、布鲁克林选票与 ACS 普查数据、Mosby / 砍警力 / Feeding Our Future 及梁杰财死局。' : 'Michelle Obama’s quote, $1.2T+/yr ledger, 2009–2026 causality chain, Brooklyn voting & ACS data, Mosby / Defund Police / Feeding Our Future, and Jacky Liang.'}
+              ${lang === 'zh' ? '米歇尔·奥巴马原话、$1.2 万亿+ 账本、2009–2026 因果链、布鲁克林选票与 ACS 普查数据、Mosby / 砍警力 / Feeding Our Future、2018 vs 2026 三案对照及梁杰财死局。' : 'Michelle Obama’s quote, $1.2T+/yr ledger, 2009–2026 causality chain, Brooklyn voting & ACS data, Mosby / Defund Police / Feeding Our Future, 2018 vs 2026 3-case matrix, and Jacky Liang.'}
             </p>
           </div>
           <span class="font-mono text-xs font-extrabold text-amber-700 dark:text-amber-400">
@@ -117,7 +143,7 @@ export async function mountHub(rootEl) {
               ${lang === 'zh' ? '到底是谁把守法打工者逼进死局？两党夹杀与“山巅之城”危机' : 'Who Squeezed the Law-Abiding Worker? Both Parties & the “City on a Hill”'}
             </h3>
             <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
-              ${lang === 'zh' ? '并排核查奥巴马→纽约零问责纵容惯犯，以及 2025–2026 年联邦收紧合法移民（$10 万 H-1B 费、H-4 工卡中断、公共负担、10043 扩大与全面审查）。' : 'Side-by-side: Obama-to-NYC zero accountability shielding predators vs. 2025–2026 federal rules squeezing legal immigrants ($100K H-1B fee, H-4 EAD, public charge, 10043, vetting).'}
+              ${lang === 'zh' ? '从梁杰财无路可选与 2018 美甲店 What-If 推演切入，并排核查奥巴马→纽约零问责纵容、2025–2026 年联邦收紧合法移民与国会失能伪善。' : 'Opens with Jacky Liang’s trap & 2018 nail-salon What-If, then compares Obama-to-NYC zero accountability vs. 2025–2026 federal legal-immigration curbs & Congressional paralysis.'}
             </p>
           </div>
           <span class="font-mono text-xs font-extrabold text-sky-700 dark:text-sky-400">
@@ -135,17 +161,28 @@ export async function mountHub(rootEl) {
               ${lang === 'zh' ? '你的良心卖得怎么样？！—— 选票成本与四年账单计算器' : '“How Much Did Your Vote Cost?” — 4-Year Ledger Calculator'}
             </h3>
             <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
-              ${lang === 'zh' ? '一键套用 NY-08 / NY-10 / NY-11 / 净贡献州原型，算清年度福利、公校预算、税负、隐形账单平摊与四年选举周期净额。' : 'Model NY-08, NY-10, NY-11, and donor-state households to compare annual transfers, school spending, taxes, hidden bill surcharges & 4-year net totals.'}
+              ${lang === 'zh' ? '一键套用 NY-08 / NY-10 / NY-11 / 净贡献州原型，算清福利、公校、税负与四年净额，并对照四笔算不进税单的代价与联邦党人文集法理警示。' : 'Model NY-08, NY-10, NY-11, and donor-state households, then compare four unpriced human costs & Federalist No. 10/51 legitimacy warnings.'}
             </p>
           </div>
           <span class="font-mono text-xs font-extrabold text-rose-700 dark:text-rose-400">
             ${lang === 'zh' ? '打开计算器 →' : 'Open Calculator →'}
           </span>
         </a>
+        </div>
       </section>
 
-      <section class="grid grid-cols-1 md:grid-cols-2 gap-6" aria-label="Interactive Reports">
-        ${cardsHtml}
+      <section id="reports" class="space-y-3 scroll-mt-20" aria-label="Interactive Reports">
+        <div class="flex flex-wrap items-baseline justify-between gap-2 px-1">
+          <h3 class="text-sm sm:text-base font-black text-slate-950 dark:text-white tracking-tight">
+            ${lang === 'zh' ? `全链路交互式数据报告（${registry.reports.length}）` : `Interactive Data Reports (${registry.reports.length})`}
+          </h3>
+          <span class="font-mono text-[11px] font-bold text-slate-500 dark:text-slate-400">
+            ${lang === 'zh' ? '工资单 → 司法 → 四大账单 → 60 年历史 → 终极受益人' : 'Paycheck → Justice → Bills → 60-Yr Arc → Beneficiaries'}
+          </span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          ${cardsHtml}
+        </div>
       </section>
     `;
     footerRoot.innerHTML = renderFooter(state);

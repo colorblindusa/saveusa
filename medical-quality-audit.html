@@ -59,6 +59,7 @@
       })(),
       theme: document.documentElement.classList.contains('dark') ? 'dark' : 'light',
       region: 'all',
+      historyTab: 'duke',
       checks: (function () {
         try { return JSON.parse(localStorage.getItem(VET_KEY) || '{}') || {}; } catch (e) { return {}; }
       })()
@@ -67,15 +68,15 @@
     const COPY = {
       brandSub: { en: 'MEDICAL MERIT & PATIENT GUIDE', zh: '医疗质量与患者选医审计' },
       backHub: { en: '← Save USA Hub', zh: '← 返回主页' },
-      badge: { en: 'SAVE USA · EVIDENCE-BASED MEDICAL AUDIT (2025–2026)', zh: 'SAVE USA · 医学院录取审计与实证选医指南（2025–2026）' },
+      badge: { en: 'SAVE USA · FORENSIC MEDICAL AUDIT (2011–2026)', zh: 'SAVE USA · 医学院录取深度取证与实证选医指南（2011–2026）' },
       heroPill: { en: 'INSTITUTIONAL DATA ≠ INDIVIDUAL STEREOTYPING', zh: '审计制度 ≠ 按肤色评判个人' },
       heroTitle: {
-        en: 'Medical School Admissions Findings (2026) — And How to Vet Any Doctor by Actual Merit',
-        zh: '医学院录取争议与 2026 联邦调查全名单：如何用客观证据挑到真正的好医生'
+        en: 'Medical School Recruitment Audit (2026): Scoring Rubrics, Historical Ratios & Metrics-Driven Benchmarks',
+        zh: '医学院录取深度拆解（2026）：评分公式、历年族群比例与硬指标名校对照'
       },
       heroSub: {
-        en: 'Patients deserve the most competent physician — judged by verified skill, licensing scores, training, and clinical outcomes, NEVER by race or ideology. Below are the 8 U.S. medical schools cited in official 2026 DOJ/HHS Title VI findings (with their responses), AAMC 2025–2026 national data, USMLE Step 1/2 licensing reality, peer-reviewed PNAS (2024) replication evidence, and 6 free official tools to verify any doctor before your appointment.',
-        zh: '患者理应得到最有能力的医生——衡量标准必须是可核查的专业能力、执业考试、住院医训练与临床结果，绝不是肤色或标签。本页汇总：① 2026 年遭美国司法部/HHS 认定涉嫌违反民权法第 VI 条的 8 所医学院全名单（及校方回应）；② AAMC 2025–2026 全国数据；③ USMLE Step 1/2 执业考试与认证改革真相；④ PNAS（2024）顶刊复现研究；⑤ 6 个免费官方核查工具，帮你用实证筛选任何一位具体医生。'
+        en: 'Patients deserve the most competent physician — judged by verified skill, licensing scores, training, and clinical outcomes, NEVER by race or ideology. This deep-dive documents: (1) how 8 cited schools actually measure & weight applicants inside DOJ/HHS files; (2) verified multi-year racial ratio & admit-rate records (2011–2026); (3) side-by-side benchmarks against metrics-driven MD & DO schools; and (4) 6 free official tools to vet any individual doctor.',
+        zh: '患者理应得到最有能力的医生——衡量标准必须是可核查的专业能力、执业考试、住院医训练与临床结果，绝不是肤色或标签。本深度报告拆解：① 被联邦点名的 8 所医学院究竟如何评分与设权重（含官方认定信原件数据）；② 2011–2026 历年族群比例与录取率变化（含 SFFA 判决前后）；③ 与真正硬指标驱动的 MD / DO 医学院横向对比；④ 6 个核查医生本人实力的免费官方工具。'
       },
       principleTitle: {
         en: 'Key Distinction: Why You Should Vet the Individual Doctor — Not Skip a School or Group',
@@ -412,6 +413,301 @@
       { group: { en: 'All Applicants / Matriculants', zh: '全美总计' }, rate: '42.9%', mcat: '506.3', gpa: '—', mat: { en: '512.1 MCAT / 3.81 GPA', zh: '512.1 MCAT / 3.81 GPA' } }
     ];
 
+    const RUBRIC_ROWS = [
+      {
+        school: 'Ohio State COM',
+        tag: { en: 'SCORING WEIGHTS + SIDE DOOR', zh: '三维权重 + 侧门通道' },
+        mechanism: {
+          en: '3-bucket screener rubric: Experiences (16 max, 44.4%) + Attributes (12 max, 33.3%) + Metrics (8 max, 22.2%) — total 36 pts. Academic metrics carry less than a quarter of the screener score. Separate “side door” bypasses both screener score and interview.',
+          zh: '三维初筛表：经历 16 分（44.4%）+ 个人特质 12 分（33.3%）+ 学术硬指标仅 8 分（22.2%），总分 36 分——成绩权重不足四分之一。另有跳过初筛评分与面试的“侧门”通道。'
+        },
+        effect: {
+          en: 'Screened & interviewed: Black ~2.8× Asian odds with equal credentials. Side door (2024–25): Black 4× White, 0 Asian admitted.',
+          zh: '正常筛查与面试：同等条件非裔录取率约为亚裔 2.8 倍；侧门（2024–25 合并）：非裔为白人 4 倍，亚裔 0 人录取。'
+        },
+        source: { label: 'DOJ PR 26-1243', url: 'https://www.justice.gov/opa/pr/justice-department-finds-ohio-state-medical-school-discriminates-based-race-admissions' }
+      },
+      {
+        school: 'UC San Diego SOM',
+        tag: { en: 'TIERED BANDS + BATCH CAPS', zh: '分档配额 + 批次限额' },
+        mechanism: {
+          en: 'Pre-SFFA written URM prong in California despite Prop 209. Post-SFFA cleaned into 3 bands: Group A (517 / 3.73), Group B (512 / 3.50), Group C (505 / 3.10) — each split by “hardship” into 6 subgroups. Batches of 30 capped guaranteed-interview ratings (8/30 A, 6/30 B, 3/30 C). Race remained visible in 2023–24 & 2024–25.',
+          zh: 'SFFA 前在已有加州 209 提案下仍设 URM 书面条款；SFFA 后改为三档分数线：A 档（517/3.73）、B 档（512/3.50）、C 档（505/3.10），每档再按“困境”拆成 6 个子组。每 30 人打包限额保送面试（A 档 8 人、B 档 6 人、C 档 3 人）；2023–24 与 2024–25 周期审核员仍可见种族栏。'
+        },
+        effect: {
+          en: 'June 2023 email proposed “purposely select some students from Group C” (~550 URM drop). 2025 admit rate: Black 5.14% vs White 1.96%. 2025 median MCAT gap: 17 %ile pts.',
+          zh: '2023.6 内部邮件提议“刻意从 C 档挑选学生”（因 ~550 名 URM 跌出中档）。2025 录取率：非裔 5.14% vs 白人 1.96%；2025 中位 MCAT 差距达 17 个百分位。'
+        },
+        source: { label: 'DOJ Findings PDF', url: 'https://www.justice.gov/crt/media/1453201/dl?inline' }
+      },
+      {
+        school: 'UC Davis SOM',
+        tag: { en: '8-FACTOR SES INDEX', zh: '8 因子社经替代分' },
+        mechanism: {
+          en: 'Created the “Davis Scale,” scoring 8 socioeconomic disadvantage variables (parental income, education, need-based aid, underserved area, etc.) to adjust GPA & MCAT weight. DOJ quoted Assoc. Dean calling it “class-based affirmative action” and “how we skirted the issue.”',
+          zh: '独创“Davis Scale”，按父母收入、学历、助学金、医疗匮乏地区等 8 项社会经济指标动态调整 GPA 与 MCAT 权重。司法部引述副院长原话称其为“阶级平权”“以此绕过禁令”。'
+        },
+        effect: {
+          en: 'URiM share surged 24% (2011) → 58% (2023); #3 most diverse med school behind HBCUs (2024). 93% of White & certain Asian admittees ≥ avg Black MCAT; up to 6× higher admit rates.',
+          zh: 'URiM 占比从 2011 年 24% 飙升至 2023 年 58%；2024 成全美第三多元化医学院（仅次于 HBCU）。93% 白人与部分亚裔录取者 MCAT ≥ 非裔均值，录取率最高差 6 倍。'
+        },
+        source: { label: 'DOJ PR 26-631', url: 'https://www.justice.gov/opa/pr/justice-department-finds-uc-davis-medical-school-discriminates-based-race-admissions' }
+      },
+      {
+        school: 'Duke SOM',
+        tag: { en: 'BLINDED BOX + ESSAY PROXY', zh: '盲审勾选 + 文书透出' },
+        mechanism: {
+          en: '3-stage funnel: floor 3.0 GPA / 500 MCAT / 4 LORs → 2 preliminary blinded screens + 3rd tiebreaker → virtual MMI → committee. Although race checkboxes were blinded post-SFFA, internal 2023–24 rubric explicitly rewarded “Social Justice Advocacy” & essays revealing racial hardship (DUHS-OCR00003776 & 00001585).',
+          zh: '三阶段漏斗：门槛 3.0 GPA / 500 MCAT / 4 封推荐信 → 2 名初筛官+第 3 人裁决 → 虚拟 MMI → 终审委。虽隐藏了种族勾选框，但 HHS 查获 2023–24 内部指南要求重点评估“社会正义倡导”与体现种族困境的文书（DUHS-OCR00003776 / 00001585）。'
+        },
+        effect: {
+          en: 'Nearly unchanged across 3 cycles: 2024–25 admit rate Black 10.0%, Hispanic 6.7% vs Asian 3.4%, White 3.3%. Mean MCAT gap: 87th vs 98th %ile (11 pp).',
+          zh: '连续 3 周期几乎零变化：2024–25 录取率非裔 10.0%、西语裔 6.7% vs 亚裔 3.4%、白人 3.3%；平均 MCAT 分位 87 vs 98（差 11 个百分位）。'
+        },
+        source: { label: 'HHS OCR Letter', url: 'https://www.hhs.gov/civil-rights/for-providers/compliance-enforcement/examples/limited-english-proficiency/hhs-ocr-duke-medical-school-admission-civil-rights-violation-letter/index.html' }
+      },
+      {
+        school: 'UCLA DGSOM',
+        tag: { en: 'NO HARD FLOOR + PRESSURE', zh: '无硬性下限 + 内部施压' },
+        mechanism: {
+          en: 'No published MCAT/GPA cutoff (“competitive over 3.0” per lawsuit 2:25-cv-04131). 2024–25 prompt invited disclosing marginalized-group identity. DOJ May 6, 2026 letter alleged leadership pressured committee members via mandatory lectures to advance racial balancing.',
+          zh: '无公开分数线（诉状 2:25-cv-04131 引述校方称“3.0 以上即有竞争力”）。2024–25 申请表邀请自报弱势群体身份。司法部认定信指控管理层通过强制讲座等手段施压评审委按种族平衡录取。'
+        },
+        effect: {
+          en: 'Median MCAT gap: Black & Hispanic 68th %ile vs Declined-to-Respond 96th %ile (28 pp, ~1 SD); Hispanic median GPA 0.26 lower than Asian.',
+          zh: '中位 MCAT 差距：非裔与西语裔 68% 分位 vs 拒绝填写者 96% 分位（差 28 个百分位，约 1 个标准差）；西语裔中位 GPA 比亚裔低 0.26。'
+        },
+        source: { label: 'DOJ Findings PDF', url: 'https://www.justice.gov/crt/media/1439581/dl' }
+      },
+      {
+        school: 'UCSF SOM',
+        tag: { en: 'CONTROLLING FOR SES & SCORES', zh: '同分同家境赔率差' },
+        mechanism: {
+          en: 'Accepts ~2.5% overall; <10% of secondary applicants receive interviews. DOJ alleges race factored into both interview advancement & final decisions, plus flagged San Joaquin Valley PRIME track.',
+          zh: '总录取率约 2.5%，不足 10% 的二审申请者获面试。司法部指控种族因素直接影响面试晋级与最终录取，并点名圣华金谷 PRIME 专项。'
+        },
+        effect: {
+          en: 'Holding MCAT, GPA & SES equal vs White (2023–25): Hispanic 4.6× odds, Black 12.6× odds. Raw 2025 admit rates: Black 6.96%, Hispanic 4.83% vs Asian 1.98%, White 1.70%.',
+          zh: '控制 MCAT、GPA 与社会经济条件相同后（相对白人）：西语裔赔率高 4.6 倍、非裔高 12.6 倍。2025 原始录取率：非裔 6.96%、西语裔 4.83% vs 亚裔 1.98%、白人 1.70%。'
+        },
+        source: { label: 'DOJ PR 26-1092', url: 'https://www.justice.gov/opa/pr/justice-department-finds-ucsf-medical-school-discriminates-based-race-admissions' }
+      },
+      {
+        school: 'Yale SOM',
+        tag: { en: 'AAMC WHEEL + NO SHIFT', zh: '评估轮盘 + 判决后无变' },
+        mechanism: {
+          en: 'Circulated holistic “wheel” diagram listing race & national origin, plus admissions presentation citing UC Davis’s SES workaround. DOJ noted Yale’s SFFA amicus brief argued no workable race-neutral alternative existed.',
+          zh: '向评审人员分发列有种族与国籍的“holistic 轮盘”图，并引用 UC Davis 社经替代方案演示。司法部援引耶鲁此前向最高法提交的法庭之友意见书称其本就认为“无可用替代方案”。'
+        },
+        effect: {
+          en: 'DOJ preliminary applicant-level review: Black applicant up to 29× interview odds vs equally strong Asian applicant. 2025 median: Black 3.88 / 518 (95th) vs White 3.97 / 524 (100th).',
+          zh: '司法部初步申请级模型称同等条件下非裔面试赔率最高达亚裔 29 倍。2025 中位值：非裔 3.88 / 518（95%）vs 白人 3.97 / 524（100%）。'
+        },
+        source: { label: 'DOJ Findings PDF', url: 'https://www.justice.gov/crt/media/1440601/dl' }
+      },
+      {
+        school: 'GWU SMHS',
+        tag: { en: 'ESSAYS → INTERVIEW SCORES', zh: '文书识别 → 面试加分' },
+        mechanism: {
+          en: 'Secondary essay questions structured to surface racial/ethnic identity, subsequently used in selecting who advances to interviews and scoring interview performance.',
+          zh: '二审文书题目设计被指用于识别申请人族裔背景，并被后续用于决定面试资格及面试评分。'
+        },
+        effect: {
+          en: 'Significantly higher interview odds and disproportionately higher interview scores for Black vs comparable Asian applicants; lower admitted MCATs (2024–25).',
+          zh: '2024–25 年非裔获得面试概率显著高于同等条件亚裔，面试评分不成比例偏高，且录取 MCAT 均值明显偏低。'
+        },
+        source: { label: 'DOJ PR (Aug 27)', url: 'https://www.justice.gov/opa/pr/justice-department-finds-george-washington-university-medical-school-discriminates-based' }
+      }
+    ];
+
+    const AAMC_HISTORY = [
+      { period: { en: 'Total MD Enrollment: 2019–20 → 2023–24 (Table B-3, Alone)', zh: '全美 MD 在校总数演变：2019–20 → 2023–24（表 B-3 单选）' }, note: 'AAMC Table B-3', rows: [
+        { g: { en: 'Asian', zh: '亚裔' }, a: '21,219', b: '24,414', diff: '+15.1%' },
+        { g: { en: 'Black / African American', zh: '非裔' }, a: '6,584', b: '8,329', diff: '+26.5%' },
+        { g: { en: 'Hispanic / Latino', zh: '西语裔' }, a: '5,728', b: '6,640', diff: '+15.9%' },
+        { g: { en: 'White', zh: '白人' }, a: '46,284', b: '42,934', diff: '−7.2%' }
+      ]},
+      { period: { en: 'Post-SFFA Immediate Shift: 2019–23 Mean → 2024 (PMC, N=291,764)', zh: 'SFFA 裁决次年剧变：2019–23 均值 → 2024（PMC 论文）' }, note: 'States w/o prior ban: −6.14 pp URiM vs +0.10 pp in banned states', rows: [
+        { g: { en: 'Asian (alone or combo)', zh: '亚裔（单选或组合）' }, a: '27.9%', b: '33.1%', diff: '+5.19 pp' },
+        { g: { en: 'White (alone or combo)', zh: '白人（单选或组合）' }, a: '55.4%', b: '53.4%', diff: '−1.94 pp' },
+        { g: { en: 'URiM (Black/Hisp/AIAN/NHPI)', zh: 'URiM 合计' }, a: '24.4%', b: '20.8%', diff: '−3.56 pp' },
+        { g: { en: 'Black matriculant count (2023→24)', zh: '非裔新生人数（2023→24）' }, a: '2,304', b: '2,036', diff: '−11.6%' }
+      ]}
+    ];
+
+    const HISTORY_TABS = {
+      duke: {
+        label: { en: 'Duke (3 Cycles, HHS)', zh: '杜克 (3 周期原件)' },
+        title: { en: 'Duke SOM Admittee Means: Pre-SFFA (2022–23) vs Post-SFFA (2023–25)', zh: '杜克医学院录取均值：SFFA 前（2022–23）vs SFFA 后（2023–25）' },
+        sub: {
+          en: 'Source: HHS OCR Sept 8, 2026 Violation Letter (verbatim tables, hhs.gov). Even after race checkboxes were blinded in July 2023, the 10–13 MCAT percentile gap stayed nearly constant.',
+          zh: '来源：HHS OCR 2026.9.8 官方认定信原表（hhs.gov）。即便 2023.7 盲审了种族勾选框，族群间 10–13 个 MCAT 百分位差在 3 个周期内几乎原封不动。'
+        },
+        headers: [
+          { en: 'Group', zh: '族群' },
+          { en: '2022–23 (Pre-SFFA)', zh: '2022–23（判决前）' },
+          { en: '2023–24 (Post #1)', zh: '2023–24（判决后第 1 年）' },
+          { en: '2024–25 (Post #2)', zh: '2024–25（判决后第 2 年）' },
+          { en: '2024–25 Admit Rate', zh: '2024–25 录取率' }
+        ],
+        rows: [
+          ['Asian', '3.93 / 521 (98th)', '3.92 / 522 (99th)', '3.94 / 521 (98th)', '3.4%'],
+          ['White', '3.90 / 520 (97th)', '3.89 / 520 (97th)', '3.90 / 520 (97th)', '3.3%'],
+          ['Hispanic / Latino', '3.81 / 517 (94th)', '3.82 / 516 (92nd)', '3.78 / 514 (89th)', '6.7%'],
+          ['Black / African Am.', '3.80 / 514 (88th)', '3.76 / 513 (86th)', '3.81 / 513 (87th)', '10.0%'],
+          ['Unknown', '3.84 / 520 (97th)', '3.98 / 520 (97th)', '3.91 / 522 (99th)', '—']
+        ]
+      },
+      ucsf: {
+        label: { en: 'UCSF (2023–25 Rates)', zh: 'UCSF (2023–25 录取率)' },
+        title: { en: 'UCSF SOM Raw Admit Rates Across 3 Entering Classes (2023–2025)', zh: 'UCSF 医学院连续 3 届原始录取率（2023–2025）' },
+        sub: {
+          en: 'Source: DOJ Findings Letter summarized by American Bazaar (Sept 23, 2026) & PR 26-1092. Black admit rate fell 11.43% → 6.96%, yet remained ~4.1× White and ~3.5× Asian in 2025.',
+          zh: '来源：DOJ 认定信汇总（2026.9.23）与 PR 26-1092。非裔录取率虽从 11.43% 降至 6.96%，但在 2025 年仍约为白人的 4.1 倍、亚裔的 3.5 倍。'
+        },
+        headers: [
+          { en: 'Group', zh: '族群' },
+          { en: '2023 Class', zh: '2023 届' },
+          { en: '2024 Class', zh: '2024 届' },
+          { en: '2025 Class', zh: '2025 届' },
+          { en: 'DOJ Equal-Stats Odds', zh: 'DOJ 同条件赔率比' }
+        ],
+        rows: [
+          ['Black / African Am.', '11.43%', '7.65%', '6.96%', '12.6× vs White'],
+          ['Hispanic / Latino', '6.69%', '5.86%', '4.83%', '4.6× vs White'],
+          ['Asian', '2.55%', '2.44%', '1.98%', 'Baseline ref.'],
+          ['White', '1.50%', '1.65%', '1.70%', '1.0× (Ref.)']
+        ]
+      },
+      ucsd: {
+        label: { en: 'UCSD (2023–25 Rates)', zh: 'UCSD (2023–25 录取率)' },
+        title: { en: 'UC San Diego SOM Admit Rates & 2025 Median MCATs (2023–2025)', zh: 'UCSD 医学院录取率与 2025 中位 MCAT（2023–2025）' },
+        sub: {
+          en: 'Source: DOJ Findings Letter PDF (1453201) & The College Investor (July 21, 2026). Note: 2025 median MCATs show a 17-percentile-point gap (79th vs 96th).',
+          zh: '来源：DOJ 认定信 PDF（1453201）及 2026.7.21 汇总。2025 年录取中位 MCAT 差距达 17 个百分位（79% vs 96%）。'
+        },
+        headers: [
+          { en: 'Group', zh: '族群' },
+          { en: '2023 Class', zh: '2023 届' },
+          { en: '2024 Class', zh: '2024 届' },
+          { en: '2025 Class', zh: '2025 届' },
+          { en: '2025 Median MCAT', zh: '2025 中位 MCAT' }
+        ],
+        rows: [
+          ['Black / African Am.', '6.18%', '5.25%', '5.14%', '510 (79th %ile)'],
+          ['Hispanic / Latino', '—*', '—*', '—*', '510 (79th %ile)'],
+          ['White', '2.45%', '2.10%', '1.96%', '516 (92nd %ile)'],
+          ['Asian', '—*', '—*', '—*', '519 (96th %ile)']
+        ]
+      },
+      davis: {
+        label: { en: 'UC Davis (2011→24)', zh: 'UC Davis (2011→24)' },
+        title: { en: 'UC Davis “Davis Scale” Trajectory & Other Cited Schools (Public Gaps)', zh: 'UC Davis“Davis Scale”13 年演变与其他未完整公开校说明' },
+        sub: {
+          en: 'Many schools do NOT publish year-by-year racial enrollment tables publicly. Below shows every verified historical anchor reported in official 2026 DOJ letters or court filings.',
+          zh: '多数医学院不在官网公开历年分族裔录取率。下表仅列出 2026 官方认定信与诉状中经核实的历史锚点，绝不臆测缺失年份：'
+        },
+        headers: [
+          { en: 'School', zh: '学校' },
+          { en: 'Historical Anchor', zh: '历史锚点' },
+          { en: 'Latest Finding (2024–25)', zh: '最新认定（2024–25）' },
+          { en: 'Ratio / Gap', zh: '倍率 / 差距' },
+          { en: 'Public Table Status', zh: '官网公开度' }
+        ],
+        rows: [
+          ['UC Davis', '24% URiM (2011)', '58% URiM (2023); #3 nationally (2024)', 'Up to 6× rate; 93% ≥ Black avg', 'Partial'],
+          ['UCLA DGSOM', 'Prop 209 (1996) active', '2023–25 B/H med: 68th %ile MCAT', '28 pp vs Declined; −0.26 GPA', 'In Litigation'],
+          ['Yale SOM', 'Unchanged pre vs post-SFFA', '2025 B: 3.88/518 vs W: 3.97/524', 'Up to 29× interview odds (prelim)', 'Not published'],
+          ['Ohio State', 'Class 2025 avg: 3.83 / 514', 'Side door 2024–25: 0 Asian', '2.8× B/A; 4× B/W side door', 'No race split']
+        ]
+      }
+    };
+
+    const SPREAD_BARS = [
+      { label: { en: 'UCLA DGSOM (DOJ 2023–25: B/H vs Declined)', zh: 'UCLA 医学院（非/西语裔 vs 拒填）' }, low: 68, high: 96, gap: '28 pp', color: 'bg-rose-500' },
+      { label: { en: 'UC San Diego (DOJ 2025: B/H vs Asian)', zh: 'UCSD 医学院（非/西语裔 vs 亚裔）' }, low: 79, high: 96, gap: '17 pp', color: 'bg-rose-500' },
+      { label: { en: 'Duke SOM (HHS 2024–25: Black vs Asian)', zh: '杜克医学院（非裔 vs 亚裔）' }, low: 87, high: 98, gap: '11 pp', color: 'bg-amber-500' },
+      { label: { en: 'Yale SOM (DOJ 2025: Black vs White)', zh: '耶鲁医学院（非裔 vs 白人）' }, low: 95, high: 100, gap: '5 pp', color: 'bg-amber-500' },
+      { label: { en: 'US MD National Mean (512.1 ≈ 84th %ile)', zh: '全美 MD 录取均值（512.1 ≈ 84%）' }, low: 83, high: 85, gap: 'Ref.', color: 'bg-indigo-500' },
+      { label: { en: 'USF Morsani (Class of 2030 Med: 521 ≈ 98th)', zh: 'USF Morsani 标杆（521 ≈ 98%）' }, low: 97, high: 99, gap: 'Top', color: 'bg-teal-500' },
+      { label: { en: 'NYU Grossman (Admit.org Med: 523 ≈ 99.6th)', zh: 'NYU Grossman 标杆（523 ≈ 99.6%）' }, low: 99, high: 100, gap: 'Top', color: 'bg-teal-500' }
+    ];
+
+    const BENCHMARK_ROWS = [
+      {
+        school: 'USF Health Morsani (FL, Public)',
+        mcat: '521 med',
+        gpa: '3.98 med',
+        grading: { en: 'Tiered / AOA (#1 DNH ’25–’26)', zh: '分级打分 / AOA（DNH #1）' },
+        policy: { en: 'Early Decision hard floor: 518 MCAT (126+/sec) & 3.8 GPA; no formal DEI office (DNH).', zh: '提前录取硬门槛：518（单项≥126）与 3.8 GPA；无正式 DEI 办公室（DNH）。' },
+        type: 'merit'
+      },
+      {
+        school: 'NYU Grossman (NY, Tuition-Free)',
+        mcat: '523 med*',
+        gpa: '3.97 med*',
+        grading: { en: 'No DEI office (#2 DNH ’25)', zh: '无 DEI 办公室（DNH ’25 #2）' },
+        policy: { en: 'Tuition-free since 2018 drew top national test-takers; highest MCAT nationally per DNH.', zh: '2018 免学费吸引全美最高分申请者；DNH 称其全国 MCAT 最高。' },
+        type: 'merit'
+      },
+      {
+        school: 'Vanderbilt Univ. (TN, Private)',
+        mcat: '522 med*',
+        gpa: '3.97 med*',
+        grading: { en: 'Tied #2 DNH ’26', zh: 'DNH ’26 并列 #2' },
+        policy: { en: 'High merit-threshold profile; cited in DNH 2026 top tier for standards & transparency.', zh: '高学术门槛；入选 2026 DNH 顶级透明度与标准梯队。' },
+        type: 'merit'
+      },
+      {
+        school: 'UPenn Perelman (PA, Private)',
+        mcat: '~522 tier',
+        gpa: '3.97 med*',
+        grading: { en: 'Tied #2 DNH ’26', zh: 'DNH ’26 并列 #2' },
+        policy: { en: 'Cited in both Do No Harm 2025 & 2026 top tiers; strong clinical & residency placement.', zh: '连续两年位列 DNH 前列，临床训练与住院医匹配表现强劲。' },
+        type: 'merit'
+      },
+      {
+        school: 'Albert Einstein COM (NY, Tuition-Free)',
+        mcat: '519 med',
+        gpa: '3.93 med',
+        grading: { en: 'Tied #2 DNH ’26 (P/F preclerk)', zh: 'DNH ’26 并列 #2（低年级 P/F）' },
+        policy: { en: 'Official 2025 entering class (mean 517.9 / 3.86); Gottesman full-tuition scholarship.', zh: '2025 官方新生均值 517.9 / 3.86；全员免学费吸引全国优秀生源。' },
+        type: 'merit'
+      },
+      {
+        school: 'UT Southwestern (TX, Public)',
+        mcat: '518 med',
+        gpa: '3.96 med',
+        grading: { en: 'TX TMDSAS (90% in-state)', zh: '得州 TMDSAS（90% 州内）' },
+        policy: { en: 'Class of 2030 avg 517 / 3.93; 5 of top 10 MD schools in DNH ’26 are FL or TX public.', zh: '2030 届均值 517 / 3.93；2026 DNH 前十中有 5 所为佛州/得州公立。' },
+        type: 'merit'
+      },
+      {
+        school: 'Johns Hopkins SOM (MD, Tuition-Free)',
+        mcat: '520 avg',
+        gpa: '3.94 avg',
+        grading: { en: 'Official class disclosure', zh: '官网高透明度披露' },
+        policy: { en: '2024 entering class (hopkinsmedicine.org): 5.62% admit, 19% URiM, 13% first-gen, 16% non-science.', zh: '官网披露 2024 届：录取率 5.62%、URiM 19%、一代大学生 13%、非理科 16%。' },
+        type: 'merit'
+      },
+      {
+        school: 'US DO Schools (AACOM Aggregate)',
+        mcat: '502.95 avg',
+        gpa: '3.62 avg',
+        grading: { en: '~80% tiered grading; 37% DEI', zh: '近 80% 分级打分；仅 37% 有 DEI' },
+        policy: { en: 'Lower entry scores than MD (512.1 / 3.81), yet 0% require PREview, ~4/5 keep tiered grades (vs <1/5 MD), 96% Step 2 CK pass rate.', zh: '虽入学均分低于 MD，但 0% 强制 PREview、近 4/5 保留分级打分（MD 不足 1/5）、Step 2 CK 首考通过率达 96%。' },
+        type: 'do'
+      },
+      {
+        school: 'Ref: Cited UC Davis (Class Avg)',
+        mcat: '509 avg†',
+        gpa: '3.58 avg†',
+        grading: { en: 'DOJ PR 26-631 / Bottom DNH', zh: 'DOJ PR 26-631 / DNH 末位' },
+        policy: { en: 'Lower published class average reflecting heavy Davis Scale weighting (serving underserved CA).', zh: '受 Davis Scale 社经加权影响，公开均分显著低于同级别顶尖公立校。' },
+        type: 'cited'
+      }
+    ];
+
     function t(obj) {
       if (!obj) return '';
       if (typeof obj === 'string') return obj;
@@ -475,9 +771,29 @@
               <div class="font-mono text-xs font-extrabold text-teal-900 dark:text-teal-300">🩺 ${esc(t(COPY.principleTitle))}</div>
               <p class="text-xs sm:text-sm text-slate-800 dark:text-slate-200 leading-relaxed">${esc(t(COPY.principleBody))}</p>
             </div>
+            <nav aria-label="Section Navigation" class="flex flex-wrap gap-2 pt-1 font-mono text-[11px] font-extrabold">
+              <a href="#federal-findings" class="px-3 py-1.5 rounded-lg bg-rose-100 dark:bg-rose-950/70 text-rose-900 dark:text-rose-300 hover:opacity-90 transition no-underline">
+                ${state.lang === 'zh' ? '1. 8 所被点名名单 ↓' : '1. 8 Cited Schools ↓'}
+              </a>
+              <a href="#rubrics" class="px-3 py-1.5 rounded-lg bg-amber-100 dark:bg-amber-950/70 text-amber-900 dark:text-amber-300 hover:opacity-90 transition no-underline">
+                ${state.lang === 'zh' ? '2. 评分公式与绕道机制 ↓' : '2. Scoring Rubrics ↓'}
+              </a>
+              <a href="#ratios" class="px-3 py-1.5 rounded-lg bg-purple-100 dark:bg-purple-950/70 text-purple-900 dark:text-purple-300 hover:opacity-90 transition no-underline">
+                ${state.lang === 'zh' ? '3. 历年族群比例档案 ↓' : '3. Historical Ratios ↓'}
+              </a>
+              <a href="#benchmarks" class="px-3 py-1.5 rounded-lg bg-teal-100 dark:bg-teal-950/70 text-teal-900 dark:text-teal-300 hover:opacity-90 transition no-underline">
+                ${state.lang === 'zh' ? '4. 硬指标名校对照 ↓' : '4. Merit Benchmarks ↓'}
+              </a>
+              <a href="#aamc" class="px-3 py-1.5 rounded-lg bg-indigo-100 dark:bg-indigo-950/70 text-indigo-900 dark:text-indigo-300 hover:opacity-90 transition no-underline">
+                ${state.lang === 'zh' ? '5. AAMC 全国基准 ↓' : '5. AAMC National ↓'}
+              </a>
+              <a href="#patient-checklist" class="px-3 py-1.5 rounded-lg bg-emerald-100 dark:bg-emerald-950/70 text-emerald-900 dark:text-emerald-300 hover:opacity-90 transition no-underline">
+                ${state.lang === 'zh' ? '6. 6 步选医工具 ↓' : '6. Vet Any Doctor ↓'}
+              </a>
+            </nav>
           </section>
 
-          <section class="space-y-5">
+          <section id="federal-findings" class="space-y-5 scroll-mt-20">
             <div class="flex flex-wrap items-end justify-between gap-4">
               <div class="space-y-1.5 max-w-3xl">
                 <span class="inline-block px-2.5 py-1 rounded-md bg-rose-600 text-white font-mono text-[11px] font-extrabold">${esc(t(COPY.schoolsBadge))}</span>
@@ -529,7 +845,226 @@
             </div>
           </section>
 
-          <section class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-indigo-600 dark:border-t-indigo-400 space-y-4">
+          <section id="rubrics" class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-amber-500 space-y-5 scroll-mt-20">
+            <div class="space-y-1.5 max-w-4xl">
+              <span class="inline-block px-2.5 py-1 rounded-md bg-amber-500 text-slate-950 font-mono text-[11px] font-extrabold">
+                ${state.lang === 'zh' ? '深度拆解 1 · 她们究竟如何打分？' : 'DEEP DIVE 1 · HOW THEY ACTUALLY MEASURE'}
+              </span>
+              <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">
+                ${state.lang === 'zh' ? '评分权重、分档配额与“绕道机制”取证清单（DOJ / HHS 原件）' : 'Inside the Admissions Rubrics, Weights & Post-SFFA Workarounds (DOJ / HHS Files)'}
+              </h2>
+              <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                ${state.lang === 'zh'
+                  ? '以下全部评分规则、分数段与内部引语均直接摘自 2026 年 DOJ / HHS OCR 官方认定信及联邦诉状；属行政执法指控与诉讼主张，并非法院终审判决，各校均主张其流程合法。'
+                  : 'Every rubric, cutoff band, and internal quote below comes directly from 2026 DOJ/HHS OCR Letters of Findings or federal court filings — administrative allegations, NOT final court verdicts. Named schools assert lawful holistic review.'}
+              </p>
+            </div>
+
+            <div class="p-4 sm:p-5 rounded-xl bg-amber-50/70 dark:bg-amber-950/25 border border-amber-200 dark:border-amber-800/70 space-y-2.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="font-mono text-[11px] font-extrabold text-amber-900 dark:text-amber-300">
+                  ${state.lang === 'zh' ? '案例解剖：俄亥俄州立大学医学院初筛 36 分权重构成（DOJ PR 26-1243）' : 'Exhibit A: Ohio State COM 36-Point Screener Weight Split (DOJ PR 26-1243)'}
+                </span>
+                <span class="font-mono text-[11px] font-bold text-slate-600 dark:text-slate-300">
+                  ${state.lang === 'zh' ? '学术硬指标仅占 22.2%（8 / 36）' : 'Academic Metrics = 22.2% (8 / 36 pts)'}
+                </span>
+              </div>
+              <div class="w-full h-7 rounded-lg overflow-hidden flex font-mono text-[10px] sm:text-[11px] font-extrabold text-white">
+                <div class="bg-slate-600 dark:bg-slate-500 flex items-center justify-center px-1 truncate" style="width: 44.44%" title="Experiences: 16 / 36">
+                  ${state.lang === 'zh' ? '经历 16分 (44%)' : 'Experiences 16 (44%)'}
+                </div>
+                <div class="bg-amber-600 dark:bg-amber-500 dark:text-slate-950 flex items-center justify-center px-1 truncate" style="width: 33.33%" title="Attributes: 12 / 36">
+                  ${state.lang === 'zh' ? '特质 12分 (33%)' : 'Attributes 12 (33%)'}
+                </div>
+                <div class="bg-teal-600 dark:bg-teal-500 flex items-center justify-center px-1 truncate" style="width: 22.23%" title="Metrics: 8 / 36">
+                  ${state.lang === 'zh' ? '硬指标 8 (22%)' : 'Metrics 8 (22%)'}
+                </div>
+              </div>
+              <p class="text-[11px] font-mono text-slate-600 dark:text-slate-400">
+                ${state.lang === 'zh'
+                  ? '外加一条“侧门”通道：跳过初筛评分与面试环节；DOJ 称 2024–25 合并通过侧门录取中，非裔赔率是白人的 4 倍，亚裔 0 人录取。'
+                  : 'Plus a separate “side door” bypassing BOTH screener score & interview: in 2024–25 combined, DOJ found Black applicants 4× White odds and 0 Asian admitted.'}
+              </p>
+            </div>
+
+            <div class="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-800">
+              <table class="w-full min-w-[760px] text-left text-xs sm:text-[13px] border-collapse">
+                <thead class="bg-slate-900 text-white font-mono text-[11px]">
+                  <tr>
+                    <th class="p-3 border-r border-slate-700 w-44">${state.lang === 'zh' ? '医学院 / 机制标签' : 'School / Tag'}</th>
+                    <th class="p-3 border-r border-slate-700">${state.lang === 'zh' ? '具体衡量方式与绕道设计（联邦文件摘录）' : 'Measured Mechanism & Alleged Workaround'}</th>
+                    <th class="p-3 border-r border-slate-700 w-64">${state.lang === 'zh' ? '官方报告的量化结果' : 'Reported Quantitative Impact'}</th>
+                    <th class="p-3 w-32">${state.lang === 'zh' ? '原件链接' : 'Primary File'}</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 dark:divide-slate-800">
+                  ${RUBRIC_ROWS.map((r, i) => `
+                    <tr class="${i % 2 === 0 ? 'bg-white dark:bg-slate-950' : 'bg-slate-50/70 dark:bg-slate-900/50'} align-top">
+                      <td class="p-3 border-r border-slate-200 dark:border-slate-800 space-y-1">
+                        <div class="font-black text-slate-950 dark:text-white">${esc(r.school)}</div>
+                        <span class="inline-block px-1.5 py-0.5 rounded bg-amber-100 dark:bg-amber-950/70 text-amber-900 dark:text-amber-300 font-mono text-[9px] font-extrabold">${esc(t(r.tag))}</span>
+                      </td>
+                      <td class="p-3 border-r border-slate-200 dark:border-slate-800 text-slate-800 dark:text-slate-200 leading-relaxed">${esc(t(r.mechanism))}</td>
+                      <td class="p-3 border-r border-slate-200 dark:border-slate-800 text-slate-800 dark:text-slate-200 font-medium leading-relaxed">${esc(t(r.effect))}</td>
+                      <td class="p-3">
+                        <a href="${esc(r.source.url)}" target="_blank" rel="noopener noreferrer" class="font-mono text-[11px] font-bold text-blue-700 dark:text-blue-300 hover:underline whitespace-nowrap">🔗 ${esc(r.source.label)}</a>
+                      </td>
+                    </tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="ratios" class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-purple-600 dark:border-t-purple-400 space-y-5 scroll-mt-20">
+            <div class="space-y-1.5 max-w-4xl">
+              <span class="inline-block px-2.5 py-1 rounded-md bg-purple-600 text-white font-mono text-[11px] font-extrabold">
+                ${state.lang === 'zh' ? '深度拆解 2 · 历年族群比例档案' : 'DEEP DIVE 2 · HISTORICAL RACIAL RATIO RECORDS'}
+              </span>
+              <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">
+                ${state.lang === 'zh' ? '从 2011 到 2026：SFFA 判决前后全国与涉事名校比例实录' : '2011–2026 Records: National Trends & Per-School Shifts Before & After SFFA'}
+              </h2>
+              <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                ${state.lang === 'zh'
+                  ? '左侧为全美 AAMC / PMC 纵向汇总；下方可切换查看杜克（3 周期原件）、UCSF、UCSD 与 UC Davis 经官方证实的分年度数字。'
+                  : 'Top tables show national longitudinal AAMC & peer-reviewed PMC shifts; interactive tabs below show exact verified year-by-year records for Duke, UCSF, UCSD, and UC Davis.'}
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+              ${AAMC_HISTORY.map(tbl => `
+                <div class="rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden bg-white dark:bg-slate-950">
+                  <div class="px-3.5 py-2.5 bg-slate-900 text-white flex flex-wrap items-center justify-between gap-2">
+                    <span class="font-mono text-[11px] font-extrabold">${esc(t(tbl.period))}</span>
+                    <span class="font-mono text-[10px] text-amber-300">${esc(tbl.note)}</span>
+                  </div>
+                  <table class="w-full text-left text-xs border-collapse">
+                    <tbody class="divide-y divide-slate-200 dark:divide-slate-800">
+                      ${tbl.rows.map(rw => `
+                        <tr>
+                          <td class="p-2.5 font-bold text-slate-900 dark:text-slate-100">${esc(t(rw.g))}</td>
+                          <td class="p-2.5 font-mono text-slate-600 dark:text-slate-400 text-right">${esc(rw.a)}</td>
+                          <td class="p-2.5 font-mono text-slate-950 dark:text-white font-bold text-right">→ ${esc(rw.b)}</td>
+                          <td class="p-2.5 font-mono font-extrabold text-right ${rw.diff.startsWith('+') ? 'text-teal-700 dark:text-teal-400' : 'text-rose-700 dark:text-rose-400'}">${esc(rw.diff)}</td>
+                        </tr>
+                      `).join('')}
+                    </tbody>
+                  </table>
+                </div>
+              `).join('')}
+            </div>
+
+            <div class="space-y-3 pt-1">
+              <div class="flex flex-wrap gap-1.5 font-mono text-xs font-bold">
+                ${Object.entries(HISTORY_TABS).map(([key, obj]) => `
+                  <button data-action="hist-tab" data-tab="${key}" class="px-3 py-1.5 rounded-lg border transition ${
+                    state.historyTab === key
+                      ? 'bg-purple-600 text-white border-purple-600'
+                      : 'bg-white dark:bg-slate-900 border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'
+                  }">${esc(t(obj.label))}</button>
+                `).join('')}
+              </div>
+
+              ${(() => {
+                const ht = HISTORY_TABS[state.historyTab] || HISTORY_TABS.duke;
+                return `
+                  <div class="p-4 sm:p-5 rounded-xl bg-purple-50/50 dark:bg-purple-950/20 border border-purple-200 dark:border-purple-900/60 space-y-3">
+                    <div>
+                      <h3 class="text-sm sm:text-base font-black text-slate-950 dark:text-white">${esc(t(ht.title))}</h3>
+                      <p class="text-xs text-slate-700 dark:text-slate-300 leading-relaxed mt-0.5">${esc(t(ht.sub))}</p>
+                    </div>
+                    <div class="overflow-x-auto rounded-lg border border-slate-200 dark:border-slate-800">
+                      <table class="w-full min-w-[660px] text-left text-xs sm:text-[13px] border-collapse bg-white dark:bg-slate-950">
+                        <thead class="bg-slate-900 text-white font-mono text-[11px]">
+                          <tr>
+                            ${ht.headers.map(h => `<th class="p-2.5 border-r border-slate-700 last:border-r-0">${esc(t(h))}</th>`).join('')}
+                          </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200 dark:divide-slate-800">
+                          ${ht.rows.map(cells => `
+                            <tr>
+                              ${cells.map((c, idx) => `<td class="p-2.5 border-r border-slate-200 dark:border-slate-800 last:border-r-0 ${idx === 0 ? 'font-bold text-slate-950 dark:text-white' : 'font-mono text-slate-700 dark:text-slate-300'}">${esc(c)}</td>`).join('')}
+                            </tr>
+                          `).join('')}
+                        </tbody>
+                      </table>
+                    </div>
+                    ${state.historyTab === 'ucsd' ? `<p class="text-[11px] font-mono text-slate-500 dark:text-slate-400">${state.lang === 'zh' ? '*DOJ 公开新闻稿仅逐年列出了非裔与白人录取率，未公开西语裔/亚裔的逐年原始录取率。' : '*DOJ’s public summary reported year-by-year raw admit rates specifically for Black vs. White applicants; Hispanic/Asian annual rates were not broken out in the summary.'}</p>` : ''}
+                  </div>
+                `;
+              })()}
+            </div>
+          </section>
+
+          <section id="benchmarks" class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-teal-600 dark:border-t-teal-400 space-y-5 scroll-mt-20">
+            <div class="space-y-1.5 max-w-4xl">
+              <span class="inline-block px-2.5 py-1 rounded-md bg-teal-600 text-white font-mono text-[11px] font-extrabold">
+                ${state.lang === 'zh' ? '深度拆解 3 · 硬指标标杆校对照' : 'DEEP DIVE 3 · BENCHMARKING METRICS-DRIVEN SCHOOLS'}
+              </span>
+              <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">
+                ${state.lang === 'zh' ? '真正看重硬指标的 MD / DO 医学院怎么选？附族群 MCAT 分位差距图' : 'Comparing Against Metrics-Driven MD & DO Schools (Plus Subgroup Percentile Spread)'}
+              </h2>
+              <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                ${state.lang === 'zh'
+                  ? '关键洞察：光看“全校平均 MCAT”还不够——耶鲁（整体 522）与杜克（~520）整体均分很高，但在官方认定信内部仍出现显著族群分位差。真正的择优透明度必须同时看：① 入学硬门槛；② 盲审隔离；③ 分级打分（非全 P/F）；④ AOA 荣誉社；⑤ 公开住院医去向。'
+                  : 'Critical nuance: a high overall median MCAT alone does NOT prove uniform standards (Yale ~522 and Duke ~520 both posted high overall medians alongside subgroup gaps in federal letters). True institutional rigor shows up across 5 signals: numeric standards, blinded review, tiered grading, active AOA honors, and transparent match/Step 2 CK outcomes.'}
+              </p>
+            </div>
+
+            <div class="p-4 sm:p-5 rounded-xl bg-slate-50 dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800 space-y-3">
+              <div class="font-mono text-[11px] font-extrabold text-slate-800 dark:text-slate-200">
+                ${state.lang === 'zh' ? 'MCAT 全国百分位区间对比（0–100）：被点名校组间跨度 vs 标杆校中位水平' : 'MCAT National Percentile Spread (0–100): Cited Subgroup Gaps vs. Benchmark Medians'}
+              </div>
+              <div class="space-y-2.5">
+                ${SPREAD_BARS.map(b => `
+                  <div class="space-y-1">
+                    <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono">
+                      <span class="font-bold text-slate-800 dark:text-slate-200">${esc(t(b.label))}</span>
+                      <span class="font-extrabold text-slate-600 dark:text-slate-300">${b.low}–${b.high}th %ile (${esc(b.gap)})</span>
+                    </div>
+                    <div class="relative h-3 w-full rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden">
+                      <div class="absolute top-0 bottom-0 rounded-full ${b.color}" style="left: ${b.low}%; width: ${Math.max(b.high - b.low, 2)}%;"></div>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+              <div class="flex justify-between font-mono text-[10px] text-slate-500 dark:text-slate-400 pt-1">
+                <span>0%</span><span>25%</span><span>50% (MCAT ~500.6)</span><span>75%</span><span>100%</span>
+              </div>
+            </div>
+
+            <div class="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-800">
+              <table class="w-full min-w-[740px] text-left text-xs sm:text-[13px] border-collapse">
+                <thead class="bg-slate-900 text-white font-mono text-[11px]">
+                  <tr>
+                    <th class="p-3 border-r border-slate-700">${state.lang === 'zh' ? '医学院 / 类型' : 'School / Type'}</th>
+                    <th class="p-3 border-r border-slate-700 w-28">MCAT</th>
+                    <th class="p-3 border-r border-slate-700 w-24">GPA</th>
+                    <th class="p-3 border-r border-slate-700 w-48">${state.lang === 'zh' ? '评分透明度 / 指标' : 'Grading / Index Status'}</th>
+                    <th class="p-3">${state.lang === 'zh' ? '核心制度特征与来源备注' : 'Key Admissions Signal & Source'}</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 dark:divide-slate-800">
+                  ${BENCHMARK_ROWS.map(r => `
+                    <tr class="${r.type === 'cited' ? 'bg-rose-50/70 dark:bg-rose-950/20' : r.type === 'do' ? 'bg-amber-50/60 dark:bg-amber-950/15' : 'bg-white dark:bg-slate-950'} align-top">
+                      <td class="p-3 font-black border-r border-slate-200 dark:border-slate-800 text-slate-950 dark:text-white">${esc(r.school)}</td>
+                      <td class="p-3 font-mono font-bold border-r border-slate-200 dark:border-slate-800 text-teal-800 dark:text-teal-300">${esc(r.mcat)}</td>
+                      <td class="p-3 font-mono font-bold border-r border-slate-200 dark:border-slate-800">${esc(r.gpa)}</td>
+                      <td class="p-3 font-mono text-[11px] font-bold border-r border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300">${esc(t(r.grading))}</td>
+                      <td class="p-3 text-slate-800 dark:text-slate-200 leading-relaxed">${esc(t(r.policy))}</td>
+                    </tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            </div>
+            <p class="text-[11px] font-mono text-slate-500 dark:text-slate-400 leading-relaxed">
+              ${state.lang === 'zh'
+                ? '来源说明：USF Morsani（Class of 2030，官网 2026.7）、Albert Einstein（2025 届官方指南）、UT Southwestern（Class of 2030 / 2026 MSAR）、Johns Hopkins（hopkinsmedicine.org 2024 届）。*标注数据来自 Admit.org 2026 公开汇总。†UC Davis 为 CollegeAdvisor 引述的历史均分参考。DNH = Do No Harm《医学院卓越指数》（倡导性榜单，权重：录取质量 60% / 无 DEI 25% / 分级打分与 AOA 透明度 15%）。'
+                : 'Sources: USF Morsani (Class of 2030, USF Health News July 2026), Albert Einstein (2025 entering class guide), UT Southwestern (Class of 2030 / 2026 MSAR), Johns Hopkins (hopkinsmedicine.org, 2024 entering class). *Admit.org 2026 public compilation. †UC Davis historical class average via CollegeAdvisor. DNH = Do No Harm Medical School Excellence Index (advocacy ranking: 60% admissions / 25% DEI / 15% grading & AOA transparency).'}
+            </p>
+          </section>
+
+          <section id="aamc" class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-indigo-600 dark:border-t-indigo-400 space-y-4 scroll-mt-20">
             <span class="inline-block px-2.5 py-1 rounded-md bg-indigo-600 text-white font-mono text-[11px] font-extrabold">${esc(t(COPY.aamcBadge))}</span>
             <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">${esc(t(COPY.aamcTitle))}</h2>
             <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed max-w-4xl">${esc(t(COPY.aamcSub))}</p>
@@ -672,6 +1207,9 @@
         setLang(state.lang === 'en' ? 'zh' : 'en');
       } else if (action === 'filter') {
         state.region = btn.dataset.region;
+        render();
+      } else if (action === 'hist-tab') {
+        state.historyTab = btn.dataset.tab;
         render();
       }
     });

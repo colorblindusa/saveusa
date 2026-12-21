@@ -182,7 +182,7 @@ export async function mountHub(rootEl) {
               ${lang === 'zh' ? '医学院录取与如何甄选合格医生：联邦认定函、数据与免费核验工具' : 'Medical School Admissions & Finding Qualified Doctors: 2026 Evidence'}
             </h3>
             <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
-              ${lang === 'zh' ? '8 所医学院 2026 年 DOJ / HHS OCR Title VI 认定函与校方回应、AAMC 2025–2026 数据、USMLE 执业门槛、PNAS 复现研究及 6 步医生核验清单。' : '8 schools’ 2026 DOJ/HHS OCR Title VI findings & denials, AAMC 2025–2026 data, USMLE Step 1/2 reality, PNAS replication, and a 6-step doctor-vetting checklist.'}
+              ${lang === 'zh' ? '8 所医学院 DOJ/HHS 评分权重与绕道机制（OSU 12/16/8、UCSD 分档、Davis Scale、杜克文书）、2011–2026 历年比例、硬指标标杆校对照及 6 步核验清单。' : 'Inside 8 schools’ DOJ/HHS scoring rubrics (OSU 12/16/8, UCSD batches, Davis Scale, Duke proxies), 2011–2026 ratio records, merit benchmarks & 6 vetting tools.'}
             </p>
           </div>
           <span class="font-mono text-xs font-extrabold text-teal-700 dark:text-teal-400">

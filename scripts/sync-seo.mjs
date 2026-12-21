@@ -58,10 +58,10 @@ const STANDALONE_PAGES = [
     path: 'medical-quality-audit.html',
     url: `${SITE_URL}medical-quality-audit.html`,
     updatedAt: '2026-12-21',
-    titleEn: 'Medical School Admissions & Finding Qualified Doctors — 2026 Evidence Audit',
-    titleZh: '医学院录取与如何甄选合格医生 —— 2026 年证据审计与实用工具',
-    descEn: 'Evidence-based bilingual audit covering 8 U.S. medical schools with official 2026 DOJ/HHS OCR Title VI findings alongside their responses, AAMC 2025–2026 national data, USMLE Step 1/2 licensing reality, LCME accreditation rollbacks, the 2024 PNAS replication study, and 6 free official tools to verify any individual doctor by merit.',
-    descZh: '基于公开证据的双语审计：汇总 2026 年 DOJ / HHS OCR 出具 Title VI 认定函的 8 所美国医学院及校方回应、AAMC 2025–2026 全国数据、USMLE Step 1/2 执业考试现实、LCME 认证调整、PNAS 2024 复现研究，以及 6 项核验任意医生个人实力的免费官方工具。'
+    titleEn: 'Medical School Recruitment Audit (2026): Scoring Rubrics, Historical Ratios & Metrics-Driven Benchmarks',
+    titleZh: '医学院录取深度拆解（2026）：评分公式、历年族群比例与硬指标名校对照',
+    descEn: 'Forensic bilingual audit documenting how 8 cited U.S. medical schools measure applicants inside 2026 DOJ/HHS OCR Title VI files (Ohio State 12/16/8 & side door, UCSD A/B/C batches, Davis Scale, Duke essay proxies), 2011–2026 historical racial ratio & admit-rate records, benchmarks vs. metrics-driven MD/DO schools (USF Morsani, NYU Grossman, Vanderbilt, UPenn, Einstein, UT Southwestern, Johns Hopkins), USMLE/LCME/PNAS context, and 6 free official doctor-vetting tools.',
+    descZh: '深度双语取证报告：拆解 2026 年 DOJ/HHS OCR 认定信中 8 所美国医学院的评分权重与绕道机制（OSU 12/16/8 与侧门、UCSD 分档限额、Davis Scale、杜克文书透出等）、2011–2026 历年族群比例与录取率变化、与硬指标名校（USF Morsani、NYU Grossman、范德堡、宾大、爱因斯坦、UT Southwestern、霍普金斯及 DO）横向对比，及 6 步医生核验工具。'
   }
 ];
 

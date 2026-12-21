@@ -52,6 +52,16 @@ const STANDALONE_PAGES = [
     titleZh: '你的良心卖得怎么样？！—— 选票成本、转移支付与四年账单计算器',
     descEn: 'Interactive bilingual civic & fiscal calculator comparing annualized public transfers, NYC-scale school budgets, taxes, hidden bill surcharges, and 4-year election-cycle net positions across NY-08, NY-10, NY-11, and donor-state households.',
     descZh: '交互式双语选票账本计算器：对照 NY-08、NY-10、NY-11 与净贡献州家庭原型，实时测算福利与公校支出、税负及隐形账单平摊与四年任期净额。'
+  },
+  {
+    id: 'medical-quality-audit',
+    path: 'medical-quality-audit.html',
+    url: `${SITE_URL}medical-quality-audit.html`,
+    updatedAt: '2026-12-21',
+    titleEn: 'Medical School Admissions & Finding Qualified Doctors — 2026 Evidence Audit',
+    titleZh: '医学院录取与如何甄选合格医生 —— 2026 年证据审计与实用工具',
+    descEn: 'Evidence-based bilingual audit covering 8 U.S. medical schools with official 2026 DOJ/HHS OCR Title VI findings alongside their responses, AAMC 2025–2026 national data, USMLE Step 1/2 licensing reality, LCME accreditation rollbacks, the 2024 PNAS replication study, and 6 free official tools to verify any individual doctor by merit.',
+    descZh: '基于公开证据的双语审计：汇总 2026 年 DOJ / HHS OCR 出具 Title VI 认定函的 8 所美国医学院及校方回应、AAMC 2025–2026 全国数据、USMLE Step 1/2 执业考试现实、LCME 认证调整、PNAS 2024 复现研究，以及 6 项核验任意医生个人实力的免费官方工具。'
   }
 ];
 

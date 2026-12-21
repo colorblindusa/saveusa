@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230f172a'/><text x='50' y='67' text-anchor='middle' fill='white' font-family='monospace' font-size='48' font-weight='900'>US</text></svg>" />
+  <title>Medical School Admissions Audit &amp; How to Vet Any Doctor by Merit | Save USA</title>
+  <meta name="description" content="Bilingual evidence-based audit of 2026 DOJ & HHS OCR Title VI findings across 8 U.S. medical schools, AAMC 2025–2026 data, USMLE Step 1/2 scoring changes, PNAS 2024 outcome replication, and 6 free official tools to vet any individual doctor by merit." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="license" content="CC-BY-4.0" />
+  <link rel="canonical" href="https://colorblindusa.github.io/saveusa/medical-quality-audit.html" />
+  <link rel="license" href="https://creativecommons.org/licenses/by/4.0/" />
+  <meta property="og:title" content="Medical School Admissions Audit &amp; How to Vet Any Doctor by Merit | Save USA" />
+  <meta property="og:description" content="2026 DOJ & HHS OCR findings on 8 U.S. medical schools, AAMC 2025–2026 data, USMLE Step 1/2 changes, PNAS 2024 replication, and free official patient doctor-vetting tools." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://colorblindusa.github.io/saveusa/medical-quality-audit.html" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('saveusa_theme');
+        if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark');
+        }
+        var l = localStorage.getItem('saveusa_lang');
+        if (l === 'zh') document.documentElement.lang = 'zh-CN';
+      } catch (e) {}
+    })();
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Noto Sans SC', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./src/styles/base.css" />
+</head>
+<body class="min-h-screen flex flex-col antialiased text-slate-900 dark:text-slate-100 selection:bg-teal-200 dark:selection:bg-teal-900">
+  <div id="app" class="min-h-screen flex flex-col"></div>
+
+  <script>
+    const LANG_KEY = 'saveusa_lang';
+    const THEME_KEY = 'saveusa_theme';
+    const VET_KEY = 'saveusa_doc_vet_checks';
+
+    const state = {
+      lang: (function () {
+        try { return localStorage.getItem(LANG_KEY) === 'zh' ? 'zh' : 'en'; } catch (e) { return 'en'; }
+      })(),
+      theme: document.documentElement.classList.contains('dark') ? 'dark' : 'light',
+      region: 'all',
+      checks: (function () {
+        try { return JSON.parse(localStorage.getItem(VET_KEY) || '{}') || {}; } catch (e) { return {}; }
+      })()
+    };
+
+    const COPY = {
+      brandSub: { en: 'MEDICAL MERIT & PATIENT GUIDE', zh: '医疗质量与患者选医审计' },
+      backHub: { en: '← Save USA Hub', zh: '← 返回主页' },
+      badge: { en: 'SAVE USA · EVIDENCE-BASED MEDICAL AUDIT (2025–2026)', zh: 'SAVE USA · 医学院录取审计与实证选医指南（2025–2026）' },
+      heroPill: { en: 'INSTITUTIONAL DATA ≠ INDIVIDUAL STEREOTYPING', zh: '审计制度 ≠ 按肤色评判个人' },
+      heroTitle: {
+        en: 'Medical School Admissions Findings (2026) — And How to Vet Any Doctor by Actual Merit',
+        zh: '医学院录取争议与 2026 联邦调查全名单：如何用客观证据挑到真正的好医生'
+      },
+      heroSub: {
+        en: 'Patients deserve the most competent physician — judged by verified skill, licensing scores, training, and clinical outcomes, NEVER by race or ideology. Below are the 8 U.S. medical schools cited in official 2026 DOJ/HHS Title VI findings (with their responses), AAMC 2025–2026 national data, USMLE Step 1/2 licensing reality, peer-reviewed PNAS (2024) replication evidence, and 6 free official tools to verify any doctor before your appointment.',
+        zh: '患者理应得到最有能力的医生——衡量标准必须是可核查的专业能力、执业考试、住院医训练与临床结果，绝不是肤色或标签。本页汇总：① 2026 年遭美国司法部/HHS 认定涉嫌违反民权法第 VI 条的 8 所医学院全名单（及校方回应）；② AAMC 2025–2026 全国数据；③ USMLE Step 1/2 执业考试与认证改革真相；④ PNAS（2024）顶刊复现研究；⑤ 6 个免费官方核查工具，帮你用实证筛选任何一位具体医生。'
+      },
+      principleTitle: {
+        en: 'Key Distinction: Why You Should Vet the Individual Doctor — Not Skip a School or Group',
+        zh: '核心原则：看具体医生的硬指标，而不是按肤色或校名“一刀切”'
+      },
+      principleBody: {
+        en: 'Even at a school under federal investigation, the vast majority of graduates are high-scoring, rigorously trained clinicians who passed the EXACT SAME national licensing exams (USMLE Steps 1, 2 CK, 3 or COMLEX), ACGME residency milestones, and specialty board exams. Rejecting a doctor because of race or diploma headline alone is both unfair and unscientific — it can actually steer you away from an extraordinary surgeon. Individual verification beats guessing every time.',
+        zh: '即便在被联邦调查的医学院里，绝大多数毕业生依然是高分录取、通过严格筛选的优秀医生；而且全美每一位持牌医师都必须通过完全相同的 USMLE/COMLEX 国家执业考试、ACGME 住院医考核与专科认证。按肤色或单一校名标题直接“拉黑”医生既不公正也不科学，反而可能错过真正顶尖的专家。核查具体医生本人，永远比贴标签靠谱。'
+      },
+      schoolsBadge: { en: 'OFFICIAL 2026 FEDERAL FINDINGS · 8 MEDICAL SCHOOLS', zh: '2026 官方联邦调查认定 · 8 所医学院名单' },
+      schoolsTitle: {
+        en: 'Medical Schools Cited by DOJ / HHS OCR Under Title VI & SFFA (May–Oct 2026)',
+        zh: '2026 年 5–10 月遭美国司法部 / HHS OCR 点名认定的 8 所医学院'
+      },
+      schoolsSub: {
+        en: 'Important legal note: Federal “Letters of Findings” are administrative enforcement determinations, NOT final court verdicts. Every school listed below disputes wrongdoing or states its admissions comply with federal law and individualized holistic review.',
+        zh: '重要法律边界说明：以下“调查认定书（Letter of Findings）”属于行政执法机构指控/认定，并非法院终审判决；下列所有学校均否认违法，或声明其录取流程合规且属于合法的“全面个体化评估”。'
+      },
+      filters: [
+        { id: 'all', en: 'All 8 Schools', zh: '全部 8 所' },
+        { id: 'ca', en: 'California UC System (4)', zh: '加州大学系统 (4)' },
+        { id: 'other', en: 'East & Midwest (4)', zh: '美东与中西部 (4)' }
+      ],
+      extraBadge: { en: 'ADDITIONAL 2026 PROBES & LAWSUITS', zh: '其他 2026 年联邦立案与诉讼' },
+      extraBody: {
+        en: '• U.S. Dept. of Education OCR (July 21, 2026): Opened Title VI investigations into 5 more medical schools — Geisel (Dartmouth), Brody (East Carolina Univ.), Saint Louis Univ., Western Univ. of Health Sciences, and William Carey Univ. COM.\n• DOJ Wider Sweep (June 4, 2026): Announced 15 additional active medical-school admissions probes (after UCLA & Yale).\n• Note on Harvard: In Nov 2026, a federal judge dismissed one DOJ records suit while broader Title VI scrutiny continues across higher education.',
+        zh: '• 美国教育部 OCR（2026.7.21）：另对 5 所医学院启动 Title VI 立案调查——达特茅斯 Geisel、东卡罗来纳 Brody、圣路易斯大学、Western 卫生科学大学、William Carey 骨科医学院。\n• 司法部扩大范围（2026.6.4）：在点名 UCLA 与耶鲁之后，宣布正对另外 15 所医学院展开录取调查。\n• 哈佛进展：2026 年 11 月联邦法官驳回一起司法部调档诉讼，但针对高校录取的整体 Title VI 审查仍在继续。'
+      },
+      aamcBadge: { en: 'NATIONAL DATA · AAMC FACTS 2025–2026', zh: '全国基准数据 · AAMC FACTS 2025–2026' },
+      aamcTitle: {
+        en: 'What National Applicant & Matriculant Numbers Actually Show',
+        zh: '全美医学院申请者与录取者数据究竟显示了什么？'
+      },
+      aamcSub: {
+        en: 'Total 2025–2026 applicants: 54,699 (mean MCAT 506.3). Total matriculants: 23,440 (mean MCAT 512.1, mean total GPA 3.81, median GPA 3.88). Note the distinction between APPLICANT averages (all who applied) and MATRICULANT averages (those who enrolled). Because AAMC added a MENA category and changed citizenship reporting in 2025–26, direct year-over-year comparisons with pre-2025 tables require caution.',
+        zh: '2025–2026 学年全美申请者 54,699 人（平均 MCAT 506.3），实际入学 23,440 人（平均 MCAT 512.1、平均总 GPA 3.81、中位 GPA 3.88）。请严格区分【申请者均值】与【录取者均值】。因 AAMC 在 2025–26 新增中东/北非（MENA）类别并调整国籍统计口径，不宜与 2025 年前表格做机械同比。'
+      },
+      aamcHeaders: [
+        { en: 'Group (AAMC “Alone”)', zh: '族群（AAMC 单选口径）' },
+        { en: '2025–26 Acceptance Rate', zh: '2025–26 录取率' },
+        { en: 'Applicant Mean MCAT', zh: '申请者平均 MCAT' },
+        { en: 'Applicant Mean GPA', zh: '申请者平均 GPA' },
+        { en: 'Verified Matriculant Note', zh: '已核实录取者均值参考' }
+      ],
+      aamcNote: {
+        en: '2021–22 → 2024–25 Matriculant Share (“Alone or in Combination”, pre-methodology-change): Asian 26.5% → 32.1% | White 51.5% → 50.9% | Hispanic 12.7% → 11.4% | Black 11.3% → 9.0%. Source: AAMC FACTS Tables A-12 & A-18 (summarized via Premed Catalyst, Sept 2026).',
+        zh: '2021–22 → 2024–25 入学占比演变（改口径前“单选或组合”）：亚裔 26.5% → 32.1%｜白人 51.5% → 50.9%｜西语裔 12.7% → 11.4%｜非裔 11.3% → 9.0%。来源：AAMC FACTS 表 A-12 / A-18（2026.9 汇总）。'
+      },
+      filterBadge: { en: 'THE QUALITY FILTERS · EXAMS, ACCREDITATION & RANKINGS', zh: '质量阀门真相 · 执业考试、认证松绑与第三方榜单' },
+      filterTitle: {
+        en: 'After Admission: What Still Enforces Competence — And What Weakened?',
+        zh: '入学之后：哪些硬指标依然在守住底线，哪些区分度被削弱了？'
+      },
+      filterCards: [
+        {
+          icon: '📉',
+          stat: 'JAN 26, 2022 · PASS/FAIL',
+          title: { en: 'USMLE Step 1 Went Pass/Fail — Pass Rates Dipped', zh: 'USMLE Step 1 改通过/不通过，首考通过率下滑' },
+          desc: {
+            en: 'Step 1 (passing floor: 196, hidden) no longer reports numeric scores. In 2025, first-attempt pass rates were 93% (US MD), 89% (US DO), and 75% (IMG) — meaning roughly 1 in 14 MD students missed on the first try. Critics warn hiding Step 1 removed a key objective differentiator; supporters say it reduced preclinical test-prep stress.',
+            zh: 'Step 1（及格线 196，不公开分数）于 2022.1.26 改为 P/F。2025 年首考通过率：美国 MD 93%、DO 89%、国际医学生 IMG 75%——约每 14 名 MD 就有 1 人首考未过。批评者称这抹掉了一把客观标尺；支持者称缓解了低年级应试内卷。'
+          },
+          link: { label: 'USMLE Official Scoring', url: 'https://www.usmle.org/scores-transcripts/examination-results-and-scoring' }
+        },
+        {
+          icon: '🎯',
+          stat: 'JULY 1, 2025 · FLOOR 218',
+          title: { en: 'Step 2 CK Remains Scored (and Raised Its Bar)', zh: 'Step 2 CK 依然计分，且及格线升至 218' },
+          desc: {
+            en: 'Unlike Step 1, Step 2 CK (clinical knowledge) STILL reports a 3-digit score and raised its passing standard from 209 → 214 → 218 on July 1, 2025 (national mean ~251; first-attempt pass rates: 98% MD, 96% DO, 90% IMG). In the 2026 NRMP survey, 89% of residency directors cited Step 2 CK to decide interviews. Step 3 kept its 200 floor (Nov 5, 2026; 96% MD pass rate).',
+            zh: '不同于 Step 1，考临床实战的 Step 2 CK 依然保留三位数字计分，且于 2025.7.1 把及格线从 209 → 214 → 218 上调（全国均值约 251；首考通过率 MD 98%、DO 96%、IMG 90%）。2026 年 NRMP 调查显示 89% 的住院医项目主任靠 Step 2 CK 决定面试。Step 3 及格线维持 200。'
+          },
+          link: { label: 'MatchPal 2026 USMLE Data', url: 'https://matchpalmedical.com/blog-usmle-comlex-pass-rates/' }
+        },
+        {
+          icon: '📜',
+          stat: '2025–2026 · LCME',
+          title: { en: 'Accreditor DEI Mandates Rolled Back', zh: '认证机构 LCME 撤下多项 DEI 硬性要求' },
+          desc: {
+            en: 'Following Executive Order 14279 (Apr 23, 2025) targeting accreditor DEI mandates, the LCME eliminated Standard 3.3 (May 2025, which had required formal diversity pipelines) and later omitted bias/equity mandate phrasing from updated standards (reported March 2026).',
+            zh: '2025 年 4 月 23 日第 14279 号行政令点名审查认证机构 DEI 要求后，美国医学院认证委员会（LCME）先于 2025 年 5 月删除第 3.3 条强制多样性管道条款，又于 2026 年 3 月报道中删去更新标准里的“偏见/健康公平”强制措辞。'
+          },
+          link: { label: 'White House EO 14279', url: 'https://www.whitehouse.gov/presidential-actions/2025/04/reforming-accreditation-to-strengthen-higher-education/' }
+        },
+        {
+          icon: '📊',
+          stat: 'ADVOCACY INDEX · 2026',
+          title: { en: 'Do No Harm “Excellence Index” (Read With Context)', zh: 'Do No Harm 榜单：优点与局限并看' },
+          desc: {
+            en: 'Watchdog group Do No Harm (which opposes DEI) publishes an annual Medical School Excellence Index weighting MCAT/GPA, tiered grading, AOA honors, and absence of DEI offices. Its 2026/2025 top tier includes USF Health Morsani (#1), NYU Grossman, UPenn Perelman, Vanderbilt, UT Austin Dell, and Albert Einstein — and notes only 37% of DO schools have DEI offices vs. 62% of MD schools (with ~4/5 DO schools keeping tiered grading vs. <1/5 MD). Caveat (per MedEdits MD review): it reflects an explicit advocacy viewpoint, used AI-assisted web checks, and omits UCLA due to active litigation.',
+            zh: '反 DEI 监督组织 Do No Harm 发布《医学院卓越指数》，按 MCAT/GPA、分级打分、AOA 荣誉社与无 DEI 办公室评分。其 2025/2026 前列包括南佛罗里达大学 Morsani（#1）、NYU Grossman、宾大 Perelman、范德堡、UT Austin Dell 与爱因斯坦医学院；并指出仅 37% 的 DO（骨科）医学院设 DEI 办公室（MD 为 62%），且近 4/5 的 DO 校保留分级打分（MD 不足 1/5）。局限提醒（据 MedEdits 医师评论）：属明确立场榜单、部分资料依赖 AI 检索，且因涉诉剔除了 UCLA。'
+          },
+          link: { label: 'MedEdits MD Review (Oct 2026)', url: 'https://mededits.com/mededits-blog/do-no-harm-medical-school-excellence-index' }
+        }
+      ],
+      pnasBadge: { en: 'OUTCOME EVIDENCE · PEER-REVIEWED REPLICATION (PNAS)', zh: '临床结果核查 · PNAS 顶刊复现研究' },
+      pnasTitle: {
+        en: 'Does Matching a Doctor’s Race to a Patient’s Race Actually Save Lives?',
+        zh: '“同肤色医生治同肤色病人更安全”？2024 年顶刊复现泼了冷水'
+      },
+      pnasBody: {
+        en: 'DOJ’s UCLA letter specifically challenged the theory that patients receive better care from same-race doctors. The most widely cited study behind that claim — Greenwood et al. (PNAS 2020) — reported higher Black newborn survival under Black physicians in Florida (1992–2015). However, a peer-reviewed replication in PNAS (Sept 16, 2024, Borjas & VerBruggen) discovered a major omitted variable: very low birth weight (<1,500 g), split across ~30 rare ICD-9 codes (accounting for 66% of White & 81% of Black neonatal mortality). Once controlled for alongside hospital/physician fixed effects, the racial-concordance effect dropped near zero and became statistically insignificant. Counter-note: Other research still finds communication and trust benefits in some primary-care settings — meaning bedside skill and evidence-based care matter far more than demographic matching.',
+        zh: '司法部对 UCLA 的认定信专门质疑了“同肤色医生效果更好”这一核心论据。该论据最常引用的 Greenwood 等人 PNAS（2020）研究曾声称佛州黑人婴儿由黑人医生接诊存活率更高。但 2024 年 9 月 16 日发表在 PNAS 的同行评审复现研究（Borjas 等）揪出了一项致命遗漏变量：极低出生体重（<1,500 克，分散在约 30 个罕见 ICD-9 编码中，却贡献了白人新生儿死亡的 66% 和黑人新生儿死亡的 81%）。加入该控制变量与医院/医生固定效应后，所谓“种族匹配存活优势”骤降至接近零且统计上不显著。另一面：部分研究仍认为在基层慢病随访中，语言与文化沟通有助于患者依从性——归根结底，临床硬本领与沟通能力远比“按肤色配对”重要。'
+      },
+      pnasLink: { label: 'Read PNAS Replication (Sept 2024)', url: 'https://www.pnas.org/doi/10.1073/pnas.2409264121' },
+      vetBadge: { en: 'PATIENT ACTION TOOLKIT · 6 FREE OFFICIAL CHECKS', zh: '患者实战避坑清单 · 6 步免费官方核查' },
+      vetTitle: {
+        en: 'How to Verify ANY Individual Doctor Before Your Appointment (Checklists Save Automatically)',
+        zh: '看病前花 5 分钟查清具体医生本人（勾选进度自动保存）'
+      },
+      vetSub: {
+        en: 'Stop guessing by diploma headlines, star reviews, or identity. Use these official, free, merit-based public databases — and ask the 5 surgical/clinical questions below.',
+        zh: '别再靠社交媒体评论、校名印象或猜来猜去。直接用下面 6 个免费官方数据库，核查医生的真实执照、处分记录、住院医训练、手术医院安全等级与药企利益关联：'
+      },
+      vetSteps: [
+        {
+          id: 'abms',
+          tag: 'STEP 1 · BOARD STATUS',
+          title: { en: 'Verify Active Specialty Board Certification (ABMS)', zh: '核查专科委员会认证（ABMS）是否有效' },
+          desc: {
+            en: '“Board eligible” is NOT board certified. Confirm the doctor holds an active ABMS certificate in the exact specialty treating you (and meets continuing Maintenance of Certification).',
+            zh: '注意区分“有资格报考”与“已通过认证”。确认该医生在你就诊的对应专科持有有效 ABMS 证书（非过期状态）。'
+          },
+          url: 'https://www.certificationmatters.org/',
+          cta: { en: 'Open CertificationMatters.org →', zh: '打开 CertificationMatters.org →' }
+        },
+        {
+          id: 'fsmb',
+          tag: 'STEP 2 · LICENSE & DISCIPLINE',
+          title: { en: 'Check License, Med School, Residency & Disciplinary History', zh: '查执照、处分记录、医学院与住院医履历' },
+          desc: {
+            en: 'DocInfo (by the Federation of State Medical Boards) aggregates official state-board licenses, active disciplinary orders, revocations, restrictions, and training history.',
+            zh: '由全美州医学委员会联合会（FSMB）运营，可一键查到医生的执业州、毕业院校、住院医训练以及是否曾遭吊销、警告或限制处分。'
+          },
+          url: 'https://www.docinfo.org/',
+          cta: { en: 'Open DocInfo.org →', zh: '打开 DocInfo.org →' }
+        },
+        {
+          id: 'cms',
+          tag: 'STEP 3 · CMS OUTCOMES',
+          title: { en: 'Compare Hospital Mortality, Readmissions & Infections', zh: '查所在医院死亡率、再入院率与术后感染率' },
+          desc: {
+            en: 'For surgeries or complex conditions, the hospital team matters as much as the individual doctor. Check federal CMS star ratings, surgical complication rates, and readmissions.',
+            zh: '做手术或看复杂病，医院团队同样关键。直接查美国联邦医保局（CMS）发布的医院星级、术后并发症、死亡率与感染率。'
+          },
+          url: 'https://www.medicare.gov/care-compare/',
+          cta: { en: 'Open Medicare Care Compare →', zh: '打开 CMS Care Compare →' }
+        },
+        {
+          id: 'leapfrog',
+          tag: 'STEP 4 · SAFETY GRADE',
+          title: { en: 'Check Independent Leapfrog Hospital Safety Grade (A–F)', zh: '查 Leapfrog 独立医院安全评级（A–F）' },
+          desc: {
+            en: 'Leapfrog issues letter grades twice a year focusing on preventable medical errors, ICU staffing, and handoffs. Prefer Grade A/B hospitals for elective procedures.',
+            zh: 'Leapfrog 每年两次对医院打 A–F 安全等级分，重点衡量可预防医疗差错、ICU 配备与感染管控。择期手术优先选 A/B 级医院。'
+          },
+          url: 'https://www.hospitalsafetygrade.org/',
+          cta: { en: 'Open HospitalSafetyGrade.org →', zh: '打开 HospitalSafetyGrade.org →' }
+        },
+        {
+          id: 'openpay',
+          tag: 'STEP 5 · CONFLICTS OF INTEREST',
+          title: { en: 'Check Pharma & Device-Maker Payments (Sunshine Act)', zh: '查药企与器械商资金往来（联邦阳光法案）' },
+          desc: {
+            en: 'Before accepting an expensive device, implant, or brand-name drug recommendation, verify whether the doctor receives consulting, speaking, or royalty fees from its manufacturer.',
+            zh: '在接受昂贵植入器械、手术方案或高价原研药建议前，可公开查询医生是否收取了对应厂商的顾问费、演讲费或专利分成。'
+          },
+          url: 'https://openpaymentsdata.cms.gov/',
+          cta: { en: 'Open OpenPaymentsData.cms.gov →', zh: '打开 Open Payments →' }
+        },
+        {
+          id: 'volume',
+          tag: 'STEP 6 · ASK 5 QUESTIONS',
+          title: { en: 'Ask 5 Merit Questions at the Consultation', zh: '面诊必问的 5 个硬核能力问题' },
+          desc: {
+            en: '(1) How many of this EXACT procedure did you perform in the last 12 months? (High volume strongly correlates with lower complications.) (2) What is your personal complication & revision rate? (3) Did you complete a fellowship specifically in this subspecialty? (4) Will YOU personally perform the critical steps — or a resident/fellow/NP/PA? (5) If a rare complication happens, what ICU/backup team is on site 24/7?',
+            zh: '① 过去 12 个月您亲自做了多少台【完全相同】的手术？（手术量与低并发症率高度正相关）② 您个人的并发症与返修率是多少？③ 您是否做过该细分领域的专科进修（Fellowship）？④ 关键操作是否由您本人亲自完成（还是由住院医/NP/PA 代做）？⑤ 万一出现罕见并发症，院内是否有 24 小时 ICU 与多学科抢救团队？'
+          },
+          url: 'https://www.medicare.gov/care-compare/',
+          cta: { en: 'Cross-check Hospital →', zh: '核对医院抢救能力 →' }
+        }
+      ],
+      footerNote: {
+        en: 'Licensed under CC BY 4.0 · Informational public-policy audit only; not medical or legal advice.',
+        zh: '本页内容采用 CC BY 4.0 协议开放共享 · 仅供公共政策研究与就医信息核查参考，不构成医疗或法律建议。'
+      }
+    };
+
+    const SCHOOLS = [
+      {
+        region: 'ca',
+        date: 'May 6, 2026',
+        agency: 'DOJ PR 26-450',
+        name: 'UCLA David Geffen School of Medicine',
+        loc: { en: 'Los Angeles, CA', zh: '加州洛杉矶' },
+        finding: {
+          en: 'DOJ alleged leadership intentionally selected applicants by race, citing documents favoring racial concordance theory, and found lower average MCAT/GPA among admitted Black & Hispanic vs. White & Asian applicants. Separate class action (Do No Harm/SFFA, 2:25-cv-04131) is active; DOJ intervened.',
+          zh: '司法部认定校方蓄意按种族录取，引用其支持“种族匹配医疗”的文件，并指称录取的非裔与西语裔平均 MCAT/GPA 低于白人与亚裔。另涉 Do No Harm/SFFA 集体诉讼（2:25-cv-04131），司法部已介入。'
+        },
+        response: {
+          en: 'UCLA stated it conducts merit-based admissions “grounded in a rigorous, comprehensive review” and complies with federal and state laws (incl. CA Prop 209).',
+          zh: 'UCLA 回应称录取以“严格、全面的个人评估与择优标准”为基础，完全遵守联邦与加州法律（含 209 号提案）。'
+        },
+        url: 'https://www.justice.gov/opa/pr/justice-department-investigation-determines-uclas-medical-school-discriminated-based-race',
+        linkLabel: 'DOJ PR 26-450'
+      },
+      {
+        region: 'other',
+        date: 'May 14, 2026',
+        agency: 'DOJ Civil Rights',
+        name: 'Yale School of Medicine',
+        loc: { en: 'New Haven, CT', zh: '康涅狄格州纽黑文' },
+        finding: {
+          en: 'DOJ alleged intentional post-SFFA discrimination, citing an AAMC “wheel” diagram listing race. Data cited by CT Mirror from DOJ’s letter: 2025 admitted Black median GPA 3.88 / MCAT 518 (95th %ile) vs. White median GPA 3.97 / MCAT 524 (100th %ile).',
+          zh: '司法部指控其违背 SFFA 裁决，点名校方使用含种族维度的 AAMC 评估图。据 CT Mirror 引述认定信数据：2025 录取非裔中位 GPA 3.88 / MCAT 518（95% 分位），白人中位 3.97 / 524（满分分位）。'
+        },
+        response: {
+          en: 'Yale President Maurie McInnis issued a July 2026 campus message addressing the DOJ findings; critics noted the 518 MCAT still places in the top 5% nationally.',
+          zh: '耶鲁校长于 2026 年 7 月发信回应调查；辩护方指出 518 分本身仍处全美前 5% 顶尖水平。'
+        },
+        url: 'https://www.justice.gov/opa/pr/justice-department-investigation-determines-yales-medical-school-discriminated-based-race',
+        linkLabel: 'DOJ PR (May 14)'
+      },
+      {
+        region: 'ca',
+        date: 'June 10, 2026',
+        agency: 'DOJ PR 26-631',
+        name: 'UC Davis School of Medicine',
+        loc: { en: 'Sacramento, CA', zh: '加州萨克拉门托' },
+        finding: {
+          en: 'DOJ targeted the “Davis Scale” (socioeconomic/disadvantage score adjusting GPA/MCAT weight). Found 93% of White and certain Asian admittees (2023–25) scored ≥ avg Black admittee MCAT, with Black/Hispanic admission rates up to 6× higher.',
+          zh: '司法部聚焦按家庭收入等加权的“Davis Scale”，指称 2023–25 年间 93% 的白人与部分亚裔录取者 MCAT 不低于非裔录取均值，且非裔/西语裔录取率最高达白人/亚裔 6 倍。'
+        },
+        response: {
+          en: 'UC Davis said it “strongly disagrees” and called the report inaccurate, emphasizing individualized merit review and serving California’s underserved areas.',
+          zh: 'UC Davis 表示“强烈反对”，称报告失实且过度简化流程，强调致力于服务加州医疗匮乏地区。'
+        },
+        url: 'https://www.justice.gov/opa/pr/justice-department-finds-uc-davis-medical-school-discriminates-based-race-admissions',
+        linkLabel: 'DOJ PR 26-631'
+      },
+      {
+        region: 'ca',
+        date: 'July 20, 2026',
+        agency: 'DOJ PR 26-812',
+        name: 'UC San Diego School of Medicine',
+        loc: { en: 'La Jolla, CA', zh: '加州圣地亚哥' },
+        finding: {
+          en: 'DOJ alleged a “shadow process” sorting applicants into Groups A–C (by MCAT/GPA) paired with “hardship” subgroups in batches of 30 — with reviewers having access to race in certain post-SFFA cycles to boost interview invitations.',
+          zh: '司法部指控其设“影子流程”：按成绩分 A–C 组并叠加“困境（hardship）”子组按 30 人打包送审，且在部分 SFFA 后周期仍让审核人看到申请人种族。'
+        },
+        response: {
+          en: 'UC campuses disputed DOJ findings, maintaining their holistic processes comply with federal law and California Prop 209.',
+          zh: '加州大学方面否认违规，重申整体评估程序符合联邦法律与加州 209 号提案。'
+        },
+        url: 'https://www.justice.gov/opa/pr/justice-department-finds-university-california-san-diego-medical-school-discriminates-based',
+        linkLabel: 'DOJ PR 26-812'
+      },
+      {
+        region: 'other',
+        date: 'Aug 27, 2026',
+        agency: 'DOJ Civil Rights',
+        name: 'George Washington Univ. SMHS',
+        loc: { en: 'Washington, D.C.', zh: '华盛顿特区' },
+        finding: {
+          en: 'DOJ alleged GW Med used essay prompts designed to elicit race/ethnicity and gave Black applicants higher interview-selection odds and interview scores than comparable Asian applicants, with lower admitted MCAT averages (2024–25).',
+          zh: '司法部指控 GW 医学院利用文书题目识别种族，给予非裔比同等亚裔更高的面试率与面试分，2024–25 录取 MCAT 均值明显偏低。'
+        },
+        response: {
+          en: 'DOJ stated it would pursue settlement compliance negotiations before considering litigation.',
+          zh: '司法部表示将先寻求合规和解，谈判失败后再考虑起诉。'
+        },
+        url: 'https://www.justice.gov/opa/pr/justice-department-finds-george-washington-university-medical-school-discriminates-based',
+        linkLabel: 'DOJ PR (Aug 27)'
+      },
+      {
+        region: 'ca',
+        date: 'Sept 22, 2026',
+        agency: 'DOJ PR 26-1092',
+        name: 'UCSF School of Medicine',
+        loc: { en: 'San Francisco, CA', zh: '加州旧金山' },
+        finding: {
+          en: 'DOJ alleged that even holding MCAT, GPA & socioeconomic traits equal vs. White applicants (2023–25), UCSF was 4.6× more likely to admit Hispanic applicants and 12.6× more likely to admit Black applicants (similarly elevated vs. Asian), plus flagged San Joaquin Valley PRIME programs.',
+          zh: '司法部测算称 2023–25 年在控制 MCAT、GPA 与社会经济条件相同后，相对白人申请者，UCSF 录取西语裔概率高 4.6 倍、非裔高 12.6 倍（相对亚裔同样偏高），并点名圣华金谷 PRIME 项目。'
+        },
+        response: {
+          en: 'UCSF disputed the finding, saying it evaluates academics alongside service and experience, and pledged constructive engagement with DOJ.',
+          zh: 'UCSF 否认认定结论，称学校综合考量学术、服务与经历，愿与司法部保持建设性沟通。'
+        },
+        url: 'https://www.justice.gov/opa/pr/justice-department-finds-ucsf-medical-school-discriminates-based-race-admissions',
+        linkLabel: 'DOJ PR 26-1092'
+      },
+      {
+        region: 'other',
+        date: 'Oct 21, 2026',
+        agency: 'DOJ PR 26-1243',
+        name: 'Ohio State Univ. College of Medicine',
+        loc: { en: 'Columbus, OH', zh: '俄亥俄州哥伦布' },
+        finding: {
+          en: 'DOJ alleged screened/interviewed Black applicants were ~2.8× more likely to be admitted than Asian applicants with equal credentials (scoring: Attributes 12 / Experiences 16 / Metrics 8). Also alleged a “side door” bypassing screener scores & interviews: 4× Black vs. White, 0 Asian admitted (2024–25 combined).',
+          zh: '司法部指称其三维评分（特质 12/经历 16/硬指标 8）下，同等条件非裔录取率约为亚裔 2.8 倍；另查出跳过初筛与面试的“侧门”通道，2024–25 两年非裔录取率是白人 4 倍，亚裔 0 人录取。'
+        },
+        response: {
+          en: 'Ohio State strongly denied considering race or ethnicity and stated it will contest the DOJ findings (WOSU).',
+          zh: '俄亥俄州立大学强烈否认考虑种族，并声明将正式抗辩司法部认定结论（WOSU）。'
+        },
+        url: 'https://www.justice.gov/opa/pr/justice-department-finds-ohio-state-medical-school-discriminates-based-race-admissions',
+        linkLabel: 'DOJ PR 26-1243'
+      },
+      {
+        region: 'other',
+        date: 'Sept 8 & Oct 30, 2026',
+        agency: 'HHS OCR → DOJ',
+        name: 'Duke University School of Medicine',
+        loc: { en: 'Durham, NC', zh: '北卡罗来纳州达勒姆' },
+        finding: {
+          en: 'HHS OCR issued a Title VI & ACA §1557 violation letter (Sept 8) alleging intentional discrimination via race and race-revealing proxies, then referred Duke to DOJ on Oct 30 after saying it found “continued use” of proxies.',
+          zh: 'HHS OCR 于 9 月 8 日发出违反民权法第六条及 ACA §1557 认定信，称存在种族及替代指标歧视；10 月 30 日以“持续使用替代指标”将其移交司法部。'
+        },
+        response: {
+          en: 'Duke told The Duke Chronicle it was disappointed despite cooperating and demonstrating compliance, affirming commitment to lawful admissions.',
+          zh: '杜克回应《Duke Chronicle》称已配合提交合规材料，对被移交司法部表示失望，并重申遵守法律。'
+        },
+        url: 'https://www.hhs.gov/press-room/hhs-ocr-duke-school-medicine-civil-rights-admission.html',
+        linkLabel: 'HHS OCR Release'
+      }
+    ];
+
+    const AAMC_ROWS = [
+      { group: { en: 'Asian', zh: '亚裔' }, rate: '45.7%', mcat: '508.8', gpa: '3.72', mat: { en: '514.3 MCAT / 3.85 GPA', zh: '514.3 MCAT / 3.85 GPA' } },
+      { group: { en: 'White', zh: '白人' }, rate: '48.9%', mcat: '505.4', gpa: '3.64', mat: { en: '512.3 MCAT / 3.82 GPA', zh: '512.3 MCAT / 3.82 GPA' } },
+      { group: { en: 'Middle Eastern / North African', zh: '中东 / 北非（新增）' }, rate: '39.6%', mcat: '501.3', gpa: '3.69', mat: { en: 'New 2025–26 baseline', zh: '2025–26 新增基准' } },
+      { group: { en: 'Hispanic or Latino', zh: '西语裔' }, rate: '40.8%', mcat: '500.2', gpa: '3.53', mat: { en: '2024 mat.: 505.9 / 3.55 sGPA*', zh: '2024 参考：505.9 / 理科 3.55*' } },
+      { group: { en: 'Black or African American', zh: '非裔' }, rate: '32.7%', mcat: '498.1', gpa: '3.43', mat: { en: '2024 mat.: 506.4 / 3.49 sGPA*', zh: '2024 参考：506.4 / 理科 3.49*' } },
+      { group: { en: 'All Applicants / Matriculants', zh: '全美总计' }, rate: '42.9%', mcat: '506.3', gpa: '—', mat: { en: '512.1 MCAT / 3.81 GPA', zh: '512.1 MCAT / 3.81 GPA' } }
+    ];
+
+    function t(obj) {
+      if (!obj) return '';
+      if (typeof obj === 'string') return obj;
+      return obj[state.lang] || obj.en || '';
+    }
+
+    function esc(str) {
+      return String(str || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    }
+
+    function applyTheme(theme) {
+      state.theme = theme;
+      document.documentElement.classList.toggle('dark', theme === 'dark');
+      try { localStorage.setItem(THEME_KEY, theme); } catch (e) {}
+    }
+
+    function setLang(lang) {
+      state.lang = lang;
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+      try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+      render();
+    }
+
+    function saveChecks() {
+      try { localStorage.setItem(VET_KEY, JSON.stringify(state.checks)); } catch (e) {}
+    }
+
+    function render() {
+      const visible = state.region === 'all' ? SCHOOLS : SCHOOLS.filter(s => s.region === state.region);
+      const doneCount = COPY.vetSteps.filter(v => state.checks[v.id]).length;
+
+      document.getElementById('app').innerHTML = `
+        <header class="sm:sticky sm:top-0 z-40 bg-white/90 dark:bg-slate-950/90 backdrop-blur border-b border-slate-200 dark:border-slate-800">
+          <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3 min-w-0">
+              <a href="./" class="px-3 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-800 text-white font-mono text-xs font-bold hover:opacity-90 transition whitespace-nowrap">
+                ${esc(t(COPY.backHub))}
+              </a>
+              <span class="hidden sm:inline font-mono text-[11px] font-bold text-slate-500 dark:text-slate-400 truncate">${esc(t(COPY.brandSub))}</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <button data-action="toggle-lang" class="px-3 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 text-xs font-mono font-bold transition whitespace-nowrap">
+                ${state.lang === 'zh' ? 'English' : '中文'}
+              </button>
+              <button data-action="toggle-theme" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-sm transition" aria-label="Toggle Theme">
+                ${state.theme === 'dark' ? '☀️' : '🌙'}
+              </button>
+            </div>
+          </div>
+        </header>
+
+        <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-10 space-y-8">
+          <section class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-teal-600 dark:border-t-teal-400 space-y-4">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-2.5 py-1 rounded-md bg-slate-900 dark:bg-teal-500 text-teal-400 dark:text-slate-950 font-mono text-[11px] font-extrabold">${esc(t(COPY.badge))}</span>
+              <span class="px-2.5 py-1 rounded-md bg-teal-100 dark:bg-teal-950/70 text-teal-900 dark:text-teal-300 font-mono text-[11px] font-bold">${esc(t(COPY.heroPill))}</span>
+            </div>
+            <h1 class="text-2xl sm:text-4xl font-black text-slate-950 dark:text-white leading-tight">${esc(t(COPY.heroTitle))}</h1>
+            <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed max-w-4xl">${esc(t(COPY.heroSub))}</p>
+            <div class="p-4 sm:p-5 rounded-xl bg-teal-50/80 dark:bg-teal-950/35 border border-teal-200 dark:border-teal-800/70 space-y-1.5">
+              <div class="font-mono text-xs font-extrabold text-teal-900 dark:text-teal-300">🩺 ${esc(t(COPY.principleTitle))}</div>
+              <p class="text-xs sm:text-sm text-slate-800 dark:text-slate-200 leading-relaxed">${esc(t(COPY.principleBody))}</p>
+            </div>
+          </section>
+
+          <section class="space-y-5">
+            <div class="flex flex-wrap items-end justify-between gap-4">
+              <div class="space-y-1.5 max-w-3xl">
+                <span class="inline-block px-2.5 py-1 rounded-md bg-rose-600 text-white font-mono text-[11px] font-extrabold">${esc(t(COPY.schoolsBadge))}</span>
+                <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">${esc(t(COPY.schoolsTitle))}</h2>
+                <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">${esc(t(COPY.schoolsSub))}</p>
+              </div>
+              <div class="flex flex-wrap gap-1.5 font-mono text-xs font-bold">
+                ${COPY.filters.map(f => `
+                  <button data-action="filter" data-region="${f.id}" class="px-3 py-1.5 rounded-lg border transition ${
+                    state.region === f.id
+                      ? 'bg-slate-900 dark:bg-white text-white dark:text-slate-950 border-slate-900 dark:border-white'
+                      : 'bg-white dark:bg-slate-900 border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'
+                  }">${esc(t(f))}</button>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              ${visible.map(s => `
+                <article class="su-card rounded-2xl p-5 border border-slate-200 dark:border-slate-800 space-y-3 flex flex-col justify-between">
+                  <div class="space-y-2.5">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                      <span class="px-2 py-0.5 rounded bg-slate-900 dark:bg-slate-800 text-amber-400 font-mono text-[10px] font-extrabold">${esc(s.date)}</span>
+                      <span class="px-2 py-0.5 rounded bg-rose-100 dark:bg-rose-950/70 text-rose-800 dark:text-rose-300 font-mono text-[10px] font-bold">${esc(s.agency)}</span>
+                    </div>
+                    <div>
+                      <h3 class="text-base sm:text-lg font-black text-slate-950 dark:text-white leading-snug">${esc(s.name)}</h3>
+                      <div class="text-xs font-mono text-slate-500 dark:text-slate-400">${esc(t(s.loc))}</div>
+                    </div>
+                    <div class="p-3 rounded-xl bg-rose-50/70 dark:bg-rose-950/25 border border-rose-200 dark:border-rose-900/60 text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">
+                      <strong class="font-mono text-[10px] text-rose-800 dark:text-rose-300 block mb-0.5">${state.lang === 'zh' ? '联邦指控 / 认定' : 'FEDERAL FINDING / ALLEGATION'}</strong>
+                      ${esc(t(s.finding))}
+                    </div>
+                    <div class="p-3 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-700/80 text-xs sm:text-[13px] text-slate-700 dark:text-slate-300 leading-relaxed">
+                      <strong class="font-mono text-[10px] text-slate-600 dark:text-slate-400 block mb-0.5">${state.lang === 'zh' ? '校方回应 / 语境' : 'SCHOOL RESPONSE / CONTEXT'}</strong>
+                      ${esc(t(s.response))}
+                    </div>
+                  </div>
+                  <a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-[11px] font-mono font-bold text-blue-700 dark:text-blue-300 hover:underline pt-1">
+                    <span>🔗</span><span>${esc(s.linkLabel)}</span>
+                  </a>
+                </article>
+              `).join('')}
+            </div>
+
+            <div class="su-card rounded-2xl p-4 sm:p-5 border-l-4 border-l-amber-500 bg-amber-50/70 dark:bg-amber-950/25 space-y-1.5">
+              <div class="font-mono text-[11px] font-extrabold text-amber-900 dark:text-amber-300">${esc(t(COPY.extraBadge))}</div>
+              <p class="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed whitespace-pre-line">${esc(t(COPY.extraBody))}</p>
+            </div>
+          </section>
+
+          <section class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-indigo-600 dark:border-t-indigo-400 space-y-4">
+            <span class="inline-block px-2.5 py-1 rounded-md bg-indigo-600 text-white font-mono text-[11px] font-extrabold">${esc(t(COPY.aamcBadge))}</span>
+            <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">${esc(t(COPY.aamcTitle))}</h2>
+            <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed max-w-4xl">${esc(t(COPY.aamcSub))}</p>
+            <div class="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-800">
+              <table class="w-full min-w-[680px] text-left text-xs sm:text-[13px] border-collapse">
+                <thead class="bg-slate-900 text-white font-mono text-[11px]">
+                  <tr>
+                    ${COPY.aamcHeaders.map(h => `<th class="p-3 border-r border-slate-700 last:border-r-0">${esc(t(h))}</th>`).join('')}
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 dark:divide-slate-800">
+                  ${AAMC_ROWS.map((r, i) => `
+                    <tr class="${i === AAMC_ROWS.length - 1 ? 'bg-slate-100 dark:bg-slate-900 font-bold' : 'bg-white dark:bg-slate-950'}">
+                      <td class="p-3 font-bold border-r border-slate-200 dark:border-slate-800">${esc(t(r.group))}</td>
+                      <td class="p-3 font-mono border-r border-slate-200 dark:border-slate-800">${esc(r.rate)}</td>
+                      <td class="p-3 font-mono border-r border-slate-200 dark:border-slate-800">${esc(r.mcat)}</td>
+                      <td class="p-3 font-mono border-r border-slate-200 dark:border-slate-800">${esc(r.gpa)}</td>
+                      <td class="p-3 font-mono text-slate-700 dark:text-slate-300">${esc(t(r.mat))}</td>
+                    </tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            </div>
+            <p class="text-[11px] font-mono text-slate-500 dark:text-slate-400 leading-relaxed">${esc(t(COPY.aamcNote))} ${state.lang === 'zh' ? '*标注 2024 年参考值来自公开汇总的 AAMC 2024 理科 GPA 口径，2025–26 官方表请以 aamc.org 为准。' : '*2024 matriculant reference uses publicly cited AAMC 2024 sGPA; consult official AAMC Table A-18 for full 2025–26 breakdown.'}</p>
+          </section>
+
+          <section class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-slate-900 dark:border-t-amber-500 space-y-5">
+            <div class="space-y-1.5">
+              <span class="inline-block px-2.5 py-1 rounded-md bg-slate-900 dark:bg-amber-500 text-amber-400 dark:text-slate-950 font-mono text-[11px] font-extrabold">${esc(t(COPY.filterBadge))}</span>
+              <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">${esc(t(COPY.filterTitle))}</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              ${COPY.filterCards.map(c => `
+                <article class="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800 flex flex-col justify-between gap-3">
+                  <div class="space-y-2">
+                    <div class="flex items-center justify-between gap-2">
+                      <span class="text-xl">${c.icon}</span>
+                      <span class="px-2 py-0.5 rounded bg-slate-900 dark:bg-slate-800 text-amber-400 font-mono text-[10px] font-extrabold">${esc(c.stat)}</span>
+                    </div>
+                    <h3 class="text-sm sm:text-base font-black text-slate-950 dark:text-white">${esc(t(c.title))}</h3>
+                    <p class="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">${esc(t(c.desc))}</p>
+                  </div>
+                  <a href="${esc(c.link.url)}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-mono font-bold text-blue-700 dark:text-blue-300 hover:underline">
+                    🔗 ${esc(c.link.label)}
+                  </a>
+                </article>
+              `).join('')}
+            </div>
+
+            <div class="p-4 sm:p-5 rounded-2xl bg-blue-50/70 dark:bg-blue-950/25 border border-blue-200 dark:border-blue-900/60 space-y-2">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="font-mono text-[11px] font-extrabold text-blue-900 dark:text-blue-300">${esc(t(COPY.pnasBadge))}</span>
+                <a href="${esc(COPY.pnasLink.url)}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-mono font-bold text-blue-700 dark:text-blue-300 hover:underline">🔗 ${esc(COPY.pnasLink.label)}</a>
+              </div>
+              <h3 class="text-sm sm:text-base font-black text-slate-950 dark:text-white">${esc(t(COPY.pnasTitle))}</h3>
+              <p class="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">${esc(t(COPY.pnasBody))}</p>
+            </div>
+          </section>
+
+          <section id="patient-checklist" class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-emerald-600 dark:border-t-emerald-400 space-y-5">
+            <div class="flex flex-wrap items-end justify-between gap-3">
+              <div class="space-y-1.5 max-w-3xl">
+                <span class="inline-block px-2.5 py-1 rounded-md bg-emerald-600 text-white font-mono text-[11px] font-extrabold">${esc(t(COPY.vetBadge))}</span>
+                <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">${esc(t(COPY.vetTitle))}</h2>
+                <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300">${esc(t(COPY.vetSub))}</p>
+              </div>
+              <span class="px-3 py-1.5 rounded-lg bg-emerald-100 dark:bg-emerald-950/70 text-emerald-900 dark:text-emerald-300 font-mono text-xs font-extrabold">
+                ${doneCount} / ${COPY.vetSteps.length} ${state.lang === 'zh' ? '已核查' : 'checked'}
+              </span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              ${COPY.vetSteps.map(v => `
+                <article class="p-4 sm:p-5 rounded-2xl border flex flex-col justify-between gap-3 transition ${
+                  state.checks[v.id]
+                    ? 'bg-emerald-50/80 dark:bg-emerald-950/35 border-emerald-400 dark:border-emerald-700'
+                    : 'bg-slate-50 dark:bg-slate-900/70 border-slate-200 dark:border-slate-800'
+                }">
+                  <div class="space-y-2">
+                    <label class="flex items-start gap-2.5 cursor-pointer">
+                      <input type="checkbox" data-check="${v.id}" ${state.checks[v.id] ? 'checked' : ''} class="mt-1 w-4 h-4 accent-emerald-600 shrink-0" />
+                      <div class="space-y-1">
+                        <span class="font-mono text-[10px] font-extrabold text-emerald-800 dark:text-emerald-300">${esc(v.tag)}</span>
+                        <h3 class="text-sm sm:text-base font-black text-slate-950 dark:text-white leading-snug">${esc(t(v.title))}</h3>
+                      </div>
+                    </label>
+                    <p class="text-xs sm:text-[13px] text-slate-700 dark:text-slate-300 leading-relaxed pl-6">${esc(t(v.desc))}</p>
+                  </div>
+                  <a href="${esc(v.url)}" target="_blank" rel="noopener noreferrer" class="pl-6 text-xs font-mono font-extrabold text-emerald-700 dark:text-emerald-300 hover:underline">
+                    ${esc(t(v.cta))}
+                  </a>
+                </article>
+              `).join('')}
+            </div>
+          </section>
+
+          <section class="su-card rounded-2xl p-5 flex flex-wrap items-center justify-between gap-3">
+            <div class="text-sm font-bold text-slate-800 dark:text-slate-200">
+              ${state.lang === 'zh' ? '继续阅读相关专页与深度报告：' : 'Explore Connected Audits & Reports:'}
+            </div>
+            <div class="flex flex-wrap gap-2 font-mono text-xs font-bold">
+              <a href="./obama.html" class="px-3 py-2 rounded-lg bg-amber-500 hover:bg-amber-600 text-slate-950 transition">
+                ${state.lang === 'zh' ? '⚖️ 奥巴马宪政与双铁盘 →' : '⚖️ Obama & Brooklyn →'}
+              </a>
+              <a href="./city-on-a-hill.html" class="px-3 py-2 rounded-lg bg-sky-600 hover:bg-sky-700 text-white transition">
+                ${state.lang === 'zh' ? '🗽 两党夹杀与山巅之城 →' : '🗽 City on a Hill →'}
+              </a>
+              <a href="./price-of-a-vote.html" class="px-3 py-2 rounded-lg bg-rose-600 hover:bg-rose-700 text-white transition">
+                ${state.lang === 'zh' ? '🧮 选票成本计算器 →' : '🧮 Vote Cost Calc →'}
+              </a>
+              <a href="./white-guilt-colorblind-constitution/" class="px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                ${state.lang === 'zh' ? '🏛️ 白人负罪感与色盲宪法 →' : '🏛️ White Guilt Audit →'}
+              </a>
+              <a href="./ideological-shield-disparities/" class="px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                ${state.lang === 'zh' ? '🎭 意识形态盾牌 →' : '🎭 Ideological Shield →'}
+              </a>
+              <a href="./nyc-la-healthcare-cost-xray/" class="px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                ${state.lang === 'zh' ? '🏥 医保账单解剖 →' : '🏥 Healthcare X-Ray →'}
+              </a>
+            </div>
+          </section>
+        </main>
+
+        <footer class="border-t border-slate-200 dark:border-slate-800 bg-white/70 dark:bg-slate-950/70 py-5">
+          <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600 dark:text-slate-400">
+            <span>${esc(t(COPY.footerNote))}</span>
+            <a href="./" class="font-mono font-bold hover:underline">${esc(t(COPY.backHub))}</a>
+          </div>
+        </footer>
+      `;
+    }
+
+    document.getElementById('app').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-action]');
+      if (!btn) return;
+      const action = btn.dataset.action;
+      if (action === 'toggle-theme') {
+        applyTheme(state.theme === 'dark' ? 'light' : 'dark');
+        render();
+      } else if (action === 'toggle-lang') {
+        setLang(state.lang === 'en' ? 'zh' : 'en');
+      } else if (action === 'filter') {
+        state.region = btn.dataset.region;
+        render();
+      }
+    });
+
+    document.getElementById('app').addEventListener('change', (e) => {
+      const chk = e.target.closest('[data-check]');
+      if (!chk) return;
+      state.checks[chk.dataset.check] = chk.checked;
+      saveChecks();
+      render();
+    });
+
+    render();
+  </script>
+</body>
+</html>

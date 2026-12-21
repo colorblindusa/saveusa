@@ -88,7 +88,7 @@ export async function mountHub(rootEl) {
         </p>
         <nav aria-label="Quick Links" class="flex flex-wrap gap-2 pt-1 font-mono text-[11px] font-extrabold">
           <a href="#standalone-audits" class="px-3 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-950 hover:opacity-90 transition no-underline">
-            ${lang === 'zh' ? '🧭 独立专页与计算器 (3) ↓' : '🧭 Standalone Audits & Calc (3) ↓'}
+            ${lang === 'zh' ? '🧭 独立专页与计算器 (4) ↓' : '🧭 Standalone Audits & Calc (4) ↓'}
           </a>
           <a href="#reports" class="px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition no-underline">
             ${lang === 'zh' ? `📊 交互式报告 (${registry.reports.length}) ↓` : `📊 Interactive Reports (${registry.reports.length}) ↓`}
@@ -102,19 +102,22 @@ export async function mountHub(rootEl) {
           <a href="${escapeHtml(new URL('price-of-a-vote.html', REPO_ROOT_URL).href)}" class="px-3 py-1.5 rounded-lg bg-rose-100 dark:bg-rose-950/70 text-rose-900 dark:text-rose-300 hover:opacity-90 transition no-underline">
             🧮 price-of-a-vote.html
           </a>
+          <a href="${escapeHtml(new URL('medical-quality-audit.html', REPO_ROOT_URL).href)}" class="px-3 py-1.5 rounded-lg bg-teal-100 dark:bg-teal-950/70 text-teal-900 dark:text-teal-300 hover:opacity-90 transition no-underline">
+            🩺 medical-quality-audit.html
+          </a>
         </nav>
       </section>
 
       <section id="standalone-audits" class="space-y-3 scroll-mt-20" aria-label="Standalone Audits">
         <div class="flex flex-wrap items-baseline justify-between gap-2 px-1">
           <h3 class="text-sm sm:text-base font-black text-slate-950 dark:text-white tracking-tight">
-            ${lang === 'zh' ? '独立深度审计专页与交互计算器（3）' : 'Standalone Deep-Dive Audits & Calculator (3)'}
+            ${lang === 'zh' ? '独立深度审计专页与交互计算器（4）' : 'Standalone Deep-Dive Audits & Calculator (4)'}
           </h3>
           <span class="font-mono text-[11px] font-bold text-slate-500 dark:text-slate-400">
-            ${lang === 'zh' ? '奥巴马时期 · 两党双向夹杀 · 四年选票账本' : 'Obama Era · Dual Squeeze · 4-Year Vote Ledger'}
+            ${lang === 'zh' ? '奥巴马时期 · 两党双向夹杀 · 四年选票账本 · 医学院与选医审计' : 'Obama Era · Dual Squeeze · Vote Ledger · Medical Quality'}
           </span>
         </div>
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
         <a href="${escapeHtml(new URL('obama.html', REPO_ROOT_URL).href)}" class="su-card su-card-hover rounded-2xl p-5 border-l-4 border-l-amber-500 flex flex-col justify-between gap-3 no-underline group">
           <div class="space-y-1.5">
             <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-100 dark:bg-amber-950/70 text-amber-900 dark:text-amber-300 font-mono text-[11px] font-extrabold">
@@ -166,6 +169,24 @@ export async function mountHub(rootEl) {
           </div>
           <span class="font-mono text-xs font-extrabold text-rose-700 dark:text-rose-400">
             ${lang === 'zh' ? '打开计算器 →' : 'Open Calculator →'}
+          </span>
+        </a>
+
+        <a href="${escapeHtml(new URL('medical-quality-audit.html', REPO_ROOT_URL).href)}" class="su-card su-card-hover rounded-2xl p-5 border-l-4 border-l-teal-600 dark:border-l-teal-400 flex flex-col justify-between gap-3 no-underline group">
+          <div class="space-y-1.5">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-teal-100 dark:bg-teal-950/70 text-teal-900 dark:text-teal-300 font-mono text-[11px] font-extrabold">
+              <span>🩺</span>
+              <span>${lang === 'zh' ? '医学院与选医审计 · 2026' : 'MEDICAL QUALITY AUDIT · 2026'}</span>
+            </span>
+            <h3 class="text-base sm:text-lg font-black text-slate-950 dark:text-white group-hover:text-teal-700 dark:group-hover:text-teal-300 transition leading-snug">
+              ${lang === 'zh' ? '医学院录取与如何甄选合格医生：联邦认定函、数据与免费核验工具' : 'Medical School Admissions & Finding Qualified Doctors: 2026 Evidence'}
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+              ${lang === 'zh' ? '8 所医学院 2026 年 DOJ / HHS OCR Title VI 认定函与校方回应、AAMC 2025–2026 数据、USMLE 执业门槛、PNAS 复现研究及 6 步医生核验清单。' : '8 schools’ 2026 DOJ/HHS OCR Title VI findings & denials, AAMC 2025–2026 data, USMLE Step 1/2 reality, PNAS replication, and a 6-step doctor-vetting checklist.'}
+            </p>
+          </div>
+          <span class="font-mono text-xs font-extrabold text-teal-700 dark:text-teal-400">
+            ${lang === 'zh' ? '打开审计与工具 →' : 'Open Audit & Tools →'}
           </span>
         </a>
         </div>

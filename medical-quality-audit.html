@@ -889,6 +889,12 @@
               <a href="#patient-checklist" class="px-3 py-1.5 rounded-lg bg-emerald-100 dark:bg-emerald-950/70 text-emerald-900 dark:text-emerald-300 hover:opacity-90 transition no-underline">
                 ${state.lang === 'zh' ? '6. 6 步选医工具 ↓' : '6. Vet Any Doctor ↓'}
               </a>
+              <a href="#competence-law" class="px-3 py-1.5 rounded-lg bg-slate-200 dark:bg-slate-800 text-slate-900 dark:text-slate-200 hover:opacity-90 transition no-underline">
+                ${state.lang === 'zh' ? '7. 能力判定的合法性 ↓' : '7. Legality of Competence Tests ↓'}
+              </a>
+              <a href="#toolkit" class="px-3 py-1.5 rounded-lg bg-sky-100 dark:bg-sky-950/70 text-sky-900 dark:text-sky-300 hover:opacity-90 transition no-underline">
+                ${state.lang === 'zh' ? '8. 公民揭露工具箱 ↓' : '8. Citizen Exposure Toolkit ↓'}
+              </a>
             </nav>
           </section>
 
@@ -1231,6 +1237,101 @@
               <h3 class="text-sm sm:text-base font-black text-slate-950 dark:text-white">${esc(t(COPY.pnasTitle))}</h3>
               <p class="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">${esc(t(COPY.pnasBody))}</p>
             </div>
+          </section>
+
+          <section id="competence-law" class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-slate-700 dark:border-t-slate-300 space-y-5 scroll-mt-20">
+            <div class="space-y-1.5 max-w-3xl">
+              <span class="inline-block px-2.5 py-1 rounded-md bg-slate-800 dark:bg-slate-200 text-white dark:text-slate-950 font-mono text-[11px] font-extrabold">${state.lang === 'zh' ? '法理框架 · 与种族无关' : 'LEGAL FRAMEWORK · RACE-NEUTRAL'}</span>
+              <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">${state.lang === 'zh' ? '能力判定方法何时违法/违宪：硬指标被换成了什么？为什么？怎么换？' : 'When Is a Competence-Assessment Method Unlawful? What Replaced the Metrics, Why, and How'}</h2>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">${state.lang === 'zh' ? '核心问题不是“谁进了多少人”，而是筛选/认证方法本身是否与行医能力相关、是否经过验证。族裔分差只是证据：它提示机构实际用了什么替代硬指标。本页不评价任何医生个人。以下为法律分析框架，不是任何法院的判决。' : 'The question is not who got in, but whether the selection or credentialing method is related to, and validated for, clinical competence. Group score gaps are only evidence pointing to what was used instead of metrics. This page judges no individual physician. This is an analytical framework, not any court’s holding.'}</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              ${[
+                {h:{en:'1. Competence-relatedness (Dent v. West Virginia, 1889)',zh:'1. 与能力相关（Dent v. West Virginia，1889）'},b:{en:'A state may license physicians only on standards reasonably related to fitness to practice. Criteria unrelated to clinical competence step outside that police-power rationale.',zh:'州政府只能以与行医胜任力合理相关的标准发放执照。与临床能力无关的条件，超出了这一治安权的正当性基础。'}},
+                {h:{en:'2. Job-relatedness & no outcome-driven discarding (Griggs 1971 → Ricci 2009)',zh:'2. 岗位相关性与禁止因结果弃用有效测试（Griggs 1971 → Ricci 2009）'},b:{en:'Griggs v. Duke Power, 401 U.S. 424: tests must be job-related. Ricci v. DeStefano, 557 U.S. 557: a validated, neutral test cannot be thrown out merely because of its outcome distribution. These are Title VII cases (employment), used here as methodological analogies for credentialing.',zh:'Griggs v. Duke Power（401 U.S. 424）：测试须与岗位相关。Ricci v. DeStefano（557 U.S. 557）：经验证的中立测试不能仅因结果分布而被废弃。二者属 Title VII（就业）判例，此处仅作认证场景的方法论类比。'}},
+                {h:{en:'3. Equal Protection / Title VI / SFFA (2023)',zh:'3. 平等保护 / Title VI / SFFA（2023）'},b:{en:'Any racial classification gets strict scrutiny, and SFFA stresses that schools may not do indirectly what they cannot do directly. Essays, adversity scales, and side doors become legally relevant when they function as proxies.',zh:'任何种族分类适用严格审查；SFFA 强调不得间接做到直接不能做的事。文书、逆境量表、侧门若实际充当代理变量，即具法律相关性。'}},
+                {h:{en:'4. Agency authority (APA, West Virginia v. EPA 2022, Loper Bright 2024)',zh:'4. 行政授权边界（APA、West Virginia v. EPA 2022、Loper Bright 2024）'},b:{en:'Agencies need clear statutory authority to reshape standards via guidance letters or compliance agreements; courts no longer defer to agency readings of ambiguous statutes.',zh:'机构要通过指导信或合规协议重塑标准，需有明确的法律授权；法院不再对机构解释含糊条文给予自动尊重。'}},
+                {h:{en:'5. Accreditor / board transmission layer',zh:'5. 认证机构 / 专科委员会传导层'},b:{en:'Standards often enter indirectly: LCME (former Standard 3.3, removed May 2025), ABMS member boards (ABEM item deletions, bias training for non-anonymous oral examiners). Open question: is a private accreditor acting as a state actor when federal funding hangs on its standards?',zh:'标准常常间接进入：LCME（原第 3.3 条，2025 年 5 月撤销）、ABMS 成员委员会（ABEM 删题、对非匿名口试考官的偏见培训）。待解问题：当联邦资金系于认证标准时，私人认证机构是否构成国家行为？'}}
+              ].map(c => `
+                <article class="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800 space-y-1.5">
+                  <h3 class="text-sm font-black text-slate-950 dark:text-white">${esc(t(c.h))}</h3>
+                  <p class="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">${esc(t(c.b))}</p>
+                </article>`).join('')}
+            </div>
+
+            <div class="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-800">
+              <table class="w-full text-left text-xs sm:text-[13px]">
+                <thead class="bg-slate-100 dark:bg-slate-900 text-slate-900 dark:text-slate-200 font-mono text-[11px]">
+                  <tr>
+                    <th class="p-3">${state.lang === 'zh' ? '环节' : 'Stage'}</th>
+                    <th class="p-3">${state.lang === 'zh' ? '原客观标尺' : 'Original metric'}</th>
+                    <th class="p-3">${state.lang === 'zh' ? '被换成了什么（已记录）' : 'What replaced it (documented)'}</th>
+                    <th class="p-3">${state.lang === 'zh' ? '需要证明的法律检验' : 'Legal test to prove'}</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 dark:divide-slate-800 text-slate-800 dark:text-slate-200 align-top">
+                  ${[
+                    [{en:'Med-school screening',zh:'医学院初筛'},{en:'GPA / MCAT',zh:'GPA / MCAT'},{en:'Ohio State 36-pt screener: Metrics 8 pts (22.2%), Experiences 16, Attributes 12, plus a side door (DOJ PR 26-1243)',zh:'俄亥俄州立 36 分初筛：硬指标 8 分（22.2%），经历 16，特质 12，另有侧门（DOJ PR 26-1243）'},{en:'Was the weighting validated against clinical outcomes? Does the side door bypass scoring?',zh:'权重是否经临床结果验证？侧门是否绕过评分？'}],
+                    [{en:'Score re-weighting',zh:'分数加权'},{en:'Uniform GPA/MCAT weight',zh:'统一权重'},{en:'UC Davis “Davis Scale”: 8 socioeconomic variables adjust GPA/MCAT weight; DOJ quotes “how we skirted the issue”',zh:'UC Davis“Davis Scale”：8 项社经变量调整权重；DOJ 引述“以此绕过禁令”'},{en:'Proxy test: does the variable function as a stand-in for a prohibited classification?',zh:'代理检验：该变量是否实际充当被禁分类的替身？'}],
+                    [{en:'Pre-clinical gate',zh:'临床前关卡'},{en:'Numeric Step 1',zh:'Step 1 具体分数'},{en:'Pass/Fail since Jan 2022; fewer than 1/5 of MD schools keep tiered grades',zh:'2022 年 1 月起 P/F；不足 1/5 的 MD 校保留分级'},{en:'Was a validated discriminator removed, and was a validated substitute supplied?',zh:'被拆掉的有效区分工具，是否有经验证的替代？'}],
+                    [{en:'Board exam items',zh:'专科考题'},{en:'Anonymous written items',zh:'匿名笔试题'},{en:'ABEM DIF: 597 of 3,736 items flagged, 62 deleted (PMC13128513)',zh:'ABEM DIF：3,736 题中标出 597、删除 62（PMC13128513）'},{en:'DIF flags are statistical, not proof of bias: were deleted items shown to be invalid for competence?',zh:'DIF 标记只是统计信号，并非偏见证明：被删题是否被证明与能力无关？'}]
+                  ].map(r => `
+                  <tr>
+                    <td class="p-3 font-bold">${esc(t(r[0]))}</td>
+                    <td class="p-3">${esc(t(r[1]))}</td>
+                    <td class="p-3">${esc(t(r[2]))}</td>
+                    <td class="p-3">${esc(t(r[3]))}</td>
+                  </tr>`).join('')}
+                </tbody>
+              </table>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div class="p-4 sm:p-5 rounded-2xl bg-amber-50/85 dark:bg-amber-950/35 border border-amber-300 dark:border-amber-800/80 space-y-1.5">
+                <div class="font-mono text-xs font-extrabold text-amber-900 dark:text-amber-300">${state.lang === 'zh' ? 'WHY：激励链' : 'WHY: the incentive chain'}</div>
+                <p class="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">${state.lang === 'zh' ? '差异性影响（disparate impact）执法压力 + 认证/联邦资金约束 → 机构最怕统计结果不均引来调查 → 最省力的自保，是换掉会产生分差的客观标尺，而不是改善前端培养。' : 'Disparate-impact enforcement pressure plus accreditation and federal-funding leverage means institutions fear uneven statistics. The cheapest self-protection is to swap out the metric that produces gaps rather than fix upstream preparation.'}</p>
+              </div>
+              <div class="p-4 sm:p-5 rounded-2xl bg-teal-50/85 dark:bg-teal-950/35 border border-teal-300 dark:border-teal-800/80 space-y-1.5">
+                <div class="font-mono text-xs font-extrabold text-teal-900 dark:text-teal-300">${state.lang === 'zh' ? 'HOW：三步替换手法' : 'HOW: three replacement moves'}</div>
+                <p class="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">${state.lang === 'zh' ? '① 降权重（硬指标压到 1/4 以下）；② 去区分度（隐藏分数与排名）；③ 注入代理与侧门（主观维度、社经调权、文书代理、跳过评分通道）。' : '① Down-weight metrics (below one quarter); ② remove discrimination power (hide scores and ranks); ③ inject proxies and side doors (subjective dimensions, socioeconomic weighting, essay proxies, bypass channels).'}</p>
+              </div>
+            </div>
+
+            <div class="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800 space-y-1.5">
+              <div class="font-mono text-xs font-extrabold text-slate-900 dark:text-slate-200">${state.lang === 'zh' ? '审计/诉讼只需证明 4 件事（无需评价任何个人）' : 'An audit or case needs only four showings (no individual need be judged)'}</div>
+              <ol class="list-decimal pl-5 text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed space-y-1">
+                <li>${state.lang === 'zh' ? '原指标与临床知识/安全是否存在可验证的相关性；' : 'Whether the original metric has a verifiable relationship to clinical knowledge or safety;'}</li>
+                <li>${state.lang === 'zh' ? '机构实际用哪些非岗位指标替换或稀释了它（权重表、会议纪要、删题记录）；' : 'Which non-job-related criteria actually replaced or diluted it (rubric weights, minutes, item-deletion logs);'}</li>
+                <li>${state.lang === 'zh' ? '替换动机是规避统计差异，还是提升胜任力；' : 'Whether the motive was avoiding statistical disparity or improving competence;'}</li>
+                <li>${state.lang === 'zh' ? '是否存在更贴近能力、扭曲更小的替代方法。' : 'Whether a less distorting, more competence-related alternative existed.'}</li>
+              </ol>
+            </div>
+            <p class="text-[11px] font-mono text-slate-500 dark:text-slate-400 leading-relaxed">${state.lang === 'zh' ? '说明：Dent、Griggs、Ricci 为真实判例；将其类比到医学认证是分析性主张，未经任何法院就本问题裁判。行政调查结论不等于判决。' : 'Note: Dent, Griggs and Ricci are real decisions; applying them by analogy to medical credentialing is an analytical claim no court has ruled on. Administrative findings are not verdicts.'}</p>
+          </section>
+
+          <section id="toolkit" class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-sky-600 dark:border-t-sky-400 space-y-5 scroll-mt-20">
+            <div class="space-y-1.5 max-w-3xl">
+              <span class="inline-block px-2.5 py-1 rounded-md bg-sky-600 text-white font-mono text-[11px] font-extrabold">${state.lang === 'zh' ? '公民行动' : 'CITIZEN ACTION'}</span>
+              <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">${state.lang === 'zh' ? '公民揭露工具箱：用合法途径把方法摆到阳光下' : 'Citizen Exposure Toolkit: Put the Methods in Sunlight, Lawfully'}</h2>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">${state.lang === 'zh' ? '目标是公开方法与证据，让制度自我纠正，而非追究个人。请只申请公开记录，并聚焦制度和流程。' : 'The aim is disclosure of methods and evidence so institutions can self-correct, not blame of individuals. Request public records only and focus on systems and processes.'}</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              ${[
+                {i:'📄',h:{en:'1. Public-records requests',zh:'1. 公开记录申请'},b:{en:'Federal FOIA; state equivalents (California CPRA, New York FOIL, etc.) for public medical schools. Ask for: admissions rubrics and weights, screener score sheets, committee minutes, DEI/accreditation compliance files, item-deletion records.',zh:'联邦 FOIA；公立医学院适用各州法（加州 CPRA、纽约 FOIL 等）。可索取：招生评分表与权重、初筛评分单、委员会会议纪要、认证合规文件、删题记录。'},l:{u:'https://www.foia.gov/',t:'foia.gov'}},
+                {i:'📮',h:{en:'2. Civil-rights complaints',zh:'2. 民权投诉'},b:{en:'File with the Education Dept. OCR or HHS OCR when a program’s criteria use prohibited classifications or proxies (Title VI). Describe the mechanism, not individuals; attach public documents.',zh:'若项目标准使用被禁分类或代理变量（Title VI），可向教育部 OCR 或 HHS OCR 投诉。描述机制而非个人，并附公开文件。'},l:{u:'https://www.hhs.gov/ocr/complaints/index.html',t:'hhs.gov/ocr'}},
+                {i:'⚖️',h:{en:'3. Discovery-driven litigation',zh:'3. 以取证为核心的诉讼'},b:{en:'SFFA v. Harvard / UNC showed that discovery of admissions data and rubrics is what exposes the method. Plaintiffs need standing; consult a public-interest firm. Beware NDAs and sealed filings that block public disclosure.',zh:'SFFA 诉哈佛/北卡案表明，对招生数据与评分表的证据开示，才是暴露方法的关键。原告需具备诉讼资格，宜咨询公益律所；注意保密协议和封存文件会阻碍公开。'},l:{u:'https://www.supremecourt.gov/opinions/22pdf/20-1199_hgdj.pdf',t:'SFFA v. Harvard (2023)'}},
+                {i:'🏛️',h:{en:'4. Oversight & audits',zh:'4. 监督与审计'},b:{en:'Write to congressional oversight committees, HHS OIG, and state auditors or legislatures to request a review of credentialing standards. Cite documents, quantify, and ask for a published methodology.',zh:'致信国会监督委员会、HHS OIG、州审计长或议会，请求审查认证标准。引用文件、量化问题，并要求公布方法学。'},l:{u:'https://oig.hhs.gov/fraud/report-fraud/',t:'oig.hhs.gov'}}
+              ].map(c => `
+                <article class="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800 flex flex-col justify-between gap-3">
+                  <div class="space-y-1.5">
+                    <div class="text-xl">${c.i}</div>
+                    <h3 class="text-sm font-black text-slate-950 dark:text-white">${esc(t(c.h))}</h3>
+                    <p class="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">${esc(t(c.b))}</p>
+                  </div>
+                  <a href="${esc(c.l.u)}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-mono font-bold text-blue-700 dark:text-blue-300 hover:underline">🔗 ${esc(c.l.t)}</a>
+                </article>`).join('')}
+            </div>
+            <p class="text-[11px] font-mono text-slate-500 dark:text-slate-400 leading-relaxed">${state.lang === 'zh' ? '这是一般性公民信息，不构成法律意见；具体诉讼资格与时效请咨询执业律师。' : 'General civic information, not legal advice. Consult a licensed attorney on standing and limitations.'}</p>
           </section>
 
           <section id="patient-checklist" class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-emerald-600 dark:border-t-emerald-400 space-y-5">

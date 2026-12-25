@@ -99,13 +99,16 @@ export async function mountHub(rootEl) {
         </p>
         <nav aria-label="Quick Links" class="flex flex-wrap gap-2 pt-1 font-mono text-[11px] font-extrabold">
           <a href="#standalone-audits" class="px-3 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-950 hover:opacity-90 transition no-underline">
-            ${lang === 'zh' ? '🧭 独立专页与计算器 (5) ↓' : '🧭 Standalone Audits & Calc (5) ↓'}
+            ${lang === 'zh' ? '🧭 独立专页与计算器 (6) ↓' : '🧭 Standalone Audits & Calc (6) ↓'}
           </a>
           <a href="#reports" class="px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition no-underline">
             ${lang === 'zh' ? `📊 交互式报告 (${registry.reports.length}) ↓` : `📊 Interactive Reports (${registry.reports.length}) ↓`}
           </a>
           <a href="${escapeHtml(new URL('education-pipeline-audit.html', REPO_ROOT_URL).href)}" class="px-3 py-1.5 rounded-lg bg-indigo-100 dark:bg-indigo-950/70 text-indigo-900 dark:text-indigo-300 hover:opacity-90 transition no-underline">
             🏛️ education-pipeline-audit.html
+          </a>
+          <a href="${escapeHtml(new URL('global-talent-race-audit.html', REPO_ROOT_URL).href)}" class="px-3 py-1.5 rounded-lg bg-blue-100 dark:bg-blue-950/70 text-blue-900 dark:text-blue-300 hover:opacity-90 transition no-underline">
+            🌏 global-talent-race-audit.html
           </a>
           <a href="${escapeHtml(new URL('obama.html', REPO_ROOT_URL).href)}" class="px-3 py-1.5 rounded-lg bg-amber-100 dark:bg-amber-950/70 text-amber-900 dark:text-amber-300 hover:opacity-90 transition no-underline">
             ⚖️ obama.html
@@ -125,10 +128,10 @@ export async function mountHub(rootEl) {
       <section id="standalone-audits" class="space-y-3 scroll-mt-20" aria-label="Standalone Audits">
         <div class="flex flex-wrap items-baseline justify-between gap-2 px-1">
           <h3 class="text-sm sm:text-base font-black text-slate-950 dark:text-white tracking-tight">
-            ${lang === 'zh' ? '独立深度审计专页与交互计算器（5）' : 'Standalone Deep-Dive Audits & Calculator (5)'}
+            ${lang === 'zh' ? '独立深度审计专页与交互计算器（6）' : 'Standalone Deep-Dive Audits & Calculator (6)'}
           </h3>
           <span class="font-mono text-[11px] font-bold text-slate-500 dark:text-slate-400">
-            ${lang === 'zh' ? '全局晋升漏斗 · 奥巴马时期 · 两党双向夹杀 · 四年选票账本 · 医学院与选医审计' : 'Master Pipeline · Obama Era · Dual Squeeze · Vote Ledger · Medical Quality'}
+            ${lang === 'zh' ? '全局晋升漏斗 · 中美人才竞争 · 奥巴马时期 · 两党双向夹杀 · 四年选票账本 · 医学院审计' : 'Master Pipeline · Talent Race · Obama Era · Dual Squeeze · Vote Ledger · Medical Quality'}
           </span>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -147,6 +150,24 @@ export async function mountHub(rootEl) {
           </div>
           <span class="font-mono text-xs font-extrabold text-indigo-700 dark:text-indigo-300 whitespace-nowrap">
             ${lang === 'zh' ? '打开全局主线 →' : 'Open Master Audit →'}
+          </span>
+        </a>
+
+        <a href="${escapeHtml(new URL('global-talent-race-audit.html', REPO_ROOT_URL).href)}" class="md:col-span-2 su-card su-card-hover rounded-2xl p-5 sm:p-6 border-l-4 border-l-blue-600 dark:border-l-blue-400 flex flex-col sm:flex-row sm:items-center justify-between gap-4 no-underline group bg-blue-50/40 dark:bg-blue-950/20">
+          <div class="space-y-1.5 max-w-4xl">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-blue-600 text-white font-mono text-[11px] font-extrabold">
+              <span>🌏</span>
+              <span>${lang === 'zh' ? '国际竞争延伸审计 · 1998–2026' : 'GLOBAL TALENT RACE AUDIT · 1998–2026'}</span>
+            </span>
+            <h3 class="text-base sm:text-xl font-black text-slate-950 dark:text-white group-hover:text-blue-700 dark:group-hover:text-blue-300 transition leading-snug">
+              ${lang === 'zh' ? '国际竞争失衡审计：美国教育退化如何撞上中国 1999 扩招、PISA 2025、理工博士与黄仁勋预警' : 'US–China Talent & Education Race: 1999 Expansion, PISA 2025, STEM PhDs & Jensen Huang Fact-Check'}
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+              ${lang === 'zh' ? '承接国内教育漏斗审计：1999 扩招 108 万 → 2026 预计 1,270 万毕业生、PISA 2025 数学（京沪苏浙* 612 vs. 美国 463）、卡内基 NeurIPS 2025（57% 出身 / 41% 工作地）、黄仁勋原话逐条核查、Stanford AI Index 2026（2.7% 差距与赴美学者 −89%）及 2025 电力 550 GW vs. 53 GW。' : 'Companion to the domestic pipeline audit: 1999 boom (1.08M → 12.7M grads), PISA 2025 math (B-S-J-Z* 612 vs. U.S. 463), Carnegie NeurIPS 2025 (57% origin / 41% workplace), Jensen Huang fact-check, Stanford AI Index 2026 (2.7% gap, −89% inflows) & 2025 power (550 GW vs. 53 GW).'}
+            </p>
+          </div>
+          <span class="font-mono text-xs font-extrabold text-blue-700 dark:text-blue-300 whitespace-nowrap">
+            ${lang === 'zh' ? '打开国际审计 →' : 'Open Global Audit →'}
           </span>
         </a>
 

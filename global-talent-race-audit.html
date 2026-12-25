@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230f172a'/><text x='50' y='67' text-anchor='middle' fill='white' font-family='monospace' font-size='48' font-weight='900'>US</text></svg>" />
+  <title>US–China Talent &amp; Education Race (1998–2026): 1999 Expansion, PISA 2025, STEM PhDs &amp; Jensen Huang | Save USA</title>
+  <meta name="description" content="Bilingual data-driven audit comparing U.S. K–12 erosion against China's 1999 higher-education expansion (1.08M to 12.7M annual graduates), PISA 2025 (612 vs. 463), TIMSS 2023, STEM PhDs, Carnegie NeurIPS 2025 AI talent (57% vs. 13%), Jensen Huang's warnings fact-checked, Stanford AI Index 2026, ASPI 69/74, Nature Index, and power capacity." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="license" content="CC-BY-4.0" />
+  <link rel="canonical" href="https://colorblindusa.github.io/saveusa/global-talent-race-audit.html" />
+  <link rel="license" href="https://creativecommons.org/licenses/by/4.0/" />
+  <meta property="og:title" content="US–China Talent &amp; Education Race (1998–2026): 1999 Expansion, PISA 2025 &amp; Jensen Huang | Save USA" />
+  <meta property="og:description" content="How domestic U.S. K–12 &amp; merit erosion meets China's 1999 college boom, 12.7M graduates, 57% NeurIPS AI talent origin, 2.7% AI model gap, and Jensen Huang's verified warnings." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://colorblindusa.github.io/saveusa/global-talent-race-audit.html" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('saveusa_theme');
+        if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark');
+        }
+        var l = localStorage.getItem('saveusa_lang');
+        if (l === 'zh') document.documentElement.lang = 'zh-CN';
+      } catch (e) {}
+    })();
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Noto Sans SC', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./src/styles/base.css" />
+</head>
+<body class="min-h-screen flex flex-col antialiased text-slate-900 dark:text-slate-100 selection:bg-blue-200 dark:selection:bg-blue-900">
+  <div id="search-root" data-auto-mount></div>
+  <script type="module" src="./src/components/site-search.js"></script>
+  <div id="app" class="min-h-screen flex flex-col"></div>
+
+  <script>
+    const LANG_KEY = 'saveusa_lang';
+    const THEME_KEY = 'saveusa_theme';
+
+    const state = {
+      lang: (function () {
+        try { return localStorage.getItem(LANG_KEY) === 'zh' ? 'zh' : 'en'; } catch (e) { return 'en'; }
+      })(),
+      theme: document.documentElement.classList.contains('dark') ? 'dark' : 'light',
+      activeStage: 's1',
+      expView: 'intake',
+      pisaView: 'score'
+    };
+
+    const COPY = {
+      brandSub: { en: 'GLOBAL COMPETITIVENESS & TALENT RACE AUDIT', zh: '国际竞争与中美人才教育落差审计' },
+      backHub: { en: '← Save USA Hub', zh: '← 返回主页' },
+      badge: { en: 'SAVE USA · GLOBAL TALENT RACE AUDIT (1998–2026)', zh: 'SAVE USA · 国际竞争与工程人才审计（1998–2026）' },
+      heroPill: { en: '1999 EXPANSION → PISA 2025 → STEM PhDs → AI TALENT → POWER & TECH', zh: '1999 扩招 → PISA 2025 → 理工博士 → AI 人才 → 电力与科技' },
+      heroTitle: {
+        en: 'From Domestic Erosion to Strategic Disadvantage: How U.S. Education Meets China’s 1999 Boom & AI Surge (1998–2026)',
+        zh: '国际竞争失衡审计：美国教育退化如何撞上中国 1999 扩招与 AI 人才海啸（1998–2026）'
+      },
+      heroSub: {
+        en: 'The companion page education-pipeline-audit.html documented how domestic U.S. merit benchmarks eroded through grade inflation and post-SFFA workarounds. This page measures the global price tag: while U.S. 12th-grade math sank to 2005 lows and PISA 2025 math hovered at the OECD average (463), China’s 1999 college expansion scaled into 12.7M annual graduates, 57% of NeurIPS 2025 elite AI researchers by undergrad origin, a 2.7% frontier AI performance gap, and 550 GW of new power in 2025 alone — validating much of what Nvidia CEO Jensen Huang warned, backed by primary numbers.',
+        zh: '前页《被扭曲的晋升漏斗》（education-pipeline-audit.html）审计了美国国内如何通过成绩注水与 SFFA 后绕道拆掉客观标尺；本页测算的是它在国际竞争中的真实代价：当美国 12 年级数学跌至 2005 年以来新低、PISA 2025 数学仅停留在 OECD 均值（463）之时，中国自 1999 年扩招起步，滚出每年 1,270 万大学毕业生、全球顶会 NeurIPS 2025 精英 AI 研究者 57% 的本科学历来源、仅剩 2.7% 的前沿模型差距与单年新增 550 GW 电力——这正是黄仁勋反复预警“中国 AI 为何这么强”的数字底盘。'
+      },
+      honestyTitle: {
+        en: 'Scale, Sampling & China’s Real Pressures — Kept Honest',
+        zh: '统计口径与客观边界：不制造恐慌，也不自欺欺人'
+      },
+      honestyBody: {
+        en: 'China has ~4× the U.S. population, so raw headcounts naturally reflect scale; PISA “B-S-J-Z” tests four affluent regions (Beijing, Shanghai, Jiangsu, Zhejiang), NOT all of China. Rapid expansion also brought degree-quality dispersion and severe youth-job strain (12.7M graduates in 2026; >9M entering the labor market directly). Meanwhile, the U.S. retains massive advantages in private AI capital ($285.9B vs. $12.4B in 2025), EUV chip ecosystems, and talent retention (89%). What matters strategically is the slope — China’s pipeline is compounding while America’s domestic base stagnates.',
+        zh: '中国人口约为美国 4 倍，总量天然受规模影响；PISA “B-S-J-Z”仅覆盖京沪苏浙四个发达省市，不代表全国农村均值。大扩招同样带来院校质量分化与严峻就业压力（2026 年 1,270 万毕业生，逾 900 万直接求职）。同时美国在私人 AI 投资（$2,859 亿 vs. $124 亿）、EUV 芯片生态及本土留存率（89%）上仍具深厚护城河。真正决定胜负的是斜率：中国人才盘在复利叠加，而美国本土底座在停滞内耗。'
+      },
+      balanceTitle: {
+        en: 'Two Competing Strategic Readings — Both Recorded',
+        zh: '华盛顿两种核心战略视角并列呈现'
+      },
+      balanceBody: {
+        en: 'Security-focused analysts emphasize genuine IP-theft and espionage cases (e.g., DOJ trade-secret indictments), dual-use risks, and export controls aimed at preserving frontier compute leadership. Competitiveness-focused voices (e.g., Jensen Huang, ITIF, Carnegie China, NBER #34391 authors, Syracuse’s Yingyi Ma) warn that combining weak K–12 math with $100K H-1B fees, Proclamation 10043, tighter STEM student visas, and research cuts produces a self-inflicted double squeeze — accelerating China’s self-reliance while cutting U.S. labs off from global talent (AI scholar inflows down −89% since 2017).',
+        zh: '国家安全派强调真实的商业机密窃取与间谍案例（如 DOJ 起诉案）、军民两用风险，主张以出口管制与签证审查守住前沿算力优势。竞争力派（黄仁勋、ITIF、卡内基中国、NBER #34391 研究者及社会学家 Yingyi Ma 等）则警告：在国内 K–12 数学退化的同时叠加 $10 万 H-1B 费、10043 行政令、收紧理工签证与削减科研经费，等于“自断双臂”——既倒逼中国自主化加速，又把全球顶尖大脑挡在门外（赴美 AI 学者自 2017 年暴跌 −89%）。'
+      },
+      footerNote: {
+        en: 'Save USA · Public-interest global competitiveness & education audit · CC BY 4.0 (content) / MIT (code). Every claim cites verified public records.',
+        zh: 'Save USA · 公共利益国际竞争与教育审计 · CC BY 4.0（内容）/ MIT（代码）。全部数据与引述均附公开原始来源。'
+      }
+    };
+
+    const STAGES = [
+      {
+        id: 's1',
+        num: '01',
+        span: '1998–2006',
+        color: 'blue',
+        title: { en: '1999 College Boom', zh: '1999 高校大扩招' },
+        kpi: '1.08M → 5.30M',
+        short: { en: 'Single-year +47% jump launched the largest engineering expansion in history.', zh: '单年扩招 +47%，开启史上最大规模工程师扩张。' },
+        detail: {
+          en: 'In 1999, China launched a strategic expansion of higher education, boosting new regular enrollments by over 47% in a single year — from 1.08 million (1998) to 1.59 million (1999), reaching 5.30 million by 2006 and 9.6 million by 2020. Regular higher-education institutions more than doubled (1,022 in 1998 → 2,263 in 2008). Simultaneously, Project 985 (1998) and later Double First-Class poured funding into flagship engineering and science universities, creating a barbell of mass scale at the base and world-class rigor at the apex.',
+          zh: '1999 年中国启动战略性高校扩招，普通本专科招生单年猛增逾 47%：从 1998 年 108 万人飙升至 1999 年 159 万人，2006 年达 530 万，2020 年达 960 万。普通高校数量从 1998 年 1,022 所翻倍至 2008 年 2,263 所（+121.4%）。与此同时，“985 工程”（1998）与后续“双一流”把重资集中砸向顶尖理工科院校，形成“底部海量基数 + 顶部高强度筛选”的哑铃结构。'
+        },
+        jump: '#expansion',
+        jumpLabel: { en: 'See Expansion Curve ↓', zh: '查看扩招曲线 ↓' }
+      },
+      {
+        id: 's2',
+        num: '02',
+        span: 'PISA 2025 / TIMSS',
+        color: 'amber',
+        title: { en: 'K–12 Math Chasm', zh: '基础教育数学鸿沟' },
+        kpi: '612 vs. 463',
+        short: { en: 'B-S-J-Z (China) leads U.S. math by 149 pts; 54% vs. 8% hit top proficiency.', zh: '京沪苏浙数学领先美国 149 分；顶尖占比 54% vs. 8%。' },
+        detail: {
+          en: 'In OECD PISA 2025 (released Sept 8, 2026), U.S. 15-year-olds averaged 463 in mathematics (matching the historic OECD low of 463), with only 8% reaching Level 5–6 top proficiency. Seven East Asian systems crushed that mark: B-S-J-Z (China)* scored 612 (54% top performers), Singapore 563 (37%), Macao 549 (29%), Chinese Taipei 546 (32%), Korea 526 (23%), and Japan 525 (22%). In TIMSS 2023 Grade 8 math, U.S. 8th graders fell to 488 — beaten by 100+ points by Singapore (605), Taiwan, Korea, and Japan. Note: B-S-J-Z reflects four affluent regions, not China’s rural interior.',
+          zh: 'OECD 2026 年 9 月发布的 PISA 2025 结果显示：美国 15 岁学生数学均分仅 463（追平 OECD 历史最低 463），仅 8% 达到 Level 5–6 顶尖水平。东亚七大体系大幅甩开美国：京沪苏浙* 612 分（顶尖 54%）、新加坡 563（37%）、澳门 549（29%）、台湾 546（32%）、韩国 526（23%）、日本 525（22%）。TIMSS 2023 八年级数学美国跌至 488，被新加坡（605）等四个东亚体系甩开超 100 分。注：京沪苏浙为四个发达省市样本。'
+        },
+        jump: '#pisa',
+        jumpLabel: { en: 'Compare PISA 2025 ↓', zh: '查看 PISA 2025 对比 ↓' }
+      },
+      {
+        id: 's3',
+        num: '03',
+        span: '2020–2027',
+        color: 'cyan',
+        title: { en: 'Graduate & PhD Tsunami', zh: '毕业生与博士海啸' },
+        kpi: '12.7M / 77k PhDs',
+        short: { en: 'China graduates 12.7M/yr in 2026; STEM PhDs rising 9%/yr vs. U.S. 3%/yr.', zh: '2026 毕业 1,270 万；理工博士年增 9% vs. 美国 3%。' },
+        detail: {
+          en: 'A quarter-century after 1999, China’s 2020 Census recorded 218.36 million college-educated citizens (15,467 per 100k, up from 8,930 in 2010). Annual graduates reached 11.79M (2024), 12.22M (2025), 12.7M (2026 MOE proj.), and ~12.99–13M (2027 est.). In science & engineering bachelor’s degrees, ITIF reports China hit nearly 2M by 2020 vs. <900k in the U.S. In STEM PhDs, China hit 53,000 in 2022 (NSF) and CSET projects 77,000+ in 2025 vs. ~40,000 in the U.S. (which drops below one-third of China if international students are excluded).',
+          zh: '1999 扩招 25 年后迎来收获期：2020 年七普显示中国大学文化人口达 2.1836 亿（每十万人 15,467，较 2010 年的 8,930 大涨）。年度高校毕业生从 2024 年 1,179 万一路升至 2025 年 1,222 万、2026 年 1,270 万（教育部预计），2027 年逼近 1,300 万。据 ITIF，2020 年中国科学与工程本科学位近 200 万（美国不足 90 万）；NSF 统计 2022 年中国理工博士 5.3 万，CSET 预计 2025 年超 7.7 万 vs. 美国约 4 万（若剔除国际生，中美比超 3∶1）。'
+        },
+        jump: '#stem',
+        jumpLabel: { en: 'See STEM PhD Table ↓', zh: '查看理工博士对比 ↓' }
+      },
+      {
+        id: 's4',
+        num: '04',
+        span: '2019–2025',
+        color: 'indigo',
+        title: { en: 'AI Talent Flip', zh: 'AI 顶尖人才翻转' },
+        kpi: '57% vs. 13%',
+        short: { en: 'Carnegie NeurIPS 2025: China 41% workplace share overtakes U.S. 34%.', zh: '卡内基 NeurIPS 2025：中国工作地占比 41% 首超美国 34%。' },
+        detail: {
+          en: 'Tracing authors at NeurIPS (AI’s premier machine-learning conference), MacroPolo found China’s undergrad-origin share jumped from 29% (2019) to 46–47% (2022). In September 2026, Carnegie China extended the audit to 10,280 NeurIPS 2025 researchers: 57% earned their undergrad degree in China, while the U.S. share fell to 13%. Even more striking: China overtook the U.S. as the #1 workplace for this elite cohort (41% vs. 34%, reversing 2022’s 27% vs. 46%). Domestic retention in China rose 57% → 69% (still below U.S. 89%).',
+          zh: '追踪全球顶会 NeurIPS 作者履历：MacroPolo 发现中国本科出身占比从 2019 年 29% 升至 2022 年 46–47%。2026 年 9 月卡内基中国对 10,280 名 NeurIPS 2025 学者完成最新审计：57% 本科毕业于中国，美国本科出身跌至 13%。更具标志性的是，中国首次超越美国成为顶尖 AI 学者第一工作地（41% vs. 34%，彻底扭转 2022 年的 27% vs. 46%）。中国本土留存率亦从 57% 升至 69%（仍低于美国 89%）。'
+        },
+        jump: '#outputs',
+        jumpLabel: { en: 'See Output Scoreboard ↓', zh: '查看科技产出总表 ↓' }
+      },
+      {
+        id: 's5',
+        num: '05',
+        span: '2025–2026',
+        color: 'emerald',
+        title: { en: 'Jensen’s Warning', zh: '黄仁勋预警核查' },
+        kpi: '“50% · Power”',
+        short: { en: 'Nvidia CEO flagged Chinese researchers, open-source AI & abundant energy.', zh: '黄仁勋点出三大底牌：一半学者、开源模型与充沛电力。' },
+        detail: {
+          en: 'Across Computex 2025 (May), Nvidia’s Q2 FY26 earnings call (Aug 2025), Taiwan remarks (Nov 2025), and his April 2026 Dwarkesh Patel interview, Jensen Huang repeatedly stressed three structural facts: (1) roughly 50% of the world’s AI researchers are Chinese; (2) most leading open-source AI models come from China (DeepSeek, Qwen); and (3) abundant electricity offsets chip limits (“when you have an abundance of energy, it makes up for chips”). Independent data broadly confirms all three — while also noting Huang’s commercial stake in China market access.',
+          zh: '从 2025 年 5 月 Computex、8 月财报电话会、11 月台湾回应到 2026 年 4 月 Dwarkesh Patel 专访，黄仁勋反复强调三个结构性事实：① 全球约 50% 的 AI 研究者是中国人；② 最受欢迎的领先开源大模型大量源自中国（DeepSeek、通义千问等）；③ 充沛电力可弥补算力劣势。独立智库数据总体印证了这三点——同时本页亦坦诚提示其希望重返中国市场的商业立场。'
+        },
+        jump: '#jensen',
+        jumpLabel: { en: 'Fact-Check Quotes ↓', zh: '逐条核查原话 ↓' }
+      },
+      {
+        id: 's6',
+        num: '06',
+        span: '2025–2026',
+        color: 'rose',
+        title: { en: 'US Double Squeeze', zh: '美国“双向夹杀”' },
+        kpi: '−89% Inflows',
+        short: { en: 'Domestic math decline + −89% AI scholar inflow + 1,284 GW grid queue.', zh: '本土数学退化 + 学者流入 −89% + 1,284 GW 并网堵车。' },
+        detail: {
+          en: 'America’s global AI edge was historically built on importing elite STEM minds (74% of full-time EE grad students are international; 38% of top AI researchers in U.S. labs earned Chinese undergrad degrees). Today, three trends collide: (1) weak domestic K–12 math & GPA inflation (education-pipeline-audit.html); (2) tighter legal immigration — $100K H-1B fee, H-4 EAD delays, Proclamation 10043, and student-visa curbs (city-on-a-hill.html), coinciding with an −89% plunge in AI scholars moving to the U.S. since 2017 (−80% in the last year alone, Stanford AI Index 2026); and (3) energy/permitting bottlenecks (1,284 GW stuck in U.S. grid queues).',
+          zh: '美国过去之所以能稳坐科技头把交椅，靠的是全球吸纳顶尖理工大脑（全美 EE 研究生 74% 为国际生；美国实验室顶尖 AI 学者 38% 为中国本科出身）。如今三大逆风同时撞击：① 本土数学退化与成绩注水（见 education-pipeline-audit.html）；② 合法移民收紧——$10 万 H-1B 费、H-4 工卡中断、10043 行政令与签证收紧（见 city-on-a-hill.html），同步出现赴美 AI 学者自 2017 年暴跌 −89%（仅去年骤降 −80%，Stanford AI Index 2026）；③ 电力审批堵塞（1,284 GW 卡在美国电网排队中）。'
+        },
+        jump: '#squeeze',
+        jumpLabel: { en: 'See Double Squeeze ↓', zh: '查看双向夹杀图 ↓' }
+      }
+    ];
+
+    const INTAKE_BARS = [
+      { label: { en: '1998 (pre-boom)', zh: '1998（扩招前）' }, val: 1.08, cls: 'bg-slate-400 dark:bg-slate-500' },
+      { label: { en: '1999 (+47% shock)', zh: '1999（扩招元年 +47%）' }, val: 1.59, cls: 'bg-blue-500' },
+      { label: { en: '2000', zh: '2000' }, val: 2.20, cls: 'bg-blue-500' },
+      { label: { en: '2001', zh: '2001' }, val: 2.68, cls: 'bg-blue-600' },
+      { label: { en: '2002', zh: '2002' }, val: 3.20, cls: 'bg-blue-600' },
+      { label: { en: '2003', zh: '2003' }, val: 3.82, cls: 'bg-indigo-600' },
+      { label: { en: '2004', zh: '2004' }, val: 4.47, cls: 'bg-indigo-600' },
+      { label: { en: '2005', zh: '2005' }, val: 4.75, cls: 'bg-indigo-700' },
+      { label: { en: '2006', zh: '2006' }, val: 5.30, cls: 'bg-indigo-700' },
+      { label: { en: '2020 (NBER #34391)', zh: '2020（NBER #34391）' }, val: 9.60, cls: 'bg-rose-600' }
+    ];
+
+    const GRAD_BARS = [
+      { label: { en: '2024 (MOE)', zh: '2024（教育部）' }, val: 11.79, cls: 'bg-cyan-500' },
+      { label: { en: '2025 (MOE)', zh: '2025（教育部）' }, val: 12.22, cls: 'bg-cyan-600' },
+      { label: { en: '2026 (MOE proj.)', zh: '2026（教育部预计）' }, val: 12.70, cls: 'bg-blue-600' },
+      { label: { en: '2027 (SCMP/MOE est.)', zh: '2027（SCMP/教育部预估）' }, val: 12.99, cls: 'bg-indigo-700' }
+    ];
+
+    const PISA_SYSTEMS = [
+      { en: 'B-S-J-Z (China)*', zh: '京沪苏浙（中国）*', score: 612, topPct: 54, cls: 'bg-rose-600' },
+      { en: 'Singapore', zh: '新加坡', score: 563, topPct: 37, cls: 'bg-blue-600' },
+      { en: 'Macao (China)', zh: '中国澳门', score: 549, topPct: 29, cls: 'bg-blue-500' },
+      { en: 'Chinese Taipei', zh: '中国台湾', score: 546, topPct: 32, cls: 'bg-indigo-600' },
+      { en: 'South Korea', zh: '韩国', score: 526, topPct: 23, cls: 'bg-sky-600' },
+      { en: 'Japan', zh: '日本', score: 525, topPct: 22, cls: 'bg-sky-500' },
+      { en: 'Hong Kong (China)', zh: '中国香港', score: null, topPct: 21, cls: 'bg-cyan-600' },
+      { en: 'United Kingdom', zh: '英国', score: 488, topPct: null, cls: 'bg-emerald-600' },
+      { en: 'OECD Average', zh: 'OECD 平均值', score: 463, topPct: 8, cls: 'bg-slate-500' },
+      { en: 'United States', zh: '美国（第 27/90）', score: 463, topPct: 8, cls: 'bg-amber-500' }
+    ];
+
+    const STEM_ROWS = [
+      {
+        metric: { en: 'S&E First Univ. Degrees\n(Narrow Bachelor’s, ITIF/NSF)', zh: '科学与工程本科学位\n（窄口径，ITIF/NSF）' },
+        cn: { en: '1.39M (2011) → ~2.0M (2020)', zh: '139 万 (2011) → 近 200 万 (2020)' },
+        us: { en: '0.65M (2011) → <0.9M (2020)', zh: '65 万 (2011) → 不足 90 万 (2020)' },
+        note: { en: 'Broad national STEM counts incl. short-cycle reach 3.57M+ (2020) / 4.7M vs. ~568k–820k U.S. depending on scope.', zh: '若按宽口径（含专科/应用技术），中国每年达 357 万–470 万，美国约 57 万–82 万（视统计定义而定）。' },
+        url: 'https://itif.org/publications/2025/09/10/americas-innovation-future-at-risk-without-stem-growth/',
+        label: 'ITIF (2025)'
+      },
+      {
+        metric: { en: 'STEM PhD Graduates / Year\n(Actual 2022 → 2025 Proj.)', zh: '年度理工博士毕业数\n（2022 实绩 → 2025 预测）' },
+        cn: { en: '53,000 (2022) → 77,000+ (2025 proj.)\n+9%/yr avg growth since 2000', zh: '5.3 万 (2022) → 7.7 万+ (2025 预测)\n2000 年以来年均增长 +9%' },
+        us: { en: '~40,000 total (incl. int’l)\n+3%/yr avg growth since 2000', zh: '约 4 万（含国际生）\n2000 年以来年均增长 +3%' },
+        note: { en: 'Excluding international students, Chinese STEM PhDs outnumber U.S.-citizen PhDs by >3:1 (CSET).', zh: '若剔除美国高校里的国际生，中国本土理工博士产出是美国公民的 3 倍以上（CSET）。' },
+        url: 'https://cset.georgetown.edu/publication/china-is-fast-outpacing-u-s-stem-phd-growth/',
+        label: 'CSET / NSF'
+      },
+      {
+        metric: { en: 'U.S. Grad-School Dependence\n(Foreign-National Share)', zh: '美国理工研究生对国际生依赖度\n（全日制硕士+博士）' },
+        cn: { en: 'Overwhelmingly domestic\n(only 118 foreign-trained AI entrants)', zh: '绝大多数为本土培养\n（外国培养顶尖 AI 流入仅 118 人）' },
+        us: { en: '74% Electrical Engineering\n82% Petroleum · ~63–79% CS (prior yrs)', zh: '电子工程 74%\n石油工程 82% · CS 约 63–79%（往年）' },
+        note: { en: 'NFAP 2021 brief; Carnegie 2026 notes China’s own K-visa attracted only 118 outside elite AI researchers so far.', zh: 'NFAP 2021 简报；另据卡内基 2026，中国 2025.10 推出 K 签目前仅吸引 118 名外国培养的顶尖 AI 学者。' },
+        url: 'https://nfap.com/wp-content/uploads/2021/08/International-Students-in-Science-and-Engineering.NFAP-Policy-Brief.August-2021.pdf',
+        label: 'NFAP (2021)'
+      },
+      {
+        metric: { en: 'Top-Tier AI Origin\n(NeurIPS Undergrad Degree)', zh: '全球顶尖 AI 学者出身\n（NeurIPS 本科毕业地）' },
+        cn: { en: '29% (2019) → 46–47% (2022) → 57% (2025)', zh: '29% (2019) → 46–47% (2022) → 57% (2025)' },
+        us: { en: '20% (2019) → 18% (2022) → 13% (2025)', zh: '20% (2019) → 18% (2022) → 13% (2025)' },
+        note: { en: 'Undergrad origin ≠ citizenship or loyalty. Measures which education pipeline produced the researcher.', zh: '注：本科出身地 ≠ 国籍或立场，衡量的是哪个教育体系培养出原始研究能力。' },
+        url: 'https://carnegieendowment.org/features/whos-ahead-in-the-global-ai-talent-race',
+        label: 'Carnegie (2026)'
+      },
+      {
+        metric: { en: 'Top-Tier AI Workplace\n& Retention (NeurIPS 2025)', zh: '全球顶尖 AI 学者工作地\n与本土留存率（2025）' },
+        cn: { en: '41% of global cohort (↑ from 27%)\nRetention: 57% → 69%', zh: '全球占比 41%（较 27% 大升）\n留存率：57% → 69%' },
+        us: { en: '34% of global cohort (↓ from 46%)\nRetention: 89% · Net +2,145', zh: '全球占比 34%（较 46% 下滑）\n留存率：89% · 净流入 +2,145' },
+        note: { en: 'Inside U.S. labs, 38% (MacroPolo 2022) / ~36% (Carnegie 2025) hold Chinese undergrad degrees. DeepSeek: 54% China-only.', zh: '美国实验室内部约 36%–38% 为中国本科出身；DeepSeek 五篇核心论文 201 名公开作者中 54% 仅接受中国教育、仅 7% 在美国机构。' },
+        url: 'https://carnegieendowment.org/features/whos-ahead-in-the-global-ai-talent-race',
+        label: 'Carnegie (2026)'
+      },
+      {
+        metric: { en: 'AI Scholar Migration Trend\n(Stanford AI Index 2026)', zh: 'AI 学者净流入趋势\n（Stanford AI Index 2026）' },
+        cn: { en: '30:1 CN→US vs. US→CN ratio\n(down from 46:1 in 2022)', zh: '中→美 vs. 美→中 ≈ 30∶1\n（2022 年为 46∶1）' },
+        us: { en: '−89% drop in AI scholars moving to U.S. since 2017 (−80% in last year alone)', zh: '赴美 AI 学者自 2017 年暴跌 −89%\n（仅去年骤降 −80%）' },
+        note: { en: 'Stock vs. flow warning: U.S. still leads cumulative headcount, yet the incoming faucet is closing rapidly.', zh: '存量 vs. 流量警报：美国当前仍赢存量总数，但新增顶尖人才的“进水龙头”正急剧关小。' },
+        url: 'https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report',
+        label: 'Stanford HAI (2026)'
+      }
+    ];
+
+    const JENSEN_CARDS = [
+      {
+        date: 'MAY / AUG / NOV 2025 · APR 2026',
+        verdict: { en: 'DATA CHECK: SUPPORTED (EVEN CONSERVATIVE)', zh: '数据核查：完全成立（甚至偏保守）' },
+        vCls: 'bg-emerald-100 dark:bg-emerald-950/70 text-emerald-900 dark:text-emerald-300',
+        quote: {
+          en: '“About 50% of the world’s AI researchers are in China.”',
+          zh: '“全球大约 50% 的 AI 研究人员在中国（或为华裔/中国背景）。”'
+        },
+        venue: { en: 'Computex Q&A (May 2025), Nvidia Q2 FY26 Earnings Call (Aug 28, 2025), Taiwan Remarks (Nov 7, 2025), Dwarkesh Patel Interview (Apr 2026).', zh: '2025.5 Computex、2025.8.28 Q2 财报电话会、2025.11 台湾采访及 2026.4 Dwarkesh Patel 专访。' },
+        check: {
+          en: 'MacroPolo 2.0 (2022) found 47% of top-tier NeurIPS AI researchers completed undergrad in China. Carnegie China’s Sept 2026 update (NeurIPS 2025, n=10,280) puts it at 57% by undergrad origin and 41% currently working inside China. Note the distinction between origin (57%) and current location (41%) — either way, Huang’s ~50% ballpark matches peer-reviewed conference data.',
+          zh: 'MacroPolo 2.0（2022）测得全球顶尖 NeurIPS 作者 47% 本科毕业于中国；卡内基中国 2026 年 9 月最新审计（NeurIPS 2025，10,280 人）显示中国本科出身占比高达 57%，实际在中国工作占比 41%。即便区分“出身地”与“工作地”，黄仁勋“约 50%”的判断完全经得起硬数据检验。'
+        },
+        url: 'https://futurumgroup.com/insights/nvidia-q2-fy-2026-earnings-networking-steals-the-spotlight/',
+        linkLabel: 'Q2 FY26 Transcript ↗'
+      },
+      {
+        date: 'AUG & NOV 2025',
+        verdict: { en: 'DATA CHECK: SUBSTANTIALLY SUPPORTED', zh: '数据核查：高度符合事实' },
+        vCls: 'bg-blue-100 dark:bg-blue-950/70 text-blue-900 dark:text-blue-300',
+        quote: {
+          en: '“The vast majority of the leading open source models are created in China… DeepSeek was built on Nvidia. That’s a gift to us, that’s a gift to the world.”',
+          zh: '“绝大部分领先的开源大模型都诞生在中国……DeepSeek 是在英伟达平台上做出来的。”'
+        },
+        venue: { en: 'Computex (May 2025) & Q2 FY26 Earnings Call (Aug 28, 2025).', zh: '2025 年 5 月 Computex 与 8 月财报电话会。' },
+        check: {
+          en: 'Stanford AI Index 2026 confirms DeepSeek-R1 briefly matched the top U.S. model in Feb 2025, and Alibaba ranked #3 globally in corporate notable AI models in 2025 (11 models, behind OpenAI 20 and Google 14). As of March 2026, the top closed-vs-open gap was just 3.3% (up from 0.5% in Aug 2024), driven heavily by Chinese open-weight releases.',
+          zh: 'Stanford AI Index 2026 确认：DeepSeek-R1 于 2025 年 2 月一度追平美国最强模型；阿里巴巴 2025 年发布 11 个显著模型，位居全球企业第 3（仅次于 OpenAI 的 20 与 Google 的 14）。2026 年 3 月全球顶尖闭源与开源模型差距仅 3.3%。'
+        },
+        url: 'https://www.businessinsider.com/jensen-huang-chip-export-rules-china-failure-2025-5',
+        linkLabel: 'Business Insider (2025) ↗'
+      },
+      {
+        date: 'OCT–NOV 2025 · APR 2026',
+        verdict: { en: 'DATA CHECK: ENERGY YES, CHIPS NUANCED', zh: '数据核查：电力压倒性成立，芯片存在缓冲' },
+        vCls: 'bg-amber-100 dark:bg-amber-950/70 text-amber-900 dark:text-amber-300',
+        quote: {
+          en: '“When you have an abundance of energy, it makes up for chips… They’re nanoseconds behind us, so we’ve got to go compete.”',
+          zh: '“当你拥有充沛的电力时，它可以弥补芯片差距……他们只落后我们几纳秒，所以我们必须全力去竞争。”'
+        },
+        venue: { en: 'Tech podcast (Oct 2025), FT report (Nov 2025, clarified Nov 7), & Dwarkesh Patel (Apr 2026).', zh: '2025.10 播客、2025.11 FT 报道（11.7 澄清）及 2026.4 专访。' },
+        check: {
+          en: 'Power data is stark: China added ~550 GW of capacity in 2025 (total 3,891 GW; +481 TWh generation = 2.5× all U.S. data-center power used in 2024) vs. U.S. 53 GW added and 1,284 GW waiting in grid queues. On chips, “nanoseconds” is rhetorical — ITIF still estimates leading-edge EUV logic is ~5 yrs behind — yet Huawei shipped ~812,000 AI chips in 2025 and China holds ~41% of its domestic AI chip market.',
+          zh: '电力数据极其悬殊：2025 年中国新增装机约 550 GW（总装机 3,891 GW；年增发电 481 TWh，相当于 2024 年全美数据中心总用电量的 2.5 倍），美国仅新增 53 GW 且 1,284 GW 卡在并网队列。芯片端“几纳秒”含修辞成分（ITIF 估 EUV 先进逻辑制程仍差约 5 年），但华为 2025 年已出货约 81.2 万颗 AI 芯片，国产市占升至约 41%。'
+        },
+        url: 'https://www.amcompute.com/blog/china-vs-us-power-capacity-additions',
+        linkLabel: 'Power Comparison (2026) ↗'
+      },
+      {
+        date: 'MAY 2025 · NOV 2025',
+        verdict: { en: 'DATA CHECK: NOTE COMMERCIAL INTEREST', zh: '数据核查：效应存在，亦需看商业立场' },
+        vCls: 'bg-slate-200 dark:bg-slate-800 text-slate-900 dark:text-slate-200',
+        quote: {
+          en: '“The export control gave them the spirit, the energy, and the government support to accelerate… So I think, all in all, the export control is a failure.”',
+          zh: '“出口管制给了他们斗志、动力与政府支持去加速追赶……总体来看，出口管制是失败的。”'
+        },
+        venue: { en: 'Computex 2025 Q&A (May 21, 2025).', zh: '2025 年 5 月 21 日 Computex 问答。' },
+        check: {
+          en: 'Commercial caveat: Nvidia had a direct financial stake — China/HK revenue share fell from 19.2% (FY25) to 9.1% (FY26) and 8.0% (9M FY27). Still, independent trackers (Nature Index, ASPI 69/74, IDC domestic chip share) show sanctions coincided with rapid self-reliance rather than halting Chinese AI research.',
+          zh: '利益披露：黄仁勋有明确商业动机——英伟达中国/香港营收占比已从 FY25 的 19.2% 跌至 FY26 的 9.1%（FY27 前九月 8.0%）。但独立追踪（Nature Index、ASPI 69/74 及 IDC 国产芯片占比）确实显示，封锁并未叫停中国 AI 研发，反而加速了本土替代。'
+        },
+        url: 'https://timesofindia.indiatimes.com/technology/tech-news/nvidia-ceo-jensen-huang-has-a-peace-idea-on-ai-for-america-and-china-says-it-is-essential-that-both-countries-agree-on/articleshow/130729150.cms',
+        linkLabel: 'Apr 2026 Report ↗'
+      }
+    ];
+
+    const CN_LEADS = [
+      { k: '2.7%', title: { en: 'U.S.–China AI Model Gap Nearly Gone', zh: '中美前沿 AI 模型差距仅剩 2.7%' }, desc: { en: 'Stanford AI Index 2026 (March 2026): Anthropic’s top model leads by just 2.7% after DeepSeek-R1 matched top U.S. models in Feb 2025.', zh: 'Stanford AI Index 2026（2026.3）：继 2025.2 DeepSeek-R1 一度追平后，美国最强模型仅领先 2.7%。' }, url: 'https://hai.stanford.edu/ai-index/2026-ai-index-report' },
+      { k: '69 / 74', title: { en: 'ASPI Critical Technology Tracker', zh: 'ASPI 关键技术追踪器：领先 69/74 项' }, desc: { en: 'March 2026 update: China surged from 3/64 (2003–07) → 57/64 (2019–23) → 69/74 critical technologies, overtaking the U.S. in NLP.', zh: '2026.3 更新：中国从 2003–07 年 3/64 → 2019–23 年 57/64 → 69/74 项全球第一，自然语言处理已反超。' }, url: 'https://www.aspi.org.au/news/aspis-critical-technology-tracker-update-2025-dataset-monopoly-risk-insights/' },
+      { k: '9 / 10', title: { en: 'Nature Index 2025/2026 (#1 3rd Yr)', zh: 'Nature Index 蝉联第 1（前十占 9 席）' }, desc: { en: '2025 Share: 40,695.8 vs. U.S. 23,218.1 (Chemistry ~4× U.S.). In expanded 2026 edition (178 journals), Zhejiang Univ (#1) edged Harvard (#2).', zh: '2025 份额 40,695.8 vs. 美国 23,218.1（化学近美国 4 倍）；2026 新口径（178 期刊）浙大首超哈佛登顶。' }, url: 'https://superscout.co/rankings/nature-index-research-leaders/2026' },
+      { k: '~550 GW', title: { en: '2025 Power Capacity Additions', zh: '2025 年单年新增发电装机（10× 美国）' }, desc: { en: 'Total capacity 3,891 GW; generation jumped +481 TWh in 2025 (2.5× all U.S. data-center electricity used in 2024).', zh: '总装机 3,891 GW；2025 年发电增量 +481 TWh，相当于 2024 年全美数据中心总用电量的 2.5 倍。' }, url: 'https://www.amcompute.com/blog/china-vs-us-power-capacity-additions' },
+      { k: '#1 Global', title: { en: 'AI Papers, Citations, Patents & Robots', zh: 'AI 论文、引用、专利与工业机器人' }, desc: { en: 'Stanford AI Index 2026 confirms China leads publication volume, total citations, patent grants & industrial robot installations.', zh: 'Stanford AI Index 2026 确认中国在 AI 论文总量、总引用、专利授权及工业机器人装机量上均居世界第一。' }, url: 'https://hai.stanford.edu/ai-index/2026-ai-index-report/research-and-development' }
+    ];
+
+    const US_LEADS = [
+      { k: '$285.9B', title: { en: 'Private AI Capital (>23× China)', zh: '私人 AI 资本投入（超中国 23 倍）' }, desc: { en: 'Stanford AI Index 2026 puts 2025 U.S. private AI investment at $285.9B vs. China’s $12.4B (caveat: state guidance funds undercount China).', zh: '2025 年美国私人 AI 投资 $2,859 亿 vs. 中国 $124 亿（注：政府引导基金未完全计入中国私人统计）。' }, url: 'https://hai.stanford.edu/ai-index/2026-ai-index-report' },
+      { k: '59 vs. 35', title: { en: 'Notable AI Models Produced (2025)', zh: '2025 年显著 AI 大模型产出量' }, desc: { en: 'Epoch AI / Stanford HAI: U.S. produced 59 notable models in 2025 (1,618 cumulative) vs. China’s 35 (849 cumulative).', zh: 'Epoch AI / Stanford HAI：美国 2025 年发布 59 个（累计 1,618），中国 35 个（累计 849）。' }, url: 'https://hai.stanford.edu/ai-index/2026-ai-index-report/research-and-development' },
+      { k: '89%', title: { en: 'Elite Researcher Retention (Stock)', zh: '本土培养顶尖 AI 学者留存率' }, desc: { en: 'Carnegie 2026: U.S. retains 89% of U.S.-trained elite AI authors (China: 69%) and gained a net +2,145 researchers vs. China −1,729.', zh: '卡内基 2026：美国留存率 89%（中国 69%），当前存量净流入 +2,145 人 vs. 中国净流出 −1,729 人。' }, url: 'https://carnegieendowment.org/features/whos-ahead-in-the-global-ai-talent-race' },
+      { k: 'Frontier', title: { en: 'High-Impact Patents, EUV & Biotech', zh: '高影响力专利、前沿芯片与生物医药' }, desc: { en: 'U.S. keeps clear moats in higher-impact patents, EDA/EUV chip design, CUDA ecosystem, and Nature Index biological/health sciences.', zh: '美国在高影响力专利、芯片设计生态（CUDA/EDA）及生命健康科学领域仍保持明显护城河。' }, url: 'https://hai.stanford.edu/ai-index/2026-ai-index-report/research-and-development' },
+      { k: '−89%', title: { en: '⚠️ Flashing Red: Talent Inflow Drop', zh: '⚠️ 红色预警：赴美 AI 学者骤降 −89%' }, desc: { en: 'Stanford AI Index 2026: AI scholars moving to the U.S. dropped −89% since 2017 (−80% last year alone) — threatening the #1 U.S. moat.', zh: 'Stanford AI Index 2026：赴美 AI 学者较 2017 年暴跌 −89%（仅过去一年骤降 −80%），正在动摇美国最大护城河。' }, url: 'https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report' }
+    ];
+
+    function t(obj) {
+      if (obj == null) return '';
+      if (typeof obj === 'string' || typeof obj === 'number') return String(obj);
+      return obj[state.lang] ?? obj.en ?? obj.zh ?? '';
+    }
+
+    function esc(s) {
+      return String(s ?? '')
+        .replaceAll('&', '&amp;')
+        .replaceAll('<', '&lt;')
+        .replaceAll('>', '&gt;')
+        .replaceAll('"', '&quot;')
+        .replaceAll("'", '&#39;');
+    }
+
+    function applyTheme(next) {
+      state.theme = next;
+      document.documentElement.classList.toggle('dark', next === 'dark');
+      try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
+    }
+
+    function setLang(next) {
+      state.lang = next;
+      document.documentElement.lang = next === 'zh' ? 'zh-CN' : 'en';
+      try { localStorage.setItem(LANG_KEY, next); } catch (e) {}
+      render();
+    }
+
+    function stageColorCls(color, active) {
+      const map = {
+        blue: active ? 'bg-blue-600 text-white border-blue-600 shadow-lg' : 'bg-blue-50 dark:bg-blue-950/35 text-blue-950 dark:text-blue-200 border-blue-200 dark:border-blue-800 hover:border-blue-400',
+        amber: active ? 'bg-amber-500 text-slate-950 border-amber-500 shadow-lg' : 'bg-amber-50 dark:bg-amber-950/35 text-amber-950 dark:text-amber-200 border-amber-200 dark:border-amber-800 hover:border-amber-400',
+        cyan: active ? 'bg-cyan-600 text-white border-cyan-600 shadow-lg' : 'bg-cyan-50 dark:bg-cyan-950/35 text-cyan-950 dark:text-cyan-200 border-cyan-200 dark:border-cyan-800 hover:border-cyan-400',
+        indigo: active ? 'bg-indigo-600 text-white border-indigo-600 shadow-lg' : 'bg-indigo-50 dark:bg-indigo-950/35 text-indigo-950 dark:text-indigo-200 border-indigo-200 dark:border-indigo-800 hover:border-indigo-400',
+        emerald: active ? 'bg-emerald-600 text-white border-emerald-600 shadow-lg' : 'bg-emerald-50 dark:bg-emerald-950/35 text-emerald-950 dark:text-emerald-200 border-emerald-200 dark:border-emerald-800 hover:border-emerald-400',
+        rose: active ? 'bg-rose-600 text-white border-rose-600 shadow-lg' : 'bg-rose-50 dark:bg-rose-950/35 text-rose-950 dark:text-rose-200 border-rose-200 dark:border-rose-800 hover:border-rose-400'
+      };
+      return map[color] || map.blue;
+    }
+
+    function render() {
+      const zh = state.lang === 'zh';
+      document.title = zh
+        ? '国际竞争失衡审计（1998–2026）：中国 1999 扩招、PISA 2025、理工博士与黄仁勋预警核查 | Save USA'
+        : 'US–China Talent & Education Race (1998–2026): 1999 Expansion, PISA 2025, STEM PhDs & Jensen Huang | Save USA';
+      const activeStage = STAGES.find(s => s.id === state.activeStage) || STAGES[0];
+      const expBars = state.expView === 'intake' ? INTAKE_BARS : GRAD_BARS;
+      const expMax = state.expView === 'intake' ? 10.5 : 14.0;
+      const pisaVisible = PISA_SYSTEMS.filter(p => state.pisaView === 'score' ? p.score != null : p.topPct != null);
+
+      document.getElementById('app').innerHTML = `
+        <header class="bg-white/90 dark:bg-slate-950/90 backdrop-blur border-b border-slate-200 dark:border-slate-800">
+          <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3 min-w-0">
+              <a href="./" class="px-3 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-800 text-white font-mono text-xs font-bold hover:opacity-90 transition whitespace-nowrap">
+                ${esc(t(COPY.backHub))}
+              </a>
+              <span class="hidden sm:inline font-mono text-[11px] font-bold text-slate-500 dark:text-slate-400 truncate">${esc(t(COPY.brandSub))}</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <button data-action="toggle-lang" class="px-3 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 text-xs font-mono font-bold transition whitespace-nowrap">
+                ${zh ? 'English' : '中文'}
+              </button>
+              <button data-action="toggle-theme" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-sm transition" aria-label="Toggle Theme">
+                ${state.theme === 'dark' ? '☀️' : '🌙'}
+              </button>
+            </div>
+          </div>
+        </header>
+
+        <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-10 space-y-8">
+          <section class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-blue-600 dark:border-t-blue-400 space-y-4">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-2.5 py-1 rounded-md bg-slate-900 dark:bg-blue-500 text-blue-300 dark:text-slate-950 font-mono text-[11px] font-extrabold">${esc(t(COPY.badge))}</span>
+              <span class="px-2.5 py-1 rounded-md bg-blue-100 dark:bg-blue-950/70 text-blue-900 dark:text-blue-300 font-mono text-[11px] font-bold">${esc(t(COPY.heroPill))}</span>
+            </div>
+            <h1 class="text-2xl sm:text-4xl font-black text-slate-950 dark:text-white leading-tight">${esc(t(COPY.heroTitle))}</h1>
+            <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed max-w-4xl">${esc(t(COPY.heroSub))}</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 pt-1">
+              <div class="p-4 sm:p-5 rounded-xl bg-amber-50/85 dark:bg-amber-950/35 border border-amber-300 dark:border-amber-800/80 space-y-1.5">
+                <div class="font-mono text-xs font-extrabold text-amber-900 dark:text-amber-300">⚖️ ${esc(t(COPY.honestyTitle))}</div>
+                <p class="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">${esc(t(COPY.honestyBody))}</p>
+              </div>
+              <div class="p-4 sm:p-5 rounded-xl bg-blue-50/80 dark:bg-blue-950/35 border border-blue-200 dark:border-blue-800/70 space-y-1.5">
+                <div class="font-mono text-xs font-extrabold text-blue-900 dark:text-blue-300">🧭 ${esc(t(COPY.balanceTitle))}</div>
+                <p class="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">${esc(t(COPY.balanceBody))}</p>
+              </div>
+            </div>
+
+            <nav aria-label="Section Navigation" class="flex flex-wrap gap-2 pt-1 font-mono text-[11px] font-extrabold">
+              <a href="#chain" class="px-3 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-950 hover:opacity-90 transition no-underline">${zh ? '1. 六环战略链 ↓' : '1. 6-Stage Chain ↓'}</a>
+              <a href="#expansion" class="px-3 py-1.5 rounded-lg bg-blue-100 dark:bg-blue-950/70 text-blue-900 dark:text-blue-300 hover:opacity-90 transition no-underline">${zh ? '2. 1999 扩招曲线 ↓' : '2. 1999 Boom ↓'}</a>
+              <a href="#pisa" class="px-3 py-1.5 rounded-lg bg-amber-100 dark:bg-amber-950/70 text-amber-900 dark:text-amber-300 hover:opacity-90 transition no-underline">${zh ? '3. PISA 2025 数学 ↓' : '3. PISA 2025 Math ↓'}</a>
+              <a href="#stem" class="px-3 py-1.5 rounded-lg bg-cyan-100 dark:bg-cyan-950/70 text-cyan-900 dark:text-cyan-300 hover:opacity-90 transition no-underline">${zh ? '4. 理工博士与 AI 人才 ↓' : '4. STEM PhDs & AI ↓'}</a>
+              <a href="#jensen" class="px-3 py-1.5 rounded-lg bg-emerald-100 dark:bg-emerald-950/70 text-emerald-900 dark:text-emerald-300 hover:opacity-90 transition no-underline">${zh ? '5. 黄仁勋原话核查 ↓' : '5. Jensen Huang Check ↓'}</a>
+              <a href="#outputs" class="px-3 py-1.5 rounded-lg bg-indigo-100 dark:bg-indigo-950/70 text-indigo-900 dark:text-indigo-300 hover:opacity-90 transition no-underline">${zh ? '6. 中美硬指标总表 ↓' : '6. Output Scoreboard ↓'}</a>
+              <a href="#squeeze" class="px-3 py-1.5 rounded-lg bg-rose-100 dark:bg-rose-950/70 text-rose-900 dark:text-rose-300 hover:opacity-90 transition no-underline">${zh ? '7. 美国双向夹杀 ↓' : '7. US Double Squeeze ↓'}</a>
+            </nav>
+          </section>
+
+          <!-- 1. INTERACTIVE 6-STAGE STRATEGIC CHAIN -->
+          <section id="chain" class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-slate-900 dark:border-t-slate-300 space-y-5 scroll-mt-20">
+            <div class="space-y-1">
+              <span class="inline-block px-2.5 py-0.5 rounded bg-slate-900 dark:bg-slate-200 text-white dark:text-slate-950 font-mono text-[11px] font-extrabold">
+                ${zh ? '总览 · 1998–2026 国际竞争传导图（点击切换节点）' : 'OVERVIEW · 1998–2026 GLOBAL RACE CHAIN (CLICK ANY STAGE)'}
+              </span>
+              <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">
+                ${zh ? '国内教育漏斗失真，如何在 25 年尺度上改写中美科技力量对比？' : 'How a 25-Year Divergence in Education Reshapes the U.S.–China Tech Balance'}
+              </h2>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-2.5">
+              ${STAGES.map(s => `
+                <button data-action="stage" data-stage="${s.id}" class="text-left p-3 rounded-xl border transition flex flex-col justify-between gap-2 ${stageColorCls(s.color, state.activeStage === s.id)}">
+                  <div class="flex items-center justify-between gap-1 font-mono text-[10px] font-extrabold opacity-85">
+                    <span>#${s.num}</span>
+                    <span>${esc(s.span)}</span>
+                  </div>
+                  <div class="space-y-1">
+                    <div class="text-xs font-black leading-snug">${esc(t(s.title))}</div>
+                    <div class="font-mono text-[10px] font-bold opacity-90">${esc(s.kpi)}</div>
+                  </div>
+                </button>
+              `).join('')}
+            </div>
+
+            <div class="p-4 sm:p-5 rounded-xl bg-slate-50 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-700/80 space-y-2.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-2 py-0.5 rounded bg-blue-600 text-white font-mono text-[11px] font-extrabold">#${activeStage.num} · ${esc(activeStage.span)}</span>
+                  <h3 class="text-base sm:text-lg font-black text-slate-950 dark:text-white">${esc(t(activeStage.title))}</h3>
+                </div>
+                <span class="font-mono text-xs font-extrabold text-blue-700 dark:text-blue-300">${esc(activeStage.kpi)}</span>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">${esc(t(activeStage.detail))}</p>
+              <a href="${esc(activeStage.jump)}" class="inline-flex items-center gap-1 font-mono text-xs font-extrabold text-blue-700 dark:text-blue-300 hover:underline">
+                ${esc(t(activeStage.jumpLabel))}
+              </a>
+            </div>
+          </section>
+
+          <!-- 2. 1999 CHINA EXPANSION CURVE -->
+          <section id="expansion" class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-blue-600 dark:border-t-blue-400 space-y-5 scroll-mt-20">
+            <div class="flex flex-wrap items-end justify-between gap-4">
+              <div class="space-y-1.5 max-w-3xl">
+                <span class="inline-block px-2.5 py-0.5 rounded bg-blue-600 text-white font-mono text-[11px] font-extrabold">
+                  ${zh ? '模块 1 · 1999 年高校大扩招：从 108 万到 1,270 万的复利曲线' : 'MODULE 1 · CHINA’S 1999 UNIVERSITY EXPANSION (1.08M → 12.7M)'}
+                </span>
+                <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">
+                  ${zh ? '一场始于 1999 年的教育豪赌，如何滚出全球最大的工程师底座？' : 'How a 1999 Policy Shock Built the World’s Largest Engineering Base'}
+                </h2>
+              </div>
+              <div class="flex gap-1.5 font-mono text-xs font-bold">
+                <button data-action="exp-view" data-view="intake" class="px-3 py-1.5 rounded-lg border transition ${state.expView === 'intake' ? 'bg-slate-900 dark:bg-white text-white dark:text-slate-950 border-slate-900 dark:border-white' : 'border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800'}">
+                  ${zh ? '年招生人数 (1998–2020)' : 'New Intake (1998–2020)'}
+                </button>
+                <button data-action="exp-view" data-view="grads" class="px-3 py-1.5 rounded-lg border transition ${state.expView === 'grads' ? 'bg-slate-900 dark:bg-white text-white dark:text-slate-950 border-slate-900 dark:border-white' : 'border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800'}">
+                  ${zh ? '年毕业生 (2024–2027)' : 'Graduates (2024–2027)'}
+                </button>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+              <div class="p-4 rounded-xl bg-blue-50 dark:bg-blue-950/30 border border-blue-200 dark:border-blue-900/60">
+                <div class="font-mono text-2xl sm:text-3xl font-black text-blue-700 dark:text-blue-400">+47%</div>
+                <div class="text-xs text-slate-700 dark:text-slate-300 mt-1">${zh ? '1999 单年扩招跳涨（108 万 → 159 万）' : 'Single-year 1999 jump (1.08M → 1.59M)'}</div>
+              </div>
+              <div class="p-4 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                <div class="font-mono text-2xl sm:text-3xl font-black text-slate-950 dark:text-white">218.36M</div>
+                <div class="text-xs text-slate-700 dark:text-slate-300 mt-1">${zh ? '2020 七普大学文化总人口（较 2010 +73%）' : '2020 Census college-educated pop. (+73% vs. ’10)'}</div>
+              </div>
+              <div class="p-4 rounded-xl bg-indigo-50 dark:bg-indigo-950/30 border border-indigo-200 dark:border-indigo-900/60">
+                <div class="font-mono text-2xl sm:text-3xl font-black text-indigo-700 dark:text-indigo-400">12.7M</div>
+                <div class="text-xs text-slate-700 dark:text-slate-300 mt-1">${zh ? '2026 预计毕业生（2027 逼近 1,300 万）' : '2026 MOE proj. graduates (~13M in 2027)'}</div>
+              </div>
+              <div class="p-4 rounded-xl bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-900/60">
+                <div class="font-mono text-2xl sm:text-3xl font-black text-emerald-700 dark:text-emerald-400">+3.6</div>
+                <div class="text-xs text-slate-700 dark:text-slate-300 mt-1">${zh ? '中国每增百名毕业生 → 赴美读研人数（NBER）' : 'Extra U.S. grad students per 100 CN grads (NBER)'}</div>
+              </div>
+            </div>
+
+            <div class="p-4 sm:p-5 rounded-xl bg-blue-50/60 dark:bg-blue-950/20 border border-blue-200 dark:border-blue-800/70 space-y-2.5">
+              <div class="flex flex-wrap justify-between gap-2 font-mono text-[11px] font-extrabold text-blue-900 dark:text-blue-300">
+                <span>${state.expView === 'intake'
+                  ? (zh ? '普通高校年度招生人数（百万人 · 教育部 / 中国教育年鉴 / NBER #34391）' : 'Regular Higher-Ed Annual New Enrollment (Millions · MOE / NBER #34391)')
+                  : (zh ? '高校年度毕业生规模（百万人 · 教育部 / SCMP 2025–2026）' : 'Annual University Graduates (Millions · MOE / SCMP 2025–2026)')}</span>
+                <span>${zh ? '高校数 1,022 (1998) → 2,263 (2008)' : 'Institutions: 1,022 (1998) → 2,263 (2008)'}</span>
+              </div>
+              <div class="space-y-2">
+                ${expBars.map(b => `
+                  <div class="grid grid-cols-12 items-center gap-2 text-xs font-mono">
+                    <div class="col-span-5 sm:col-span-4 truncate font-bold text-slate-900 dark:text-white">${esc(t(b.label))}</div>
+                    <div class="col-span-5 sm:col-span-6 h-4 sm:h-5 rounded bg-white dark:bg-slate-900 overflow-hidden">
+                      <div class="h-full ${b.cls} transition-all" style="width:${(b.val / expMax) * 100}%"></div>
+                    </div>
+                    <div class="col-span-2 text-right font-extrabold text-slate-950 dark:text-white">${b.val.toFixed(2)}M</div>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-[11px] leading-relaxed">
+              <div class="p-3.5 rounded-xl bg-emerald-50/80 dark:bg-emerald-950/25 border border-emerald-200 dark:border-emerald-800/70 text-slate-800 dark:text-slate-200">
+                <strong class="font-mono text-emerald-900 dark:text-emerald-300 block mb-1">🔗 ${zh ? '惊人外溢：中国扩招一度帮美国壮大了研究生院' : 'Unexpected Spillover: China’s Boom Built U.S. STEM Master’s Programs'}</strong>
+                ${zh
+                  ? '斯坦福与 NBER（#34391，2025.10）证实：1999 扩招引发赴美读研潮——每多 1 名中国硕士生，伴生 +0.26 名美国本土硕士生与 +0.50 名其他国际生（并未挤占本土名额），并拉动大学城就业净增 +0.7 个百分点。'
+                  : 'Stanford SCCEI & NBER Working Paper #34391 (Oct 2025) found every extra Chinese master’s student coincided with +0.26 U.S. and +0.50 other international master’s enrollments (expansion, not displacement) and +0.7 pp job creation in U.S. college towns.'}
+                <a href="https://sccei.fsi.stanford.edu/china-briefs/how-chinas-college-boom-expanded-graduate-programs-enrollment-and-employment-americans" target="_blank" rel="noopener noreferrer" class="font-mono font-bold text-emerald-800 dark:text-emerald-300 hover:underline ml-1">Stanford SCCEI ↗</a>
+              </div>
+              <div class="p-3.5 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300">
+                <strong class="font-mono text-slate-900 dark:text-white block mb-1">⚠️ ${zh ? '硬币另一面：扩招的就业与质量分化' : 'Other Side of the Coin: Jobs Strain & Quality Spread'}</strong>
+                ${zh
+                  ? '2026 年 1,270 万毕业生中仅 343 万升学、逾 900 万直接进入偏紧的就业市场。质量也非铁板一块——但哪怕只取金字塔尖 5%–10%，每年仍是 63 万–127 万名经过严苛高考与理工训练的工程师。'
+                  : 'Of 2026’s 12.7M cohort, only ~3.43M go to grad school, sending >9M directly into a tight labor market. Quality varies widely — yet even the top 5%–10% yields 635k–1.27M rigorously selected engineers every single year.'}
+                <a href="https://www.scmp.com/economy/china-economy/article/3333652/china-braces-record-127-million-graduates-entering-tight-job-market-2026" target="_blank" rel="noopener noreferrer" class="font-mono font-bold text-blue-700 dark:text-blue-300 hover:underline ml-1">SCMP ↗</a>
+              </div>
+            </div>
+          </section>
+
+          <!-- 3. PISA 2025 & TIMSS 2023 -->
+          <section id="pisa" class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-amber-500 space-y-5 scroll-mt-20">
+            <div class="flex flex-wrap items-end justify-between gap-4">
+              <div class="space-y-1.5 max-w-3xl">
+                <span class="inline-block px-2.5 py-0.5 rounded bg-amber-500 text-slate-950 font-mono text-[11px] font-extrabold">
+                  ${zh ? '模块 2 · 全球 K–12 闭卷硬尺子：PISA 2025 与 TIMSS 2023' : 'MODULE 2 · GLOBAL K–12 HARD BENCHMARK: PISA 2025 & TIMSS 2023'}
+                </span>
+                <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">
+                  ${zh ? '美国校内 GPA 飙上 3.36，放到全球考场上数学顶尖人才占比只有 8%' : 'While U.S. GPAs Hit 3.36, Only 8% Hit Top Math Proficiency Globally'}
+                </h2>
+              </div>
+              <div class="flex gap-1.5 font-mono text-xs font-bold">
+                <button data-action="pisa-view" data-view="score" class="px-3 py-1.5 rounded-lg border transition ${state.pisaView === 'score' ? 'bg-slate-900 dark:bg-white text-white dark:text-slate-950 border-slate-900 dark:border-white' : 'border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800'}">
+                  ${zh ? '数学平均分' : 'Math Mean Score'}
+                </button>
+                <button data-action="pisa-view" data-view="top" class="px-3 py-1.5 rounded-lg border transition ${state.pisaView === 'top' ? 'bg-slate-900 dark:bg-white text-white dark:text-slate-950 border-slate-900 dark:border-white' : 'border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800'}">
+                  ${zh ? '顶尖 Level 5–6%' : 'Top Performers (L5–6)'}
+                </button>
+              </div>
+            </div>
+
+            <div class="p-4 sm:p-5 rounded-xl bg-amber-50/70 dark:bg-amber-950/20 border border-amber-200 dark:border-amber-800/70 space-y-2.5">
+              <div class="flex flex-wrap justify-between gap-2 font-mono text-[11px] font-extrabold text-amber-900 dark:text-amber-300">
+                <span>${state.pisaView === 'score'
+                  ? (zh ? 'OECD PISA 2025（2026.9.8 发布）15 岁学生数学均分' : 'OECD PISA 2025 (released Sept 8, 2026) Math Mean Score')
+                  : (zh ? 'OECD PISA 2025 数学顶尖水平（Level 5–6）学生占比' : 'OECD PISA 2025 Top Performers in Math (Level 5–6 %)')}</span>
+                <span>${zh ? 'OECD 均值：463 分 · 顶尖 8%' : 'OECD Avg: 463 pts · Top 8%'}</span>
+              </div>
+              <div class="space-y-2">
+                ${pisaVisible.map(p => {
+                  const val = state.pisaView === 'score' ? p.score : p.topPct;
+                  const pct = state.pisaView === 'score' ? ((val - 380) / (630 - 380)) * 100 : (val / 60) * 100;
+                  return `
+                    <div class="grid grid-cols-12 items-center gap-2 text-xs font-mono">
+                      <div class="col-span-5 sm:col-span-3 truncate font-bold text-slate-900 dark:text-white">${esc(zh ? p.zh : p.en)}</div>
+                      <div class="col-span-5 sm:col-span-7 h-5 rounded bg-white dark:bg-slate-900 overflow-hidden">
+                        <div class="h-full ${p.cls} transition-all" style="width:${Math.max(4, pct)}%"></div>
+                      </div>
+                      <div class="col-span-2 text-right font-extrabold text-slate-950 dark:text-white">${state.pisaView === 'score' ? val : val + '%'}</div>
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
+              <div class="p-3.5 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-1">
+                <div class="font-mono text-[10px] font-extrabold text-amber-700 dark:text-amber-400">TIMSS 2023 · GRADE 8 MATH</div>
+                <div class="font-mono text-xl font-black text-slate-950 dark:text-white">488 vs. 605</div>
+                <p class="text-[11px] text-slate-700 dark:text-slate-300 leading-relaxed">${zh ? '美国八年级数学 488，落后新加坡（605）、台湾、韩国、日本均超 100 分（高于 18 个、低于 19 个体系）。' : 'U.S. 8th graders fell to 488 — 100+ pts behind Singapore (605), Taiwan, Korea & Japan.'}</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-1">
+                <div class="font-mono text-[10px] font-extrabold text-rose-700 dark:text-rose-400">U.S. INTERNAL SPREAD (PISA 2025)</div>
+                <div class="font-mono text-xl font-black text-slate-950 dark:text-white">298 vs. 258</div>
+                <p class="text-[11px] text-slate-700 dark:text-slate-300 leading-relaxed">${zh ? '美国前 10% 与后 10% 学生分差达 298 分（OECD 均值 258）：顶尖少数仍强，但大底盘严重拖后腿。' : '90th–10th percentile gap in the U.S. is 298 pts (OECD avg 258): extreme internal polarization.'}</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-1">
+                <div class="font-mono text-[10px] font-extrabold text-sky-700 dark:text-sky-400">CROSS-CHECK DOMESTIC REALITY</div>
+                <div class="font-mono text-xl font-black text-slate-950 dark:text-white">NAEP 22%</div>
+                <p class="text-[11px] text-slate-700 dark:text-slate-300 leading-relaxed">${zh ? '国内 12 年级数学达标率创 2005 新低，UCSD 新生补习中小学数学激增近 30 倍。' : 'U.S. 12th-grade math hit lowest since 2005; UCSD remedial math jumped 32 → 921.'} <a href="./education-pipeline-audit.html#ucsd" class="font-mono font-bold text-indigo-700 dark:text-indigo-300 hover:underline">${zh ? '查看国内审计 →' : 'Domestic Audit →'}</a></p>
+              </div>
+            </div>
+
+            <p class="text-[11px] font-mono text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-900 p-3 rounded-lg border border-slate-200 dark:border-slate-800 leading-relaxed">
+              ${zh
+                ? '*口径提示：OECD PISA “B-S-J-Z”仅代表北京、上海、江苏、浙江四个经济发达省市（非全中国均值）。美国在 PISA 2025 阅读 490（高于 OECD 461，较 2022 跌 −14 分）、科学 502（顶尖 13%），短板高度集中在数学与高分密度。来源：'
+                : '*Caveat: B-S-J-Z tests four affluent Chinese jurisdictions (Beijing, Shanghai, Jiangsu, Zhejiang), not China’s national average. U.S. scored 490 in reading (above OECD 461, down −14 vs. 2022) and 502 in science (13% top performers). Primary sources:'}
+              <a href="https://www.oecd.org/en/publications/pisa-2025-results-volume-i-country-notes_2d4ff9ea-en/united-states_0c8cbc7c-en.html" target="_blank" rel="noopener noreferrer" class="underline hover:text-blue-600">OECD PISA 2025 (US)</a> ·
+              <a href="https://www.oecd.org/en/publications/pisa-2025-results-volume-i-country-notes_2d4ff9ea-en/beijing-shanghai-jiangsu-and-zhejiang-b-s-j-z-china_d0c85572-en.html" target="_blank" rel="noopener noreferrer" class="underline hover:text-blue-600">B-S-J-Z</a> ·
+              <a href="https://ies.ed.gov/learn/press-release/mathematics-scores-u-s-fourth-and-eighth-graders-decline-international-mathematics-and-science" target="_blank" rel="noopener noreferrer" class="underline hover:text-blue-600">IES/TIMSS 2023</a>
+            </p>
+          </section>
+
+          <!-- 4. STEM PhDs & AI TALENT TABLE -->
+          <section id="stem" class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-cyan-600 dark:border-t-cyan-400 space-y-5 scroll-mt-20">
+            <div class="space-y-1.5 max-w-4xl">
+              <span class="inline-block px-2.5 py-0.5 rounded bg-cyan-600 text-white font-mono text-[11px] font-extrabold">
+                ${zh ? '模块 3 · 高端漏斗对决：理工学位、博士供给与 NeurIPS 顶尖 AI 学者' : 'MODULE 3 · HEAD-TO-HEAD: STEM DEGREES, PhDs & ELITE AI TALENT'}
+              </span>
+              <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">
+                ${zh ? '当美国本土供给不足，只能靠进口全球大脑撑门面时，一旦收紧签证就会发生什么？' : 'How China’s STEM Pipeline Overtook the U.S. — and Why U.S. Labs Rely on Importing It'}
+              </h2>
+            </div>
+
+            <div class="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-800">
+              <table class="w-full min-w-[780px] text-left text-xs sm:text-[13px] border-collapse">
+                <thead class="bg-slate-900 text-white font-mono text-[11px]">
+                  <tr>
+                    <th class="p-3 border-r border-slate-700 w-52">${zh ? '核心指标' : 'Pipeline Metric'}</th>
+                    <th class="p-3 border-r border-slate-700">${zh ? '中国 (China)' : 'China'}</th>
+                    <th class="p-3 border-r border-slate-700">${zh ? '美国 (United States)' : 'United States'}</th>
+                    <th class="p-3">${zh ? '方法注记与来源' : 'Caveat & Source'}</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 dark:divide-slate-800 bg-white dark:bg-slate-950/60">
+                  ${STEM_ROWS.map(r => `
+                    <tr class="align-top hover:bg-slate-50 dark:hover:bg-slate-900/60 transition">
+                      <td class="p-3 border-r border-slate-200 dark:border-slate-800 font-black text-slate-950 dark:text-white whitespace-pre-line">${esc(t(r.metric))}</td>
+                      <td class="p-3 border-r border-slate-200 dark:border-slate-800 font-mono text-xs font-bold text-rose-700 dark:text-rose-400 whitespace-pre-line">${esc(t(r.cn))}</td>
+                      <td class="p-3 border-r border-slate-200 dark:border-slate-800 font-mono text-xs font-bold text-blue-800 dark:text-blue-300 whitespace-pre-line">${esc(t(r.us))}</td>
+                      <td class="p-3 text-xs text-slate-700 dark:text-slate-300 leading-relaxed space-y-1">
+                        <div>${esc(t(r.note))}</div>
+                        <a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-mono text-[11px] font-bold text-cyan-700 dark:text-cyan-300 hover:underline">🔗 ${esc(r.label)}</a>
+                      </td>
+                    </tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- 5. JENSEN HUANG FACT-CHECK -->
+          <section id="jensen" class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-emerald-600 dark:border-t-emerald-400 space-y-5 scroll-mt-20">
+            <div class="space-y-1.5 max-w-4xl">
+              <span class="inline-block px-2.5 py-0.5 rounded bg-emerald-600 text-white font-mono text-[11px] font-extrabold">
+                ${zh ? '模块 4 · 黄仁勋（Jensen Huang）关于中国 AI 的 4 条核心论断逐条核查' : 'MODULE 4 · JENSEN HUANG’S CHINA AI WARNINGS — FACT-CHECKED'}
+              </span>
+              <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">
+                ${zh ? '英伟达 CEO 说的到底是危言耸听，还是每一个判断背后都有硬数字？' : 'Were Nvidia’s CEO Warnings Hype — or Backed by Independent Data?'}
+              </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              ${JENSEN_CARDS.map(c => `
+                <article class="p-4 sm:p-5 rounded-xl bg-slate-50 dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800 flex flex-col justify-between gap-3">
+                  <div class="space-y-2">
+                    <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-[10px] font-extrabold">
+                      <span class="px-2 py-0.5 rounded bg-slate-900 dark:bg-slate-800 text-amber-400">${esc(c.date)}</span>
+                      <span class="px-2 py-0.5 rounded ${c.vCls}">${esc(t(c.verdict))}</span>
+                    </div>
+                    <blockquote class="text-sm sm:text-base font-black text-slate-950 dark:text-white leading-snug border-l-4 border-emerald-500 pl-3">
+                      ${esc(t(c.quote))}
+                    </blockquote>
+                    <div class="text-[11px] font-mono text-slate-500 dark:text-slate-400">${esc(t(c.venue))}</div>
+                    <p class="text-xs sm:text-[13px] text-slate-700 dark:text-slate-300 leading-relaxed">${esc(t(c.check))}</p>
+                  </div>
+                  <div class="pt-2 border-t border-slate-200 dark:border-slate-800 flex justify-end font-mono text-[11px]">
+                    <a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer" class="font-extrabold text-emerald-700 dark:text-emerald-300 hover:underline">${esc(c.linkLabel)}</a>
+                  </div>
+                </article>
+              `).join('')}
+            </div>
+          </section>
+
+          <!-- 6. OUTPUT SCOREBOARD -->
+          <section id="outputs" class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-indigo-600 dark:border-t-indigo-400 space-y-5 scroll-mt-20">
+            <div class="space-y-1.5 max-w-4xl">
+              <span class="inline-block px-2.5 py-0.5 rounded bg-indigo-600 text-white font-mono text-[11px] font-extrabold">
+                ${zh ? '模块 5 · 人才红利的终端兑现：2026 年中美科技硬指标对照表' : 'MODULE 5 · REAL-WORLD SCOREBOARD: WHERE EACH SIDE LEADS IN 2026'}
+              </span>
+              <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">
+                ${zh ? '不吹不黑：中国已在哪些领域反超？美国又还握着哪些底牌？' : 'Both Sides Unvarnished: Where China Leads vs. Where America Still Leads'}
+              </h2>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+              <div class="space-y-2.5">
+                <div class="font-mono text-xs font-extrabold text-rose-800 dark:text-rose-300 px-1">
+                  ${zh ? '▲ 中国当前领先领域（规模、科研与电力）' : '▲ WHERE CHINA NOW LEADS'}
+                </div>
+                ${CN_LEADS.map(item => `
+                  <div class="p-3.5 rounded-xl bg-rose-50/70 dark:bg-rose-950/20 border border-rose-200 dark:border-rose-900/60 flex items-start justify-between gap-3">
+                    <div class="space-y-1 min-w-0">
+                      <div class="flex flex-wrap items-center gap-2">
+                        <span class="font-mono text-xs font-black px-2 py-0.5 rounded bg-rose-600 text-white">${esc(item.k)}</span>
+                        <span class="font-black text-sm text-slate-950 dark:text-white">${esc(t(item.title))}</span>
+                      </div>
+                      <p class="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">${esc(t(item.desc))}</p>
+                    </div>
+                    <a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer" class="font-mono text-[11px] font-bold text-rose-700 dark:text-rose-300 hover:underline shrink-0">↗</a>
+                  </div>
+                `).join('')}
+              </div>
+
+              <div class="space-y-2.5">
+                <div class="font-mono text-xs font-extrabold text-blue-800 dark:text-blue-300 px-1">
+                  ${zh ? '▲ 美国当前仍领先领域（资本、原创与存量）' : '▲ WHERE THE U.S. STILL LEADS (AND ONE WARNING)'}
+                </div>
+                ${US_LEADS.map(item => `
+                  <div class="p-3.5 rounded-xl ${item.k === '−89%' ? 'bg-amber-50/90 dark:bg-amber-950/35 border-amber-400 dark:border-amber-700' : 'bg-blue-50/70 dark:bg-blue-950/20 border-blue-200 dark:border-blue-900/60'} border flex items-start justify-between gap-3">
+                    <div class="space-y-1 min-w-0">
+                      <div class="flex flex-wrap items-center gap-2">
+                        <span class="font-mono text-xs font-black px-2 py-0.5 rounded ${item.k === '−89%' ? 'bg-amber-500 text-slate-950' : 'bg-blue-600 text-white'}">${esc(item.k)}</span>
+                        <span class="font-black text-sm text-slate-950 dark:text-white">${esc(t(item.title))}</span>
+                      </div>
+                      <p class="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">${esc(t(item.desc))}</p>
+                    </div>
+                    <a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer" class="font-mono text-[11px] font-bold text-blue-700 dark:text-blue-300 hover:underline shrink-0">↗</a>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </section>
+
+          <!-- 7. DOUBLE SQUEEZE -->
+          <section id="squeeze" class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-rose-600 dark:border-t-rose-400 space-y-5 scroll-mt-20">
+            <div class="space-y-1.5 max-w-4xl">
+              <span class="inline-block px-2.5 py-0.5 rounded bg-rose-600 text-white font-mono text-[11px] font-extrabold">
+                ${zh ? '模块 6 · 美国陷入“极端不利”的三重自我叠加' : 'MODULE 6 · HOW THREE U.S. TRACKS COLLIDE INTO A SELF-INFLICTED SQUEEZE'}
+              </span>
+              <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">
+                ${zh ? '本土教育退化本身已很危险——再叠加堵死合法人才与电网拖延，就是三面失血' : 'Domestic Erosion Alone Is Dangerous — Combined With Visa & Power Bottlenecks, It Compounds'}
+              </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <article class="p-4 sm:p-5 rounded-xl bg-indigo-50/80 dark:bg-indigo-950/30 border border-indigo-200 dark:border-indigo-800 space-y-2.5 flex flex-col justify-between">
+                <div class="space-y-2">
+                  <div class="font-mono text-[10px] font-extrabold text-indigo-700 dark:text-indigo-300">${zh ? '夹杀一 · 本土人才底座失真' : 'PILLAR 1 · DOMESTIC PIPELINE'}</div>
+                  <h3 class="text-base font-black text-slate-950 dark:text-white">${zh ? 'GPA 注水与反择优绕道' : 'Grade Inflation & Merit Erosion'}</h3>
+                  <p class="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">${zh ? 'NAEP 12 年级数学 22% 达标率创新低；UCSD 补习班 4.0 满分新生激增近 30 倍；名校在 SFFA 后仍存在非标化调节。' : 'NAEP 12th-grade math hit 22% Proficient+; UCSD remedial math surged 32 → 921; post-SFFA colleges diverged sharply.'}</p>
+                </div>
+                <a href="./education-pipeline-audit.html" class="font-mono text-xs font-extrabold text-indigo-700 dark:text-indigo-300 hover:underline">${zh ? '→ 回到教育漏斗审计' : '→ Education Pipeline Audit'}</a>
+              </article>
+
+              <article class="p-4 sm:p-5 rounded-xl bg-sky-50/80 dark:bg-sky-950/30 border border-sky-200 dark:border-sky-800 space-y-2.5 flex flex-col justify-between">
+                <div class="space-y-2">
+                  <div class="font-mono text-[10px] font-extrabold text-sky-700 dark:text-sky-300">${zh ? '夹杀二 · 切断外部补血阀门' : 'PILLAR 2 · LEGAL TALENT CHOKE'}</div>
+                  <h3 class="text-base font-black text-slate-950 dark:text-white">${zh ? '合法理工移民遭系统性挤压' : 'Tighter Legal STEM Immigration'}</h3>
+                  <p class="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">${zh ? '$10 万 H-1B 费、H-4 工卡中断、10043 行政令扩大与科研经费冻结，同期赴美 AI 学者较 2017 年骤降 −89%。' : '$100K H-1B fee, H-4 EAD delays, Proclamation 10043 & research cuts coincide with an −89% drop in AI scholar inflows.'}</p>
+                </div>
+                <a href="./city-on-a-hill.html" class="font-mono text-xs font-extrabold text-sky-700 dark:text-sky-300 hover:underline">${zh ? '→ 查看两党夹杀专页' : '→ City on a Hill Audit'}</a>
+              </article>
+
+              <article class="p-4 sm:p-5 rounded-xl bg-amber-50/80 dark:bg-amber-950/30 border border-amber-300 dark:border-amber-800 space-y-2.5 flex flex-col justify-between">
+                <div class="space-y-2">
+                  <div class="font-mono text-[10px] font-extrabold text-amber-800 dark:text-amber-300">${zh ? '夹杀三 · 算力底座供电堵车' : 'PILLAR 3 · POWER & PERMITTING'}</div>
+                  <h3 class="text-base font-black text-slate-950 dark:text-white">${zh ? '1,284 GW 卡在并网队列' : '1,284 GW Stuck in Grid Queues'}</h3>
+                  <p class="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">${zh ? '中国 2025 年单年新增 ~550 GW 发电装机；美国仅增 53 GW，七大电网运营商排队 1,284 GW 等待审批接入。' : 'China added ~550 GW in 2025 vs. 53 GW in the U.S., while 1,284 GW sat waiting across seven U.S. grid operators.'}</p>
+                </div>
+                <a href="./power-water-bill-xray/" class="font-mono text-xs font-extrabold text-amber-800 dark:text-amber-300 hover:underline">${zh ? '→ 查看电费与电网解剖' : '→ Power & Water X-Ray'}</a>
+              </article>
+            </div>
+          </section>
+
+          <!-- 8. PLAIN VERDICT (3-TIER EVIDENCE) -->
+          <section id="plain-verdict" class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-slate-900 dark:border-t-slate-300 space-y-5 scroll-mt-20">
+            <div class="space-y-1.5 max-w-3xl">
+              <span class="inline-block px-2.5 py-1 rounded-md bg-slate-900 dark:bg-white text-white dark:text-slate-950 font-mono text-[11px] font-extrabold">${zh ? '直白结论 · 分级证据' : 'PLAIN VERDICT · TIERED EVIDENCE'}</span>
+              <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">${zh ? '说清楚：弱化本土数学 + 堵死合法理工人才，正在让美国失去复利优势' : 'Stated plainly: weakening domestic math while closing the legal STEM talent faucet puts the U.S. at a severe compounding disadvantage'}</h2>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+              <article class="p-4 sm:p-5 rounded-2xl bg-emerald-50/85 dark:bg-emerald-950/30 border border-emerald-300 dark:border-emerald-800/80 space-y-2">
+                <div class="font-mono text-xs font-extrabold text-emerald-900 dark:text-emerald-300">${zh ? '① 官方与国际硬统计已证实' : '① CONFIRMED BY OFFICIAL / PRIMARY DATA'}</div>
+                <p class="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">${zh ? '1999 年中国单年扩招 +47%（108 万→159 万），至 2020 七普 2.1836 亿大学人口、2026 年预计 1,270 万毕业生；PISA 2025 美国数学 463（顶尖 8%）vs. 京沪苏浙* 612（54%）、新加坡 563（37%）；Stanford AI Index 2026 模型差距 2.7%、赴美 AI 学者较 2017 年 −89%；ASPI 69/74；2025 年电力增量 550 GW vs. 53 GW。' : 'China’s 1999 +47% jump (1.08M → 1.59M), 218.36M college-educated (2020 Census), 12.7M proj. 2026 grads; PISA 2025 U.S. 463 (8% top) vs. B-S-J-Z* 612 (54%) & Singapore 563 (37%); Stanford AI Index 2026 2.7% gap & −89% scholar inflows; ASPI 69/74; 2025 power additions ~550 GW vs. 53 GW.'}</p>
+              </article>
+              <article class="p-4 sm:p-5 rounded-2xl bg-amber-50/85 dark:bg-amber-950/30 border border-amber-300 dark:border-amber-800/80 space-y-2">
+                <div class="font-mono text-xs font-extrabold text-amber-900 dark:text-amber-300">${zh ? '② 智库与顶会口径（需看定义）' : '② THINK-TANK & COHORT STUDIES (METHOD-DEPENDENT)'}</div>
+                <p class="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">${zh ? '卡内基中国 NeurIPS 2025（57% 中国本科出身、41% 中国工作地）、MacroPolo 47%、CSET 2025 预测 7.7 万理工博士、NFAP 国际生占比及 NBER #34391。这些研究口径严谨，但需区分“本科出身地 ≠ 国籍/立场”以及“窄口径科学工程 vs. 宽口径 STEM”。' : 'Carnegie NeurIPS 2025 (57% China undergrad origin, 41% workplace), MacroPolo 47%, CSET 77k STEM PhD projection, NFAP grad shares, and NBER #34391. Rigorous — just keep undergrad origin distinct from citizenship/loyalty, and narrow S&E distinct from broad STEM.'}</p>
+              </article>
+              <article class="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-900/70 border border-slate-300 dark:border-slate-700 space-y-2">
+                <div class="font-mono text-xs font-extrabold text-slate-900 dark:text-slate-200">${zh ? '③ 尚未定局的变量' : '③ STILL OPEN / NOT YET DECIDED'}</div>
+                <p class="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">${zh ? '输赢并未写死：中国面临人口老龄化、毕业生就业承压与出口/技术限制；美国仍坐拥全球最强风险资本（$2,859 亿 vs. $124 亿）、创业纠错文化与顶尖高校体系。只要重拾 K–12 硬核数学、恢复择优标准、理顺合法高技能移民与电力审批，美国依然拥有最强翻盘筹码。' : 'Nothing is predetermined: China faces demographic aging, tight youth labor markets & chip constraints. The U.S. still holds unmatched private AI capital ($285.9B vs. $12.4B), startup agility & elite universities. Restoring K–12 math rigor, merit benchmarks, legal high-skill immigration & grid permitting remains well within American control.'}</p>
+              </article>
+            </div>
+          </section>
+
+          <!-- CROSS-LINK ECOSYSTEM STRIP -->
+          <section class="su-card rounded-2xl p-5 flex flex-wrap items-center justify-between gap-3">
+            <div class="space-y-0.5 max-w-md">
+              <div class="text-sm font-bold text-slate-800 dark:text-slate-200">
+                ${zh ? '串联全站其他核心审计专页与报告：' : 'Explore Connected Save USA Audits & Reports:'}
+              </div>
+              <div class="text-[11px] font-mono text-slate-500 dark:text-slate-400 leading-snug">
+                ${zh ? '把“美国国内漏斗失真”连回“全球人才竞争、移民政策与电网成本”。' : 'Connect the domestic merit pipeline to global competition, immigration & grid costs.'}
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2 font-mono text-xs font-bold">
+              <a href="./education-pipeline-audit.html" class="px-3 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white transition">
+                ${zh ? '🏛️ 教育漏斗全局审计 →' : '🏛️ Education Pipeline Audit →'}
+              </a>
+              <a href="./city-on-a-hill.html" class="px-3 py-2 rounded-lg bg-sky-600 hover:bg-sky-700 text-white transition">
+                ${zh ? '🗽 两党夹杀与山巅之城 →' : '🗽 City on a Hill →'}
+              </a>
+              <a href="./medical-quality-audit.html" class="px-3 py-2 rounded-lg bg-teal-600 hover:bg-teal-700 text-white transition">
+                ${zh ? '🩺 医学院与选医审计 →' : '🩺 Medical Quality Audit →'}
+              </a>
+              <a href="./obama.html" class="px-3 py-2 rounded-lg bg-amber-500 hover:bg-amber-600 text-slate-950 transition">
+                ${zh ? '⚖️ 奥巴马宪政与双铁盘 →' : '⚖️ Obama & Brooklyn →'}
+              </a>
+              <a href="./power-water-bill-xray/" class="px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                ${zh ? '⚡ 电费与电网解剖 →' : '⚡ Power & Water X-Ray →'}
+              </a>
+            </div>
+          </section>
+        </main>
+
+        <footer class="border-t border-slate-200 dark:border-slate-800 bg-white/70 dark:bg-slate-950/70 py-5">
+          <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600 dark:text-slate-400">
+            <span>${esc(t(COPY.footerNote))}</span>
+            <a href="./" class="font-mono font-bold hover:underline">${esc(t(COPY.backHub))}</a>
+          </div>
+        </footer>
+      `;
+    }
+
+    document.getElementById('app').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-action]');
+      if (!btn) return;
+      const action = btn.dataset.action;
+      if (action === 'toggle-theme') {
+        applyTheme(state.theme === 'dark' ? 'light' : 'dark');
+        render();
+      } else if (action === 'toggle-lang') {
+        setLang(state.lang === 'en' ? 'zh' : 'en');
+      } else if (action === 'stage') {
+        state.activeStage = btn.dataset.stage;
+        render();
+      } else if (action === 'exp-view') {
+        state.expView = btn.dataset.view;
+        render();
+      } else if (action === 'pisa-view') {
+        state.pisaView = btn.dataset.view;
+        render();
+      }
+    });
+
+    render();
+  </script>
+</body>
+</html>

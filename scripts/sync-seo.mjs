@@ -97,6 +97,21 @@ const STANDALONE_PAGES = [
     titleZh: '被扭曲的晋升漏斗（1990–2026）：国会、奥巴马时期 OCR、高中成绩注水与 SFFA 后全局审计',
     descEn: 'Keystone bilingual audit linking bipartisan Congress (NCLB 2001 / ESSA 2015), Bush-era ACGR (2008), Obama-era executive expansion (34 OCR guidance docs, 42-state waivers, disparate impact, DACA/DAPA), 35 years of HS grade inflation & UC San Diego 2025 remedial math, 2026 SAT 1400+/1500+ baselines, post-SFFA colleges (MIT vs. Duke/Yale), and medical-school findings.',
     descZh: '串联全局的核心双语审计：打通两党国会（NCLB 2001 / ESSA 2015）、小布什统一 ACGR（2008）、奥巴马行政放大器（34 份 OCR 指引、42 州豁免、差别影响、DACA/DAPA）、高中 35 年成绩注水与 UCSD 2025 报告、2026 SAT 1400+/1500+ 硬基线、SFFA 后名校分化及医学院终端后果。'
+  },
+  {
+    id: 'global-talent-race-audit',
+    path: 'global-talent-race-audit.html',
+    url: `${SITE_URL}global-talent-race-audit.html`,
+    updatedAt: '2026-12-25',
+    icon: '🌏',
+    accent: 'blue',
+    pageType: 'audit',
+    badgeEn: 'GLOBAL TALENT RACE AUDIT · 1998–2026',
+    badgeZh: '国际竞争与人才落差审计 · 1998–2026',
+    titleEn: 'US–China Talent & Education Race (1998–2026): 1999 Expansion, PISA 2025, STEM PhDs & Jensen Huang',
+    titleZh: '国际竞争失衡审计（1998–2026）：中国 1999 扩招、PISA 2025、理工博士与黄仁勋预警核查',
+    descEn: 'Companion bilingual audit to education-pipeline-audit.html comparing U.S. K–12 & merit erosion against China’s 1999 higher-education expansion (1.08M to 12.7M annual graduates), PISA 2025 (B-S-J-Z* 612 vs. U.S. 463), TIMSS 2023, ITIF/NSF/CSET STEM PhDs, Carnegie NeurIPS 2025 (57% origin / 41% workplace), Jensen Huang’s warnings fact-checked, Stanford AI Index 2026 (2.7% gap, −89% scholar inflows), ASPI 69/74, Nature Index, and 2025 power additions.',
+    descZh: '承接 education-pipeline-audit.html 的双语国际竞争审计：对比美国基础教育与标尺退化 vs. 中国 1999 扩招（108 万至 2026 年预计 1,270 万毕业生）、PISA 2025（京沪苏浙* 612 vs. 美国 463）、TIMSS 2023、理工博士供给、卡内基 NeurIPS 2025（57% 本科出身 / 41% 工作地）、黄仁勋预警逐条核查、Stanford AI Index 2026（2.7% 差距与赴美学者 −89%）、ASPI 69/74、Nature Index 与 2025 电力增量。'
   }
 ];
 

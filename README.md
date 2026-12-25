@@ -8,9 +8,9 @@ A zero-build, data-driven bilingual (`EN / 中文`) static web app with Light/Da
 
 - **The Broken Merit Pipeline — Congress, Obama-Era OCR, HS Inflation & Post-SFFA (1990–2026):** https://colorblindusa.github.io/saveusa/education-pipeline-audit.html
 - **US–China Talent & Education Race — 1999 Expansion, PISA 2025, STEM PhDs & Jensen Huang (1998–2026):** https://colorblindusa.github.io/saveusa/global-talent-race-audit.html
-- **The “Unable to Fight Back” Trap — Harsh Enforcement, Soft Targets & Congress (1990–2026):** https://colorblindusa.github.io/saveusa/immigrant-self-defense-trap.html
+- **Driving Out the Best Minds — Scholar Witch-Hunts, Princeton PhD ICE Arrest & Congress (2015–2026):** https://colorblindusa.github.io/saveusa/immigrant-self-defense-trap.html
 - **Obama Era & Rhetoric Audit (2009–2026):** https://colorblindusa.github.io/saveusa/obama.html
-- **Who Squeezed the Law-Abiding Worker? Both Parties & the “City on a Hill”:** https://colorblindusa.github.io/saveusa/city-on-a-hill.html
+- **Internal Rot & Dual Squeeze — Self-Defense Trap, Jacky Liang Dec ’26 & “City on a Hill”:** https://colorblindusa.github.io/saveusa/city-on-a-hill.html
 - **“How Much Did Your Vote Cost?” — 4-Year Ledger Calculator:** https://colorblindusa.github.io/saveusa/price-of-a-vote.html
 - **Medical School Admissions & Finding Qualified Doctors (2026 Audit):** https://colorblindusa.github.io/saveusa/medical-quality-audit.html
 

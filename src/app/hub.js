@@ -110,8 +110,8 @@ export async function mountHub(rootEl) {
           <a href="${escapeHtml(new URL('global-talent-race-audit.html', REPO_ROOT_URL).href)}" class="px-3 py-1.5 rounded-lg bg-blue-100 dark:bg-blue-950/70 text-blue-900 dark:text-blue-300 hover:opacity-90 transition no-underline">
             🌏 global-talent-race-audit.html
           </a>
-          <a href="${escapeHtml(new URL('immigrant-self-defense-trap.html', REPO_ROOT_URL).href)}" class="px-3 py-1.5 rounded-lg bg-purple-100 dark:bg-purple-950/70 text-purple-900 dark:text-purple-300 hover:opacity-90 transition no-underline">
-            🛡️ immigrant-self-defense-trap.html
+          <a href="${escapeHtml(new URL('immigrant-self-defense-trap.html', REPO_ROOT_URL).href)}" class="px-3 py-1.5 rounded-lg bg-blue-100 dark:bg-blue-950/70 text-blue-900 dark:text-blue-300 hover:opacity-90 transition no-underline">
+            🎓 immigrant-self-defense-trap.html
           </a>
           <a href="${escapeHtml(new URL('obama.html', REPO_ROOT_URL).href)}" class="px-3 py-1.5 rounded-lg bg-amber-100 dark:bg-amber-950/70 text-amber-900 dark:text-amber-300 hover:opacity-90 transition no-underline">
             ⚖️ obama.html
@@ -134,7 +134,7 @@ export async function mountHub(rootEl) {
             ${lang === 'zh' ? '独立深度审计专页与交互计算器（7）' : 'Standalone Deep-Dive Audits & Calculator (7)'}
           </h3>
           <span class="font-mono text-[11px] font-bold text-slate-500 dark:text-slate-400">
-            ${lang === 'zh' ? '晋升漏斗 · 中美人才战 · 无法反抗陷阱 · 奥巴马时期 · 两党夹杀 · 选票账本 · 医学院审计' : 'Master Pipeline · Talent Race · Self-Defense Trap · Obama Era · Dual Squeeze · Vote Ledger · Medical Quality'}
+            ${lang === 'zh' ? '晋升漏斗 · 中美人才战 · 驱逐学者续篇 · 奥巴马时期 · 内部腐败/两党夹杀 · 选票账本 · 医学院审计' : 'Master Pipeline · Talent Race · Scholar Self-Harm · Obama Era · Internal Rot / Dual Squeeze · Vote Ledger · Medical Quality'}
           </span>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -177,18 +177,18 @@ export async function mountHub(rootEl) {
         <a href="${escapeHtml(new URL('immigrant-self-defense-trap.html', REPO_ROOT_URL).href)}" class="md:col-span-2 su-card su-card-hover rounded-2xl p-5 sm:p-6 border-l-4 border-l-purple-600 dark:border-l-purple-400 flex flex-col sm:flex-row sm:items-center justify-between gap-4 no-underline group bg-purple-50/40 dark:bg-purple-950/20">
           <div class="space-y-1.5 max-w-4xl">
             <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-purple-600 text-white font-mono text-[11px] font-extrabold">
-              <span>🛡️</span>
-              <span>${lang === 'zh' ? '街头安全与国会双标专题 · 1990–2026' : 'SELF-DEFENSE ASYMMETRY & CONGRESS · 1990–2026'}</span>
+              <span>🎓</span>
+              <span>${lang === 'zh' ? '国际竞争续篇 · 2015–2026' : 'GLOBAL COMPETITION FOLLOW-UP · 2015–2026'}</span>
             </span>
             <h3 class="text-base sm:text-xl font-black text-slate-950 dark:text-white group-hover:text-purple-700 dark:group-hover:text-purple-300 transition leading-snug">
-              ${lang === 'zh' ? '“事实上无法反抗”陷阱：极端苛刻执法如何把移民变成暴力软目标——并回指国会无能' : 'The “Unable to Fight Back” Trap: Harsh Enforcement, Soft Targets & Congressional Failure'}
+              ${lang === 'zh' ? '自毁长城：猎巫逼走华人学者、普林斯顿博士遭 ICE 逮捕与国会失能' : 'Driving Out the Best Minds: Scholar Witch-Hunts, Princeton PhD ICE Arrest & Congress'}
             </h3>
             <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
-              ${lang === 'zh' ? '老旧 INA §237/§221(i) 与 2000 年 U 签 1 万上限（积压 41.6 万 / 11 年）叠加 2025–2026 未定罪吊销 17.5 万+ 签证、Laken Riley 强制羁押、撤销医院法院保护区与 DOJ 撤销国籍——国会 23 天通过羁押法，却 26–36 年不修保护条款。' : 'Old INA §237/§221(i) & 2000 U-visa 10k cap (416k pending / 11-yr wait) + 175k+ pre-conviction visa revocations, Laken Riley mandatory detention, rescinded protected areas & DOJ denaturalization memo — Congress passed detention in 23 days yet froze safeguards 26–36 years.'}
+              ${lang === 'zh' ? '承接 global-talent-race-audit.html：“中国行动计划”错案（77 案仅约 1/3 定罪，吴瑛无指控离世）、19,955 名华裔学者离美（72% 感不安全 / 89% 仍愿助美领先）、2026.11–12 普林斯顿神经科学博士谢翌机场被捕案，对照中国 2025.10 免担保 K 签与国会演戏不修法。' : 'Follow-up to global-talent-race-audit.html: China Initiative overreach (77 cases, ~1/3 convicted, Jane Ying Wu tragedy), 19,955 departing scientists (72% unsafe / 89% still wanting U.S. leadership), Eva Yi Xie (Bronx Science → MIT → Princeton) ICE arrest, China K-Visa & Congressional theater.'}
             </p>
           </div>
           <span class="font-mono text-xs font-extrabold text-purple-700 dark:text-purple-300 whitespace-nowrap">
-            ${lang === 'zh' ? '打开独立专题 →' : 'Open Audit →'}
+            ${lang === 'zh' ? '打开国际续篇 →' : 'Open Follow-Up →'}
           </span>
         </a>
 
@@ -214,13 +214,13 @@ export async function mountHub(rootEl) {
           <div class="space-y-1.5">
             <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-sky-100 dark:bg-sky-950/70 text-sky-900 dark:text-sky-300 font-mono text-[11px] font-extrabold">
               <span>🗽</span>
-              <span>${lang === 'zh' ? '独立双向审计 · 同一把尺子' : 'NON-PARTISAN DUAL AUDIT · 2009–2026'}</span>
+              <span>${lang === 'zh' ? '内部腐败与双向审计 · 1990–2026' : 'INTERNAL ROT & DUAL AUDIT · 1990–2026'}</span>
             </span>
             <h3 class="text-base sm:text-lg font-black text-slate-950 dark:text-white group-hover:text-sky-700 dark:group-hover:text-sky-300 transition leading-snug">
-              ${lang === 'zh' ? '到底是谁把守法打工者逼进死局？两党夹杀与“山巅之城”危机' : 'Who Squeezed the Law-Abiding Worker? Both Parties & the “City on a Hill”'}
+              ${lang === 'zh' ? '内部腐败与两党夹杀：“无法反抗”陷阱、梁杰财 12 月进展与“山巅之城”危机' : 'Internal Rot & Dual Squeeze: Self-Defense Trap, Jacky Liang Dec ’26 & “City on a Hill”'}
             </h3>
             <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
-              ${lang === 'zh' ? '从梁杰财无路可选与 2018 美甲店 What-If 推演切入，并排核查奥巴马→纽约零问责纵容、2025–2026 年联邦收紧合法移民与国会失能伪善。' : 'Opens with Jacky Liang’s trap & 2018 nail-salon What-If, then compares Obama-to-NYC zero accountability vs. 2025–2026 federal legal-immigration curbs & Congressional paralysis.'}
+              ${lang === 'zh' ? '已完整并入原“无法反抗”陷阱专题：并排核查奥巴马→纽约零问责与 2025–2026 严打合法移民、6 大未定罪先罚机制、梁杰财 12 月最新进展与四重无解假设，及全部移民叠加街头失控的后果。' : 'Now includes the full merged self-defense trap: Obama-to-NYC leniency vs. 2025–2026 legal-immigration curbs, 6 pre-conviction mechanisms, Jacky Liang Dec ’26 timeline & 4-scenario counterfactuals, and all-immigrants × obama.html stacking.'}
             </p>
           </div>
           <span class="font-mono text-xs font-extrabold text-sky-700 dark:text-sky-400">

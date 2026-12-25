@@ -46,12 +46,12 @@ const STANDALONE_PAGES = [
     icon: '🗽',
     accent: 'cyan',
     pageType: 'audit',
-    badgeEn: 'NON-PARTISAN DUAL AUDIT · 2009–2026',
-    badgeZh: '独立双向审计 · 同一把尺子',
-    titleEn: 'Who Squeezed the Law-Abiding Worker? Both Parties & the “City on a Hill” Audit',
-    titleZh: '到底是谁把守法打工者逼进死局？两党夹杀与“山巅之城”危机审计',
-    descEn: 'Non-partisan bilingual audit using the same yardstick for both parties: Obama-to-NYC zero-accountability rules shielding repeat predators alongside 2025–2026 federal restrictions squeezing legal immigrants (H-1B $100K fee, H-4 EAD, public charge, Proclamation 10043, vetting, denaturalization) — plus the new “soft-target” asymmetry showing how pre-conviction visa revocations (175k+), Laken Riley mandatory detention, rescinded protected areas, and 11-year U-visa backlogs deter self-defense & reporting.',
-    descZh: '不偏袒两党的独立双语审计：并排核查奥巴马至纽约“零问责纵容”与 2025–2026 年联邦收紧合法移民（$10 万 H-1B 费、H-4 工卡中断、公共负担、10043 扩大、社媒审查与撤销国籍）如何夹杀守法打工者；并新增“事实上无法反抗”身份不对称专题（未定罪吊销 17.5 万+ 签证、Laken Riley 强制羁押、撤销医院法院保护区与 11 年 U 签排期）。'
+    badgeEn: 'INTERNAL ROT & DUAL AUDIT · 1990–2026',
+    badgeZh: '内部腐败与两党夹杀审计 · 1990–2026',
+    titleEn: 'Who Squeezed the Law-Abiding Worker? Both Parties, Internal Rot & the “City on a Hill”',
+    titleZh: '到底是谁把守法打工者逼进死局？内部腐败、两党夹杀与“山巅之城”危机',
+    descEn: 'Non-partisan internal-rot audit merging the full “Unable to Fight Back” self-defense trap: Obama-to-NYC zero-accountability rules vs. 2025–2026 federal legal-immigration curbs, 6 verified pre-conviction enforcement mechanisms (175k+ visa revocations, Laken Riley Act, SEVIS, rescinded protected areas, DOJ denaturalization), citizen vs. noncitizen asymmetry matrix, Jacky Liang’s Dec 2026 court developments + 4-scenario counterfactual stress-test, all-immigrants × obama.html street-violence stack, and Congress’s 23-day vs. 26–36-yr scorecard.',
+    descZh: '独立双语内部腐败审计（已完整并入“无法反抗”陷阱）：并排核查奥巴马→纽约零问责纵容 vs. 2025–2026 联邦收紧合法移民，含 6 大未定罪先罚机制（吊销 17.5 万+ 签证、Laken Riley 法案、SEVIS、撤保护区、DOJ 撤销国籍）、公民 vs. 移民五场景对照、梁杰财案 2026.12 最新司法进展与四重无解假设、全部移民类别叠加 obama.html 街头失控分析及国会 23 天 vs. 26–36 年双标账本。'
   },
   {
     id: 'price-of-a-vote',
@@ -118,15 +118,15 @@ const STANDALONE_PAGES = [
     path: 'immigrant-self-defense-trap.html',
     url: `${SITE_URL}immigrant-self-defense-trap.html`,
     updatedAt: '2026-12-25',
-    icon: '🛡️',
-    accent: 'purple',
+    icon: '🎓',
+    accent: 'blue',
     pageType: 'audit',
-    badgeEn: 'SELF-DEFENSE ASYMMETRY & CONGRESS AUDIT · 1990–2026',
-    badgeZh: '“事实上无法反抗”陷阱与国会失能审计 · 1990–2026',
-    titleEn: 'The “Unable to Fight Back” Trap (1990–2026): Harsh Enforcement, Soft Targets & Congress',
-    titleZh: '“事实上无法反抗”陷阱（1990–2026）：苛刻执法、软目标与国会失能',
-    descEn: 'Standalone bilingual audit showing how outdated INA deportation triggers (§237, §101(a)(43), §221(i), 2000 U-visa 10k cap) plus 2025–2026 harsh enforcement (175k+ pre-conviction visa revocations, Laken Riley Act 64–35 / 263–156, SEVIS terminations, rescinded protected areas, DOJ denaturalization memo) deter self-defense & 911 reporting — plus Jacky Liang’s latest Dec 2026 court developments (17yo adult court, 13yo 18-mo cap, 15yo CT release, FBI Operation Safe Passage), a 4-scenario counterfactual stress-test, and how all immigrant classes absorb systemic asymmetry stacked on obama.html street violence.',
-    descZh: '独立双语专题：拆解老旧驱逐法条（INA §237、§101(a)(43)、§221(i)、2000 年 U 签 1 万上限）叠加 2025–2026 苛刻执法（未定罪吊销 17.5 万+ 签证、Laken Riley 法案 64–35 / 263–156 强制羁押、SEVIS 终止、撤销保护区、DOJ 撤销国籍备忘录）如何迫使移民放弃自卫与报警——并新增梁杰财案 2026.12 最新司法进展（17 岁成人审判、13 岁 18 个月上限、15 岁释回康州、FBI 安全通道行动）、四重“无解假设”推演，以及所有移民如何在 obama.html 街头失控之上共同承受系统性不对称。'
+    badgeEn: 'GLOBAL COMPETITION FOLLOW-UP · 2015–2026',
+    badgeZh: '国际竞争续篇 · 2015–2026',
+    titleEn: 'Driving Out the Best Minds (2015–2026): Scholar Witch-Hunts, Princeton PhD ICE Arrest & Congress',
+    titleZh: '自毁长城（2015–2026）：猎巫逼走华人学者、普林斯顿博士被捕与国会失能',
+    descEn: 'Follow-up bilingual audit to global-talent-race-audit.html examining how China Initiative overreach (77 cases, ~1/3 convicted, Xiaoxing Xi / Anming Hu / Gang Chen / Franklin Tao cleared, Dr. Jane Ying Wu tragedy), reverse brain drain (19,955 scientists, 72% unsafe, 61% considering leaving, 89% still wanting U.S. leadership), and the Nov–Dec 2026 ICE detention of Princeton neuroscience PhD Eva Yi Xie (Bronx Science → MIT → Princeton) collide with China’s sponsor-free K-Visa (Oct 2025) and Congressional theater (H.R. 1398 237–180) vs. 36-year statutory paralysis.',
+    descZh: '承接 global-talent-race-audit.html 的国际竞争续篇：核查“中国行动计划”错案（77 案仅约 1/3 定罪，郗小星/胡安明/陈刚/陶丰洗冤，吴瑛教授无指控离世）、逆向流失（19,955 人离美、72% 感不安全、61% 考虑离开、89% 仍愿助美领先）与 2026.11–12 普林斯顿神经科学博士谢翌（布朗士科学→MIT→普林斯顿）机场遭 ICE 逮捕案，对照中国 2025.10 免担保 K 签与国会 H.R. 1398（237–180）选前演戏及 36 年零修法失能。'
   }
 ];
 

@@ -873,6 +873,9 @@
               </div>
             </div>
             <nav aria-label="Section Navigation" class="flex flex-wrap gap-2 pt-1 font-mono text-[11px] font-extrabold">
+              <a href="#plain-verdict" class="px-3 py-1.5 rounded-lg bg-rose-200 dark:bg-rose-900/70 text-rose-950 dark:text-rose-200 hover:opacity-90 transition no-underline">
+                ${state.lang === 'zh' ? '0. 直白结论 ↓' : '0. Plain Verdict ↓'}
+              </a>
               <a href="#federal-findings" class="px-3 py-1.5 rounded-lg bg-rose-100 dark:bg-rose-950/70 text-rose-900 dark:text-rose-300 hover:opacity-90 transition no-underline">
                 ${state.lang === 'zh' ? '1. 8 所被点名名单 ↓' : '1. 8 Cited Schools ↓'}
               </a>
@@ -898,6 +901,29 @@
                 ${state.lang === 'zh' ? '8. 公民揭露工具箱 ↓' : '8. Citizen Exposure Toolkit ↓'}
               </a>
             </nav>
+          </section>
+
+          <section id="plain-verdict" class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-rose-600 dark:border-t-rose-400 space-y-5 scroll-mt-20">
+            <div class="space-y-1.5 max-w-3xl">
+              <span class="inline-block px-2.5 py-1 rounded-md bg-rose-600 text-white font-mono text-[11px] font-extrabold">${state.lang === 'zh' ? '直白结论 · 分级证据' : 'PLAIN VERDICT · TIERED EVIDENCE'}</span>
+              <h2 class="text-xl sm:text-2xl font-black text-slate-950 dark:text-white">${state.lang === 'zh' ? '说清楚：已有记录显示，多所名校的招生流程对亚裔不利' : 'Stated plainly: documented admissions processes at several elite schools disadvantaged Asian American applicants'}</h2>
+              <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">${state.lang === 'zh' ? '最高法院与联邦机构的记录，足以支持这个直白判断。“全国 DEI 系统性歧视亚裔并已损害执业素质”则是更大的推论，目前证据只覆盖前半部分的一部分。下面按证据强度分三档，不混写。' : 'Supreme Court and federal-agency records are enough to support the plain statement above. “Nationwide DEI systematically discriminates against Asian Americans and has degraded professional quality” is a larger inference; current evidence covers only part of its first half. Evidence is split into three tiers and never blended.'}</p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+              <article class="p-4 sm:p-5 rounded-2xl bg-emerald-50/85 dark:bg-emerald-950/30 border border-emerald-300 dark:border-emerald-800/80 space-y-2">
+                <div class="font-mono text-xs font-extrabold text-emerald-900 dark:text-emerald-300">${state.lang === 'zh' ? '① 已被最高法院认定' : '① HELD BY THE SUPREME COURT'}</div>
+                <p class="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">${state.lang === 'zh' ? 'SFFA v. Harvard / UNC（2023）：两校以种族为因素的招生项目违反平等保护条款与 Title VI。法院指出录取名额是零和的：给一些人的优势必然是另一些人的劣势，且种族不能作为“负面因素”。注意：哈佛案在地区法院曾胜诉（2019），原告在上诉到最高法院后获胜。' : 'SFFA v. Harvard / UNC (2023): both schools’ race-conscious admissions programs violate the Equal Protection Clause and Title VI. The Court stressed that admissions are zero-sum (a benefit to some is a burden to others) and that race may not operate as a negative. Note: Harvard won in the district court (2019); plaintiffs prevailed at the Supreme Court.'}</p>
+              </article>
+              <article class="p-4 sm:p-5 rounded-2xl bg-amber-50/85 dark:bg-amber-950/30 border border-amber-300 dark:border-amber-800/80 space-y-2">
+                <div class="font-mono text-xs font-extrabold text-amber-900 dark:text-amber-300">${state.lang === 'zh' ? '② 联邦机构认定/指控（非判决）' : '② FEDERAL FINDINGS / ALLEGATIONS (NOT VERDICTS)'}</div>
+                <p class="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">${state.lang === 'zh' ? 'DOJ/HHS 对 8 所医学院的调查结论与新闻稿：初筛表把硬指标压到 22.2%（OSU）、社经量表调权（UC Davis）、侧门通道、各校不同程度的族裔录取率差距。这些是行政认定，校方多数未在法庭上受审，应表述为“联邦机构认定/指控”。' : 'DOJ/HHS findings and releases on eight medical schools: screeners cutting metrics to 22.2% (OSU), socioeconomic re-weighting (UC Davis), side doors, and group admit-rate gaps of varying size. These are administrative determinations; most schools have not been tried in court, so say “federal agencies found/alleged”.'}</p>
+              </article>
+              <article class="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-900/70 border border-slate-300 dark:border-slate-700 space-y-2">
+                <div class="font-mono text-xs font-extrabold text-slate-900 dark:text-slate-200">${state.lang === 'zh' ? '③ 尚未证明（需要数据）' : '③ NOT YET PROVEN (DATA NEEDED)'}</div>
+                <p class="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">${state.lang === 'zh' ? '“全国系统性”：证据来自被点名的学校，不能直接推到全部。“伤害职业素质”：拆掉客观标尺（Step 1 P/F、ABEM 删题）确实是风险机制，但缺少把录取权重变化连到患者结局的研究。验证路径：执业数据库、委员会通过率、同校分层的患者结局。' : '“Nationwide and systematic”: evidence comes from named schools and cannot be extended to all. “Harmed professional quality”: removing objective yardsticks (Step 1 P/F, ABEM deletions) is a real risk mechanism, but no study yet links admission-weight changes to patient outcomes. Verification paths: practice databases, board pass rates, school-stratified outcomes.'}</p>
+              </article>
+            </div>
+            <p class="text-[11px] font-mono text-slate-500 dark:text-slate-400 leading-relaxed">${state.lang === 'zh' ? '亚裔内部差异很大（华裔、印度裔、东南亚裔等分布不同），本页的判断针对制度与流程，不针对任何个人或群体的能力。' : 'Asian American subgroups differ widely (Chinese, Indian, Southeast Asian, and others). These judgments concern institutions and processes, not the ability of any person or group.'}</p>
           </section>
 
           <section id="federal-findings" class="space-y-5 scroll-mt-20">

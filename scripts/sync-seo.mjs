@@ -125,8 +125,8 @@ const STANDALONE_PAGES = [
     badgeZh: '国际竞争续篇 · 2015–2026',
     titleEn: 'Driving Out the Best Minds (2015–2026): Scholar Witch-Hunts, Princeton PhD ICE Arrest & Congress',
     titleZh: '自毁长城（2015–2026）：猎巫逼走华人学者、普林斯顿博士被捕与国会失能',
-    descEn: 'Follow-up bilingual audit to global-talent-race-audit.html examining how China Initiative overreach (77 cases, ~1/3 convicted, Xiaoxing Xi / Anming Hu / Gang Chen / Franklin Tao cleared, Dr. Jane Ying Wu tragedy), reverse brain drain (19,955 scientists, 72% unsafe, 61% considering leaving, 89% still wanting U.S. leadership), and the Nov–Dec 2026 ICE detention of Princeton neuroscience PhD Eva Yi Xie (Bronx Science → MIT → Princeton) collide with China’s sponsor-free K-Visa (Oct 2025) and Congressional theater (H.R. 1398 237–180) vs. 36-year statutory paralysis.',
-    descZh: '承接 global-talent-race-audit.html 的国际竞争续篇：核查“中国行动计划”错案（77 案仅约 1/3 定罪，郗小星/胡安明/陈刚/陶丰洗冤，吴瑛教授无指控离世）、逆向流失（19,955 人离美、72% 感不安全、61% 考虑离开、89% 仍愿助美领先）与 2026.11–12 普林斯顿神经科学博士谢翌（布朗士科学→MIT→普林斯顿）机场遭 ICE 逮捕案，对照中国 2025.10 免担保 K 签与国会 H.R. 1398（237–180）选前演戏及 36 年零修法失能。'
+    descEn: 'Follow-up bilingual audit to global-talent-race-audit.html examining how China Initiative overreach (77 cases, ~1/3 convicted, Xiaoxing Xi / Gang Chen / Sherry Chen $1.8M / Anming Hu / Franklin Tao cleared, U.S.-born Charles Lieber joining Tsinghua 2025, Dr. Jane Ying Wu tragedy), driving out naturalized & U.S.-born citizens who retain passports, consular standing & earned Social Security abroad (worse than 1955’s Qian Xuesen missile-expert blunder!), reverse brain drain (19,955 scientists, 72% unsafe, 89% still wanting U.S. leadership), and the Nov–Dec 2026 ICE detention of Princeton PhD Eva Yi Xie collide with China’s K-Visa (Oct 2025) & Congress’s paralysis.',
+    descZh: '承接 global-talent-race-audit.html 的国际竞争续篇：核查“中国行动计划”错案（77 案仅约 1/3 定罪，归化公民郗小星/陈刚/陈霞芬获赔 $180 万、本土出生利伯 2025 加盟清华、吴瑛无指控离世）、“比 1955 逼走钱学森更蠢”的美国公民与福利外流悖论（护照、社保海外可领与领事保护边界）、逆向流失（19,955 人离美、72% 感不安全、89% 仍愿助美领先）与普林斯顿博士谢翌案，对照中国 2025.10 K 签与国会演戏不修法。'
   }
 ];
 

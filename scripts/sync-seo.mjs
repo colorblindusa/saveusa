@@ -816,7 +816,7 @@ ${standaloneLines}
 
 ## Machine-Readable Datasets & Full Text Corpus
 
-- [Full Bilingual Plain-Text Corpus (llms-full.txt)](${SITE_URL}llms-full.txt): Complete plain-text Markdown compilation of all ${reportsData.length} reports (English + Chinese), empirical figures, causal traces, and primary government/audit source URLs.
+- [Full Bilingual Plain-Text Corpus (llms-full.txt)](${SITE_URL}llms-full.txt): Complete plain-text Markdown compilation of all ${reportsData.length} interactive reports and ${STANDALONE_PAGES.length} standalone audits/calculator (English + Chinese), empirical figures, causal traces, and primary government/audit source URLs.
 - [Master Report Registry (data/registry.json)](${SITE_URL}data/registry.json): Index of all reports, paths, titles, and summaries.
 - [Canonical Primary Sources (data/shared/sources.json)](${SITE_URL}data/shared/sources.json): Verified government, regulatory, and academic citation URLs.
 - [XML Sitemap (sitemap.xml)](${SITE_URL}sitemap.xml): Complete crawlable URL index.
@@ -824,8 +824,8 @@ ${standaloneLines}
 `;
 }
 
-function buildLlmsFullTxt(registry, reportsData, sources) {
-  const latestDate = reportsData.map(r => r.updatedAt).sort().at(-1) || '2026-12-18';
+function buildLlmsFullTxt(registry, reportsData, sources, standaloneData = []) {
+  const latestDate = [...reportsData, ...STANDALONE_PAGES].map(r => r.updatedAt).sort().at(-1) || '2026-12-25';
   const parts = [
     `# Save USA — Full Open Bilingual Corpus (EN / 中文)`,
     ``,
@@ -873,6 +873,24 @@ function buildLlmsFullTxt(registry, reportsData, sources) {
         parts.push(`- [${s.label}](${s.url})`);
       }
       parts.push(``);
+    }
+  }
+
+  for (const s of standaloneData) {
+    parts.push(`---`, ``);
+    parts.push(`## ${s.titleEn}`);
+    parts.push(`### ${s.titleZh}`, ``);
+    parts.push(`- **URL:** ${s.url}`);
+    parts.push(`- **Updated:** ${s.updatedAt}`);
+    parts.push(`- **Type:** Standalone ${s.pageType === 'calc' ? 'Interactive Calculator' : 'Audit'}`);
+    parts.push(`- **Summary (EN):** ${s.descEn}`);
+    parts.push(`- **摘要 (ZH):** ${s.descZh}`);
+    parts.push(``);
+    if (s.textEn) {
+      parts.push(`#### Extracted English Text`, ``, s.textEn, ``);
+    }
+    if (s.textZh) {
+      parts.push(`#### 提取中文正文`, ``, s.textZh, ``);
     }
   }
 
@@ -1215,6 +1233,109 @@ function writeOrCheck(relPath, content, drifted) {
   }
 }
 
+function buildStandaloneSeoHeadBlock(p) {
+  const isCalc = p.pageType === 'calc';
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': isCalc ? 'WebApplication' : 'Article',
+    '@id': `${p.url}#${isCalc ? 'app' : 'article'}`,
+    ...(isCalc
+      ? {
+          name: p.titleEn,
+          applicationCategory: 'FinanceApplication',
+          operatingSystem: 'All'
+        }
+      : {
+          headline: p.titleEn,
+          alternativeHeadline: p.titleZh,
+          mainEntityOfPage: p.url,
+          author: {
+            '@type': 'Organization',
+            name: 'Save USA (colorblindusa)',
+            url: SITE_URL
+          }
+        }),
+    description: p.descEn,
+    url: p.url,
+    dateModified: p.updatedAt,
+    inLanguage: ['en', 'zh-Hans'],
+    isAccessibleForFree: true,
+    license: LICENSE_URL,
+    publisher: {
+      '@type': 'Organization',
+      name: 'Save USA (colorblindusa)',
+      url: REPO_URL
+    }
+  };
+
+  return [
+    '  <!-- SYNC-SEO:START -->',
+    `  <link rel="alternate" type="text/plain" title="LLMs Index" href="${SITE_URL}llms.txt" />`,
+    `  <meta property="og:type" content="${isCalc ? 'website' : 'article'}" />`,
+    '  <meta property="og:site_name" content="Save USA" />',
+    `  <meta property="og:title" content="${escapeHtml(p.titleEn)}" />`,
+    `  <meta property="og:description" content="${escapeHtml(p.descEn)}" />`,
+    `  <meta property="og:url" content="${p.url}" />`,
+    '  <meta property="og:locale" content="en_US" />',
+    '  <meta property="og:locale:alternate" content="zh_CN" />',
+    '  <meta name="twitter:card" content="summary" />',
+    `  <meta name="twitter:title" content="${escapeHtml(p.titleEn)}" />`,
+    `  <meta name="twitter:description" content="${escapeHtml(p.descEn)}" />`,
+    '  <script type="application/ld+json">',
+    safeJsonLd(jsonLd),
+    '  </script>',
+    '  <!-- SYNC-SEO:END -->'
+  ].join('\n');
+}
+
+function buildStandaloneFallbackHtml(s) {
+  const enExcerpt = s.textEn ? s.textEn.slice(0, 1200) : '';
+  const zhExcerpt = s.textZh ? s.textZh.slice(0, 600) : '';
+  return `<!-- SYNC-FALLBACK:START -->
+    <article class="max-w-4xl mx-auto px-6 py-10 space-y-4">
+      <header class="space-y-2">
+        <p><a href="./">← Save USA Hub</a> · <a href="./llms.txt">llms.txt</a> · <a href="./llms-full.txt">llms-full.txt</a> · <a href="./sitemap.xml">sitemap.xml</a></p>
+        <h1 class="text-2xl font-black">${escapeHtml(s.titleEn)}</h1>
+        <p lang="zh-CN" class="text-lg font-bold">${escapeHtml(s.titleZh)}</p>
+        <p>${escapeHtml(s.descEn)}</p>
+        <p lang="zh-CN">${escapeHtml(s.descZh)}</p>
+      </header>
+      ${enExcerpt ? `<section class="space-y-2"><p>${escapeHtml(enExcerpt)}${s.textEn.length > 1200 ? '…' : ''}</p></section>` : ''}
+      ${zhExcerpt ? `<section lang="zh-CN" class="space-y-2"><p>${escapeHtml(zhExcerpt)}${s.textZh.length > 600 ? '…' : ''}</p></section>` : ''}
+      <footer class="text-xs text-slate-600 dark:text-slate-400">
+        <p>Open License: <a href="${LICENSE_URL}">${LICENSE_NAME}</a> — Free and open for public search, AI/LLM training, research, and reuse with attribution to Save USA (${s.url}). Full plain-text corpus: <a href="./llms-full.txt">llms-full.txt</a>.</p>
+      </footer>
+    </article>
+  <!-- SYNC-FALLBACK:END -->`;
+}
+
+function syncStandalonePageHtml(s) {
+  const fullPath = path.join(ROOT, s.path);
+  let html = fs.readFileSync(fullPath, 'utf8');
+
+  // 1. Replace or inject managed head SEO block (and remove legacy manual og:* duplicates)
+  const seoBlock = buildStandaloneSeoHeadBlock(s);
+  if (/  <!-- SYNC-SEO:START -->[\s\S]*?<!-- SYNC-SEO:END -->/.test(html)) {
+    html = html.replace(/  <!-- SYNC-SEO:START -->[\s\S]*?<!-- SYNC-SEO:END -->/, () => seoBlock);
+  } else {
+    html = html.replace(/^[ \t]*<meta property="og:[^>]+>\r?\n/gm, '');
+    html = html.replace(/(<link rel="canonical"[^>]+>\r?\n)/, (_, g1) => `${g1}${seoBlock}\n`);
+  }
+
+  // 2. Replace or inject static crawler-readable fallback inside #app
+  const fallback = buildStandaloneFallbackHtml(s);
+  const appBlockRe = /(<div id="app"[^>]*>)[\s\S]*?(<\/div>\s*\n\s*(?:<div id="ai-toast"|<script>))/;
+  if (/<!-- SYNC-FALLBACK:START -->[\s\S]*?<!-- SYNC-FALLBACK:END -->/.test(html)) {
+    html = html.replace(/<!-- SYNC-FALLBACK:START -->[\s\S]*?<!-- SYNC-FALLBACK:END -->/, () => fallback);
+  } else if (appBlockRe.test(html)) {
+    html = html.replace(appBlockRe, (_, g1, g2) => `${g1}\n${fallback}\n  ${g2}`);
+  } else {
+    throw new Error(`Could not locate #app fallback slot in ${s.path}`);
+  }
+
+  return html;
+}
+
 function main() {
   const registry = readJson('registry.json');
   const sources = readJson('shared/sources.json');
@@ -1234,15 +1355,23 @@ function main() {
     };
   });
 
+  const standaloneData = STANDALONE_PAGES.map(p => ({
+    ...p,
+    ...extractStandaloneFullText(p.path)
+  }));
+
   const drifted = [];
   writeOrCheck('index.html', buildHubHtml(registry, reportsData), drifted);
   for (const r of reportsData) {
     writeOrCheck(`${r.id}/index.html`, buildReportHtml(r), drifted);
   }
+  for (const s of standaloneData) {
+    writeOrCheck(s.path, syncStandalonePageHtml(s), drifted);
+  }
   writeOrCheck('data/search-index.json', buildSearchIndex(registry, reportsData), drifted);
   writeOrCheck('sitemap.xml', buildSitemapXml(reportsData), drifted);
   writeOrCheck('llms.txt', buildLlmsTxt(registry, reportsData), drifted);
-  writeOrCheck('llms-full.txt', buildLlmsFullTxt(registry, reportsData, sources), drifted);
+  writeOrCheck('llms-full.txt', buildLlmsFullTxt(registry, reportsData, sources, standaloneData), drifted);
 
   if (CHECK_ONLY) {
     if (drifted.length > 0) {
@@ -1253,7 +1382,7 @@ function main() {
     }
     console.log(`✅ All generated SEO, search-index.json, sitemap, llms.txt, llms-full.txt, and static HTML fallbacks are up to date.`);
   } else {
-    console.log(`✅ Synced SEO, data/search-index.json (${reportsData.length + STANDALONE_PAGES.length} pages), sitemap.xml, llms.txt, llms-full.txt, and ${reportsData.length + 1} HTML pages.`);
+    console.log(`✅ Synced SEO, data/search-index.json (${reportsData.length + STANDALONE_PAGES.length} pages), sitemap.xml, llms.txt, llms-full.txt, and ${reportsData.length + STANDALONE_PAGES.length + 1} HTML pages.`);
   }
 }
 

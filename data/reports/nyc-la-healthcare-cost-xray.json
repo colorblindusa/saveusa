@@ -968,23 +968,23 @@
         {
           "id": "individual",
           "label": {
-            "en": "🧾 Individual / ACA Marketplace",
-            "zh": "🧾 个人 / ACA 市场医保"
+            "en": "🧾 Family / ACA Marketplace",
+            "zh": "🧾 家庭 / ACA 市场医保"
           },
           "totalPkg": {
             "nyc": 24500,
             "la": 22800
           },
-          "acaCliff": 62000,
+          "acaCliff": 128000,
           "belowCliffRate": 0.085,
           "stayOop": 7500,
           "noteAbove": {
-            "en": "Above ACA subsidy cliff: You pay 100% of full unsubsidized premiums (+41% above US average in NY) plus up to $7,500 out-of-pocket on a $60k hospital stay.",
-            "zh": "跨过 ACA 补贴悬崖：全额自掏天价保费（纽约比全美高 41%），遇 $6万 住院还要再自付高达 $7,500 免赔额。"
+            "en": "Above ACA family-of-4 subsidy cliff (~400% FPL, ~$128k): You pay 100% of full unsubsidized premiums (+41% above US average in NY) plus up to $7,500 out-of-pocket on a $60k hospital stay. (Single-person 400% FPL cliff is ~$62k.)",
+            "zh": "跨过四口之家 ACA 补贴悬崖（约 400% FPL，~$128k）：全额自掏天价保费（纽约比全美高 41%），遇 $6万 住院还要再自付高达 $7,500 免赔额。（单人 400% FPL 悬崖约 $62k。）"
           },
           "noteBelow": {
-            "en": "Below ACA subsidy threshold: Taxpayers subsidize the gap between your cap and the full unsubsidized sticker price.",
-            "zh": "处于 ACA 补贴线内：全价保费与你自付上限之间的差额由纳税人财政补贴。"
+            "en": "Below ACA family-of-4 subsidy threshold (~400% FPL, ~$128k): Taxpayers subsidize the gap between your cap and the full unsubsidized sticker price.",
+            "zh": "处于四口之家 ACA 补贴线内（约 400% FPL，~$128k）：全价保费与你自付上限之间的差额由纳税人财政补贴。"
           }
         },
         {

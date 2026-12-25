@@ -1,5 +1,5 @@
 // Shared "Analyze with AI" floating launcher across ALL Save USA pages
-// (hub, 12 JSON-driven reports, 5 standalone HTML audits, and all future pages via site-search.js).
+// (hub, 12 JSON-driven reports, 7 standalone HTML audits, and all future pages via site-search.js).
 // Modeled after ondemandenv/ondemandenv.github.io _includes/ai-analyze.html with bilingual EN/ZH & Light/Dark parity.
 
 const SITE_URL = 'https://saveusa.date/';

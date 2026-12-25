@@ -681,16 +681,18 @@ export function renderQuiz(sec, secIdx, ctx) {
 
       ${isDone ? `
         <div class="p-5 rounded-2xl bg-slate-950 text-white space-y-3 border border-slate-700">
-          <div class="font-mono text-xs text-amber-400">CONSTITUTIONAL AUDIT COMPLETE</div>
+          <div class="font-mono text-xs text-amber-400">AUDIT QUIZ COMPLETE</div>
           <h4 class="text-lg sm:text-xl font-black text-emerald-400">
-            ${lang === 'zh'
-              ? `你识破了 ${st.score} / ${sec.items.length} 个“Fair Share”与集体责任话术陷阱！`
-              : `You exposed ${st.score} / ${sec.items.length} "Fair Share" & Collective Responsibility traps!`}
+            ${sec.completeTitle
+              ? escapeHtml(t(sec.completeTitle, lang).replace('{score}', st.score).replace('{total}', sec.items.length))
+              : (lang === 'zh'
+                ? `你在本页事实核验中答对了 ${st.score} / ${sec.items.length} 题！`
+                : `You answered ${st.score} / ${sec.items.length} fact-check questions correctly!`)}
           </h4>
           <p class="text-sm text-slate-300 leading-relaxed">${escapeHtml(t(sec.completeSummary, lang))}</p>
           <div class="flex flex-wrap gap-2.5 pt-1">
             <button data-action="open-share" class="px-4 py-2 rounded-xl bg-red-600 hover:bg-red-500 text-white text-xs sm:text-sm font-extrabold transition">
-              ${lang === 'zh' ? '📤 转发反“Fair Share”宪政卡' : '📤 Share Constitutional Fact Card'}
+              ${lang === 'zh' ? '📤 转发本页核心事实卡' : '📤 Share Report Fact Card'}
             </button>
             <button data-action="quiz-reset" data-sec="${secIdx}" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs sm:text-sm font-bold border border-slate-600">
               ${lang === 'zh' ? '再测一次' : 'Play Again'}
@@ -699,12 +701,15 @@ export function renderQuiz(sec, secIdx, ctx) {
         </div>
       ` : (() => {
         const item = sec.items[st.idx];
+        const indexedOptions = item.options.map((o, oi) => ({ o, oi }));
+        const swapOrder = ((secIdx * 17 + st.idx * 7 + (item.question?.en?.length || 0)) % 2) === 1;
+        const orderedOptions = swapOrder ? [...indexedOptions].reverse() : indexedOptions;
         return `
           <div class="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-950/75 border border-slate-200 dark:border-slate-700/80 space-y-4">
             <div class="font-mono text-xs font-extrabold text-red-700 dark:text-rose-400">QUESTION ${st.idx + 1} / ${sec.items.length}</div>
             <div class="text-base font-black text-slate-950 dark:text-white leading-snug">${escapeHtml(t(item.question, lang))}</div>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
-              ${item.options.map((o, oi) => `
+              ${orderedOptions.map(({ o, oi }) => `
                 <button data-action="quiz-answer" data-sec="${secIdx}" data-opt="${oi}" ${st.answered ? 'disabled' : ''}
                         class="text-left p-4 rounded-xl bg-white dark:bg-slate-900 hover:bg-slate-900 dark:hover:bg-slate-800 hover:text-white border-2 border-slate-300 dark:border-slate-700 text-slate-900 dark:text-slate-100 transition text-sm font-bold leading-relaxed disabled:opacity-70">
                   ${escapeHtml(t(o.text, lang))}

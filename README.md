@@ -17,7 +17,7 @@ A zero-build, data-driven bilingual (`EN / 中文`) static web app with Light/Da
 ### Interactive Data Reports (12)
 
 - **Unified Social & Moral Causal Loop:** https://saveusa.date/unified-social-moral-causal-loop/
-- **How You Funded the Murdering of Jackie Liang in NYC From Florida:** https://saveusa.date/jackie-liang-funded-from-florida/
+- **How You Funded the Murder of Jacky Liang in NYC From Florida:** https://saveusa.date/jackie-liang-funded-from-florida/
 - **The Hidden Zero-Accountability Machine:** https://saveusa.date/hidden-zero-accountability-machine/
 - **NYC & LA Healthcare & ObamaCare Cost X-Ray:** https://saveusa.date/nyc-la-healthcare-cost-xray/
 - **Auto, Home & Shop Insurance Cost X-Ray:** https://saveusa.date/insurance-cost-xray/

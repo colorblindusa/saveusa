@@ -153,11 +153,11 @@
           ...targetLines,
           '',
           '核心要求（摘要，以 SKILL.md 为准）：',
-          '1. 仅查公开记录：州医学委员会执照与处分、NPI、FSMB DocInfo、HHS-OIG 排除名单、ABMS 认证、医院与手术量/结局数据（如 CMS Care Compare）。',
-          '2. 明确说明为何 SAT/ACT/高中 GPA/MCAT/USMLE/专科考分不对第三方开放（FERPA 与持方隐私），并给出机构级公开替代数据（AAMC Table A-18、CDS、通过率）。',
-          '3. 按 Step 3B 检索该医生求学时段（入学–毕业）内各校公开记录的 DEI/弱化硬指标政策、评分改革、LCME 3.3 与专科委员会 DIF/口试培训记录，标注证据等级（法院认定 / 联邦机构认定非判决 / 校方政策 / 倡导榜单）与校方回应。',
-          '4. 按 Step 3C 输出“整届队列制度环境 DEI/不透明风险分（0–10 分，含 6 项明细与数据完整度 K/6）”与公平声明；与个人 N/5 可验证覆盖度（Axis A）严格分开、绝不合并或扣减，也不得推断任何个人种族或是否“DEI 录取”。',
-          '5. 用中文输出，严格按 SKILL.md 模板分栏呈现。'
+          '1. 仅查公开记录：执照与处分、NPI、DocInfo、OIG 排除名单、ABMS 认证、医院与手术量/结局（CMS Care Compare）。',
+          '2. 说明为何 SAT/ACT/GPA/MCAT/USMLE/专科考分不可查（FERPA），列机构公开替代（AAMC A-18、CDS、通过率）。',
+          '3. 按 Step 3B 查求学时段内各校 DEI/弱化硬指标历史、评分/AOA、Step 1 P/F、LCME 3.3 与专科委员会改动，标证据等级与校方回应。',
+          '4. 按 Step 3C 输出整届队列 Axis B（0–10 分、6 项明细与 K/6 完整度），与个人 Axis A（N/5）严禁合并或扣减，绝不推断种族或“DEI 录取”。',
+          '5. 可读性（中文）：**结论先行**——开头 3–5 行直给 Axis B/Axis A 并加粗申明“**仅针对相应院校与历史政策事实，绝非医生本人**”；再简述 Why/How，最后用表格呈现。'
         ].join('\n');
       }
 
@@ -185,7 +185,7 @@
         '2. Explain why individual SAT/ACT/HS GPA/MCAT/USMLE/board numeric scores are unavailable (FERPA & private holders) and list public institution-level substitutes (AAMC Table A-18, CDS Section C, pass rates).',
         '3. Run the Step 3B lookup for each school’s publicly documented DEI / metric-softening history overlapping the doctor’s exact attendance window (enrollment to graduation), including DOJ/HHS/ED OCR records, Wayback/archived pages, grading/AOA/Step 1 P/F/LCME 3.3, and specialty-board practices. Label evidence tiers (court holding / agency finding not verdict / self-published policy / watchdog) and include school denials.',
         '4. Output the Step 3C itemized 0–10 Cohort Institutional DEI / Opacity Risk Score (Axis B, 6 dimensions + K-of-6 data completeness + fairness disclaimer) strictly separate from Axis A (N-of-5 individual verification coverage). Never blend them, reduce Axis A, or infer an individual’s race or “DEI admit” status.',
-        '5. Follow the SKILL.md output template.'
+        '5. Readability (conclusion first): open with a 3–5 line Executive Summary giving Axis B (X/10 severity of documented institutional DEI/opacity + K/6 completeness) and Axis A (N/5), plus an immediate bold disclaimer that this targets only the institutions and historical policy facts — never the individual doctor. Next explain Why/How in crisp bullets, then use compact Markdown tables per the SKILL.md template.'
       ].join('\n');
     }
 

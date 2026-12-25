@@ -19,7 +19,7 @@ verdict on the person.
 
 1. **Never infer race, ethnicity, sex, or "DEI admit" status** of an individual doctor, from a name,
    photo, school, or anything else. An institution's admissions practice says nothing about any single
-   graduate. Individual admission basis (MCAT, GPA, Step 1 numeric score, rubric score) is **not public**:
+   graduate. Individual admission basis (SAT/ACT, high-school GPA, MCAT, GPA, Step 1 numeric score, rubric score) is **not public** (FERPA and testing-agency policies):
    state "unknowable from public records".
 2. If the user asks "is this doctor a DEI doctor / unqualified because of X group", **decline that framing**
    and offer the coverage report plus institution-level context instead. Explain: the site's
@@ -54,6 +54,31 @@ Doctor's full name, state/city, specialty (optional), and the user's purpose (ch
     (see medical-quality-audit.html).
   - Always add: "This describes a program's methods, not this physician."
 
+### Step 3b. Program methods-risk indicator (institution-level prior, not a verdict)
+Purpose: the user may treat a training program's documented *methods* as a risk factor. This is
+legitimate **only** at the program level, for the years the doctor actually trained there.
+Rate medical school and residency separately, using only documented evidence:
+1. **Timing match**: do the findings/policies cover the doctor's matriculation-to-graduation years?
+   (Findings about 2023-25 cohorts say nothing about a 2005 graduate. If years do not overlap, rate "Unknown".)
+2. **Documented findings**: court holding > federal agency finding > allegation/press report > none found.
+3. **Metrics weight**: does the school publish its screening rubric? What share is objective (GPA/MCAT)
+   vs. non-job-related criteria (e.g., Ohio State 22.2%, Davis Scale, side doors)? Were tiered grades or
+   numeric scores removed (Step 1 pass/fail from 2022; fewer than 1/5 of MD schools keep tiered grades)?
+4. **Outcome transparency**: does the program publish first-attempt USMLE pass rates, residency board
+   pass rates, or match results? Opacity is itself a risk flag; publication is a mitigating factor.
+5. **Accreditor/board layer**: for residency, note specialty-board changes in the training years
+   (e.g., item deletions, oral-exam rules) and whether the program publishes board pass rates.
+
+Rating: **Low / Moderate / Elevated / Unknown** (default Unknown when evidence is missing).
+Label it: "Program-level prior from documented methods. Not a statement about this physician."
+
+How to use the prior: it only decides how much *extra verification* to do. Strong individual evidence
+(current ABMS certification, clean record, relevant procedure volume/outcomes) overrides an Elevated
+program prior. A program label never lowers a verified individual record, and never raises a
+conclusion about competence on its own. Do not describe it as likelihood that this doctor is unqualified.
+Where a program is rated Elevated, recommend: confirm board certification, ask about volume for your
+procedure, and get a second opinion for major decisions.
+
 ### Step 4. Practice evidence (where public)
 - Hospital affiliation and privileges (hospital website).
 - Procedure-volume / outcome data where it exists: CMS Care Compare (https://www.medicare.gov/care-compare/),
@@ -78,6 +103,8 @@ Verification coverage: N of 5
 Verified (source, date checked): ...
 Not found / unavailable: ...
 Unknowable from public records: ...
+Program methods-risk (medical school): <Low/Moderate/Elevated/Unknown> | years matched: <yes/no> | evidence tier: <...>
+Program methods-risk (residency): <same fields>
 Institution-level context (not about this person): <tier label> ...
 Suggested next checks for the patient: ask about volume for your procedure; confirm board
 certification; second opinion for major decisions; check state board for actions.

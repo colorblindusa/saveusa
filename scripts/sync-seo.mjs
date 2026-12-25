@@ -42,7 +42,7 @@ const STANDALONE_PAGES = [
     id: 'city-on-a-hill',
     path: 'city-on-a-hill.html',
     url: `${SITE_URL}city-on-a-hill.html`,
-    updatedAt: '2026-12-20',
+    updatedAt: '2026-12-25',
     icon: '🗽',
     accent: 'cyan',
     pageType: 'audit',
@@ -50,8 +50,8 @@ const STANDALONE_PAGES = [
     badgeZh: '独立双向审计 · 同一把尺子',
     titleEn: 'Who Squeezed the Law-Abiding Worker? Both Parties & the “City on a Hill” Audit',
     titleZh: '到底是谁把守法打工者逼进死局？两党夹杀与“山巅之城”危机审计',
-    descEn: 'Non-partisan bilingual audit using the same yardstick for both parties: Obama-to-NYC zero-accountability rules shielding repeat predators alongside 2025–2026 federal restrictions squeezing legal immigrants (H-1B $100K fee, H-4 EAD, public charge, Proclamation 10043, vetting, denaturalization).',
-    descZh: '不偏袒两党的独立双语审计：并排核查奥巴马至纽约“零问责纵容”与 2025–2026 年联邦收紧合法移民（$10 万 H-1B 费、H-4 工卡中断、公共负担、10043 扩大、社媒审查与撤销国籍）如何从相反方向一起夹杀守法打工者。'
+    descEn: 'Non-partisan bilingual audit using the same yardstick for both parties: Obama-to-NYC zero-accountability rules shielding repeat predators alongside 2025–2026 federal restrictions squeezing legal immigrants (H-1B $100K fee, H-4 EAD, public charge, Proclamation 10043, vetting, denaturalization) — plus the new “soft-target” asymmetry showing how pre-conviction visa revocations (175k+), Laken Riley mandatory detention, rescinded protected areas, and 11-year U-visa backlogs deter self-defense & reporting.',
+    descZh: '不偏袒两党的独立双语审计：并排核查奥巴马至纽约“零问责纵容”与 2025–2026 年联邦收紧合法移民（$10 万 H-1B 费、H-4 工卡中断、公共负担、10043 扩大、社媒审查与撤销国籍）如何夹杀守法打工者；并新增“事实上无法反抗”身份不对称专题（未定罪吊销 17.5 万+ 签证、Laken Riley 强制羁押、撤销医院法院保护区与 11 年 U 签排期）。'
   },
   {
     id: 'price-of-a-vote',

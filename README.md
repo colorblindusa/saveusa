@@ -2,32 +2,32 @@
 
 A zero-build, data-driven bilingual (`EN / 中文`) static web app with Light/Dark theme switching, hosted on **GitHub Pages**:
 
-- **Live Hub:** https://colorblindusa.github.io/saveusa/
+- **Live Hub:** https://saveusa.date/
 
 ### Standalone Audits & Interactive Calculator (7)
 
-- **The Broken Merit Pipeline — Congress, Obama-Era OCR, HS Inflation & Post-SFFA (1990–2026):** https://colorblindusa.github.io/saveusa/education-pipeline-audit.html
-- **US–China Talent & Education Race — 1999 Expansion, PISA 2025, STEM PhDs & Jensen Huang (1998–2026):** https://colorblindusa.github.io/saveusa/global-talent-race-audit.html
-- **Driving Out the Best Minds — Scholar Witch-Hunts, Princeton PhD ICE Arrest & Congress (2015–2026):** https://colorblindusa.github.io/saveusa/immigrant-self-defense-trap.html
-- **Obama Era & Rhetoric Audit (2009–2026):** https://colorblindusa.github.io/saveusa/obama.html
-- **Internal Rot & Dual Squeeze — Self-Defense Trap, Jacky Liang Dec ’26 & “City on a Hill”:** https://colorblindusa.github.io/saveusa/city-on-a-hill.html
-- **“How Much Did Your Vote Cost?” — 4-Year Ledger Calculator:** https://colorblindusa.github.io/saveusa/price-of-a-vote.html
-- **Medical School Admissions & Finding Qualified Doctors (2026 Audit):** https://colorblindusa.github.io/saveusa/medical-quality-audit.html
+- **The Broken Merit Pipeline — Congress, Obama-Era OCR, HS Inflation & Post-SFFA (1990–2026):** https://saveusa.date/education-pipeline-audit.html
+- **US–China Talent & Education Race — 1999 Expansion, PISA 2025, STEM PhDs & Jensen Huang (1998–2026):** https://saveusa.date/global-talent-race-audit.html
+- **Driving Out the Best Minds — Scholar Witch-Hunts, Princeton PhD ICE Arrest & Congress (2015–2026):** https://saveusa.date/immigrant-self-defense-trap.html
+- **Obama Era & Rhetoric Audit (2009–2026):** https://saveusa.date/obama.html
+- **Internal Rot & Dual Squeeze — Self-Defense Trap, Jacky Liang Dec ’26 & “City on a Hill”:** https://saveusa.date/city-on-a-hill.html
+- **“How Much Did Your Vote Cost?” — 4-Year Ledger Calculator:** https://saveusa.date/price-of-a-vote.html
+- **Medical School Admissions & Finding Qualified Doctors (2026 Audit):** https://saveusa.date/medical-quality-audit.html
 
 ### Interactive Data Reports (12)
 
-- **Unified Social & Moral Causal Loop:** https://colorblindusa.github.io/saveusa/unified-social-moral-causal-loop/
-- **How You Funded the Murdering of Jackie Liang in NYC From Florida:** https://colorblindusa.github.io/saveusa/jackie-liang-funded-from-florida/
-- **The Hidden Zero-Accountability Machine:** https://colorblindusa.github.io/saveusa/hidden-zero-accountability-machine/
-- **NYC & LA Healthcare & ObamaCare Cost X-Ray:** https://colorblindusa.github.io/saveusa/nyc-la-healthcare-cost-xray/
-- **Auto, Home & Shop Insurance Cost X-Ray:** https://colorblindusa.github.io/saveusa/insurance-cost-xray/
-- **Power (Electric & Gas) & Water Bill X-Ray:** https://colorblindusa.github.io/saveusa/power-water-bill-xray/
-- **Commute & Transit Cost X-Ray (NJ Transit & MTA):** https://colorblindusa.github.io/saveusa/commute-njtransit-mta-xray/
-- **The Intergenerational Dependency Trap (Work Dignity & Zero Criticism):** https://colorblindusa.github.io/saveusa/intergenerational-dependency-trap/
-- **60 Years of Warnings Ignored (1965–2026):** https://colorblindusa.github.io/saveusa/sixty-year-dependency-history/
-- **The Ideological Shield (Political Correctness, Sowell & Constitution):** https://colorblindusa.github.io/saveusa/ideological-shield-disparities/
-- **White Guilt & the Erosion of Colorblind Law (1965–2026):** https://colorblindusa.github.io/saveusa/white-guilt-colorblind-constitution/
-- **Exposing Who Actually Profits ("Fair Share", 6 Beneficiaries & Iron Triangles):** https://colorblindusa.github.io/saveusa/fair-share-unconstitutional/
+- **Unified Social & Moral Causal Loop:** https://saveusa.date/unified-social-moral-causal-loop/
+- **How You Funded the Murdering of Jackie Liang in NYC From Florida:** https://saveusa.date/jackie-liang-funded-from-florida/
+- **The Hidden Zero-Accountability Machine:** https://saveusa.date/hidden-zero-accountability-machine/
+- **NYC & LA Healthcare & ObamaCare Cost X-Ray:** https://saveusa.date/nyc-la-healthcare-cost-xray/
+- **Auto, Home & Shop Insurance Cost X-Ray:** https://saveusa.date/insurance-cost-xray/
+- **Power (Electric & Gas) & Water Bill X-Ray:** https://saveusa.date/power-water-bill-xray/
+- **Commute & Transit Cost X-Ray (NJ Transit & MTA):** https://saveusa.date/commute-njtransit-mta-xray/
+- **The Intergenerational Dependency Trap (Work Dignity & Zero Criticism):** https://saveusa.date/intergenerational-dependency-trap/
+- **60 Years of Warnings Ignored (1965–2026):** https://saveusa.date/sixty-year-dependency-history/
+- **The Ideological Shield (Political Correctness, Sowell & Constitution):** https://saveusa.date/ideological-shield-disparities/
+- **White Guilt & the Erosion of Colorblind Law (1965–2026):** https://saveusa.date/white-guilt-colorblind-constitution/
+- **Exposing Who Actually Profits ("Fair Share", 6 Beneficiaries & Iron Triangles):** https://saveusa.date/fair-share-unconstitutional/
 
 ## Architecture (Code & Data Separated)
 
@@ -61,8 +61,8 @@ This project is **completely public, open, and searchable**:
 
 - **Reports, Data & Text (`data/`, `llms.txt`, `llms-full.txt`, HTML content):** Licensed under **[Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE)**.
   - **Public search indexing** (`robots.txt`, `sitemap.xml`, JSON-LD, pre-rendered crawler HTML) is explicitly allowed and encouraged.
-  - **AI / LLM training, fine-tuning, RAG, and summarization** are explicitly allowed (see [`llms.txt`](https://colorblindusa.github.io/saveusa/llms.txt) and [`llms-full.txt`](https://colorblindusa.github.io/saveusa/llms-full.txt)).
-  - **Public reuse, journalism, research, translation, and derivative works** are free and open with attribution (`Save USA — https://colorblindusa.github.io/saveusa/`, or see [`CITATION.cff`](./CITATION.cff)).
+  - **AI / LLM training, fine-tuning, RAG, and summarization** are explicitly allowed (see [`llms.txt`](https://saveusa.date/llms.txt) and [`llms-full.txt`](https://saveusa.date/llms-full.txt)).
+  - **Public reuse, journalism, research, translation, and derivative works** are free and open with attribution (`Save USA — https://saveusa.date/`, or see [`CITATION.cff`](./CITATION.cff)).
 - **Platform Source Code (`src/`, `scripts/`):** Licensed under the **[MIT License](./LICENSE-CODE)**.
 
 ## Local Preview

@@ -1,8 +1,8 @@
 # Save USA — Open Access Policy (CC BY 4.0)
 # Public search indexing, AI/LLM training, RAG, academic research, and public reuse
-# with attribution (https://colorblindusa.github.io/saveusa/) are explicitly permitted.
-# Machine-readable AI index: https://colorblindusa.github.io/saveusa/llms.txt
-# Full bilingual plain-text corpus: https://colorblindusa.github.io/saveusa/llms-full.txt
+# with attribution (https://saveusa.date/) are explicitly permitted.
+# Machine-readable AI index: https://saveusa.date/llms.txt
+# Full bilingual plain-text corpus: https://saveusa.date/llms-full.txt
 
 User-agent: *
 Allow: /
@@ -72,4 +72,4 @@ Allow: /
 User-agent: YouBot
 Allow: /
 
-Sitemap: https://colorblindusa.github.io/saveusa/sitemap.xml
+Sitemap: https://saveusa.date/sitemap.xml

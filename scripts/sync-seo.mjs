@@ -14,7 +14,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA_DIR = path.join(ROOT, 'data');
 
-const SITE_URL = 'https://colorblindusa.github.io/saveusa/';
+const SITE_URL = 'https://saveusa.date/';
 const REPO_URL = 'https://github.com/colorblindusa/saveusa';
 const LICENSE_URL = 'https://creativecommons.org/licenses/by/4.0/';
 const LICENSE_NAME = 'Creative Commons Attribution 4.0 International (CC BY 4.0)';

@@ -5,7 +5,7 @@ type: dataset
 authors:
   - name: "Save USA (colorblindusa)"
 repository-code: "https://github.com/colorblindusa/saveusa"
-url: "https://colorblindusa.github.io/saveusa/"
+url: "https://saveusa.date/"
 license: CC-BY-4.0
 keywords:
   - public-policy

@@ -6,7 +6,7 @@ export function buildSharePlainText(report, lang) {
   sc.bullets.forEach(b => {
     lines.push(`• ${t(b.label, lang)}: ${t(b.text, lang)}`);
   });
-  lines.push(`— https://colorblindusa.github.io/saveusa/${report.id}/`);
+  lines.push(`— https://saveusa.date/${report.id}/`);
   return lines.join('\n');
 }
 

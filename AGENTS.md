@@ -7,7 +7,7 @@ description: Project workflow, Git default-branch policy, validation checks, and
 
 - **Work directly on `main`:** Commit and push verified changes directly to the default branch (`main`) rather than leaving feature branches or unmerged PRs open, unless the user explicitly asks for a pull request review.
 - **Sandbox fallback:** If a direct push to `main` is blocked by remote sandbox policy (`HTTP 403`), push to a short-lived branch, open a PR, immediately squash-merge it into `main`, and delete the branch so `main` remains the single active branch.
-- **Auto-deploy:** Every push or merge to `main` automatically validates and deploys to GitHub Pages (`https://colorblindusa.github.io/saveusa/`) via `.github/workflows/pages.yml`. Verify the workflow run succeeds after deploying.
+- **Auto-deploy:** Every push or merge to `main` automatically validates and deploys to GitHub Pages (`https://saveusa.date/`) via `.github/workflows/pages.yml`. Verify the workflow run succeeds after deploying.
 
 ## Required Checks Before Every Commit / Push
 

@@ -1,13 +1,13 @@
 ---
 name: doctor-metrics-audit
 description: Audit how much of a physician's competence can be verified from public, objective records (license, board certification, discipline, training pathway, volume/outcome data), explain why individual entrance/exam scores (SAT, ACT, GPA, MCAT, USMLE) cannot be obtained, look up each school's publicly documented DEI and metric-softening history overlapping the doctor's attendance window, and output a separate, itemized 0–10 Cohort Institutional DEI / Opacity Risk Score for that graduating cohort's policy environment. Never infers an individual's race or admission pathway, and never penalizes an individual score for school-level policy.
-license: CC BY 4.0 (text) - https://colorblindusa.github.io/saveusa/
+license: CC BY 4.0 (text) - https://saveusa.date/
 ---
 
 # Doctor Metrics Audit (Save USA)
 
-Source knowledge: https://colorblindusa.github.io/saveusa/medical-quality-audit.html
-and https://colorblindusa.github.io/saveusa/education-pipeline-audit.html
+Source knowledge: https://saveusa.date/medical-quality-audit.html
+and https://saveusa.date/education-pipeline-audit.html
 
 ## Purpose
 
@@ -311,4 +311,4 @@ is an imperfect, indirect warning signal — acknowledged openly as unfair if mi
 label. This skill therefore keeps individual verification strictly factual, provides a repeatable
 lookup playbook for school policy history, and tells the reader exactly what can and cannot be known.
 
-License: CC BY 4.0. Attribution: Save USA, https://colorblindusa.github.io/saveusa/
+License: CC BY 4.0. Attribution: Save USA, https://saveusa.date/

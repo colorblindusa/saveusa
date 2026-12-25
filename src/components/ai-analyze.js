@@ -2,7 +2,7 @@
 // (hub, 12 JSON-driven reports, 5 standalone HTML audits, and all future pages via site-search.js).
 // Modeled after ondemandenv/ondemandenv.github.io _includes/ai-analyze.html with bilingual EN/ZH & Light/Dark parity.
 
-const SITE_URL = 'https://colorblindusa.github.io/saveusa/';
+const SITE_URL = 'https://saveusa.date/';
 const RAW_BASE = 'https://raw.githubusercontent.com/colorblindusa/saveusa/main/';
 const REPO_ROOT_URL = new URL('../../', import.meta.url);
 const LANG_KEY = 'saveusa_lang';

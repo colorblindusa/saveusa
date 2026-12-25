@@ -99,7 +99,7 @@ export async function mountHub(rootEl) {
         </p>
         <nav aria-label="Quick Links" class="flex flex-wrap gap-2 pt-1 font-mono text-[11px] font-extrabold">
           <a href="#standalone-audits" class="px-3 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-950 hover:opacity-90 transition no-underline">
-            ${lang === 'zh' ? '🧭 独立专页与计算器 (6) ↓' : '🧭 Standalone Audits & Calc (6) ↓'}
+            ${lang === 'zh' ? '🧭 独立专页与计算器 (7) ↓' : '🧭 Standalone Audits & Calc (7) ↓'}
           </a>
           <a href="#reports" class="px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition no-underline">
             ${lang === 'zh' ? `📊 交互式报告 (${registry.reports.length}) ↓` : `📊 Interactive Reports (${registry.reports.length}) ↓`}
@@ -109,6 +109,9 @@ export async function mountHub(rootEl) {
           </a>
           <a href="${escapeHtml(new URL('global-talent-race-audit.html', REPO_ROOT_URL).href)}" class="px-3 py-1.5 rounded-lg bg-blue-100 dark:bg-blue-950/70 text-blue-900 dark:text-blue-300 hover:opacity-90 transition no-underline">
             🌏 global-talent-race-audit.html
+          </a>
+          <a href="${escapeHtml(new URL('immigrant-self-defense-trap.html', REPO_ROOT_URL).href)}" class="px-3 py-1.5 rounded-lg bg-purple-100 dark:bg-purple-950/70 text-purple-900 dark:text-purple-300 hover:opacity-90 transition no-underline">
+            🛡️ immigrant-self-defense-trap.html
           </a>
           <a href="${escapeHtml(new URL('obama.html', REPO_ROOT_URL).href)}" class="px-3 py-1.5 rounded-lg bg-amber-100 dark:bg-amber-950/70 text-amber-900 dark:text-amber-300 hover:opacity-90 transition no-underline">
             ⚖️ obama.html
@@ -128,10 +131,10 @@ export async function mountHub(rootEl) {
       <section id="standalone-audits" class="space-y-3 scroll-mt-20" aria-label="Standalone Audits">
         <div class="flex flex-wrap items-baseline justify-between gap-2 px-1">
           <h3 class="text-sm sm:text-base font-black text-slate-950 dark:text-white tracking-tight">
-            ${lang === 'zh' ? '独立深度审计专页与交互计算器（6）' : 'Standalone Deep-Dive Audits & Calculator (6)'}
+            ${lang === 'zh' ? '独立深度审计专页与交互计算器（7）' : 'Standalone Deep-Dive Audits & Calculator (7)'}
           </h3>
           <span class="font-mono text-[11px] font-bold text-slate-500 dark:text-slate-400">
-            ${lang === 'zh' ? '全局晋升漏斗 · 中美人才竞争 · 奥巴马时期 · 两党双向夹杀 · 四年选票账本 · 医学院审计' : 'Master Pipeline · Talent Race · Obama Era · Dual Squeeze · Vote Ledger · Medical Quality'}
+            ${lang === 'zh' ? '晋升漏斗 · 中美人才战 · 无法反抗陷阱 · 奥巴马时期 · 两党夹杀 · 选票账本 · 医学院审计' : 'Master Pipeline · Talent Race · Self-Defense Trap · Obama Era · Dual Squeeze · Vote Ledger · Medical Quality'}
           </span>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -168,6 +171,24 @@ export async function mountHub(rootEl) {
           </div>
           <span class="font-mono text-xs font-extrabold text-blue-700 dark:text-blue-300 whitespace-nowrap">
             ${lang === 'zh' ? '打开国际审计 →' : 'Open Global Audit →'}
+          </span>
+        </a>
+
+        <a href="${escapeHtml(new URL('immigrant-self-defense-trap.html', REPO_ROOT_URL).href)}" class="md:col-span-2 su-card su-card-hover rounded-2xl p-5 sm:p-6 border-l-4 border-l-purple-600 dark:border-l-purple-400 flex flex-col sm:flex-row sm:items-center justify-between gap-4 no-underline group bg-purple-50/40 dark:bg-purple-950/20">
+          <div class="space-y-1.5 max-w-4xl">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-purple-600 text-white font-mono text-[11px] font-extrabold">
+              <span>🛡️</span>
+              <span>${lang === 'zh' ? '街头安全与国会双标专题 · 1990–2026' : 'SELF-DEFENSE ASYMMETRY & CONGRESS · 1990–2026'}</span>
+            </span>
+            <h3 class="text-base sm:text-xl font-black text-slate-950 dark:text-white group-hover:text-purple-700 dark:group-hover:text-purple-300 transition leading-snug">
+              ${lang === 'zh' ? '“事实上无法反抗”陷阱：极端苛刻执法如何把移民变成暴力软目标——并回指国会无能' : 'The “Unable to Fight Back” Trap: Harsh Enforcement, Soft Targets & Congressional Failure'}
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+              ${lang === 'zh' ? '老旧 INA §237/§221(i) 与 2000 年 U 签 1 万上限（积压 41.6 万 / 11 年）叠加 2025–2026 未定罪吊销 17.5 万+ 签证、Laken Riley 强制羁押、撤销医院法院保护区与 DOJ 撤销国籍——国会 23 天通过羁押法，却 26–36 年不修保护条款。' : 'Old INA §237/§221(i) & 2000 U-visa 10k cap (416k pending / 11-yr wait) + 175k+ pre-conviction visa revocations, Laken Riley mandatory detention, rescinded protected areas & DOJ denaturalization memo — Congress passed detention in 23 days yet froze safeguards 26–36 years.'}
+            </p>
+          </div>
+          <span class="font-mono text-xs font-extrabold text-purple-700 dark:text-purple-300 whitespace-nowrap">
+            ${lang === 'zh' ? '打开独立专题 →' : 'Open Audit →'}
           </span>
         </a>
 

@@ -596,8 +596,11 @@
                 </tbody>
               </table>
             </div>
-            <div class="p-4 rounded-xl bg-amber-50 dark:bg-amber-950/35 border border-amber-200 dark:border-amber-800/70 text-xs sm:text-sm text-slate-800 dark:text-slate-200 leading-relaxed">
-              ${esc(t(COPY.softBalance))}
+            <div class="p-4 rounded-xl bg-amber-50 dark:bg-amber-950/35 border border-amber-200 dark:border-amber-800/70 text-xs sm:text-sm text-slate-800 dark:text-slate-200 leading-relaxed flex flex-wrap items-center justify-between gap-3">
+              <span>${esc(t(COPY.softBalance))}</span>
+              <a href="./immigrant-self-defense-trap.html" class="px-3.5 py-2 rounded-lg bg-purple-600 hover:bg-purple-700 text-white font-mono text-xs font-extrabold whitespace-nowrap no-underline transition">
+                ${state.lang === 'zh' ? '🛡️ 打开完整独立专题页 →' : '🛡️ Open Full Standalone Audit →'}
+              </a>
             </div>
           </section>
 

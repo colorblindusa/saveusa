@@ -1,6 +1,6 @@
 ---
 name: doctor-metrics-audit
-description: Audit how much of a physician's competence can be verified from public, objective records (license, board certification, discipline, training pathway, volume/outcome data), explain why individual entrance/exam scores (SAT, ACT, GPA, MCAT, USMLE) cannot be obtained, and run a concrete step-by-step lookup of each school's publicly documented DEI and metric-softening history overlapping the doctor's attendance window (including the Save USA table of DOJ/HHS-cited medical schools). Never infers an individual's race or admission pathway, and never penalizes an individual score for school-level policy.
+description: Audit how much of a physician's competence can be verified from public, objective records (license, board certification, discipline, training pathway, volume/outcome data), explain why individual entrance/exam scores (SAT, ACT, GPA, MCAT, USMLE) cannot be obtained, look up each school's publicly documented DEI and metric-softening history overlapping the doctor's attendance window, and output a separate, itemized 0–10 Cohort Institutional DEI / Opacity Risk Score for that graduating cohort's policy environment. Never infers an individual's race or admission pathway, and never penalizes an individual score for school-level policy.
 license: CC BY 4.0 (text) - https://colorblindusa.github.io/saveusa/
 ---
 
@@ -11,11 +11,17 @@ and https://colorblindusa.github.io/saveusa/education-pipeline-audit.html
 
 ## Purpose
 
-Measure **how much of a doctor's competence is publicly verifiable by objective metrics**, separate
-that from what is **unknowable individually**, look up each school's **publicly documented DEI and
-metric-softening history** during the physician's exact attendance window, and emit a **cohort-level
-transparency warning** if they overlap. The output is a *verification-coverage and transparency
-report*, not a verdict on the person.
+Produce **two strictly separate outputs** (never blended into one rating):
+1. **Axis A — Individual verification coverage (`N of 5`):** how much of *this physician's* competence
+   is publicly verifiable from objective records (license, board certification, OIG exclusion,
+   training, volume/outcomes).
+2. **Axis B — Cohort Institutional DEI / Opacity Risk Score (`0–10`):** an auditable, point-by-point
+   summary of how much documented DEI / metric-softening policy and evaluation opacity surrounded
+   *that graduating cohort's institutional environment* during the attendance window — paired with a
+   data-completeness count and a mandatory fairness disclaimer.
+
+The output is a *verification-coverage and cohort-policy transparency report*, not a verdict on any
+individual doctor.
 
 ## Hard rules (non-negotiable)
 
@@ -135,22 +141,52 @@ Also noted on `medical-quality-audit.html` (active probes — **not** findings y
 
 Primary URLs for the 8 schools above are listed in `medical-quality-audit.html` (`#federal-findings`).
 
-#### Step 3C. Assign one institutional-transparency status & mandatory warning
-Assign **one plain status** (about the *school's policy timeline*, NEVER about the physician):
-- `No documented DEI/metric-softening overlap found in public sources checked` (state which sources were searched)
-- `Partial overlap / historical record incomplete` (most schools do not publish archived rubrics or exact weights; note any active probe without treating it as a finding)
-- `Documented policy overlap during attendance window` (list exact policy, years, source URL, evidence tier, and school response)
+#### Step 3C. Score the Cohort Institutional DEI / Opacity Risk (0–10 rubric — COHORT ONLY)
 
-If there is a documented overlap, emit this **cohort-level warning**:
-> "Transparency warning (cohort level, not an individual rating): During [years], [school/system]
-> had publicly documented [specific DEI or metric-softening policy / removed objective filter]
-> ([evidence tier + source]). Because individual entrance and exam scores are sealed, external
-> verification cannot tell how any single graduate scored — so rely more heavily on current
-> objective practice evidence (active clean license, board certification, volume, and outcomes).
-> **Fairness notice:** This reflects only the institution's policy timeline. It is unfair to assume
-> anything negative about an individual graduate, as many top-scoring graduates attended the exact
-> same program under the same rules. Never combine this warning with a person's name, race, or
-> demographics."
+Compute an **itemized 0–10 Cohort Institutional DEI / Opacity Risk Score** describing the
+*policy and evaluation environment faced by that entire graduating cohort* (never a score on the
+individual physician). **Never output a bare number without showing every dimension, point value,
+date check, source URL, and evidence tier.**
+
+| # | Dimension (cohort environment during attendance window) | Pts | Scoring rule (only count if dates overlap the attendance window) |
+|---|---|---|---|
+| 1 | **Race-conscious / proxy admissions or side-door record** | **0–3** | **3:** *SFFA* (2023) court holding **or** formal DOJ/HHS violation letter/finding documenting race/proxy weighting or bypass side door in those exact years (always show school denial). **2:** School's own policy documents explicit race-conscious targets, diversity weighting, or non-metric bypass tracks. **1:** Active federal OCR/DOJ investigation opened covering that window (not yet a finding) **or** test-optional / adversity-scale policy without disclosed weight cuts. **0:** No documented overlap found (mark `unverified` if historical archive is missing). |
+| 2 | **Academic-metric weight dilution** | **0–2** | **2:** Public rubric cuts GPA/MCAT weight sharply (e.g., OSU 8/36 = 22.2%) or dynamic SES re-weighting overrides raw score order (e.g., UC Davis "Davis Scale"). **1:** Published shift to "holistic review" or race-revealing / social-justice essay prompts in that window without disclosed numerical weights. **0:** Not documented / rubric not disclosed. |
+| 3 | **Medical-school grading & class-rank opacity** | **0–2** | **+1** if preclinical courses were Pass/Fail (non-tiered) during that window; **+1** if clinical clerkships were Pass/Fail and/or AOA / class rank was dropped or altered for equity criteria during that window. |
+| 4 | **USMLE Step 1 opacity** | **0–1** | **1:** Known/estimated Step 1 date on or after **Jan 26, 2022** (Pass/Fail only, hidden score, floor 196). **0:** Before Jan 26, 2022 (3-digit numeric score). Label `estimated` if inferred from graduation year. |
+| 5 | **LCME accreditation DEI mandate window** | **0–1** | **1:** Medical-school attendance overlaps LCME former **Standard 3.3** (formal diversity pipeline mandate; eliminated **May 2025** following EO 14279). **0:** Attended entirely after May 2025. |
+| 6 | **Specialty-board evaluation modifications** | **0–1** | **1:** Certifying board publicly documented DIF item deletions (e.g., ABEM 8-year review, abms.org Dec 2024: 597/3,736 flagged, 62 deleted), mandatory bias training for non-anonymous oral examiners (ABOS, ABPS, ABO, ABR), or DEI/health-equity blueprint/MOC items overlapping residency/certification window. **0:** No documented change / not publicly disclosed. |
+
+**Data completeness rule (mandatory):** Count how many of the 6 dimensions had accessible primary
+or archived records (`K of 6 dimensions verified`). An unverified or sealed dimension scores `0`
+(never assume either guilt or cleanliness) — always state *"0 pts here may reflect missing
+historical records, not absence of policy."*
+
+**Cohort environment bands (never call the doctor "low/high risk"):**
+- **0–2 / 10:** `Low documented cohort overlap` (may reflect pre-policy era or unarchived records)
+- **3–5 / 10:** `Moderate documented metric dilution / opacity`
+- **6–8 / 10:** `High documented cohort overlap / reduced metric visibility`
+- **9–10 / 10:** `Severe documented cohort overlap` (concurrent findings/mandates + sealed metrics across admissions, grading, Step 1, accreditation, and board)
+
+*(Heuristic disclosure: This 0–10 rubric is a transparent Save USA framework summarizing public
+records. It is NOT a court ruling, government index, or validated predictor of clinical outcomes.
+Report undergraduate / high-school pipeline context separately as un-scored notes when public.)*
+
+Also assign **one plain status** (about the *school's policy timeline*, NEVER about the physician):
+- `No documented DEI/metric-softening overlap found in public sources checked`
+- `Partial overlap / historical record incomplete`
+- `Documented policy overlap during attendance window`
+
+If score is **≥ 1** or there is any documented overlap, emit this **cohort-level warning**:
+> "Cohort transparency warning (NOT an individual rating): This graduating cohort's documented
+> institutional environment scores **[X] / 10** (*[band]*; **[K] of 6** dimensions verifiable in
+> public records). Because individual entrance and exam scores are sealed, external verification
+> cannot tell how any single graduate scored — so rely more heavily on current objective practice
+> evidence (active clean license, board certification, volume, and outcomes).
+> **Fairness notice:** This describes only the institution's policy timeline for the whole cohort.
+> It is unfair to assume anything negative about an individual graduate, as many top-scoring
+> graduates attended the exact same program under the same rules. Never combine this score with
+> Axis A (`N of 5`), or with a person's name, race, or demographics."
 
 ### Step 4. Practice evidence (where public)
 - Hospital affiliation and privileges (hospital website).
@@ -159,7 +195,7 @@ If there is a documented overlap, emit this **cohort-level warning**:
 - Malpractice/discipline records where the state publishes them.
 - Peer-reviewed publications (PubMed) only as a weak signal.
 
-### Step 5. Verification-coverage score (individual public facts ONLY)
+### Step 5. Verification-coverage score (Axis A — individual public facts ONLY)
 Count objective items found among:
 1. license active and clean;
 2. board certified (ABMS) and current;
@@ -168,7 +204,7 @@ Count objective items found among:
 5. any public volume/outcome data.
 
 Report as **"N of 5 verifiable"**. This is **coverage of verifiable facts**, not a quality score —
-and **never adjust it** based on Step 3's institutional policy overlap.
+and **never adjust or blend it** with Step 3C's 0–10 cohort environment score.
 
 ### Step 6. What is unknowable individually — and what IS public at the institution level
 
@@ -201,22 +237,34 @@ public records:
 
 ```
 Doctor: <name>, <specialty>, <location>
-Verification coverage: N of 5  (public facts only; NOT adjusted for school policy)
+
+[AXIS A — INDIVIDUAL PUBLIC VERIFICATION] (never adjusted for school policy)
+Verification coverage: N of 5
 Verified (source, date checked): ...
 Not found / unavailable: ...
 
+[AXIS B — COHORT INSTITUTIONAL DEI / OPACITY RISK SCORE] (whole cohort ONLY, NOT this person)
+Cohort DEI / opacity risk score: X / 10  (<band>)
+Data completeness: K of 6 dimensions publicly verified (unverified items score 0, not "clean")
 Attendance window checked:
   Med school: <school> (<years or estimated/unknown>)
   Residency / fellowship: <program> (<years or unknown>)
-  Undergrad / HS (only if public): <school> (<years or not public>)
+  Undergrad / HS (only if public, un-scored note): <school> (<years or not public>)
+Sources checked: <DOJ/HHS/ED OCR, Wayback/school site, grading/AOA, board, DNH, press>
+Status: <No documented overlap / Partial or incomplete record / Documented policy overlap>
 
-School DEI & metric-softening history lookup (cohort-level warning ONLY — not about this person):
-  Sources checked: <DOJ/HHS/ED OCR, Wayback/school site, grading/AOA, board, DNH, press>
-  Status: <No documented overlap / Partial or incomplete record / Documented policy overlap>
-  Overlapping policies & dates (with evidence tier, URL & school response): ...
-  System-level evaluation changes in window: <Step 1 P/F? LCME 3.3? grading/AOA? board practices?>
-  Fairness notice: Describes the institution's policy timeline only, not this physician's scores
-    or competence. Cannot be combined with race, name, or demographics.
+Itemized 0–10 breakdown:
+  1. Race/proxy/side-door record:        _ / 3  (<dates, evidence tier, URL, school response>)
+  2. Academic-metric weight dilution:    _ / 2  (<dates, rubric/source or not disclosed>)
+  3. Med-school grading & rank opacity:  _ / 2  (<preclinical P/F +0/1; clerkship P/F or AOA +0/1>)
+  4. USMLE Step 1 opacity (≥2022-01-26): _ / 1  (<estimated/known exam timing>)
+  5. LCME Standard 3.3 window (≤2025-05):_ / 1  (<overlap yes/no>)
+  6. Specialty-board modifications:      _ / 1  (<DIF/oral-exam bias training/blueprint or N/A>)
+
+Fairness notice: Describes the institution's policy timeline for the whole graduating cohort only,
+  not this physician's scores or competence. Never merge Axis A and Axis B, and never combine
+  with name, race, or demographics. Heuristic summary of public records, not a court ruling or
+  clinical-outcome predictor.
 
 Unknowable from public records (individual scores):
   SAT / ACT / HS GPA / MCAT / Step 1-2-3 numeric scores / admission rubric / board first attempt / rank

@@ -3,6 +3,7 @@ import { getInitialLang, saveLang, t, escapeHtml } from '../core/i18n.js';
 import { getInitialTheme, applyTheme, getAccent } from '../core/theme.js';
 import { renderHeader, renderFooter } from '../components/shell.js';
 import { mountComments } from '../components/comments.js';
+import { mountSiteSearch } from '../components/site-search.js';
 
 export async function mountHub(rootEl) {
   const { registry, ui } = await loadBaseData();
@@ -17,7 +18,10 @@ export async function mountHub(rootEl) {
   applyTheme(state.theme, false);
 
   rootEl.innerHTML = `
-    <div id="header-root" class="sm:sticky sm:top-0 z-40"></div>
+    <div id="header-root" class="sm:sticky sm:top-0 z-40 border-b border-slate-200 dark:border-slate-800">
+      <div id="header-inner"></div>
+      <div id="search-root"></div>
+    </div>
     <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 space-y-8">
       <div id="hub-content-root" class="space-y-8"></div>
       <div id="comments-root"></div>
@@ -25,10 +29,17 @@ export async function mountHub(rootEl) {
     <div id="footer-root"></div>
   `;
 
-  const headerRoot = rootEl.querySelector('#header-root');
+  const headerInner = rootEl.querySelector('#header-inner');
+  const searchRoot = rootEl.querySelector('#search-root');
   const contentRoot = rootEl.querySelector('#hub-content-root');
   const commentsRoot = rootEl.querySelector('#comments-root');
   const footerRoot = rootEl.querySelector('#footer-root');
+
+  const searchCtrl = mountSiteSearch(searchRoot, {
+    lang: state.lang,
+    ui,
+    variant: 'embedded'
+  });
 
   const commentsCtrl = mountComments(commentsRoot, {
     registry,
@@ -74,7 +85,7 @@ export async function mountHub(rootEl) {
       `;
     }).join('');
 
-    headerRoot.innerHTML = renderHeader(state, { mode: 'hub' });
+    headerInner.innerHTML = renderHeader(state, { mode: 'hub' });
     contentRoot.innerHTML = `
       <section class="su-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-slate-950 dark:border-t-slate-400 space-y-3.5">
         <div class="inline-block px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 font-mono text-xs font-bold leading-snug">
@@ -228,6 +239,7 @@ export async function mountHub(rootEl) {
       </section>
     `;
     footerRoot.innerHTML = renderFooter(state);
+    searchCtrl.update({ lang: state.lang, ui });
     commentsCtrl.update({ lang: state.lang, theme: state.theme });
   }
 

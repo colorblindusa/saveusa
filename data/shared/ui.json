@@ -87,6 +87,64 @@
     "en": "CC BY 4.0",
     "zh": "CC BY 4.0 开源协议"
   },
+  "search": {
+    "placeholder": {
+      "en": "Search all reports & audits (e.g. ObamaCare, UCSD, Jacky Liang)...",
+      "zh": "搜索全站报告与审计（如：奥巴马医保、UCSD、梁杰财、保费）..."
+    },
+    "ariaLabel": {
+      "en": "Search all pages",
+      "zh": "搜索全站页面"
+    },
+    "clear": {
+      "en": "Clear search",
+      "zh": "清空搜索"
+    },
+    "loading": {
+      "en": "Loading search index...",
+      "zh": "正在加载搜索索引..."
+    },
+    "error": {
+      "en": "Could not load search index.",
+      "zh": "搜索索引加载失败。"
+    },
+    "noResults": {
+      "en": "No pages match",
+      "zh": "没有找到匹配页面："
+    },
+    "resultCountOne": {
+      "en": "1 matching page",
+      "zh": "1 个匹配页面"
+    },
+    "resultCountMany": {
+      "en": "{{n}} matching pages",
+      "zh": "{{n}} 个匹配页面"
+    },
+    "currentPage": {
+      "en": "Current",
+      "zh": "当前页"
+    },
+    "typeReport": {
+      "en": "REPORT",
+      "zh": "交互报告"
+    },
+    "typeAudit": {
+      "en": "AUDIT",
+      "zh": "独立审计"
+    },
+    "typeCalc": {
+      "en": "CALC",
+      "zh": "计算器"
+    },
+    "matchedInOtherLang": {
+      "en": "Matched in Chinese",
+      "zh": "匹配英文正文"
+    },
+    "kbdHint": {
+      "en": "Up/Down select · Enter open · Esc close",
+      "zh": "↑↓ 选择 · Enter 打开 · Esc 关闭"
+    }
+  },
   "comments": {
     "badge": {
       "en": "READER DISCUSSION · GITHUB DISCUSSIONS",

@@ -24,7 +24,7 @@ export function renderHeader(ctx, { mode = 'report' } = {}) {
     .join('');
 
   return `
-    <header class="su-header sm:sticky sm:top-0 z-40 bg-white/95 dark:bg-slate-950/95 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 transition-colors">
+    <header class="su-header bg-white/95 dark:bg-slate-950/95 backdrop-blur-md transition-colors">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
         <div class="flex items-start sm:items-center gap-3 min-w-0 flex-1">
           <a href="${escapeHtml(hubHref)}" class="w-10 h-10 shrink-0 rounded-xl bg-slate-950 dark:bg-slate-800 text-white border border-slate-800 dark:border-slate-700 flex items-center justify-center font-mono font-black text-base shadow-sm hover:opacity-90 transition" title="${escapeHtml(t(ui.navHub, lang))}">

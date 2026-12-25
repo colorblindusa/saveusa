@@ -28,6 +28,11 @@ const STANDALONE_PAGES = [
     path: 'obama.html',
     url: `${SITE_URL}obama.html`,
     updatedAt: '2026-12-20',
+    icon: '⚖️',
+    accent: 'amber',
+    pageType: 'audit',
+    badgeEn: 'STANDALONE AUDIT · 2009–2026',
+    badgeZh: '独立审计专页 · 2009–2026',
     titleEn: 'Obama Era & Rhetoric Audit (2009–2026): “Why Wouldn’t I Rob You?”, $1.2T+ Ledger & Brooklyn U-Shape',
     titleZh: '奥巴马时期宪政与话术审计（2009–2026）：“我为什么不去抢你”逻辑、$1.2 万亿+ 账本与布鲁克林双铁盘',
     descEn: 'Standalone bilingual audit tracing Michelle Obama’s Jan 8, 2024 Jay Shetty podcast remarks, the $1.2T+/yr taxpayer ledger, a 2009–2026 constitutional erosion chain, verified Brooklyn (Kings County) 2000–2026 voting & ACS data, six downstream failures (Mosby, BLM, Defund Police, Feeding Our Future, Jacky Liang, Oregon Measure 110, TSMC, immigration/H-1B), six primary court/audit nodes, and lawful self-defense.',
@@ -38,6 +43,11 @@ const STANDALONE_PAGES = [
     path: 'city-on-a-hill.html',
     url: `${SITE_URL}city-on-a-hill.html`,
     updatedAt: '2026-12-20',
+    icon: '🗽',
+    accent: 'cyan',
+    pageType: 'audit',
+    badgeEn: 'NON-PARTISAN DUAL AUDIT · 2009–2026',
+    badgeZh: '独立双向审计 · 同一把尺子',
     titleEn: 'Who Squeezed the Law-Abiding Worker? Both Parties & the “City on a Hill” Audit',
     titleZh: '到底是谁把守法打工者逼进死局？两党夹杀与“山巅之城”危机审计',
     descEn: 'Non-partisan bilingual audit using the same yardstick for both parties: Obama-to-NYC zero-accountability rules shielding repeat predators alongside 2025–2026 federal restrictions squeezing legal immigrants (H-1B $100K fee, H-4 EAD, public charge, Proclamation 10043, vetting, denaturalization).',
@@ -48,6 +58,11 @@ const STANDALONE_PAGES = [
     path: 'price-of-a-vote.html',
     url: `${SITE_URL}price-of-a-vote.html`,
     updatedAt: '2026-12-20',
+    icon: '🧮',
+    accent: 'rose',
+    pageType: 'calc',
+    badgeEn: 'INTERACTIVE CALCULATOR · 2026',
+    badgeZh: '交互计算器 · 谁在买单',
     titleEn: '“How Much Did Your Vote Cost?” — Transfers, Taxes & 4-Year Ledger Calculator',
     titleZh: '你的良心卖得怎么样？！—— 选票成本、转移支付与四年账单计算器',
     descEn: 'Interactive bilingual civic & fiscal calculator comparing annualized public transfers, NYC-scale school budgets, taxes, hidden bill surcharges, and 4-year election-cycle net positions across NY-08, NY-10, NY-11, and donor-state households.',
@@ -58,6 +73,11 @@ const STANDALONE_PAGES = [
     path: 'medical-quality-audit.html',
     url: `${SITE_URL}medical-quality-audit.html`,
     updatedAt: '2026-12-21',
+    icon: '🩺',
+    accent: 'emerald',
+    pageType: 'audit',
+    badgeEn: 'MEDICAL QUALITY AUDIT · 2026',
+    badgeZh: '医学院与选医审计 · 2026',
     titleEn: 'Medical School Recruitment Audit (2026): Scoring Rubrics, Historical Ratios & Metrics-Driven Benchmarks',
     titleZh: '医学院录取深度拆解（2026）：评分公式、历年族群比例与硬指标名校对照',
     descEn: 'Forensic bilingual audit documenting how 8 cited U.S. medical schools measure applicants inside 2026 DOJ/HHS OCR Title VI files (Ohio State 12/16/8 & side door, UCSD A/B/C batches, Davis Scale, Duke essay proxies), 2011–2026 historical racial ratio & admit-rate records, benchmarks vs. metrics-driven MD/DO schools (USF Morsani, NYU Grossman, Vanderbilt, UPenn, Einstein, UT Southwestern, Johns Hopkins), USMLE/LCME/PNAS context, and 6 free official doctor-vetting tools.',
@@ -68,6 +88,11 @@ const STANDALONE_PAGES = [
     path: 'education-pipeline-audit.html',
     url: `${SITE_URL}education-pipeline-audit.html`,
     updatedAt: '2026-12-21',
+    icon: '🏛️',
+    accent: 'indigo',
+    pageType: 'audit',
+    badgeEn: 'KEYSTONE MASTER AUDIT · 1990–2026',
+    badgeZh: '串联全局核心审计 · 1990–2026',
     titleEn: 'The Broken Merit Pipeline (1990–2026): Congress, Obama-Era OCR, HS Grade Inflation & Post-SFFA',
     titleZh: '被扭曲的晋升漏斗（1990–2026）：国会、奥巴马时期 OCR、高中成绩注水与 SFFA 后全局审计',
     descEn: 'Keystone bilingual audit linking bipartisan Congress (NCLB 2001 / ESSA 2015), Bush-era ACGR (2008), Obama-era executive expansion (34 OCR guidance docs, 42-state waivers, disparate impact, DACA/DAPA), 35 years of HS grade inflation & UC San Diego 2025 remedial math, 2026 SAT 1400+/1500+ baselines, post-SFFA colleges (MIT vs. Duke/Yale), and medical-school findings.',
@@ -830,6 +855,320 @@ function buildLlmsFullTxt(registry, reportsData, sources) {
   return parts.join('\n');
 }
 
+const SKIP_REPORT_KEYS = new Set([
+  'id', 'path', 'icon', 'accent', 'color', 'tone', 'type', 'extends', 'extendsRoles',
+  'targetReportId', 'url', 'updatedAt', 'x', 'y', 'cx', 'cy', 'dx', 'dy', 'r', 'w', 'h',
+  'x1', 'y1', 'x2', 'y2', 'viewBox', 'class', 'className', 'key', 'default', 'view',
+  'anchor', 'align', 'dir', 'side', 'roleId', 'nodeId', 'planId', 'tabId', 'sloganId',
+  'sourceIds', 'correct', 'angle', 'radius', 'innerRadius', 'outerRadius', 'width', 'height',
+  'badgeClass', 'btnClass', 'fill', 'stroke', 'svgPath', 'd', 'transform'
+]);
+
+const SKIP_STANDALONE_KEYS = new Set([
+  'id', 'key', 'cat', 'region', 'side', 'tab', 'preset', 'commute', 'color', 'accent',
+  'tone', 'icon', 'class', 'className', 'cls', 'bg', 'border', 'text', 'pill', 'url', 'href',
+  'link', 'src', 'type', 'action', 'filter', 'view', 'stage', 'lang', 'theme', 'darkMode',
+  'sans', 'mono', 'historyTab', 'quoteTab', 'activeStage', 'ocrFilter', 'satView', 'checks'
+]);
+
+const SKIP_SHORT_TOKENS = new Set([
+  'en', 'zh', 'all', 'both', 'left', 'right', 'dark', 'light', 'true', 'false', 'null',
+  'none', 'auto', 'flex', 'grid', 'block', 'inline', 'hidden', 'button', 'click', 'input',
+  'change', 'keydown', 'scroll', 'reset', 'close', 'open', 'top', 'bottom', 'duke', 'topband',
+  'saveusa_lang', 'saveusa_theme'
+]);
+
+function cleanTextFragment(raw) {
+  return String(raw ?? '')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/&nbsp;/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function isLikelyCodeOrCss(str) {
+  if (!str) return true;
+  if (/^https?:\/\//i.test(str)) return true;
+  if (/^\.?\/[a-z0-9._\-\/]+$/i.test(str)) return true;
+  if (/^#[0-9a-f]{3,8}$/i.test(str)) return true;
+  if (/^rgba?\(/i.test(str)) return true;
+  if (SKIP_SHORT_TOKENS.has(str.toLowerCase())) return true;
+  // Tailwind class lists like "bg-slate-900 dark:bg-slate-100 text-xs font-bold"
+  const tokens = str.split(/\s+/);
+  if (tokens.length >= 2) {
+    const cssLike = tokens.filter(t => /^(?:[a-z0-9]+:)*(?:bg|text|border|px|py|pt|pb|pl|pr|mx|my|mt|mb|p|m|rounded|font|flex|grid|gap|space|items|justify|w|h|min|max|hover|dark|sm|md|lg|xl|shadow|opacity|z|leading|tracking|transition|overflow|cursor|whitespace|shrink|col|row|duration)-/.test(t)).length;
+    if (cssLike / tokens.length >= 0.5) return true;
+  }
+  return false;
+}
+
+function pushUnique(targetArr, seenSet, raw) {
+  const cleaned = cleanTextFragment(raw);
+  if (cleaned.length < 2) return;
+  if (isLikelyCodeOrCss(cleaned)) return;
+  const key = cleaned.toLowerCase();
+  if (seenSet.has(key)) return;
+  seenSet.add(key);
+  targetArr.push(cleaned);
+}
+
+function collectReportFullText(report, sources) {
+  const enParts = [];
+  const zhParts = [];
+  const seenEn = new Set();
+  const seenZh = new Set();
+
+  function walk(node) {
+    if (node == null) return;
+    if (typeof node === 'string') return;
+    if (Array.isArray(node)) {
+      for (const item of node) walk(item);
+      return;
+    }
+    if (typeof node !== 'object') return;
+
+    const keys = Object.keys(node);
+    const isLocPair = keys.length === 2 && keys.includes('en') && keys.includes('zh');
+    if (isLocPair) {
+      if (typeof node.en === 'string') pushUnique(enParts, seenEn, node.en);
+      else if (Array.isArray(node.en)) node.en.forEach(s => { if (typeof s === 'string') pushUnique(enParts, seenEn, s); });
+      if (typeof node.zh === 'string') pushUnique(zhParts, seenZh, node.zh);
+      else if (Array.isArray(node.zh)) node.zh.forEach(s => { if (typeof s === 'string') pushUnique(zhParts, seenZh, s); });
+      return;
+    }
+
+    for (const [k, v] of Object.entries(node)) {
+      if (k === 'sourceIds' && Array.isArray(v)) {
+        for (const sid of v) {
+          const s = sources[sid];
+          if (s?.label) {
+            pushUnique(enParts, seenEn, s.label);
+            pushUnique(zhParts, seenZh, s.label);
+          }
+        }
+        continue;
+      }
+      if (SKIP_REPORT_KEYS.has(k)) continue;
+      walk(v);
+    }
+  }
+
+  walk(report);
+  return {
+    textEn: enParts.join(' · '),
+    textZh: zhParts.join(' · ')
+  };
+}
+
+function readJsString(src, startIdx) {
+  const quote = src[startIdx];
+  let out = '';
+  let i = startIdx + 1;
+  while (i < src.length) {
+    const ch = src[i];
+    if (ch === '\\') {
+      const next = src[i + 1];
+      if (next === 'n') out += ' ';
+      else if (next === 'r') out += ' ';
+      else if (next === 't') out += ' ';
+      else if (next === 'u' && /^[0-9a-fA-F]{4}$/.test(src.slice(i + 2, i + 6))) {
+        out += String.fromCharCode(parseInt(src.slice(i + 2, i + 6), 16));
+        i += 4;
+      } else if (next != null) {
+        out += next;
+      }
+      i += 2;
+      continue;
+    }
+    if (quote === '`' && ch === '$' && src[i + 1] === '{') {
+      // Skip dynamic template literal interpolations
+      return { value: null, endIdx: startIdx + 1 };
+    }
+    if (ch === quote) {
+      return { value: out, endIdx: i + 1 };
+    }
+    out += ch;
+    i += 1;
+  }
+  return { value: null, endIdx: src.length };
+}
+
+function extractStandaloneFullText(relPath) {
+  const htmlPath = path.join(ROOT, relPath);
+  if (!fs.existsSync(htmlPath)) return { textEn: '', textZh: '' };
+  const html = fs.readFileSync(htmlPath, 'utf8');
+
+  const enParts = [];
+  const zhParts = [];
+  const seenEn = new Set();
+  const seenZh = new Set();
+  const cjkRe = /[\u4e00-\u9fff]/;
+
+  const scriptRe = /<script(?![^>]*type=['"](?:application\/ld\+json|module)['"])(?![^>]*src=)[^>]*>([\s\S]*?)<\/script>/gi;
+  let sm;
+  while ((sm = scriptRe.exec(html)) !== null) {
+    const js = sm[1];
+    // Skip head bootstrap scripts (Tailwind config & initial theme setter)
+    if (/\btailwind\.config\s*=/.test(js) || (js.length < 600 && /saveusa_theme/.test(js))) continue;
+
+    const renderCut = js.search(/\bfunction\s+render\s*\(/);
+    const dataJs = renderCut > 0 ? js.slice(0, renderCut) : js;
+
+    // 1. Scan key: value and key: [...] pairs inside the data section
+    const propStack = [];
+    let lastKey = null;
+    let expectValue = false;
+    let i = 0;
+
+    while (i < dataJs.length) {
+      const ch = dataJs[i];
+
+      // Skip comments
+      if (ch === '/' && dataJs[i + 1] === '/') {
+        const nl = dataJs.indexOf('\n', i + 2);
+        i = nl === -1 ? dataJs.length : nl + 1;
+        continue;
+      }
+      if (ch === '/' && dataJs[i + 1] === '*') {
+        const end = dataJs.indexOf('*/', i + 2);
+        i = end === -1 ? dataJs.length : end + 2;
+        continue;
+      }
+
+      if (ch === '"' || ch === "'" || ch === '`') {
+        const { value, endIdx } = readJsString(dataJs, i);
+        i = endIdx;
+        if (value != null) {
+          const activeArrayKey = propStack.length ? propStack[propStack.length - 1] : null;
+          const key = expectValue ? lastKey : activeArrayKey;
+          if (key === 'en') {
+            pushUnique(enParts, seenEn, value);
+          } else if (key === 'zh') {
+            pushUnique(zhParts, seenZh, value);
+          } else if (key && !SKIP_STANDALONE_KEYS.has(key)) {
+            if (cjkRe.test(value)) {
+              pushUnique(zhParts, seenZh, value);
+            } else if (/^[a-zA-Z0-9\s.,;:!?()'"$%+/&–—\-§]+$/.test(value.trim()) && value.trim().length >= 3) {
+              pushUnique(enParts, seenEn, value);
+            }
+          }
+        }
+        if (expectValue) expectValue = false;
+        continue;
+      }
+
+      if (ch === '[') {
+        propStack.push(expectValue ? lastKey : null);
+        expectValue = false;
+        i += 1;
+        continue;
+      }
+      if (ch === ']') {
+        if (propStack.length) propStack.pop();
+        i += 1;
+        continue;
+      }
+      if (ch === ',' || ch === ';' || ch === '{' || ch === '}') {
+        if (ch === '}' || ch === ',' || ch === ';') {
+          expectValue = false;
+          if (ch === '}') lastKey = null;
+        }
+        i += 1;
+        continue;
+      }
+      if (ch === ':') {
+        expectValue = true;
+        i += 1;
+        continue;
+      }
+      if (/[a-zA-Z_$]/.test(ch)) {
+        let j = i + 1;
+        while (j < dataJs.length && /[a-zA-Z0-9_$]/.test(dataJs[j])) j += 1;
+        const ident = dataJs.slice(i, j);
+        // Look ahead past whitespace to see if it's an object property key
+        let k = j;
+        while (k < dataJs.length && /\s/.test(dataJs[k])) k += 1;
+        if (dataJs[k] === ':') {
+          lastKey = ident;
+        }
+        i = j;
+        continue;
+      }
+      i += 1;
+    }
+
+    // 2. Also grab bilingual ternary strings inside render(): lang === 'zh' ? '...' : '...'
+    if (renderCut > 0) {
+      const renderJs = js.slice(renderCut);
+      const ternaryRe = /(?:\bstate\.lang\s*===\s*'zh'|\blang\s*===\s*'zh'|\bzh)\s*\?\s*(['"])((?:\\.|(?!\1)[^\\\r\n])*)\1\s*:\s*(['"])((?:\\.|(?!\3)[^\\\r\n])*)\3/g;
+      let tm;
+      while ((tm = ternaryRe.exec(renderJs)) !== null) {
+        pushUnique(zhParts, seenZh, tm[2]);
+        pushUnique(enParts, seenEn, tm[4]);
+      }
+    }
+  }
+
+  return {
+    textEn: enParts.join(' · '),
+    textZh: zhParts.join(' · ')
+  };
+}
+
+function buildSearchIndex(registry, reportsData) {
+  const pages = [];
+
+  for (const r of reportsData) {
+    pages.push({
+      id: r.id,
+      path: r.path,
+      type: 'report',
+      icon: r.icon,
+      accent: r.accent,
+      badgeEn: r.badgeEn,
+      badgeZh: r.badgeZh,
+      titleEn: r.titleEn,
+      titleZh: r.titleZh,
+      descEn: r.descEn,
+      descZh: r.descZh,
+      textEn: r.textEn,
+      textZh: r.textZh
+    });
+  }
+
+  for (const p of STANDALONE_PAGES) {
+    const body = extractStandaloneFullText(p.path);
+    pages.push({
+      id: p.id,
+      path: p.path,
+      type: p.pageType || 'audit',
+      icon: p.icon || '📄',
+      accent: p.accent || 'indigo',
+      badgeEn: p.badgeEn || 'STANDALONE AUDIT',
+      badgeZh: p.badgeZh || '独立审计专页',
+      titleEn: p.titleEn,
+      titleZh: p.titleZh,
+      descEn: p.descEn,
+      descZh: p.descZh,
+      textEn: body.textEn,
+      textZh: body.textZh
+    });
+  }
+
+  return JSON.stringify({
+    version: 1,
+    siteTitleEn: loc(registry.siteTitle, 'en'),
+    siteTitleZh: loc(registry.siteTitle, 'zh'),
+    pageCount: pages.length,
+    pages
+  }, null, 2) + '\n';
+}
+
 function writeOrCheck(relPath, content, drifted) {
   const fullPath = path.join(ROOT, relPath);
   const existing = fs.existsSync(fullPath) ? fs.readFileSync(fullPath, 'utf8') : null;
@@ -852,7 +1191,17 @@ function main() {
   const reportsData = registry.reports.map(entry => {
     const raw = readJson(`reports/${entry.id}.json`);
     const resolved = resolveReport(raw);
-    return extractReportContent(resolved, entry, sources);
+    const extracted = extractReportContent(resolved, entry, sources);
+    const fullText = collectReportFullText(resolved, sources);
+    return {
+      ...extracted,
+      path: entry.path,
+      icon: entry.icon || resolved.theme?.icon || '📊',
+      badgeEn: loc(entry.badge, 'en') || loc(resolved.badge, 'en'),
+      badgeZh: loc(entry.badge, 'zh') || loc(resolved.badge, 'zh'),
+      textEn: fullText.textEn,
+      textZh: fullText.textZh
+    };
   });
 
   const drifted = [];
@@ -860,6 +1209,7 @@ function main() {
   for (const r of reportsData) {
     writeOrCheck(`${r.id}/index.html`, buildReportHtml(r), drifted);
   }
+  writeOrCheck('data/search-index.json', buildSearchIndex(registry, reportsData), drifted);
   writeOrCheck('sitemap.xml', buildSitemapXml(reportsData), drifted);
   writeOrCheck('llms.txt', buildLlmsTxt(registry, reportsData), drifted);
   writeOrCheck('llms-full.txt', buildLlmsFullTxt(registry, reportsData, sources), drifted);
@@ -871,9 +1221,9 @@ function main() {
       console.error(`Run: node scripts/sync-seo.mjs`);
       process.exit(1);
     }
-    console.log(`✅ All generated SEO, sitemap, llms.txt, llms-full.txt, and static HTML fallbacks are up to date.`);
+    console.log(`✅ All generated SEO, search-index.json, sitemap, llms.txt, llms-full.txt, and static HTML fallbacks are up to date.`);
   } else {
-    console.log(`✅ Synced SEO, sitemap.xml, llms.txt, llms-full.txt, and ${reportsData.length + 1} HTML pages.`);
+    console.log(`✅ Synced SEO, data/search-index.json (${reportsData.length + STANDALONE_PAGES.length} pages), sitemap.xml, llms.txt, llms-full.txt, and ${reportsData.length + 1} HTML pages.`);
   }
 }
 

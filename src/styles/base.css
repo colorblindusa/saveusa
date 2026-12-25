@@ -139,3 +139,27 @@ input[type="range"]::-moz-range-thumb {
 .giscus-frame {
   width: 100%;
 }
+
+/* Shared real-time search */
+.su-search-input::-webkit-search-cancel-button,
+.su-search-input::-webkit-search-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+}
+.su-search-mark {
+  background-color: #fde68a;
+  color: #0f172a;
+  padding: 0 2px;
+  border-radius: 3px;
+  font-weight: 700;
+}
+:root.dark .su-search-mark {
+  background-color: rgba(245, 158, 11, 0.35);
+  color: #fef3c7;
+}
+.su-search-dropdown {
+  box-shadow: 0 20px 45px -12px rgba(15, 23, 42, 0.25), 0 8px 16px -6px rgba(15, 23, 42, 0.12);
+}
+:root.dark .su-search-dropdown {
+  box-shadow: 0 24px 55px -12px rgba(0, 0, 0, 0.7), 0 8px 20px -6px rgba(0, 0, 0, 0.5);
+}

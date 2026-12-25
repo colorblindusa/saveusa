@@ -203,9 +203,42 @@ if (registry) {
 }
 
 // 4. Validate required open-access, licensing & crawlability files
-for (const reqFile of ['LICENSE', 'LICENSE-CODE', 'CITATION.cff', 'robots.txt', 'sitemap.xml', 'llms.txt', 'llms-full.txt']) {
+for (const reqFile of ['LICENSE', 'LICENSE-CODE', 'CITATION.cff', 'robots.txt', 'sitemap.xml', 'llms.txt', 'llms-full.txt', 'data/search-index.json']) {
   if (!fs.existsSync(path.join(ROOT, reqFile))) {
     fail(`Missing required public/SEO/license file: ${reqFile}`);
+  }
+}
+
+// 5. Validate generated search index covers all reports and standalone pages mount search
+const searchIndex = readJson('search-index.json');
+if (searchIndex) {
+  if (!Array.isArray(searchIndex.pages) || searchIndex.pages.length === 0) {
+    fail('data/search-index.json pages must be a non-empty array');
+  } else {
+    const indexedIds = new Set(searchIndex.pages.map(p => p.id));
+    if (registry?.reports) {
+      for (const entry of registry.reports) {
+        if (!indexedIds.has(entry.id)) {
+          fail(`data/search-index.json missing report "${entry.id}" (run: node scripts/sync-seo.mjs)`);
+        }
+      }
+    }
+    for (const p of searchIndex.pages) {
+      if (!p.path || !p.titleEn || !p.titleZh) {
+        fail(`data/search-index.json entry "${p.id}" missing path/titleEn/titleZh`);
+      }
+      if (p.type !== 'report') {
+        const htmlPath = path.join(ROOT, p.path);
+        if (!fs.existsSync(htmlPath)) {
+          fail(`Standalone page listed in search-index.json does not exist: ${p.path}`);
+        } else {
+          const html = fs.readFileSync(htmlPath, 'utf8');
+          if (!html.includes('site-search.js') || !html.includes('data-auto-mount')) {
+            fail(`Standalone page ${p.path} is missing the top search bar (<div id="search-root" data-auto-mount></div> + site-search.js)`);
+          }
+        }
+      }
+    }
   }
 }
 

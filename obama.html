@@ -38,6 +38,8 @@
   <link rel="stylesheet" href="./src/styles/base.css" />
 </head>
 <body class="min-h-screen flex flex-col antialiased text-slate-900 dark:text-slate-100 selection:bg-amber-200 dark:selection:bg-amber-900">
+  <div id="search-root" data-auto-mount></div>
+  <script type="module" src="./src/components/site-search.js"></script>
   <div id="app" class="min-h-screen flex flex-col"></div>
 
   <script>
@@ -750,6 +752,7 @@
     }
 
     function render() {
+      document.documentElement.lang = state.lang === 'zh' ? 'zh-CN' : 'en';
       const visibleNodes = state.filter === 'all' ? NODES : NODES.filter(n => n.cat === state.filter);
       const showCritique = state.quoteTab === 'both' || state.quoteTab === 'critique';
       const showContext = state.quoteTab === 'both' || state.quoteTab === 'context';
@@ -782,7 +785,7 @@
       `).join('');
 
       document.getElementById('app').innerHTML = `
-        <header class="sm:sticky sm:top-0 z-40 bg-white/90 dark:bg-slate-950/90 backdrop-blur border-b border-slate-200 dark:border-slate-800">
+        <header class="bg-white/90 dark:bg-slate-950/90 backdrop-blur border-b border-slate-200 dark:border-slate-800">
           <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
             <div class="flex items-center gap-3 min-w-0">
               <a href="./" class="px-3 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-800 text-white font-mono text-xs font-bold hover:opacity-90 transition whitespace-nowrap">

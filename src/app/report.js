@@ -3,6 +3,7 @@ import { getInitialLang, saveLang, t } from '../core/i18n.js';
 import { getInitialTheme, applyTheme } from '../core/theme.js';
 import { renderHeader, renderFooter } from '../components/shell.js';
 import { mountComments } from '../components/comments.js';
+import { mountSiteSearch } from '../components/site-search.js';
 import { renderHero } from '../components/hero.js';
 import { renderPipelineTabs } from '../components/pipeline-tabs.js';
 import { renderCausalBridge } from '../components/causal-bridge.js';
@@ -61,7 +62,10 @@ export async function mountReport(rootEl, reportId) {
   applyTheme(state.theme, false);
 
   rootEl.innerHTML = `
-    <div id="header-root" class="sm:sticky sm:top-0 z-40"></div>
+    <div id="header-root" class="sm:sticky sm:top-0 z-40 border-b border-slate-200 dark:border-slate-800">
+      <div id="header-inner"></div>
+      <div id="search-root"></div>
+    </div>
     <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
       <div id="sections-root" class="space-y-6"></div>
       <div id="comments-root"></div>
@@ -70,11 +74,18 @@ export async function mountReport(rootEl, reportId) {
     <div id="modal-root"></div>
   `;
 
-  const headerRoot = rootEl.querySelector('#header-root');
+  const headerInner = rootEl.querySelector('#header-inner');
+  const searchRoot = rootEl.querySelector('#search-root');
   const sectionsRoot = rootEl.querySelector('#sections-root');
   const commentsRoot = rootEl.querySelector('#comments-root');
   const footerRoot = rootEl.querySelector('#footer-root');
   const modalRoot = rootEl.querySelector('#modal-root');
+
+  const searchCtrl = mountSiteSearch(searchRoot, {
+    lang: state.lang,
+    ui,
+    variant: 'embedded'
+  });
 
   const commentsCtrl = mountComments(commentsRoot, {
     registry,
@@ -93,10 +104,11 @@ export async function mountReport(rootEl, reportId) {
       .map((sec, idx) => `<div data-section-wrapper="${idx}" class="space-y-6">${renderSection(sec, idx, state)}</div>`)
       .join('');
 
-    headerRoot.innerHTML = renderHeader(state, { mode: 'report' });
+    headerInner.innerHTML = renderHeader(state, { mode: 'report' });
     sectionsRoot.innerHTML = sectionsHtml;
     footerRoot.innerHTML = renderFooter(state);
     modalRoot.innerHTML = renderModals(state);
+    searchCtrl.update({ lang: state.lang, ui });
     commentsCtrl.update({ lang: state.lang, theme: state.theme });
   }
 

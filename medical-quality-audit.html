@@ -50,6 +50,22 @@
   <script type="module" src="./src/components/site-search.js"></script>
   <div id="app" class="min-h-screen flex flex-col"></div>
 
+  <div id="ai-toast" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 hidden max-w-sm rounded-xl bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 px-4 py-2.5 text-xs font-mono font-bold shadow-xl border border-slate-700 dark:border-slate-300"></div>
+
+  <div id="ai-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-slate-950/70 backdrop-blur-sm p-4">
+    <div class="su-card w-full max-w-2xl rounded-2xl p-5 sm:p-6 space-y-3 shadow-2xl border border-slate-300 dark:border-slate-700">
+      <div class="flex items-center justify-between gap-2">
+        <div id="ai-modal-title" class="font-mono text-xs font-extrabold text-slate-900 dark:text-slate-100">Prompt</div>
+        <button id="ai-modal-close" type="button" class="px-2.5 py-1 rounded-lg bg-slate-200 dark:bg-slate-800 text-slate-900 dark:text-slate-100 font-mono text-xs font-bold hover:opacity-80 transition">✕</button>
+      </div>
+      <p id="ai-modal-hint" class="text-xs text-slate-600 dark:text-slate-400"></p>
+      <textarea id="ai-modal-text" readonly rows="12" class="w-full rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 p-3 font-mono text-xs text-slate-900 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-sky-500"></textarea>
+      <div class="flex justify-end gap-2">
+        <button id="ai-modal-copy" type="button" class="px-3 py-1.5 rounded-lg bg-sky-600 hover:bg-sky-500 text-white font-mono text-xs font-extrabold transition"></button>
+      </div>
+    </div>
+  </div>
+
   <script>
     const LANG_KEY = 'saveusa_lang';
     const THEME_KEY = 'saveusa_theme';
@@ -64,8 +80,202 @@
       historyTab: 'duke',
       checks: (function () {
         try { return JSON.parse(localStorage.getItem(VET_KEY) || '{}') || {}; } catch (e) { return {}; }
-      })()
+      })(),
+      ai: { name: '', location: '', specialty: '' }
     };
+
+    const SKILL_URL = 'https://colorblindusa.github.io/saveusa/skills/doctor-metrics-audit/SKILL.md';
+    const SKILL_RAW_URL = 'https://raw.githubusercontent.com/colorblindusa/saveusa/main/skills/doctor-metrics-audit/SKILL.md';
+
+    const AI_PROVIDERS = [
+      {
+        id: 'chatgpt', label: 'ChatGPT', icon: '💬', mode: 'prefill',
+        hint: { en: 'prefill', zh: '自动填入' },
+        url: (q) => 'https://chatgpt.com/?q=' + q
+      },
+      {
+        id: 'claude', label: 'Claude', icon: '🧠', mode: 'prefill',
+        hint: { en: 'prefill', zh: '自动填入' },
+        url: (q) => 'https://claude.ai/new?q=' + q
+      },
+      {
+        id: 'perplexity', label: 'Perplexity', icon: '🔍', mode: 'prefill',
+        hint: { en: 'prefill', zh: '自动填入' },
+        url: (q) => 'https://www.perplexity.ai/search?q=' + q
+      },
+      {
+        id: 'gemini', label: 'Gemini', icon: '✨', mode: 'copy',
+        hint: { en: 'copy + open', zh: '复制并打开' },
+        url: () => 'https://gemini.google.com/app'
+      },
+      {
+        id: 'deepseek', label: 'DeepSeek', icon: '🐋', mode: 'copy',
+        hint: { en: 'copy + open', zh: '复制并打开' },
+        url: () => 'https://chat.deepseek.com/'
+      },
+      {
+        id: 'copy', label: 'Copy prompt', icon: '📋', mode: 'copy-only',
+        labelZh: '复制提示词',
+        hint: { en: 'no tab', zh: '不打开新页' },
+        url: () => null
+      },
+      {
+        id: 'preview', label: 'Preview', icon: '👁️', mode: 'preview',
+        labelZh: '预览提示词',
+        hint: { en: 'edit/copy', zh: '查看/复制' },
+        url: () => null
+      }
+    ];
+
+    function buildAuditPrompt() {
+      const name = (state.ai.name || '').trim();
+      const loc = (state.ai.location || '').trim();
+      const spec = (state.ai.specialty || '').trim();
+      const hasTarget = Boolean(name || loc || spec);
+
+      if (state.lang === 'zh') {
+        const targetLines = hasTarget
+          ? [
+              '核验对象（由用户填写）：',
+              '- 医生姓名：' + (name || '（未填）'),
+              '- 执业州/城市：' + (loc || '（未填）'),
+              '- 专科：' + (spec || '（未填）')
+            ]
+          : ['核验对象：请先向我询问医生全名、执业州/城市和专科（可选）。'];
+        return [
+          '请严格按照 Save USA 的 doctor-metrics-audit 技能规范，核验一位医生的公开可验证硬指标与求学时段学校政策记录。',
+          '',
+          '技能文件（主地址）：' + SKILL_URL,
+          'GitHub 备份（主地址不可达时用）：' + SKILL_RAW_URL,
+          '',
+          '请先确认你是否真的读取到了上述 SKILL.md；若无法访问，请直接说明并请我粘贴 SKILL.md 全文，不要猜测或编造规则。',
+          '',
+          ...targetLines,
+          '',
+          '核心要求（摘要，以 SKILL.md 为准）：',
+          '1. 仅查公开记录：州医学委员会执照与处分、NPI、FSMB DocInfo、HHS-OIG 排除名单、ABMS 认证、医院与手术量/结局数据（如 CMS Care Compare）。',
+          '2. 明确说明为何 SAT/ACT/高中 GPA/MCAT/USMLE/专科考分不对第三方开放（FERPA 与持方隐私），并给出机构级公开替代数据（AAMC Table A-18、CDS、通过率）。',
+          '3. 按 Step 3B 检索该医生求学时段（入学–毕业）内各校公开记录的 DEI/弱化硬指标政策、评分改革、LCME 3.3 与专科委员会 DIF/口试培训记录，标注证据等级（法院认定 / 联邦机构认定非判决 / 校方政策 / 倡导榜单）与校方回应。',
+          '4. 单独输出“队列级透明度警告”与公平声明；不得据此扣减个人 N/5 可验证覆盖度评分，不得推断任何个人种族或是否“DEI 录取”。',
+          '5. 用中文输出，严格按 SKILL.md 模板分栏呈现。'
+        ].join('\n');
+      }
+
+      const targetLines = hasTarget
+        ? [
+            'Target physician (provided by user):',
+            '- Name: ' + (name || '(not provided)'),
+            '- State / city: ' + (loc || '(not provided)'),
+            '- Specialty: ' + (spec || '(not provided)')
+          ]
+        : ['Target physician: Ask me for the doctor’s full name, state/city, and specialty (optional) first.'];
+
+      return [
+        'Follow the Save USA doctor-metrics-audit skill instructions to audit a physician’s publicly verifiable objective metrics and school policy timeline.',
+        '',
+        'Skill file (primary): ' + SKILL_URL,
+        'GitHub backup (use if primary is unreachable): ' + SKILL_RAW_URL,
+        '',
+        'First confirm you actually fetched SKILL.md from one of those URLs. If you cannot fetch it, say so and ask me to paste SKILL.md — do not guess or invent rules.',
+        '',
+        ...targetLines,
+        '',
+        'Core requirements (summary; SKILL.md governs):',
+        '1. Check public objective records only: state medical board license & discipline, NPI Registry, FSMB DocInfo, HHS-OIG exclusions, ABMS certification, hospital privileges, and public volume/outcome data (e.g., CMS Care Compare).',
+        '2. Explain why individual SAT/ACT/HS GPA/MCAT/USMLE/board numeric scores are unavailable (FERPA & private holders) and list public institution-level substitutes (AAMC Table A-18, CDS Section C, pass rates).',
+        '3. Run the Step 3B lookup for each school’s publicly documented DEI / metric-softening history overlapping the doctor’s exact attendance window (enrollment to graduation), including DOJ/HHS/ED OCR records, Wayback/archived pages, grading/AOA/Step 1 P/F/LCME 3.3, and specialty-board practices. Label evidence tiers (court holding / agency finding not verdict / self-published policy / watchdog) and include school denials.',
+        '4. Put any overlap strictly in a separate cohort-level transparency warning with the fairness disclaimer. Never reduce the N-of-5 public-fact coverage score, and never infer an individual’s race or “DEI admit” status.',
+        '5. Follow the SKILL.md output template.'
+      ].join('\n');
+    }
+
+    function legacyCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-1000px';
+      document.body.appendChild(ta);
+      ta.select();
+      let ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      return ok;
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard && window.isSecureContext) {
+        return navigator.clipboard.writeText(text).then(() => true).catch(() => legacyCopy(text));
+      }
+      return Promise.resolve(legacyCopy(text));
+    }
+
+    let aiToastTimer = null;
+    function showAIToast(msg) {
+      const el = document.getElementById('ai-toast');
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      window.clearTimeout(aiToastTimer);
+      aiToastTimer = window.setTimeout(() => el.classList.add('hidden'), 4200);
+    }
+
+    function showAIModal(prompt, hintText) {
+      const modal = document.getElementById('ai-modal');
+      const title = document.getElementById('ai-modal-title');
+      const hint = document.getElementById('ai-modal-hint');
+      const ta = document.getElementById('ai-modal-text');
+      const copyBtn = document.getElementById('ai-modal-copy');
+      if (!modal || !ta) return;
+      title.textContent = state.lang === 'zh' ? '🤖 预填提示词（doctor-metrics-audit）' : '🤖 Prefilled Prompt (doctor-metrics-audit)';
+      hint.textContent = hintText || (state.lang === 'zh' ? '可直接复制并粘贴到任意 AI 助手（也可同时附带下载的 SKILL.md）。' : 'Copy and paste this into any AI assistant (you can also attach the downloaded SKILL.md).');
+      copyBtn.textContent = state.lang === 'zh' ? '📋 复制全部' : '📋 Copy all';
+      ta.value = prompt;
+      modal.classList.remove('hidden');
+      ta.focus();
+      ta.select();
+    }
+
+    function runAIProvider(providerId) {
+      const provider = AI_PROVIDERS.find(p => p.id === providerId);
+      if (!provider) return;
+      const prompt = buildAuditPrompt();
+      const encoded = encodeURIComponent(prompt);
+
+      if (provider.mode === 'preview') {
+        showAIModal(prompt);
+        return;
+      }
+
+      if (provider.mode === 'copy-only') {
+        copyText(prompt).then((ok) => {
+          if (ok) {
+            showAIToast(state.lang === 'zh' ? '提示词已复制到剪贴板。' : 'Prompt copied to the clipboard.');
+          } else {
+            showAIModal(prompt, state.lang === 'zh' ? '浏览器阻止了自动复制，请手动全选复制：' : 'Automatic copy was blocked; select and copy manually:');
+          }
+        });
+        return;
+      }
+
+      if (provider.mode === 'prefill') {
+        window.open(provider.url(encoded), '_blank', 'noopener,noreferrer');
+        return;
+      }
+
+      // mode === 'copy': start copy and open tab in the same event task so popup blockers do not trigger.
+      const pending = copyText(prompt);
+      window.open(provider.url(), '_blank', 'noopener,noreferrer');
+      pending.then((ok) => {
+        if (ok) {
+          showAIToast(state.lang === 'zh'
+            ? '提示词已复制 — 请在 ' + provider.label + ' 中粘贴（Ctrl/Cmd+V）。'
+            : 'Prompt copied — paste it into ' + provider.label + ' (Ctrl/Cmd+V).');
+        } else {
+          showAIModal(prompt, state.lang === 'zh' ? '自动复制失败，请手动复制后粘贴到 ' + provider.label + '：' : 'Automatic copy failed; copy manually and paste into ' + provider.label + ':');
+        }
+      });
+    }
 
     const COPY = {
       brandSub: { en: 'MEDICAL MERIT & PATIENT GUIDE', zh: '医疗质量与患者选医审计' },
@@ -1359,10 +1569,30 @@
                   <a href="${esc(c.l.u)}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-mono font-bold text-blue-700 dark:text-blue-300 hover:underline">🔗 ${esc(c.l.t)}</a>
                 </article>`).join('')}
             </div>
-            <div class="p-4 sm:p-5 rounded-2xl bg-sky-50/85 dark:bg-sky-950/30 border border-sky-300 dark:border-sky-800/80 space-y-2">
-              <div class="font-mono text-xs font-extrabold text-sky-900 dark:text-sky-300">${state.lang === 'zh' ? '🤖 AI 技能下载：医生硬指标核验（doctor-metrics-audit）' : '🤖 Download AI Skill: Doctor Metrics Audit (doctor-metrics-audit)'}</div>
-              <p class="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">${state.lang === 'zh' ? '基于本站积累的 SKILL.md，可放入支持 Skills/自定义指令的 AI 助手。它只核验“公开可验证的客观指标”（执照、专科认证、处分、培训路径、手术量/结局数据），并说明为何个人成绩（SAT/ACT/GPA/MCAT/USMLE）受 FERPA 等保护无法合法查询，同时给出机构层面的公开替代数据（AAMC Table A-18、CDS、通过率）。若医生求学时段与学校公开记录的 DEI/弱化硬指标政策窗口重合，它会单列一条“队列级透明度警告”，并明确提示：这对个人并不公平，不能以此推断某位医生的成绩或能力，也不得与姓名或种族挂钩。' : 'A SKILL.md built from this site’s findings, usable in any AI assistant that supports Skills or custom instructions. It checks only publicly verifiable objective metrics (license, board certification, discipline, training pathway, volume/outcome data), explains why individual scores (SAT/ACT/GPA/MCAT/USMLE) cannot be obtained legally (FERPA and private holders), and points to public institution-level substitutes (AAMC Table A-18, CDS, pass rates). If a physician’s attendance window overlaps with a school’s publicly documented DEI or metric-softening policy period, it adds a separate cohort-level transparency warning—explicitly noting it is unfair to penalize any individual for institutional rules, and never combining it with name or race.'}</p>
-              <a href="./skills/doctor-metrics-audit/SKILL.md" download="SKILL.md" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-sky-600 hover:bg-sky-500 text-white font-mono text-xs font-extrabold transition no-underline">${state.lang === 'zh' ? '⬇️ 下载 SKILL.md' : '⬇️ Download SKILL.md'}</a>
+            <div class="p-4 sm:p-5 rounded-2xl bg-sky-50/85 dark:bg-sky-950/30 border border-sky-300 dark:border-sky-800/80 space-y-3.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="font-mono text-xs font-extrabold text-sky-900 dark:text-sky-300">${state.lang === 'zh' ? '🤖 用 AI 一键运行核验（doctor-metrics-audit）' : '🤖 Analyze with AI (doctor-metrics-audit)'}</div>
+                <a href="./skills/doctor-metrics-audit/SKILL.md" download="SKILL.md" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-sky-600 hover:bg-sky-500 text-white font-mono text-xs font-extrabold transition no-underline">${state.lang === 'zh' ? '⬇️ 下载 SKILL.md' : '⬇️ Download SKILL.md'}</a>
+              </div>
+              <p class="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">${state.lang === 'zh' ? '基于本站积累的 SKILL.md：一键打开不同 AI 并自动填入技能地址与核验要求。它只核验“公开可验证的客观指标”（执照、专科认证、处分、培训路径、手术量/结局数据），说明为何个人成绩（SAT/ACT/GPA/MCAT/USMLE）受 FERPA 保护无法查询，并按 Step 3B 检索医生求学时段内各校公开记录的 DEI/弱化硬指标政策。若时段重合则单列“队列级透明度警告”，并明确提示对个人并不公平，不能以此推断个人能力或与姓名、种族挂钩。' : 'Built from this site’s SKILL.md: launch your preferred AI prefilled with the skill link and audit checklist. It checks only publicly verifiable objective metrics (license, board certification, discipline, training pathway, volume/outcome data), explains why individual scores (SAT/ACT/GPA/MCAT/USMLE) cannot be obtained legally (FERPA and private holders), and runs the Step 3B lookup of each school’s publicly documented DEI / metric-softening history overlapping the attendance window. Any overlap is surfaced strictly as a cohort-level transparency warning—never penalizing an individual or linking to name or race.'}</p>
+
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                <input type="text" data-ai-field="name" value="${esc(state.ai.name)}" placeholder="${state.lang === 'zh' ? '医生姓名（可选）' : 'Doctor name (optional)'}" class="rounded-lg bg-white dark:bg-slate-900 border border-sky-200 dark:border-slate-700 px-3 py-1.5 text-xs text-slate-900 dark:text-slate-100 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-sky-500" />
+                <input type="text" data-ai-field="location" value="${esc(state.ai.location)}" placeholder="${state.lang === 'zh' ? '州/城市（可选，如 CA）' : 'State / city (optional)'}" class="rounded-lg bg-white dark:bg-slate-900 border border-sky-200 dark:border-slate-700 px-3 py-1.5 text-xs text-slate-900 dark:text-slate-100 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-sky-500" />
+                <input type="text" data-ai-field="specialty" value="${esc(state.ai.specialty)}" placeholder="${state.lang === 'zh' ? '专科（可选）' : 'Specialty (optional)'}" class="rounded-lg bg-white dark:bg-slate-900 border border-sky-200 dark:border-slate-700 px-3 py-1.5 text-xs text-slate-900 dark:text-slate-100 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-sky-500" />
+              </div>
+
+              <div class="flex flex-wrap gap-2">
+                ${AI_PROVIDERS.map(p => `
+                  <button type="button" data-action="ai-provider" data-provider="${p.id}" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white dark:bg-slate-900 hover:bg-sky-100 dark:hover:bg-slate-800 border border-sky-300 dark:border-slate-700 text-slate-900 dark:text-slate-100 font-mono text-xs font-bold transition shadow-sm">
+                    <span aria-hidden="true">${p.icon}</span>
+                    <span>${esc(state.lang === 'zh' && p.labelZh ? p.labelZh : p.label)}</span>
+                    <span class="text-[10px] font-normal text-slate-500 dark:text-slate-400">${esc(t(p.hint))}</span>
+                  </button>
+                `).join('')}
+              </div>
+
+              <p class="text-[11px] font-mono text-slate-600 dark:text-slate-400 leading-relaxed">${state.lang === 'zh' ? '🔒 隐私提示：上述可选输入仅在你的浏览器本地拼接进提示词，本站不收集、不上传任何查询。ChatGPT / Claude / Perplexity 支持 URL 自动填入；Gemini / DeepSeek 会复制提示词并打开新标签页供直接粘贴（Ctrl/Cmd+V）。' : '🔒 Privacy: optional inputs stay strictly in your browser and are inserted into the prompt only when you click a button. ChatGPT, Claude, and Perplexity prefill via URL; Gemini and DeepSeek copy the prompt and open a new tab to paste (Ctrl/Cmd+V).'}</p>
             </div>
             <p class="text-[11px] font-mono text-slate-500 dark:text-slate-400 leading-relaxed">${state.lang === 'zh' ? '这是一般性公民信息，不构成法律意见；具体诉讼资格与时效请咨询执业律师。' : 'General civic information, not legal advice. Consult a licensed attorney on standing and limitations.'}</p>
           </section>
@@ -1516,7 +1746,15 @@
       } else if (action === 'hist-tab') {
         state.historyTab = btn.dataset.tab;
         render();
+      } else if (action === 'ai-provider') {
+        runAIProvider(btn.dataset.provider);
       }
+    });
+
+    document.getElementById('app').addEventListener('input', (e) => {
+      const inp = e.target.closest('[data-ai-field]');
+      if (!inp) return;
+      state.ai[inp.dataset.aiField] = inp.value;
     });
 
     document.getElementById('app').addEventListener('change', (e) => {
@@ -1526,6 +1764,32 @@
       saveChecks();
       render();
     });
+
+    const aiModal = document.getElementById('ai-modal');
+    const aiModalClose = document.getElementById('ai-modal-close');
+    const aiModalCopy = document.getElementById('ai-modal-copy');
+    if (aiModal && aiModalClose) {
+      aiModalClose.addEventListener('click', () => { aiModal.classList.add('hidden'); });
+      aiModal.addEventListener('click', (e) => {
+        if (e.target === aiModal) aiModal.classList.add('hidden');
+      });
+    }
+    if (aiModalCopy) {
+      aiModalCopy.addEventListener('click', () => {
+        const ta = document.getElementById('ai-modal-text');
+        if (!ta) return;
+        copyText(ta.value).then((ok) => {
+          showAIToast(ok
+            ? (state.lang === 'zh' ? '提示词已复制到剪贴板。' : 'Prompt copied to the clipboard.')
+            : (state.lang === 'zh' ? '复制失败，请手动全选复制。' : 'Copy failed; please select and copy manually.'));
+        });
+      });
+    }
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && aiModal && !aiModal.classList.contains('hidden')) aiModal.classList.add('hidden');
+    });
+
+    window.saveusaDoctorAI = { providers: AI_PROVIDERS, buildPrompt: buildAuditPrompt, open: runAIProvider };
 
     render();
   </script>

@@ -163,3 +163,15 @@ input[type="range"]::-moz-range-thumb {
 :root.dark .su-search-dropdown {
   box-shadow: 0 24px 55px -12px rgba(0, 0, 0, 0.7), 0 8px 20px -6px rgba(0, 0, 0, 0.5);
 }
+
+/* Shared voice reader active paragraph highlight */
+.su-tts-reading {
+  background-color: rgba(245, 158, 11, 0.16);
+  box-shadow: -5px 0 0 0 #d97706, 0 0 0 4px rgba(245, 158, 11, 0.16);
+  border-radius: 4px;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+:root.dark .su-tts-reading {
+  background-color: rgba(245, 158, 11, 0.2);
+  box-shadow: -5px 0 0 0 #fbbf24, 0 0 0 4px rgba(245, 158, 11, 0.2);
+}

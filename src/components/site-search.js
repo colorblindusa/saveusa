@@ -1,6 +1,7 @@
 // Shared real-time full-text search across all Save USA pages (hub, reports & standalone audits).
 // Resolves data/search-index.json and page links relative to this module so it works from any depth.
 import './ai-analyze.js';
+import './tts-reader.js';
 
 const REPO_ROOT_URL = new URL('../../', import.meta.url);
 const SEARCH_INDEX_URL = new URL('data/search-index.json', REPO_ROOT_URL);

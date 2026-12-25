@@ -134,8 +134,8 @@ export function renderSloganAuditor(sec, secIdx, ctx) {
           </div>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
             ${nums.map(n => `
-              <div class="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700/80 text-sm text-slate-800 dark:text-slate-200 leading-relaxed flex items-start gap-2.5">
-                <span class="text-red-600 dark:text-rose-400 font-black mt-0.5 shrink-0">▸</span>
+              <div data-tts-block class="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700/80 text-sm text-slate-800 dark:text-slate-200 leading-relaxed flex items-start gap-2.5">
+                <span aria-hidden="true" class="text-red-600 dark:text-rose-400 font-black mt-0.5 shrink-0">▸</span>
                 <span>${escapeHtml(n)}</span>
               </div>
             `).join('')}

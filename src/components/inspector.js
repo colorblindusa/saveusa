@@ -43,8 +43,8 @@ export function renderForensicInspector({ item, viewData, accentName, lang, ui, 
           </div>
           <div class="space-y-2.5">
             ${nums.map(n => `
-              <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-950/75 border border-slate-200 dark:border-slate-700/80 text-sm text-slate-800 dark:text-slate-200 leading-relaxed flex items-start gap-2.5">
-                <span class="text-red-600 dark:text-rose-400 font-black mt-0.5 shrink-0">▸</span>
+              <div data-tts-block class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-950/75 border border-slate-200 dark:border-slate-700/80 text-sm text-slate-800 dark:text-slate-200 leading-relaxed flex items-start gap-2.5">
+                <span aria-hidden="true" class="text-red-600 dark:text-rose-400 font-black mt-0.5 shrink-0">▸</span>
                 <span>${formatLeadIn(n)}</span>
               </div>
             `).join('')}
@@ -57,8 +57,8 @@ export function renderForensicInspector({ item, viewData, accentName, lang, ui, 
           </div>
           <div class="p-4 sm:p-5 rounded-xl bg-slate-900 dark:bg-slate-950 border border-slate-700 text-slate-100 space-y-3 shadow-inner">
             ${trace.map((step, i) => `
-              <div class="flex items-start gap-2.5 text-sm text-slate-200 leading-relaxed">
-                <span class="shrink-0 mt-0.5 px-1.5 py-0.5 rounded bg-slate-800 border border-slate-700 font-mono text-[11px] font-bold text-amber-400">
+              <div data-tts-block class="flex items-start gap-2.5 text-sm text-slate-200 leading-relaxed">
+                <span aria-hidden="true" class="shrink-0 mt-0.5 px-1.5 py-0.5 rounded bg-slate-800 border border-slate-700 font-mono text-[11px] font-bold text-amber-400">
                   ${String(i + 1).padStart(2, '0')}
                 </span>
                 <span>${escapeHtml(step.replace(/^\d+\.\s*/, ''))}</span>

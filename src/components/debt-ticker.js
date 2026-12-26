@@ -121,8 +121,11 @@ function detectLang() {
   }
 }
 
-function fmtUsdInt(n) {
-  return '$' + Math.round(n).toLocaleString('en-US');
+function fmtUsdDec(n, digits = 2) {
+  return '$' + n.toLocaleString('en-US', {
+    minimumFractionDigits: digits,
+    maximumFractionDigits: digits
+  });
 }
 
 function fmtTrillion(n, digits = 2) {
@@ -342,49 +345,55 @@ function computeLiveMetrics(snap) {
   };
 }
 
+function fmtLiveSpan(key, val) {
+  return `<span class="tabular-nums" data-led-val="${key}">${esc(val)}</span>`;
+}
+
 function buildMarqueeItems(m, lang) {
-  const moInt = fmtUsdInt(m.intPerPayerMo);
-  const moDef = fmtUsdInt(m.deficitPerPayerMo);
-  const popInt = fmtUsdInt(m.intPerPersonMo);
-  const xElec = (m.intPerPayerMo / BILLS.electric).toFixed(1);
-  const xGas = (m.intPerPayerMo / BILLS.gas).toFixed(1);
-  const xWater = (m.intPerPayerMo / BILLS.water).toFixed(1);
-  const xUtil = (m.intPerPayerMo / m.utilitiesCombo).toFixed(1);
-  const xAuto = (m.intPerPayerMo / BILLS.autoIns).toFixed(1);
-  const xHealth = (m.intPerPayerMo / BILLS.healthFam).toFixed(1);
-  const xGroc = (m.intPerPayerMo / BILLS.groceries).toFixed(1);
-  const xDefGroc = (m.deficitPerPayerMo / BILLS.groceries).toFixed(1);
-  const mult = m.multiplier.toFixed(1);
-  const leftOver = fmtUsdInt(Math.max(0, m.leftAfterUtilAuto));
-  const debtT = fmtTrillion(m.liveDebt, 2);
+  const moInt = fmtUsdDec(m.intPerPayerMo, 2);
+  const moDef = fmtUsdDec(m.deficitPerPayerMo, 2);
+  const popInt = fmtUsdDec(m.intPerPersonMo, 2);
+  const popDebt = fmtUsdDec(m.debtPerPerson, 2);
+  const payerDebt = fmtUsdDec(m.debtPerPayer, 2);
+  const xElec = (m.intPerPayerMo / BILLS.electric).toFixed(2);
+  const xGas = (m.intPerPayerMo / BILLS.gas).toFixed(2);
+  const xWater = (m.intPerPayerMo / BILLS.water).toFixed(2);
+  const xUtil = (m.intPerPayerMo / m.utilitiesCombo).toFixed(2);
+  const xAuto = (m.intPerPayerMo / BILLS.autoIns).toFixed(2);
+  const xHealth = (m.intPerPayerMo / BILLS.healthFam).toFixed(2);
+  const xGroc = (m.intPerPayerMo / BILLS.groceries).toFixed(2);
+  const xDefGroc = (m.deficitPerPayerMo / BILLS.groceries).toFixed(2);
+  const mult = m.multiplier.toFixed(2);
+  const leftOver = fmtUsdDec(Math.max(0, m.leftAfterUtilAuto), 2);
+  const debtLive = fmtUsdDec(m.liveDebt, 2);
 
   if (lang === 'zh') {
     return [
-      { tag: '总债浓缩', cls: 'text-rose-400', text: `美债 ${debtT} · 人均 ${fmtUsdInt(m.debtPerPerson)} → 每纳税户实扛 ${fmtUsdInt(m.debtPerPayer)} (${mult}×)` },
-      { tag: '月息冲击', cls: 'text-amber-300', text: `光联邦利息就 ${moInt}/月（按全美均摊仅 ${popInt}/月）` },
-      { tag: '⚡ 电费换算', cls: 'text-yellow-300', text: `${moInt}/月 ≈ 全美电费 $${BILLS.electric}/月 的 ${xElec} 倍` },
-      { tag: '💧 水电燃气', cls: 'text-cyan-300', text: `${moInt}/月 ≈ 燃气($${BILLS.gas}) ${xGas}× · 水费($${BILLS.water}) ${xWater}× · 三项合计($${m.utilitiesCombo}) ${xUtil}×` },
-      { tag: '🚗 车险换算', cls: 'text-orange-300', text: `${moInt}/月 ≈ 全险车险($${BILLS.autoIns}/月) 的 ${xAuto} 倍` },
-      { tag: '🛒 买菜账单', cls: 'text-emerald-300', text: `${moInt}/月 ≈ 家庭整月买菜($${BILLS.groceries}/月) 的 ${xGroc} 倍——这还只是利息` },
-      { tag: '🏥 家庭医保', cls: 'text-sky-300', text: `${moInt}/月 ≈ 职工家庭医保自付($${BILLS.healthFam}/月) 的 ${xHealth} 倍` },
-      { tag: '组合账单', cls: 'text-amber-200', text: `光利息就能付清水+电+燃气+全险车险($${m.utilAndAuto})，还剩 ${leftOver}/月` },
+      { tag: '总债浓缩', cls: 'text-rose-400', html: `美债 ${fmtLiveSpan('debt', debtLive)} · 人均 ${fmtLiveSpan('popDebt', popDebt)} → 每纳税户实扛 ${fmtLiveSpan('payerDebt', payerDebt)} (${mult}×)` },
+      { tag: '月息冲击', cls: 'text-amber-300', html: `光联邦利息就 ${fmtLiveSpan('moInt', moInt)}/月（按全美均摊仅 ${fmtLiveSpan('popInt', popInt)}/月）` },
+      { tag: '⚡ 电费换算', cls: 'text-yellow-300', html: `${fmtLiveSpan('moInt', moInt)}/月 ≈ 全美电费 $${BILLS.electric}/月 的 ${xElec} 倍` },
+      { tag: '💧 水电燃气', cls: 'text-cyan-300', html: `${fmtLiveSpan('moInt', moInt)}/月 ≈ 燃气($${BILLS.gas}) ${xGas}× · 水费($${BILLS.water}) ${xWater}× · 三项合计($${m.utilitiesCombo}) ${xUtil}×` },
+      { tag: '🚗 车险换算', cls: 'text-orange-300', html: `${fmtLiveSpan('moInt', moInt)}/月 ≈ 全险车险($${BILLS.autoIns}/月) 的 ${xAuto} 倍` },
+      { tag: '🛒 买菜账单', cls: 'text-emerald-300', html: `${fmtLiveSpan('moInt', moInt)}/月 ≈ 家庭整月买菜($${BILLS.groceries}/月) 的 ${xGroc} 倍——这还只是利息` },
+      { tag: '🏥 家庭医保', cls: 'text-sky-300', html: `${fmtLiveSpan('moInt', moInt)}/月 ≈ 职工家庭医保自付($${BILLS.healthFam}/月) 的 ${xHealth} 倍` },
+      { tag: '组合账单', cls: 'text-amber-200', html: `光利息就能付清水+电+燃气+全险车险($${m.utilAndAuto})，还剩 ${fmtLiveSpan('leftOver', leftOver)}/月` },
       { tag: '税基失衡', cls: 'text-rose-300', text: `约 40% 家庭联邦个税为 $0（TPC 2025）—— 1.116 亿缴个税申报户扛起大头` },
-      { tag: '🚨 新增赤字', cls: 'text-rose-400', text: `每纳税户每月再背新债 +${moDef}（≈ ${xDefGroc} 个月买菜钱）` },
+      { tag: '🚨 新增赤字', cls: 'text-rose-400', html: `每纳税户每月再背新债 +${fmtLiveSpan('moDef', moDef)}（≈ ${xDefGroc} 个月买菜钱）` },
       { tag: '点击审计', cls: 'text-amber-300 underline decoration-amber-400/70', text: `谁借“公平份额”掏空劳动者、分走万亿？→` }
     ];
   }
 
   return [
-    { tag: 'CONCENTRATED', cls: 'text-rose-400', text: `US DEBT ${debtT} · ${fmtUsdInt(m.debtPerPerson)}/resident → ${fmtUsdInt(m.debtPerPayer)}/taxpayer (${mult}×)` },
-    { tag: 'MONTHLY HIT', cls: 'text-amber-300', text: `INTEREST ALONE: ${moInt}/mo per tax-paying return (vs. ${popInt}/mo per resident)` },
-    { tag: '⚡ ELECTRIC', cls: 'text-yellow-300', text: `${moInt}/mo ≈ ${xElec}× avg electric bill ($${BILLS.electric}/mo, EIA)` },
-    { tag: '💧 UTILITIES', cls: 'text-cyan-300', text: `${moInt}/mo ≈ ${xGas}× gas ($${BILLS.gas}) · ${xWater}× water ($${BILLS.water}) · ${xUtil}× ALL 3 combined ($${m.utilitiesCombo})` },
-    { tag: '🚗 AUTO INS', cls: 'text-orange-300', text: `${moInt}/mo ≈ ${xAuto}× full-coverage auto insurance ($${BILLS.autoIns}/mo)` },
-    { tag: '🛒 GROCERIES', cls: 'text-emerald-300', text: `${moInt}/mo ≈ ${xGroc}× a full month of household groceries ($${BILLS.groceries}/mo) — INTEREST ONLY` },
-    { tag: '🏥 HEALTH', cls: 'text-sky-300', text: `${moInt}/mo ≈ ${xHealth}× worker family health premium share ($${BILLS.healthFam}/mo, KFF)` },
-    { tag: 'BUNDLE', cls: 'text-amber-200', text: `Interest covers Electric+Gas+Water+Auto Ins ($${m.utilAndAuto}) with ${leftOver}/mo left over` },
+    { tag: 'CONCENTRATED', cls: 'text-rose-400', html: `US DEBT ${fmtLiveSpan('debt', debtLive)} · ${fmtLiveSpan('popDebt', popDebt)}/resident → ${fmtLiveSpan('payerDebt', payerDebt)}/taxpayer (${mult}×)` },
+    { tag: 'MONTHLY HIT', cls: 'text-amber-300', html: `INTEREST ALONE: ${fmtLiveSpan('moInt', moInt)}/mo per tax-paying return (vs. ${fmtLiveSpan('popInt', popInt)}/mo per resident)` },
+    { tag: '⚡ ELECTRIC', cls: 'text-yellow-300', html: `${fmtLiveSpan('moInt', moInt)}/mo ≈ ${xElec}× avg electric bill ($${BILLS.electric}/mo, EIA)` },
+    { tag: '💧 UTILITIES', cls: 'text-cyan-300', html: `${fmtLiveSpan('moInt', moInt)}/mo ≈ ${xGas}× gas ($${BILLS.gas}) · ${xWater}× water ($${BILLS.water}) · ${xUtil}× ALL 3 combined ($${m.utilitiesCombo})` },
+    { tag: '🚗 AUTO INS', cls: 'text-orange-300', html: `${fmtLiveSpan('moInt', moInt)}/mo ≈ ${xAuto}× full-coverage auto insurance ($${BILLS.autoIns}/mo)` },
+    { tag: '🛒 GROCERIES', cls: 'text-emerald-300', html: `${fmtLiveSpan('moInt', moInt)}/mo ≈ ${xGroc}× a full month of household groceries ($${BILLS.groceries}/mo) — INTEREST ONLY` },
+    { tag: '🏥 HEALTH', cls: 'text-sky-300', html: `${fmtLiveSpan('moInt', moInt)}/mo ≈ ${xHealth}× worker family health premium share ($${BILLS.healthFam}/mo, KFF)` },
+    { tag: 'BUNDLE', cls: 'text-amber-200', html: `Interest covers Electric+Gas+Water+Auto Ins ($${m.utilAndAuto}) with ${fmtLiveSpan('leftOver', leftOver)}/mo left over` },
     { tag: 'NARROW BASE', cls: 'text-rose-300', text: `~40% of U.S. households owe $0 federal income tax (TPC 2025) — 111.6M returns carry the load` },
-    { tag: '🚨 NEW DEBT', cls: 'text-rose-400', text: `+${moDef}/mo in new deficit per taxpayer (≈ ${xDefGroc}× monthly groceries)` },
+    { tag: '🚨 NEW DEBT', cls: 'text-rose-400', html: `+${fmtLiveSpan('moDef', moDef)}/mo in new deficit per taxpayer (≈ ${xDefGroc}× monthly groceries)` },
     { tag: 'AUDIT', cls: 'text-amber-300 underline decoration-amber-400/70', text: `Who actually profits from "Fair Share"? →` }
   ];
 }
@@ -393,7 +402,7 @@ function renderMarqueeTrackHtml(items) {
   const chunk = items
     .map(
       (it) =>
-        `<span class="inline-flex items-center gap-1.5 px-3.5 whitespace-nowrap"><span class="px-1 py-px rounded bg-slate-800/90 border border-slate-700/80 text-[9px] font-black tracking-wider text-slate-300">${esc(it.tag)}</span><strong class="${esc(it.cls)} font-extrabold tracking-tight">${esc(it.text)}</strong><span class="text-amber-500/50 pl-2" aria-hidden="true">◆</span></span>`
+        `<span class="inline-flex items-center gap-1.5 px-3.5 whitespace-nowrap"><span class="px-1 py-px rounded bg-slate-800/90 border border-slate-700/80 text-[9px] font-black tracking-wider text-slate-300">${esc(it.tag)}</span><strong class="${esc(it.cls)} font-extrabold tracking-tight">${it.html ?? esc(it.text)}</strong><span class="text-amber-500/50 pl-2" aria-hidden="true">◆</span></span>`
     )
     .join('');
   return `<div class="inline-flex items-center py-1">${chunk}</div><div class="inline-flex items-center py-1" data-led-dup="1" aria-hidden="true">${chunk}</div>`;
@@ -580,40 +589,63 @@ export function mountDebtTicker({ targetContainer = null, variant = 'standalone'
     const m = computeLiveMetrics(snap);
     const perMo = lang === 'zh' ? '/月' : '/mo';
 
-    root.querySelector('[data-val-debt]').textContent = fmtUsdInt(m.liveDebt);
-    root.querySelector('[data-val-mini-debt]').textContent = fmtTrillion(m.liveDebt, 2);
-    root.querySelector('[data-val-mini-mo]').textContent = `${fmtUsdInt(m.intPerPayerMo)}${perMo}`;
-    root.querySelector('[data-val-payer-mo]').textContent = fmtUsdInt(m.intPerPayerMo);
-    root.querySelector('[data-val-per-payer]').textContent = fmtUsdInt(m.debtPerPayer);
-    root.querySelector('[data-val-int-sec]').textContent = `(~$${Math.round(m.interestPerSec).toLocaleString('en-US')}${t('perSec', lang)})`;
+    const debtDec = fmtUsdDec(m.liveDebt, 2);
+    const popDebtDec = fmtUsdDec(m.debtPerPerson, 2);
+    const payerDebtDec = fmtUsdDec(m.debtPerPayer, 2);
+    const moIntDec = fmtUsdDec(m.intPerPayerMo, 2);
+    const popIntDec = fmtUsdDec(m.intPerPersonMo, 2);
+    const moDefDec = fmtUsdDec(m.deficitPerPayerMo, 2);
+    const leftOverDec = fmtUsdDec(Math.max(0, m.leftAfterUtilAuto), 2);
+    const intSecDec = fmtUsdDec(m.interestPerSec, 2);
 
-    // Only rebuild marquee track when language or rounded headline numbers change (prevents CSS animation jitter)
-    const marqueeKey = `${lang}|${fmtTrillion(m.liveDebt, 2)}|${Math.round(m.intPerPayerMo)}|${Math.round(m.deficitPerPayerMo)}`;
+    root.querySelector('[data-val-debt]').textContent = debtDec;
+    root.querySelector('[data-val-mini-debt]').textContent = fmtTrillion(m.liveDebt, 4);
+    root.querySelector('[data-val-mini-mo]').textContent = `${moIntDec}${perMo}`;
+    root.querySelector('[data-val-payer-mo]').textContent = moIntDec;
+    root.querySelector('[data-val-per-payer]').textContent = payerDebtDec;
+    root.querySelector('[data-val-int-sec]').textContent = `(~${intSecDec}${t('perSec', lang)})`;
+
+    // Rebuild marquee structure only when language or integer multipliers shift; tick dollar spans in place every 250ms
+    const marqueeKey = `${lang}|${Math.round(m.intPerPayerMo)}|${Math.round(m.deficitPerPayerMo)}`;
     if (forceMarquee || marqueeKey !== lastMarqueeKey) {
       lastMarqueeKey = marqueeKey;
       ledTrackEl.innerHTML = renderMarqueeTrackHtml(buildMarqueeItems(m, lang));
+    } else {
+      const liveMap = {
+        debt: debtDec,
+        popDebt: popDebtDec,
+        payerDebt: payerDebtDec,
+        moInt: moIntDec,
+        popInt: popIntDec,
+        moDef: moDefDec,
+        leftOver: leftOverDec
+      };
+      ledTrackEl.querySelectorAll('[data-led-val]').forEach((el) => {
+        const next = liveMap[el.dataset.ledVal];
+        if (next && el.textContent !== next) el.textContent = next;
+      });
     }
 
     if (popOpen) {
       const headroomTxt =
         m.headroom >= 0
-          ? `${fmtTrillion(snap.debtCeiling, 1)} (${lang === 'zh' ? '余' : 'left'} ${fmtUsdInt(m.headroom / 1e9)}B)`
-          : `${fmtTrillion(snap.debtCeiling, 1)} (${lang === 'zh' ? '已超' : 'over'} ${fmtUsdInt(Math.abs(m.headroom) / 1e9)}B)`;
+          ? `${fmtTrillion(snap.debtCeiling, 2)} (${lang === 'zh' ? '余' : 'left'} ${fmtUsdDec(m.headroom / 1e9, 2)}B)`
+          : `${fmtTrillion(snap.debtCeiling, 2)} (${lang === 'zh' ? '已超' : 'over'} ${fmtUsdDec(Math.abs(m.headroom) / 1e9, 2)}B)`;
 
       renderDl(root.querySelector('[data-pop-rows-core]'), [
-        [t('rowGross', lang), fmtUsdInt(m.liveDebt), 'text-rose-700 dark:text-rose-400 font-black'],
+        [t('rowGross', lang), debtDec, 'text-rose-700 dark:text-rose-400 font-black'],
         [t('rowAsOf', lang), snap.recordDate, 'text-slate-900 dark:text-slate-100 font-bold'],
         [t('rowCap', lang), headroomTxt, 'text-amber-700 dark:text-amber-300 font-bold'],
-        [t('rowPerPop', lang), `${fmtUsdInt(m.debtPerPerson)} / ${fmtUsdInt(m.intPerPersonMo)}${perMo}`, 'text-slate-800 dark:text-slate-200 font-bold'],
-        [t('rowPerPayer', lang), `${fmtUsdInt(m.debtPerPayer)} / ${fmtUsdInt(m.intPerPayerMo)}${perMo} (${m.multiplier.toFixed(1)}×)`, 'text-rose-700 dark:text-rose-400 font-black'],
-        [t('rowDeficitMo', lang), `+${fmtUsdInt(m.deficitPerPayerMo)}${perMo} (+${fmtUsdInt(m.deficitPerSec)}${t('perSec', lang)})`, 'text-rose-700 dark:text-rose-400 font-extrabold'],
+        [t('rowPerPop', lang), `${popDebtDec} / ${popIntDec}${perMo}`, 'text-slate-800 dark:text-slate-200 font-bold'],
+        [t('rowPerPayer', lang), `${payerDebtDec} / ${moIntDec}${perMo} (${m.multiplier.toFixed(2)}×)`, 'text-rose-700 dark:text-rose-400 font-black'],
+        [t('rowDeficitMo', lang), `+${moDefDec}${perMo} (+${fmtUsdDec(m.deficitPerSec, 2)}${t('perSec', lang)})`, 'text-rose-700 dark:text-rose-400 font-extrabold'],
         [t('rowRate', lang), `${snap.avgRatePct.toFixed(3)}% (${snap.rateDate})`, 'text-slate-900 dark:text-slate-100 font-bold'],
         [t('rowZeroTax', lang), `~${snap.zeroTaxSharePct}% (~${lang === 'zh' ? '7,600 万户' : '76M units'})`, 'text-amber-700 dark:text-amber-300 font-bold']
       ]);
 
       const multLbl = (denom) => {
-        const ratio = (m.intPerPayerMo / denom).toFixed(1);
-        return lang === 'zh' ? `${ratio} 倍 (${fmtUsdInt(m.intPerPayerMo)}${perMo})` : `${ratio}× (${fmtUsdInt(m.intPerPayerMo)}${perMo})`;
+        const ratio = (m.intPerPayerMo / denom).toFixed(2);
+        return lang === 'zh' ? `${ratio} 倍 (${moIntDec}${perMo})` : `${ratio}× (${moIntDec}${perMo})`;
       };
       renderDl(root.querySelector('[data-pop-rows-bills]'), [
         [t('rowBillElectric', lang), multLbl(BILLS.electric), 'text-amber-700 dark:text-amber-300 font-black'],

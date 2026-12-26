@@ -54,14 +54,17 @@ const COPY = {
   badgeLive: { en: 'LIVE', zh: '实时' },
   badgeEst: { en: 'EST', zh: '推算' },
   debtLabel: { en: 'US DEBT', zh: '美债' },
-  payerMoLabel: { en: '/mo interest per taxpayer', zh: '/月 每纳税户利息' },
-  payerZeroTaxTag: { en: '(~40% owe $0 fed. income tax)', zh: '（约 40% 免缴联邦个税）' },
+  payerIntPrefix: { en: 'You pay', zh: '利息' },
+  payerMoSuffix: { en: '/mo', zh: '/月' },
+  payerYrSuffix: { en: '/yr per taxpayer', zh: '/年 每纳税户' },
+  payerZeroTaxTag: { en: '(~40% owe $0)', zh: '（约 40% 免个税）' },
   payerZeroTaxTitle: {
     en: 'Tax Policy Center (2025): ~40% of U.S. tax units (~76M) owe $0 federal individual income tax (retirees, low-income credits, non-taxable benefits; many still pay payroll/sales taxes)',
     zh: 'Tax Policy Center (2025)：约 40% 美国家庭（约 7,600 万户）联邦个税为 $0（含退休者、低收入抵免、免税福利者；部分仍缴工资税/消费税）'
   },
-  payerTotalLabel: { en: '/payer debt', zh: '每纳税户负债' },
+  payerTotalLabel: { en: 'debt/payer', zh: '负债/纳税户' },
   fairShareBtn: { en: 'Fair Share Audit →', zh: '公平份额真相 →' },
+  fairShareShortBtn: { en: 'Audit →', zh: '真相 →' },
   fairShareTitle: {
     en: 'Open the Fair Share & follow-the-money audit',
     zh: '查看“公平份额”与万亿资金去向完整审计'
@@ -69,37 +72,34 @@ const COPY = {
   perSec: { en: '/s', zh: '/秒' },
   details: { en: 'Breakdown', zh: '账单' },
   collapse: { en: 'Minimize ticker', zh: '收起' },
-  expand: { en: 'Live US Debt & Taxpayer Bill', zh: '展开美债实时滚屏' },
+  expand: { en: 'Your Debt Bill', zh: '你的美债账单' },
   popTitle: {
-    en: 'Monthly Debt Bill per Federal Income-Tax Payer',
-    zh: '剔除免缴户后：每户联邦纳税人每月实扛账单'
+    en: 'Your Monthly & Annual Federal Debt Bill',
+    zh: '分摊到你头上：每人/每纳税户的每月与每年账单'
   },
   popSourceLive: { en: 'Official U.S. Treasury API (live sync)', zh: '美国财政部官方 API（实时同步）' },
   popSourceBase: { en: 'Verified Treasury snapshot (API offline fallback)', zh: '财政部已核实基准快照（离线/API 备用）' },
-  secCore: { en: 'CONCENTRATED FEDERAL BURDEN', zh: '核心债务集中度（3.1× 放大效应）' },
-  secBills: { en: 'MONTHLY INTEREST IN EVERYDAY BILLS', zh: '把每月净利息换算成日常刚需账单' },
+  secCore: { en: 'PER PERSON VS. PER TAXPAYER (3.1× CONCENTRATION)', zh: '全美每人 vs. 每纳税户（3.1× 集中压在你身上）' },
+  secBills: { en: 'YOUR INTEREST BILL VS. EVERYDAY COSTS (/MO · /YR)', zh: '把你每月·每年净利息换算成日常刚需账单' },
   rowGross: { en: 'Gross Federal Debt (live est.)', zh: '联邦总债务（实时推算）' },
   rowAsOf: { en: 'Official Treasury Base Date', zh: '财政部官方基准日' },
   rowCap: { en: 'Statutory Debt Ceiling (headroom)', zh: '法定债务上限（剩余空间）' },
-  rowPerPop: { en: 'Debt / Interest per Resident (342.3M)', zh: '按全美 3.423 亿人口均摊（负债/月息）' },
-  rowPerPayer: { en: 'Debt / Interest per Tax-Paying Return (111.6M)', zh: '按 1.116 亿缴个税申报户（负债/月息）' },
-  rowDeficitMo: { en: 'New Deficit Added / mo per Taxpayer', zh: '每纳税户每月新增赤字' },
+  rowPerPop: { en: 'Per Person Nationwide (342.3M)', zh: '全美每人均摊（3.423 亿人）' },
+  rowPerPayer: { en: 'Per Tax-Paying Return (111.6M)', zh: '每纳税户实扛（1.116 亿户）' },
+  rowDeficitPop: { en: 'New Deficit / Person (/mo · /yr)', zh: '全美每人新增赤字（/月 · /年）' },
+  rowDeficitMo: { en: 'New Deficit / Taxpayer (/mo · /yr)', zh: '每纳税户新增赤字（/月 · /年）' },
   rowRate: { en: 'Avg. Interest Rate on Treasury Debt', zh: '国债加权平均利率' },
   rowZeroTax: { en: 'Households Owing $0 Fed. Income Tax', zh: '免缴联邦个税家庭占比（TPC 2025）' },
-  rowBillElectric: { en: 'vs. Avg. Electric Bill (EIA ~$159/mo)', zh: '对比全美平均电费（EIA ~$159/月）' },
-  rowBillUtil: { en: 'vs. Electric + Gas + Water (~$285/mo)', zh: '对比水电燃气三项合计（~$285/月）' },
-  rowBillAuto: { en: 'vs. Full-Coverage Auto Ins. (~$187/mo)', zh: '对比车险全险均价（~$187/月）' },
-  rowBillHealth: { en: 'vs. Family Health Worker Share (~$571/mo)', zh: '对比医保家庭个人自付（KFF ~$571/月）' },
-  rowBillGrocery: { en: 'vs. Avg. Household Groceries (~$694/mo)', zh: '对比美国家庭月均买菜（USDA ~$694/月）' },
-  billComboNote: {
-    en: 'Interest alone covers Electric + Gas + Water + Auto Insurance ($472/mo) with money left over for groceries.',
-    zh: '光是利息一项，就够交完水+电+燃气+全险车险（$472/月），还多出约半个月买菜钱。'
-  },
+  rowBillElectric: { en: 'vs. Electric ($159/mo · $1,908/yr)', zh: '对比电费（$159/月 · $1,908/年）' },
+  rowBillUtil: { en: 'vs. Elec+Gas+Water ($285/mo · $3,420/yr)', zh: '对比水电燃气（$285/月 · $3,420/年）' },
+  rowBillAuto: { en: 'vs. Auto Ins. ($187/mo · $2,244/yr)', zh: '对比全险车险（$187/月 · $2,244/年）' },
+  rowBillHealth: { en: 'vs. Family Health ($571/mo · $6,852/yr)', zh: '对比家庭医保自付（$571/月 · $6,852/年）' },
+  rowBillGrocery: { en: 'vs. Groceries ($694/mo · $8,328/yr)', zh: '对比家庭买菜（$694/月 · $8,328/年）' },
   method: {
-    en: 'Illustrative concentration math: divides gross debt & net interest by IRS SOI TY2023’s 111.6M returns with federal income tax owed (out of 160.6M filed; ~40% of tax units owe $0 federal income tax per TPC 2025 due to age, low income, credits, or non-taxable benefits, though many still pay payroll/sales taxes). Gross debt ticks at FY2026’s $1.992T/yr deficit pace (~$63k/sec).',
-    zh: '集中度折算说明：以 IRS SOI 公布的 1.116 亿“需缴联邦个税申报户”作分母（总申报 1.606 亿；TPC 2025 估算约 40% 家庭联邦个税为 $0，含退休、低收入抵免、儿童家庭及免税福利者，部分仍缴工资税/消费税）。在财政部每日更新间隙，按 FY2026 实际赤字速率（$1.992 万亿/年，约 $6.3 万/秒）实时推演。'
+    en: 'Illustrative concentration math: compares per-person averages (342.3M U.S. residents, incl. children & $0-tax units) against IRS SOI TY2023’s 111.6M returns with federal income tax owed (out of 160.6M filed; ~40% of tax units owe $0 federal income tax per TPC 2025 due to age, low income, credits, or non-taxable benefits, though many still pay payroll/sales taxes). Gross debt ticks at FY2026’s $1.992T/yr deficit pace (~$63k/sec).',
+    zh: '集中度折算说明：将全美每人均摊（3.423 亿人口，含儿童与免税户）与 IRS SOI 公布的 1.116 亿“需缴联邦个税申报户”并列对比（总申报 1.606 亿；TPC 2025 估算约 40% 家庭联邦个税为 $0，含退休、低收入抵免、儿童家庭及免税福利者，部分仍缴工资税/消费税）。在财政部每日更新间隙，按 FY2026 实际赤字速率（$1.992 万亿/年，约 $6.3 万/秒）实时推演。'
   },
-  ariaBar: { en: 'Live U.S. National Debt & Taxpayer Bill Ticker', zh: '美国国债与纳税人月均账单时代广场滚屏条' }
+  ariaBar: { en: 'Live U.S. National Debt & Taxpayer Bill Ticker', zh: '美国国债与每人/每户月年账单时代广场滚屏条' }
 };
 
 function t(key, lang) {
@@ -126,6 +126,10 @@ function fmtUsdDec(n, digits = 2) {
     minimumFractionDigits: digits,
     maximumFractionDigits: digits
   });
+}
+
+function fmtUsdInt(n) {
+  return '$' + Math.round(n).toLocaleString('en-US');
 }
 
 function fmtTrillion(n, digits = 2) {
@@ -157,6 +161,9 @@ function ensureStyles() {
       border-bottom: 1.5px solid rgba(245, 158, 11, 0.55);
       box-shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
     }
+    #su-debt-ticker [hidden] {
+      display: none !important;
+    }
     .su-led-viewport {
       position: relative;
       overflow: hidden;
@@ -175,7 +182,7 @@ function ensureStyles() {
       display: flex;
       width: max-content;
       will-change: transform;
-      animation: su-led-scroll 100s linear infinite;
+      animation: su-led-scroll 120s linear infinite;
     }
     .su-led-viewport:hover .su-led-track,
     .su-led-viewport:focus-within .su-led-track {
@@ -318,12 +325,16 @@ function computeLiveMetrics(snap) {
   const intPerPersonMo = intPerPersonYr / 12;
   const intPerPayerYr = estAnnualInterest / snap.taxpayers;
   const intPerPayerMo = intPerPayerYr / 12;
-  const deficitPerPayerMo = snap.annualDeficit / snap.taxpayers / 12;
+  const deficitPerPersonYr = snap.annualDeficit / snap.population;
+  const deficitPerPersonMo = deficitPerPersonYr / 12;
+  const deficitPerPayerYr = snap.annualDeficit / snap.taxpayers;
+  const deficitPerPayerMo = deficitPerPayerYr / 12;
   const headroom = snap.debtCeiling - liveDebt;
 
   const utilitiesCombo = BILLS.electric + BILLS.gas + BILLS.water;
   const utilAndAuto = utilitiesCombo + BILLS.autoIns;
   const leftAfterUtilAuto = intPerPayerMo - utilAndAuto;
+  const leftAfterUtilAutoYr = leftAfterUtilAuto * 12;
 
   return {
     liveDebt,
@@ -337,11 +348,15 @@ function computeLiveMetrics(snap) {
     intPerPersonMo,
     intPerPayerYr,
     intPerPayerMo,
+    deficitPerPersonYr,
+    deficitPerPersonMo,
+    deficitPerPayerYr,
     deficitPerPayerMo,
     headroom,
     utilitiesCombo,
     utilAndAuto,
-    leftAfterUtilAuto
+    leftAfterUtilAuto,
+    leftAfterUtilAutoYr
   };
 }
 
@@ -351,8 +366,13 @@ function fmtLiveSpan(key, val) {
 
 function buildMarqueeItems(m, lang) {
   const moInt = fmtUsdDec(m.intPerPayerMo, 2);
+  const yrInt = fmtUsdDec(m.intPerPayerYr, 2);
   const moDef = fmtUsdDec(m.deficitPerPayerMo, 2);
+  const yrDef = fmtUsdDec(m.deficitPerPayerYr, 2);
   const popInt = fmtUsdDec(m.intPerPersonMo, 2);
+  const popIntYr = fmtUsdDec(m.intPerPersonYr, 2);
+  const popDefMo = fmtUsdDec(m.deficitPerPersonMo, 2);
+  const popDefYr = fmtUsdDec(m.deficitPerPersonYr, 2);
   const popDebt = fmtUsdDec(m.debtPerPerson, 2);
   const payerDebt = fmtUsdDec(m.debtPerPayer, 2);
   const xElec = (m.intPerPayerMo / BILLS.electric).toFixed(2);
@@ -365,36 +385,46 @@ function buildMarqueeItems(m, lang) {
   const xDefGroc = (m.deficitPerPayerMo / BILLS.groceries).toFixed(2);
   const mult = m.multiplier.toFixed(2);
   const leftOver = fmtUsdDec(Math.max(0, m.leftAfterUtilAuto), 2);
+  const leftOverYr = fmtUsdDec(Math.max(0, m.leftAfterUtilAutoYr), 2);
   const debtLive = fmtUsdDec(m.liveDebt, 2);
+
+  const elecYr = fmtUsdInt(BILLS.electric * 12);
+  const gasYr = fmtUsdInt(BILLS.gas * 12);
+  const waterYr = fmtUsdInt(BILLS.water * 12);
+  const utilYr = fmtUsdInt(m.utilitiesCombo * 12);
+  const autoYr = fmtUsdInt(BILLS.autoIns * 12);
+  const healthYr = fmtUsdInt(BILLS.healthFam * 12);
+  const grocYr = fmtUsdInt(BILLS.groceries * 12);
+  const utilAutoYr = fmtUsdInt(m.utilAndAuto * 12);
 
   if (lang === 'zh') {
     return [
-      { tag: '总债浓缩', cls: 'text-rose-400', html: `美债 ${fmtLiveSpan('debt', debtLive)} · 人均 ${fmtLiveSpan('popDebt', popDebt)} → 每纳税户实扛 ${fmtLiveSpan('payerDebt', payerDebt)} (${mult}×)` },
-      { tag: '月息冲击', cls: 'text-amber-300', html: `光联邦利息就 ${fmtLiveSpan('moInt', moInt)}/月（按全美均摊仅 ${fmtLiveSpan('popInt', popInt)}/月）` },
-      { tag: '⚡ 电费换算', cls: 'text-yellow-300', html: `${fmtLiveSpan('moInt', moInt)}/月 ≈ 全美电费 $${BILLS.electric}/月 的 ${xElec} 倍` },
-      { tag: '💧 水电燃气', cls: 'text-cyan-300', html: `${fmtLiveSpan('moInt', moInt)}/月 ≈ 燃气($${BILLS.gas}) ${xGas}× · 水费($${BILLS.water}) ${xWater}× · 三项合计($${m.utilitiesCombo}) ${xUtil}×` },
-      { tag: '🚗 车险换算', cls: 'text-orange-300', html: `${fmtLiveSpan('moInt', moInt)}/月 ≈ 全险车险($${BILLS.autoIns}/月) 的 ${xAuto} 倍` },
-      { tag: '🛒 买菜账单', cls: 'text-emerald-300', html: `${fmtLiveSpan('moInt', moInt)}/月 ≈ 家庭整月买菜($${BILLS.groceries}/月) 的 ${xGroc} 倍——这还只是利息` },
-      { tag: '🏥 家庭医保', cls: 'text-sky-300', html: `${fmtLiveSpan('moInt', moInt)}/月 ≈ 职工家庭医保自付($${BILLS.healthFam}/月) 的 ${xHealth} 倍` },
-      { tag: '组合账单', cls: 'text-amber-200', html: `光利息就能付清水+电+燃气+全险车险($${m.utilAndAuto})，还剩 ${fmtLiveSpan('leftOver', leftOver)}/月` },
-      { tag: '税基失衡', cls: 'text-rose-300', text: `约 40% 家庭联邦个税为 $0（TPC 2025）—— 1.116 亿缴个税申报户扛起大头` },
-      { tag: '🚨 新增赤字', cls: 'text-rose-400', html: `每纳税户每月再背新债 +${fmtLiveSpan('moDef', moDef)}（≈ ${xDefGroc} 个月买菜钱）` },
-      { tag: '点击审计', cls: 'text-amber-300 underline decoration-amber-400/70', text: `谁借“公平份额”掏空劳动者、分走万亿？→` }
+      { tag: '人均欠债', cls: 'text-rose-400', html: `美债 ${fmtLiveSpan('debt', debtLive)} · 全美每人 ${fmtLiveSpan('popDebt', popDebt)}（含婴儿/免税户）→ 每纳税户实扛 ${fmtLiveSpan('payerDebt', payerDebt)}（${mult}×）` },
+      { tag: '光付利息', cls: 'text-amber-300', html: `你每月 ${fmtLiveSpan('moInt', moInt)} · 每年 ${fmtLiveSpan('yrInt', yrInt)} /纳税户（全美每人均摊也达 ${fmtLiveSpan('popInt', popInt)}/月 · ${fmtLiveSpan('popIntYr', popIntYr)}/年）` },
+      { tag: '⚡ 对比电费', cls: 'text-yellow-300', html: `每纳税户 ${fmtLiveSpan('moInt', moInt)}/月 · ${fmtLiveSpan('yrInt', yrInt)}/年 ≈ 电费（$${BILLS.electric}/月 · ${elecYr}/年）的 ${xElec} 倍` },
+      { tag: '💧 水电燃气', cls: 'text-cyan-300', html: `每纳税户 ${fmtLiveSpan('moInt', moInt)}/月 · ${fmtLiveSpan('yrInt', yrInt)}/年 ≈ 燃气($${BILLS.gas}/月·${gasYr}/年) ${xGas}× · 水费($${BILLS.water}/月·${waterYr}/年) ${xWater}× · 三项合计($${m.utilitiesCombo}/月·${utilYr}/年) ${xUtil}×` },
+      { tag: '🚗 对比车险', cls: 'text-orange-300', html: `每纳税户 ${fmtLiveSpan('moInt', moInt)}/月 · ${fmtLiveSpan('yrInt', yrInt)}/年 ≈ 全险车险（$${BILLS.autoIns}/月 · ${autoYr}/年）的 ${xAuto} 倍` },
+      { tag: '🛒 对比买菜', cls: 'text-emerald-300', html: `每纳税户 ${fmtLiveSpan('moInt', moInt)}/月 · ${fmtLiveSpan('yrInt', yrInt)}/年 ≈ 全家买菜（$${BILLS.groceries}/月 · ${grocYr}/年）的 ${xGroc} 倍 —— 光利息就超全年饭钱` },
+      { tag: '🏥 对比医保', cls: 'text-sky-300', html: `每纳税户 ${fmtLiveSpan('moInt', moInt)}/月 · ${fmtLiveSpan('yrInt', yrInt)}/年 ≈ 家庭医保自付（$${BILLS.healthFam}/月 · ${healthYr}/年）的 ${xHealth} 倍` },
+      { tag: '组合账单', cls: 'text-amber-200', html: `光利息就能付清你全年水+电+燃气+全险车险（$${m.utilAndAuto}/月 · ${utilAutoYr}/年），还多烧 ${fmtLiveSpan('leftOver', leftOver)}/月 · ${fmtLiveSpan('leftOverYr', leftOverYr)}/年` },
+      { tag: '税基失衡', cls: 'text-rose-300', text: `约 40% 家庭联邦个税为 $0（TPC 2025）—— 这份每人/每户月年账单由 1.116 亿缴个税户硬扛` },
+      { tag: '🚨 每月新债', cls: 'text-rose-400', html: `每纳税户再背新债 +${fmtLiveSpan('moDef', moDef)}/月 · +${fmtLiveSpan('yrDef', yrDef)}/年（全美每人 +${fmtLiveSpan('popDefMo', popDefMo)}/月 · +${fmtLiveSpan('popDefYr', popDefYr)}/年）≈ 每年多背 ${xDefGroc} 年全家买菜钱` },
+      { tag: '点击审计', cls: 'text-amber-300 underline decoration-amber-400/70', text: `这笔每月每年从你账上划走的钱，被谁借“公平份额”分走了？→` }
     ];
   }
 
   return [
-    { tag: 'CONCENTRATED', cls: 'text-rose-400', html: `US DEBT ${fmtLiveSpan('debt', debtLive)} · ${fmtLiveSpan('popDebt', popDebt)}/resident → ${fmtLiveSpan('payerDebt', payerDebt)}/taxpayer (${mult}×)` },
-    { tag: 'MONTHLY HIT', cls: 'text-amber-300', html: `INTEREST ALONE: ${fmtLiveSpan('moInt', moInt)}/mo per tax-paying return (vs. ${fmtLiveSpan('popInt', popInt)}/mo per resident)` },
-    { tag: '⚡ ELECTRIC', cls: 'text-yellow-300', html: `${fmtLiveSpan('moInt', moInt)}/mo ≈ ${xElec}× avg electric bill ($${BILLS.electric}/mo, EIA)` },
-    { tag: '💧 UTILITIES', cls: 'text-cyan-300', html: `${fmtLiveSpan('moInt', moInt)}/mo ≈ ${xGas}× gas ($${BILLS.gas}) · ${xWater}× water ($${BILLS.water}) · ${xUtil}× ALL 3 combined ($${m.utilitiesCombo})` },
-    { tag: '🚗 AUTO INS', cls: 'text-orange-300', html: `${fmtLiveSpan('moInt', moInt)}/mo ≈ ${xAuto}× full-coverage auto insurance ($${BILLS.autoIns}/mo)` },
-    { tag: '🛒 GROCERIES', cls: 'text-emerald-300', html: `${fmtLiveSpan('moInt', moInt)}/mo ≈ ${xGroc}× a full month of household groceries ($${BILLS.groceries}/mo) — INTEREST ONLY` },
-    { tag: '🏥 HEALTH', cls: 'text-sky-300', html: `${fmtLiveSpan('moInt', moInt)}/mo ≈ ${xHealth}× worker family health premium share ($${BILLS.healthFam}/mo, KFF)` },
-    { tag: 'BUNDLE', cls: 'text-amber-200', html: `Interest covers Electric+Gas+Water+Auto Ins ($${m.utilAndAuto}) with ${fmtLiveSpan('leftOver', leftOver)}/mo left over` },
-    { tag: 'NARROW BASE', cls: 'text-rose-300', text: `~40% of U.S. households owe $0 federal income tax (TPC 2025) — 111.6M returns carry the load` },
-    { tag: '🚨 NEW DEBT', cls: 'text-rose-400', html: `+${fmtLiveSpan('moDef', moDef)}/mo in new deficit per taxpayer (≈ ${xDefGroc}× monthly groceries)` },
-    { tag: 'AUDIT', cls: 'text-amber-300 underline decoration-amber-400/70', text: `Who actually profits from "Fair Share"? →` }
+    { tag: 'YOUR SHARE', cls: 'text-rose-400', html: `US DEBT ${fmtLiveSpan('debt', debtLive)} · ${fmtLiveSpan('popDebt', popDebt)}/person (all ages) → ${fmtLiveSpan('payerDebt', payerDebt)}/taxpayer (${mult}×)` },
+    { tag: 'INTEREST ONLY', cls: 'text-amber-300', html: `YOU PAY ${fmtLiveSpan('moInt', moInt)}/mo · ${fmtLiveSpan('yrInt', yrInt)}/yr per taxpayer (vs. ${fmtLiveSpan('popInt', popInt)}/mo · ${fmtLiveSpan('popIntYr', popIntYr)}/yr per person)` },
+    { tag: '⚡ ELECTRIC', cls: 'text-yellow-300', html: `Your ${fmtLiveSpan('moInt', moInt)}/mo · ${fmtLiveSpan('yrInt', yrInt)}/yr ≈ ${xElec}× electric bill ($${BILLS.electric}/mo · ${elecYr}/yr, EIA)` },
+    { tag: '💧 UTILITIES', cls: 'text-cyan-300', html: `Your ${fmtLiveSpan('moInt', moInt)}/mo · ${fmtLiveSpan('yrInt', yrInt)}/yr ≈ ${xGas}× gas ($${BILLS.gas}/mo·${gasYr}/yr) · ${xWater}× water ($${BILLS.water}/mo·${waterYr}/yr) · ${xUtil}× ALL 3 ($${m.utilitiesCombo}/mo·${utilYr}/yr)` },
+    { tag: '🚗 AUTO INS', cls: 'text-orange-300', html: `Your ${fmtLiveSpan('moInt', moInt)}/mo · ${fmtLiveSpan('yrInt', yrInt)}/yr ≈ ${xAuto}× full-coverage auto ins ($${BILLS.autoIns}/mo · ${autoYr}/yr)` },
+    { tag: '🛒 GROCERIES', cls: 'text-emerald-300', html: `Your ${fmtLiveSpan('moInt', moInt)}/mo · ${fmtLiveSpan('yrInt', yrInt)}/yr ≈ ${xGroc}× family groceries ($${BILLS.groceries}/mo · ${grocYr}/yr) — interest alone` },
+    { tag: '🏥 HEALTH', cls: 'text-sky-300', html: `Your ${fmtLiveSpan('moInt', moInt)}/mo · ${fmtLiveSpan('yrInt', yrInt)}/yr ≈ ${xHealth}× family health share ($${BILLS.healthFam}/mo · ${healthYr}/yr, KFF)` },
+    { tag: 'BUNDLE', cls: 'text-amber-200', html: `Interest pays your Electric+Gas+Water+Auto Ins ($${m.utilAndAuto}/mo · ${utilAutoYr}/yr) with ${fmtLiveSpan('leftOver', leftOver)}/mo · ${fmtLiveSpan('leftOverYr', leftOverYr)}/yr left over` },
+    { tag: 'NARROW BASE', cls: 'text-rose-300', text: `~40% of U.S. households owe $0 federal income tax (TPC 2025) — 111.6M tax-paying returns carry the load` },
+    { tag: '🚨 NEW DEBT', cls: 'text-rose-400', html: `Every taxpayer adds +${fmtLiveSpan('moDef', moDef)}/mo · +${fmtLiveSpan('yrDef', yrDef)}/yr (+${fmtLiveSpan('popDefMo', popDefMo)}/mo · +${fmtLiveSpan('popDefYr', popDefYr)}/yr per person) ≈ ${xDefGroc} yrs of groceries/yr` },
+    { tag: 'AUDIT', cls: 'text-amber-300 underline decoration-amber-400/70', text: `Who actually takes what "Fair Share" bills you every month & year? →` }
   ];
 }
 
@@ -438,24 +468,36 @@ export function mountDebtTicker({ targetContainer = null, variant = 'standalone'
 
   root.innerHTML = `
     <div data-debt-full>
-      <div class="max-w-7xl mx-auto px-3 sm:px-6 py-1 flex items-center justify-between gap-2 text-[11px] sm:text-xs font-mono">
-        <div class="flex items-center gap-2 sm:gap-3 min-w-0 flex-1 overflow-hidden">
-          <span class="inline-flex items-center gap-1.5 px-1.5 py-0.5 rounded bg-rose-600/25 border border-rose-500/60 text-rose-300 text-[9px] sm:text-[10px] font-black tracking-widest shrink-0">
+      <div class="max-w-7xl mx-auto px-2.5 sm:px-6 py-1 flex items-center justify-between gap-1.5 sm:gap-2 text-[10.5px] sm:text-xs font-mono">
+        <div class="flex items-center gap-1.5 sm:gap-2.5 min-w-0 flex-1 overflow-hidden">
+          <span class="inline-flex items-center gap-1 sm:gap-1.5 px-1.5 py-0.5 rounded bg-rose-600/25 border border-rose-500/60 text-rose-300 text-[9px] sm:text-[10px] font-black tracking-widest shrink-0">
             <span class="w-1.5 h-1.5 rounded-full bg-rose-500 ${reducedMotion ? '' : 'animate-pulse'}"></span>
             <span data-debt-badge>EST</span>
           </span>
 
           <span class="inline-flex items-baseline gap-1 whitespace-nowrap shrink-0">
-            <span class="text-slate-400 font-bold text-[10px]" data-lbl-debt></span>
-            <strong data-val-debt class="su-led-glow-red text-rose-400 font-black tabular-nums tracking-tight text-xs sm:text-[13px]"></strong>
+            <span class="hidden sm:inline text-slate-400 font-bold text-[10px]" data-lbl-debt></span>
+            <strong data-val-debt class="hidden sm:inline su-led-glow-red text-rose-400 font-black tabular-nums tracking-tight text-xs sm:text-[13px]"></strong>
+            <strong data-val-debt-short class="sm:hidden su-led-glow-red text-rose-400 font-black tabular-nums tracking-tight text-[11px]"></strong>
           </span>
 
-          <span class="hidden sm:inline text-slate-700 shrink-0" aria-hidden="true">|</span>
+          <span class="text-slate-700 shrink-0" aria-hidden="true">|</span>
 
-          <span class="hidden sm:inline-flex items-baseline gap-1 whitespace-nowrap shrink-0">
-            <strong data-val-payer-mo class="su-led-glow-amber text-amber-300 font-black tabular-nums text-xs sm:text-[13px]"></strong>
-            <span class="text-slate-300 text-[10px] font-semibold" data-lbl-payer-mo></span>
-            <span class="hidden md:inline text-rose-300 text-[10px] font-extrabold cursor-help" data-lbl-payer-zero></span>
+          <span class="inline-flex items-baseline gap-1 whitespace-nowrap shrink-0 min-w-0">
+            <span class="hidden md:inline text-slate-300 text-[10px] font-semibold" data-lbl-payer-prefix></span>
+            <span class="inline-flex items-baseline">
+              <strong data-val-payer-mo class="hidden sm:inline su-led-glow-amber text-amber-300 font-black tabular-nums text-xs sm:text-[13px]"></strong>
+              <strong data-val-payer-mo-short class="sm:hidden su-led-glow-amber text-amber-300 font-black tabular-nums text-[11px]"></strong>
+              <span class="text-amber-200/90 text-[9.5px] sm:text-[10px] font-bold" data-lbl-payer-mo-suf></span>
+            </span>
+            <span class="text-slate-500 text-[9.5px] sm:text-[10px]" aria-hidden="true">·</span>
+            <span class="inline-flex items-baseline">
+              <strong data-val-payer-yr class="hidden sm:inline su-led-glow-amber text-amber-300 font-black tabular-nums text-xs sm:text-[13px]"></strong>
+              <strong data-val-payer-yr-short class="sm:hidden su-led-glow-amber text-amber-300 font-black tabular-nums text-[11px]"></strong>
+              <span class="text-amber-200/90 text-[9.5px] sm:text-[10px] font-bold sm:hidden" data-lbl-payer-yr-mob></span>
+              <span class="hidden sm:inline text-slate-300 text-[10px] font-semibold" data-lbl-payer-yr-suf></span>
+            </span>
+            <span class="hidden lg:inline text-rose-300 text-[10px] font-extrabold cursor-help" data-lbl-payer-zero></span>
           </span>
 
           <span class="hidden xl:inline text-slate-700 shrink-0" aria-hidden="true">|</span>
@@ -464,13 +506,13 @@ export function mountDebtTicker({ targetContainer = null, variant = 'standalone'
             <strong data-val-per-payer class="text-orange-300 font-extrabold tabular-nums"></strong>
             <span class="text-slate-400 text-[10px]" data-lbl-payer-total></span>
           </span>
-
-          <span class="hidden 2xl:inline text-rose-300/90 text-[10px] tabular-nums whitespace-nowrap shrink-0" data-val-int-sec></span>
         </div>
 
         <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
           <a href="${esc(FAIR_SHARE_URL)}" data-link-fair-share
-             class="px-2 py-0.5 rounded bg-amber-500/20 hover:bg-amber-500/35 text-amber-200 border border-amber-400/50 text-[10px] font-black tracking-tight transition no-underline whitespace-nowrap">
+             class="px-1.5 sm:px-2 py-0.5 rounded bg-amber-500/20 hover:bg-amber-500/35 text-amber-200 border border-amber-400/50 text-[10px] font-black tracking-tight transition no-underline whitespace-nowrap">
+            <span class="hidden sm:inline" data-lbl-fair-share-full></span>
+            <span class="sm:hidden" data-lbl-fair-share-short></span>
           </a>
           <button type="button" data-debt-info aria-expanded="false"
                   class="px-1.5 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-[10px] font-bold transition cursor-pointer">
@@ -504,7 +546,7 @@ export function mountDebtTicker({ targetContainer = null, variant = 'standalone'
     </div>
 
     <div data-debt-popover hidden
-         class="absolute right-2 sm:right-6 top-[calc(100%+6px)] z-[60] w-[min(95vw,460px)] rounded-2xl bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 border border-slate-300 dark:border-slate-700 shadow-2xl p-4 space-y-3 text-xs select-text max-h-[82vh] overflow-y-auto">
+         class="absolute left-2 right-2 sm:left-auto sm:right-6 top-[calc(100%+6px)] z-[60] sm:w-[min(94vw,510px)] rounded-2xl bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 border border-slate-300 dark:border-slate-700 shadow-2xl p-4 space-y-3 text-xs select-text max-h-[82vh] overflow-y-auto">
       <div class="flex items-start justify-between gap-2 border-b border-slate-200 dark:border-slate-800 pb-2.5">
         <div class="space-y-0.5">
           <div class="font-black text-sm text-slate-950 dark:text-white leading-snug" data-pop-title></div>
@@ -551,12 +593,16 @@ export function mountDebtTicker({ targetContainer = null, variant = 'standalone'
     root.setAttribute('aria-label', t('ariaBar', lang));
     root.querySelector('[data-debt-badge]').textContent = snap.source === 'live' ? t('badgeLive', lang) : t('badgeEst', lang);
     root.querySelector('[data-lbl-debt]').textContent = t('debtLabel', lang);
-    root.querySelector('[data-lbl-payer-mo]').textContent = t('payerMoLabel', lang);
+    root.querySelector('[data-lbl-payer-prefix]').textContent = t('payerIntPrefix', lang);
+    root.querySelector('[data-lbl-payer-mo-suf]').textContent = t('payerMoSuffix', lang);
+    root.querySelector('[data-lbl-payer-yr-mob]').textContent = lang === 'zh' ? '/年' : '/yr';
+    root.querySelector('[data-lbl-payer-yr-suf]').textContent = t('payerYrSuffix', lang);
     const zeroTagEl = root.querySelector('[data-lbl-payer-zero]');
     zeroTagEl.textContent = t('payerZeroTaxTag', lang);
     zeroTagEl.title = t('payerZeroTaxTitle', lang);
     root.querySelector('[data-lbl-payer-total]').textContent = t('payerTotalLabel', lang);
-    root.querySelector('[data-link-fair-share]').textContent = t('fairShareBtn', lang);
+    root.querySelector('[data-lbl-fair-share-full]').textContent = t('fairShareBtn', lang);
+    root.querySelector('[data-lbl-fair-share-short]').textContent = t('fairShareShortBtn', lang);
     root.querySelector('[data-link-fair-share]').title = t('fairShareTitle', lang);
     root.querySelector('[data-led-link]').title = t('fairShareTitle', lang);
     root.querySelector('[data-mini-fair-share]').textContent = t('fairShareBtn', lang);
@@ -572,7 +618,6 @@ export function mountDebtTicker({ targetContainer = null, variant = 'standalone'
         : `${t('popSourceBase', lang)} · ${snap.recordDate}`;
     root.querySelector('[data-sec-core]').textContent = t('secCore', lang);
     root.querySelector('[data-sec-bills]').textContent = t('secBills', lang);
-    root.querySelector('[data-bill-combo]').textContent = t('billComboNote', lang);
     root.querySelector('[data-pop-method]').textContent = t('method', lang);
   }
 
@@ -580,7 +625,7 @@ export function mountDebtTicker({ targetContainer = null, variant = 'standalone'
     el.innerHTML = rows
       .map(
         ([k, v, cls]) =>
-          `<div class="flex items-baseline justify-between gap-2"><dt class="text-slate-600 dark:text-slate-400">${esc(k)}</dt><dd class="tabular-nums text-right shrink-0 ${cls}">${esc(v)}</dd></div>`
+          `<div class="flex flex-wrap sm:flex-nowrap items-baseline justify-between gap-x-2 gap-y-0.5"><dt class="text-slate-600 dark:text-slate-400">${esc(k)}</dt><dd class="tabular-nums text-right shrink-0 ml-auto ${cls}">${esc(v)}</dd></div>`
       )
       .join('');
   }
@@ -588,22 +633,34 @@ export function mountDebtTicker({ targetContainer = null, variant = 'standalone'
   function renderValues(forceMarquee = false) {
     const m = computeLiveMetrics(snap);
     const perMo = lang === 'zh' ? '/月' : '/mo';
+    const perYr = lang === 'zh' ? '/年' : '/yr';
 
     const debtDec = fmtUsdDec(m.liveDebt, 2);
+    const debtShort = fmtTrillion(m.liveDebt, 2);
     const popDebtDec = fmtUsdDec(m.debtPerPerson, 2);
     const payerDebtDec = fmtUsdDec(m.debtPerPayer, 2);
     const moIntDec = fmtUsdDec(m.intPerPayerMo, 2);
+    const yrIntDec = fmtUsdDec(m.intPerPayerYr, 2);
+    const moIntShort = fmtUsdInt(m.intPerPayerMo);
+    const yrIntShort = fmtUsdInt(m.intPerPayerYr);
     const popIntDec = fmtUsdDec(m.intPerPersonMo, 2);
+    const popIntYrDec = fmtUsdDec(m.intPerPersonYr, 2);
     const moDefDec = fmtUsdDec(m.deficitPerPayerMo, 2);
+    const yrDefDec = fmtUsdDec(m.deficitPerPayerYr, 2);
+    const popDefMoDec = fmtUsdDec(m.deficitPerPersonMo, 2);
+    const popDefYrDec = fmtUsdDec(m.deficitPerPersonYr, 2);
     const leftOverDec = fmtUsdDec(Math.max(0, m.leftAfterUtilAuto), 2);
-    const intSecDec = fmtUsdDec(m.interestPerSec, 2);
+    const leftOverYrDec = fmtUsdDec(Math.max(0, m.leftAfterUtilAutoYr), 2);
 
     root.querySelector('[data-val-debt]').textContent = debtDec;
+    root.querySelector('[data-val-debt-short]').textContent = debtShort;
     root.querySelector('[data-val-mini-debt]').textContent = fmtTrillion(m.liveDebt, 4);
-    root.querySelector('[data-val-mini-mo]').textContent = `${moIntDec}${perMo}`;
+    root.querySelector('[data-val-mini-mo]').textContent = `${moIntShort}${perMo} · ${yrIntShort}${perYr}`;
     root.querySelector('[data-val-payer-mo]').textContent = moIntDec;
+    root.querySelector('[data-val-payer-mo-short]').textContent = moIntShort;
+    root.querySelector('[data-val-payer-yr]').textContent = yrIntDec;
+    root.querySelector('[data-val-payer-yr-short]').textContent = yrIntShort;
     root.querySelector('[data-val-per-payer]').textContent = payerDebtDec;
-    root.querySelector('[data-val-int-sec]').textContent = `(~${intSecDec}${t('perSec', lang)})`;
 
     // Rebuild marquee structure only when language or integer multipliers shift; tick dollar spans in place every 250ms
     const marqueeKey = `${lang}|${Math.round(m.intPerPayerMo)}|${Math.round(m.deficitPerPayerMo)}`;
@@ -616,9 +673,15 @@ export function mountDebtTicker({ targetContainer = null, variant = 'standalone'
         popDebt: popDebtDec,
         payerDebt: payerDebtDec,
         moInt: moIntDec,
+        yrInt: yrIntDec,
         popInt: popIntDec,
+        popIntYr: popIntYrDec,
         moDef: moDefDec,
-        leftOver: leftOverDec
+        yrDef: yrDefDec,
+        popDefMo: popDefMoDec,
+        popDefYr: popDefYrDec,
+        leftOver: leftOverDec,
+        leftOverYr: leftOverYrDec
       };
       ledTrackEl.querySelectorAll('[data-led-val]').forEach((el) => {
         const next = liveMap[el.dataset.ledVal];
@@ -636,16 +699,17 @@ export function mountDebtTicker({ targetContainer = null, variant = 'standalone'
         [t('rowGross', lang), debtDec, 'text-rose-700 dark:text-rose-400 font-black'],
         [t('rowAsOf', lang), snap.recordDate, 'text-slate-900 dark:text-slate-100 font-bold'],
         [t('rowCap', lang), headroomTxt, 'text-amber-700 dark:text-amber-300 font-bold'],
-        [t('rowPerPop', lang), `${popDebtDec} / ${popIntDec}${perMo}`, 'text-slate-800 dark:text-slate-200 font-bold'],
-        [t('rowPerPayer', lang), `${payerDebtDec} / ${moIntDec}${perMo} (${m.multiplier.toFixed(2)}×)`, 'text-rose-700 dark:text-rose-400 font-black'],
-        [t('rowDeficitMo', lang), `+${moDefDec}${perMo} (+${fmtUsdDec(m.deficitPerSec, 2)}${t('perSec', lang)})`, 'text-rose-700 dark:text-rose-400 font-extrabold'],
+        [t('rowPerPop', lang), `${popDebtDec} · ${popIntDec}${perMo} (${popIntYrDec}${perYr})`, 'text-slate-800 dark:text-slate-200 font-bold'],
+        [t('rowPerPayer', lang), `${payerDebtDec} · ${moIntDec}${perMo} (${yrIntDec}${perYr})`, 'text-rose-700 dark:text-rose-400 font-black'],
+        [t('rowDeficitPop', lang), `+${popDefMoDec}${perMo} · +${popDefYrDec}${perYr}`, 'text-slate-800 dark:text-slate-200 font-bold'],
+        [t('rowDeficitMo', lang), `+${moDefDec}${perMo} · +${yrDefDec}${perYr}`, 'text-rose-700 dark:text-rose-400 font-extrabold'],
         [t('rowRate', lang), `${snap.avgRatePct.toFixed(3)}% (${snap.rateDate})`, 'text-slate-900 dark:text-slate-100 font-bold'],
         [t('rowZeroTax', lang), `~${snap.zeroTaxSharePct}% (~${lang === 'zh' ? '7,600 万户' : '76M units'})`, 'text-amber-700 dark:text-amber-300 font-bold']
       ]);
 
       const multLbl = (denom) => {
         const ratio = (m.intPerPayerMo / denom).toFixed(2);
-        return lang === 'zh' ? `${ratio} 倍 (${moIntDec}${perMo})` : `${ratio}× (${moIntDec}${perMo})`;
+        return lang === 'zh' ? `${ratio} 倍 (${moIntShort}${perMo} · ${yrIntShort}${perYr})` : `${ratio}× (${moIntShort}${perMo} · ${yrIntShort}${perYr})`;
       };
       renderDl(root.querySelector('[data-pop-rows-bills]'), [
         [t('rowBillElectric', lang), multLbl(BILLS.electric), 'text-amber-700 dark:text-amber-300 font-black'],
@@ -654,6 +718,13 @@ export function mountDebtTicker({ targetContainer = null, variant = 'standalone'
         [t('rowBillHealth', lang), multLbl(BILLS.healthFam), 'text-sky-700 dark:text-sky-300 font-extrabold'],
         [t('rowBillGrocery', lang), multLbl(BILLS.groceries), 'text-emerald-700 dark:text-emerald-300 font-black']
       ]);
+
+      const utilAutoYr = fmtUsdInt(m.utilAndAuto * 12);
+      const comboNote =
+        lang === 'zh'
+          ? `光是每纳税户利息（${moIntShort}/月 · ${yrIntShort}/年），就够你付清全年水+电+燃气+全险车险（$${m.utilAndAuto}/月 · ${utilAutoYr}/年），还多烧约 ${fmtUsdInt(Math.max(0, m.leftAfterUtilAuto))}/月（约 ${fmtUsdInt(Math.max(0, m.leftAfterUtilAutoYr))}/年）。`
+          : `Interest alone (${moIntShort}/mo · ${yrIntShort}/yr per taxpayer) pays your Electric + Gas + Water + Auto Insurance ($${m.utilAndAuto}/mo · ${utilAutoYr}/yr) with ~${fmtUsdInt(Math.max(0, m.leftAfterUtilAuto))}/mo (~${fmtUsdInt(Math.max(0, m.leftAfterUtilAutoYr))}/yr) left over.`;
+      root.querySelector('[data-bill-combo]').textContent = comboNote;
     }
   }
 

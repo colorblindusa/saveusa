@@ -2,6 +2,7 @@
 // Resolves data/search-index.json and page links relative to this module so it works from any depth.
 import './ai-analyze.js';
 import './tts-reader.js';
+import { mountDebtTicker } from './debt-ticker.js';
 
 const REPO_ROOT_URL = new URL('../../', import.meta.url);
 const SEARCH_INDEX_URL = new URL('data/search-index.json', REPO_ROOT_URL);
@@ -345,6 +346,11 @@ export function mountSiteSearch(rootEl, options = {}) {
       </div>
     </div>
   `;
+
+  mountDebtTicker({
+    targetContainer: variant === 'standalone' ? rootEl : document.getElementById('header-root'),
+    variant
+  });
 
   const inputEl = rootEl.querySelector('.su-search-input');
   const clearBtn = rootEl.querySelector('[data-search-clear]');

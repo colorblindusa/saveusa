@@ -1,32 +1,47 @@
 // Shared Social Media Share button & dropdown across ALL Save USA pages
 // (hub, 12 JSON reports, 7 standalone HTML audits, and all future pages via site-search.js).
-// Supports X/Twitter, Facebook, Reddit, LinkedIn, WhatsApp, Telegram, Weibo, Email,
-// native Web Share API (mobile/Safari), and one-click Copy Link (incl. WeChat tip).
+// Supports WeChat (QR code + auto-copy link), X/Twitter, Facebook, Reddit, LinkedIn,
+// WhatsApp, Telegram, Weibo, Email, native Web Share API, and one-click Copy Link.
 
 const SITE_URL = 'https://saveusa.date/';
 const REPO_ROOT_URL = new URL('../../', import.meta.url);
 const LANG_KEY = 'saveusa_lang';
 const TOAST_MS = 2800;
+const QR_API_BASE = 'https://api.qrserver.com/v1/create-qr-code/?size=220x220&margin=8&data=';
 
 const COPY = {
   btn: { en: 'Share', zh: '分享' },
   btnAria: { en: 'Share this page on social media', zh: '分享本页到社交媒体' },
   menuTitle: { en: 'Share this page', zh: '分享本页' },
   nativeShare: { en: 'More apps (System Share)…', zh: '更多应用（系统分享）…' },
+  wechatBtn: { en: 'WeChat / Moments (QR)', zh: '微信 / 朋友圈（扫码 + 复制）' },
+  wechatTitle: { en: 'Share to WeChat', zh: '分享到微信 / 朋友圈' },
+  wechatCopiedBadge: {
+    en: '✓ Link copied to clipboard',
+    zh: '✓ 链接已自动复制'
+  },
+  wechatSteps: {
+    en: 'Desktop: scan the QR code with WeChat to open and forward. Mobile: paste the copied link directly into a chat or Moments.',
+    zh: '电脑端：打开微信“扫一扫”二维码后转发给好友或朋友圈。手机端：直接粘贴已复制链接即可发送。'
+  },
+  wechatQrFallback: {
+    en: 'QR preview unavailable right now — use the copied link below:',
+    zh: '二维码暂时无法加载，请直接使用下方已复制链接：'
+  },
   copyLink: { en: 'Copy link', zh: '复制链接' },
-  copied: { en: 'Link copied!', zh: '链接已复制！' },
   copiedWechat: {
     en: 'Link copied — paste anywhere to share!',
     zh: '链接已复制 — 可直接粘贴至微信/朋友圈/聊天！'
   },
   copyFail: { en: 'Copy failed — please copy the address bar URL.', zh: '复制失败，请手动复制地址栏链接。' },
   wechatHint: {
-    en: 'WeChat / SMS: click “Copy link” and paste directly.',
-    zh: '微信 / 朋友圈 / 短信：点击“复制链接”后直接粘贴。'
+    en: 'SMS / other apps: click “Copy link” and paste directly.',
+    zh: '短信 / 其他应用：点击“复制链接”后直接粘贴。'
   },
   emailSubjectPrefix: { en: '[Save USA] ', zh: '[Save USA] ' },
   emailBodyTail: { en: 'Read the full bilingual report & sources:', zh: '查看完整双语报告与官方数据来源：' },
-  shareTextTail: { en: '— Save USA', zh: '— Save USA' }
+  shareTextTail: { en: '— Save USA', zh: '— Save USA' },
+  close: { en: 'Close', zh: '关闭' }
 };
 
 function t(key, lang) {
@@ -245,6 +260,13 @@ export function mountSocialShare(containerEl, options = {}) {
           <span data-share-native-lbl></span>
         </button>
       </div>
+      <button type="button" role="menuitem" data-share-wechat
+              class="w-full flex items-center justify-center gap-2 px-2.5 py-2 rounded-xl bg-[#07C160] hover:bg-[#06ad56] text-white text-xs font-extrabold transition cursor-pointer shadow-sm">
+        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M8.691 2.188C3.891 2.188 0 5.476 0 9.53c0 2.212 1.17 4.203 3.002 5.55a.59.59 0 0 1 .213.665l-.39 1.48c-.019.07-.048.141-.048.213 0 .163.13.295.29.295a.326.326 0 0 0 .167-.054l1.903-1.114a.864.864 0 0 1 .717-.098 10.16 10.16 0 0 0 2.837.403c.276 0 .543-.027.811-.05-.857-2.578.157-4.972 1.932-6.446 1.703-1.415 3.882-1.98 5.853-1.838-.576-3.583-4.196-6.348-8.596-6.348zM5.785 5.991c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178A1.17 1.17 0 0 1 4.623 7.17c0-.651.52-1.18 1.162-1.18zm5.813 0c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178 1.17 1.17 0 0 1-1.162-1.178c0-.651.52-1.18 1.162-1.18zm5.34 2.867c-1.797-.052-3.746.512-5.28 1.786-1.72 1.428-2.687 3.72-1.78 6.22.942 2.453 3.666 4.229 6.884 4.229.826 0 1.622-.12 2.361-.336a.722.722 0 0 1 .598.082l1.584.926a.272.272 0 0 0 .14.047c.134 0 .24-.111.24-.247 0-.06-.023-.12-.038-.177l-.327-1.233a.582.582 0 0 1-.023-.156.49.49 0 0 1 .201-.398C23.024 18.48 24 16.82 24 14.98c0-3.21-2.931-5.837-6.656-6.088V8.89c-.135-.01-.27-.027-.407-.03zm-2.53 3.274c.535 0 .969.44.969.982a.976.976 0 0 1-.969.983.976.976 0 0 1-.969-.983c0-.542.434-.982.97-.982zm4.844 0c.535 0 .969.44.969.982a.976.976 0 0 1-.969.983.976.976 0 0 1-.969-.983c0-.542.434-.982.969-.982z"/>
+        </svg>
+        <span data-share-wechat-lbl></span>
+      </button>
       <div class="grid grid-cols-2 gap-1" data-share-grid></div>
       <div class="pt-1 border-t border-slate-100 dark:border-slate-800 space-y-1">
         <button type="button" role="menuitem" data-share-copy
@@ -262,12 +284,53 @@ export function mountSocialShare(containerEl, options = {}) {
 
   containerEl.appendChild(wrap);
 
+  let wxModal = document.getElementById('su-wechat-modal');
+  if (!wxModal) {
+    wxModal = document.createElement('div');
+    wxModal.id = 'su-wechat-modal';
+    wxModal.className = 'su-tts-ignore hidden fixed inset-0 z-[80] flex items-center justify-center bg-slate-950/70 backdrop-blur-sm p-4';
+    wxModal.innerHTML = `
+      <div class="w-[min(92vw,340px)] rounded-2xl bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 border border-slate-200 dark:border-slate-700 shadow-2xl p-5 space-y-3 text-center">
+        <div class="flex items-center justify-between gap-2">
+          <div class="inline-flex items-center gap-2 font-black text-sm text-[#07C160]">
+            <span class="w-2.5 h-2.5 rounded-full bg-[#07C160]"></span>
+            <span data-wx-title></span>
+          </div>
+          <button type="button" data-wx-close class="w-7 h-7 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 font-bold text-slate-700 dark:text-slate-300 flex items-center justify-center cursor-pointer">×</button>
+        </div>
+
+        <div data-wx-status class="hidden inline-block px-2.5 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800 font-mono text-[11px] font-bold"></div>
+
+        <div class="mx-auto w-[216px] h-[216px] rounded-xl bg-white border border-slate-200 p-2 flex items-center justify-center shadow-inner">
+          <img data-wx-qr width="200" height="200" alt="WeChat QR Code" class="w-[200px] h-[200px] rounded-lg" />
+          <div data-wx-fallback hidden class="text-xs text-slate-600 px-2 leading-relaxed"></div>
+        </div>
+
+        <div class="font-mono text-[10px] text-slate-600 dark:text-slate-400 bg-slate-50 dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 rounded-lg px-2.5 py-1.5 break-all select-all" data-wx-url></div>
+
+        <p class="text-xs leading-relaxed text-slate-700 dark:text-slate-300" data-wx-steps></p>
+
+        <div class="flex gap-2 pt-1">
+          <button type="button" data-wx-copy class="flex-1 py-2 rounded-xl bg-[#07C160] hover:bg-[#06ad56] text-white font-mono text-xs font-extrabold transition cursor-pointer"></button>
+          <button type="button" data-wx-done class="px-4 py-2 rounded-xl bg-slate-200 hover:bg-slate-300 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-900 dark:text-slate-100 font-mono text-xs font-extrabold transition cursor-pointer"></button>
+        </div>
+      </div>
+    `;
+    document.body.appendChild(wxModal);
+  }
+
   const triggerBtn = wrap.querySelector('[data-share-trigger]');
   const menuEl = wrap.querySelector('[data-share-menu]');
   const gridEl = wrap.querySelector('[data-share-grid]');
   const nativeWrap = wrap.querySelector('[data-share-native-wrap]');
   const nativeBtn = wrap.querySelector('[data-share-native]');
+  const wechatBtn = wrap.querySelector('[data-share-wechat]');
   const copyBtn = wrap.querySelector('[data-share-copy]');
+
+  const wxQrEl = wxModal.querySelector('[data-wx-qr]');
+  const wxFallbackEl = wxModal.querySelector('[data-wx-fallback]');
+  const wxStatusEl = wxModal.querySelector('[data-wx-status]');
+  const wxUrlEl = wxModal.querySelector('[data-wx-url]');
 
   function syncLabels() {
     triggerBtn.setAttribute('aria-label', t('btnAria', lang));
@@ -275,8 +338,15 @@ export function mountSocialShare(containerEl, options = {}) {
     wrap.querySelector('[data-share-lbl]').textContent = t('btn', lang);
     wrap.querySelector('[data-share-heading]').textContent = t('menuTitle', lang);
     wrap.querySelector('[data-share-native-lbl]').textContent = t('nativeShare', lang);
+    wrap.querySelector('[data-share-wechat-lbl]').textContent = t('wechatBtn', lang);
     wrap.querySelector('[data-share-copy-lbl]').textContent = t('copyLink', lang);
     wrap.querySelector('[data-share-hint]').textContent = t('wechatHint', lang);
+    wxModal.querySelector('[data-wx-title]').textContent = t('wechatTitle', lang);
+    wxModal.querySelector('[data-wx-steps]').textContent = t('wechatSteps', lang);
+    wxModal.querySelector('[data-wx-fallback]').textContent = t('wechatQrFallback', lang);
+    wxModal.querySelector('[data-wx-copy]').textContent = t('copyLink', lang);
+    wxModal.querySelector('[data-wx-done]').textContent = t('close', lang);
+    wxStatusEl.textContent = t('wechatCopiedBadge', lang);
   }
 
   function renderLinks() {
@@ -307,12 +377,52 @@ export function mountSocialShare(containerEl, options = {}) {
     triggerBtn.setAttribute('aria-expanded', String(open));
   }
 
+  function closeWechatModal() {
+    wxModal.classList.add('hidden');
+  }
+
+  async function openWechatModal() {
+    const payload = getSharePayload(lang);
+    setOpen(false);
+    syncLabels();
+    wxUrlEl.textContent = payload.url;
+    wxQrEl.hidden = false;
+    wxFallbackEl.hidden = true;
+    wxQrEl.onerror = () => {
+      wxQrEl.hidden = true;
+      wxFallbackEl.hidden = false;
+    };
+    wxQrEl.src = `${QR_API_BASE}${encodeURIComponent(payload.url)}`;
+    wxModal.classList.remove('hidden');
+
+    const ok = await copyText(payload.url);
+    if (ok) {
+      wxStatusEl.classList.remove('hidden');
+    } else {
+      wxStatusEl.classList.add('hidden');
+    }
+  }
+
   triggerBtn.addEventListener('click', (e) => {
     e.stopPropagation();
     setOpen(!isOpen);
   });
 
   wrap.querySelector('[data-share-close]').addEventListener('click', () => setOpen(false));
+
+  wechatBtn.addEventListener('click', () => openWechatModal());
+
+  wxModal.querySelector('[data-wx-close]').addEventListener('click', closeWechatModal);
+  wxModal.querySelector('[data-wx-done]').addEventListener('click', closeWechatModal);
+  wxModal.addEventListener('click', (e) => {
+    if (e.target === wxModal) closeWechatModal();
+  });
+  wxModal.querySelector('[data-wx-copy]').addEventListener('click', async () => {
+    const payload = getSharePayload(lang);
+    const ok = await copyText(payload.url);
+    if (ok) wxStatusEl.classList.remove('hidden');
+    showToast(ok ? t('copiedWechat', lang) : t('copyFail', lang));
+  });
 
   gridEl.addEventListener('click', (e) => {
     if (e.target.closest('a[data-share-platform]')) {
@@ -346,7 +456,10 @@ export function mountSocialShare(containerEl, options = {}) {
   });
 
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && isOpen) setOpen(false);
+    if (e.key === 'Escape') {
+      if (!wxModal.classList.contains('hidden')) closeWechatModal();
+      else if (isOpen) setOpen(false);
+    }
   });
 
   const langObserver = new MutationObserver(() => {

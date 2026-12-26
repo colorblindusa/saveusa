@@ -1,9 +1,9 @@
 {
   "id": "fair-share-unconstitutional",
   "meta": {
-    "version": "2026.2",
-    "updatedAt": "2026-12-17",
-    "llmSources": "U.S. Constitution (5th, 10th, 14th Amendments), IRS SOI Tax Shares, CMS Medicaid Managed Care, USDA SNAP Expenditures, HUD Section 8 Budget, California State Auditor $24B Audit, NYC IBO & Comptroller, OpenSecrets Lobbying & PAC Data, KFF Medicaid FMAP, Con Edison EAP, SCOTUS SFFA v. Harvard"
+    "version": "2026.3",
+    "updatedAt": "2026-12-26",
+    "llmSources": "U.S. Constitution (5th, 10th, 14th Amendments), U.S. Treasury Debt to the Penny ($40.71T Nov 17, 2026 / ~$40.9T Dec 2026 est.; FY2026 ~$1.05T net interest & $1.992T deficit), U.S. Census Vintage 2026 (342.3M), IRS SOI Tax Shares & TY2023 Returns (111.6M tax-paying / 160.6M filed), Tax Policy Center (2025 ~40% $0 federal income tax units), EIA/USDA/KFF/Insurify 2025-2026 Monthly Bill Benchmarks, CMS Medicaid Managed Care, USDA SNAP Expenditures, HUD Section 8 Budget, California State Auditor $24B Audit, NYC IBO & Comptroller, OpenSecrets Lobbying & PAC Data, KFF Medicaid FMAP, Con Edison EAP, SCOTUS SFFA v. Harvard"
   },
   "theme": {
     "accent": "red",
@@ -18,8 +18,8 @@
     "zh": "扒皮整套系统的设计与受益人：“公平份额”只是入口，钱最终流进了谁的口袋？"
   },
   "footerNote": {
-    "en": "Primary Audit Sources: U.S. Constitution (5th/10th/14th) · IRS SOI · CMS Medicaid Managed Care · USDA SNAP · HUD Section 8 · CA Auditor ($24B) · NYC Comptroller · OpenSecrets",
-    "zh": "官方审计数据源：美国宪法(第5/10/14修正案) · IRS SOI · CMS 白卡管理医疗 · USDA 粮票 · HUD 住房券 · 加州 $240亿审计 · NYC 主计长 · OpenSecrets"
+    "en": "Primary Audit Sources: U.S. Constitution (5th/10th/14th) · U.S. Treasury Debt & FY2026 MTS · IRS SOI · Tax Policy Center (2025) · EIA/USDA/KFF · CMS Medicaid · USDA SNAP · HUD Section 8 · CA Auditor ($24B) · NYC Comptroller · OpenSecrets",
+    "zh": "官方审计数据源：美国宪法(第5/10/14修正案) · 美国财政部国债与FY2026月报 · IRS SOI · TPC (2025) · EIA/USDA/KFF · CMS 白卡 · USDA 粮票 · HUD 住房券 · 加州 $240亿审计 · NYC 主计长 · OpenSecrets"
   },
   "views": {
     "default": "spend_machine",
@@ -138,8 +138,8 @@
               "zh": "• 前10%交了70%+个税还被骂没交够"
             },
             "b3": {
-              "en": "• $120k couples invert -$34.6k/yr",
-              "zh": "• 双职工完整家庭交重税+托儿反倒挂"
+              "en": "• $120k couples invert -$35,382/yr",
+              "zh": "• 双职工完整家庭反倒挂 -$35,382/年"
             },
             "b4": {
               "en": "▶ Breaches 5th & 14th Amendments",
@@ -1001,8 +1001,8 @@
                 "zh": "政客高喊“Fair Share”加税并从联邦抽取 $740 亿/年配套后，以“游民危机、移民庇护、社区暴力干预、平权培训”为名绕开正常招标程序，将数十亿美元直接拨给政治盟友运营的非营利组织（NGO）与外包商（仅 NYC 游民局 DHS 年预算即达 $42 亿，单户家庭庇护年耗 $7万–$9万）。"
               },
               "stat": {
-                "en": "NYC DHS & Shelter Contracts: $4.2B+/yr · Crony NGO executives draw $250k–$600k+ salaries",
-                "zh": "NYC 游民与外包服务年耗 $42亿+ · NGO 高管年薪普遍 $25万–$60万+"
+                "en": "NYC DHS & Shelter Contracts: $4.2B+/yr · Crony NGO executives draw $250k–$650k+ salaries",
+                "zh": "NYC 游民与外包服务年耗 $42亿+ · NGO 高管年薪普遍 $25万–$65万+"
               }
             },
             {
@@ -1081,21 +1081,26 @@
             "zh": "政客洗脑话术：“企业和中高收入家庭享受了社会资源，却没有支付他们的 Fair Share（公平份额），必须对他们加征特别附加税来全民发钱。”"
           },
           "truth": {
-            "en": "Plain Common Sense & Law: Basic human decency says you keep what you earn and help the truly helpless—not subsidize able-bodied dependents. IRS data proves the top 10% already pay >70% of all federal income taxes (NYC top 1% pay ~50% of city income tax), while ~45% pay $0 or get refundable cash checks. \"Fair Share\" is plain-English robbery of builders—violating Magna Carta Common Law property protections and the 5th & 14th Amendments.",
-            "zh": "讲人话与常识：全人类几千年最基本的常识是“自己流汗挣的钱归自己，救急不救穷”。IRS 官方白纸黑字显示：全美前 10% 纳税人已经缴纳了超过 70% 的联邦个税（纽约市前 1% 更是交了近 50% 的市个税），而近 45% 的美国家庭联邦个税一分钱没交甚至倒拿纯现金退税！政客嘴里的“Fair Share”，翻译成大白话就是“懒汉与官僚嫌勤劳者被抢得还不够多”，最终一刀割到年薪 $12 万双职工完整家庭头上——违背天理常识、英国大宪章确立的海洋法系产权底线，以及宪法第 5、14 修正案！"
+            "en": "Plain Common Sense & Law: Basic human decency says you keep what you earn and help the truly helpless—not subsidize able-bodied dependents. IRS data proves the top 10% already pay >70% of all federal income taxes (NYC top 1% pay ~50% of city income tax), while Tax Policy Center (2025) estimates ~40% of U.S. tax units (~76M households) owe $0 federal individual income tax (retirees, low earners, refundable credits & non-taxable benefits; many still pay payroll/sales taxes). Leaving ~111.6M income-tax-paying returns to carry the federal income-tax load turns \"Fair Share\" into plain-English overreach—violating Magna Carta Common Law property protections and the 5th & 14th Amendments.",
+            "zh": "讲人话与常识：全人类几千年最基本的常识是“自己流汗挣的钱归自己，救急不救穷”。IRS 官方数据显示：全美前 10% 纳税人已缴纳超过 70% 的联邦个税（纽约市前 1% 更是交了近 50% 的市个税）；而 Tax Policy Center（2025）估算约 40% 的美国家庭（约 7,600 万户，含退休者、低收入抵免、儿童家庭及免税福利者；部分仍缴工资税/消费税）联邦个税为 $0，仅剩约 1.116 亿需缴个税申报户扛起大头！政客嘴里的“Fair Share”，最终一刀割到年薪 $12 万双职工完整家庭头上——违背天理常识、英国大宪章确立的海洋法系产权底线，以及宪法第 5、14 修正案！"
           },
           "nums": {
             "en": [
-              "Top 10% earners pay >70% of all federal income taxes; NYC top 1% pay ~50% of city income tax (IRS & NYC Comptroller).",
+              "Top 10% earners pay >70% of all federal income taxes; NYC top 1% pay ~50% of city income tax; ~40% of U.S. tax units (~76M) owe $0 federal income tax (IRS & TPC 2025).",
+              "Live Ticker Reality Check ($40.71T official Nov 2026 / ~$40.9T late-Dec est.; ~$1.05T/yr FY2026 net interest): divided across 111.6M income-tax-paying returns (3.1× per-resident concentration), federal interest alone is ~$788/mo (vs. $257/mo per resident) — 5.0× avg electric ($159), 2.8× electric+gas+water ($285), 4.2× full-coverage auto ins. ($187), 1.4× worker family health share ($571), and 1.1× monthly groceries ($694) — plus +$1,488/mo in new deficit.",
               "A married NYC couple earning $120k pays ~$26,782 taxes + $24,000 daycare + $5,700 bill surcharges ($63,518 net) vs. ~$98,900 for a full-subsidy single parent (−$35,382/yr inversion)."
             ],
             "zh": [
-              "全美前 10% 纳税人缴纳 >70% 联邦个税；纽约市前 1% 贡献近 50% 市级个税（IRS & NYC Comptroller 官方数据）。",
+              "全美前 10% 纳税人缴纳 >70% 联邦个税；纽约市前 1% 贡献近 50% 市级个税；约 40% 美国家庭（约 7,600 万户）联邦个税为 $0（IRS & TPC 2025 官方数据）。",
+              "置顶滚屏账单核对（2026-11 官方美债 $40.71T / 12 月末推算 ~$40.9T；FY2026 净利息 ~$1.05T/年）：按 1.116 亿需缴个税申报户集中折算（全美均摊的 3.1×），光联邦净利息就约 $788/月（全美均摊仅 $257/月）——相当于电费（$159）的 5.0 倍、水电燃气三项合计（$285）的 2.8 倍、全险车险（$187）的 4.2 倍、医保家庭个人自付（$571）的 1.4 倍、家庭月均买菜（$694）的 1.1 倍——另加每月新增赤字 +$1,488。",
               "纽约年薪 $12 万双职工完整家庭交税约 $26,782 + 自费托儿 $24,000 + 四张账单暗扣 $5,700（仅剩 $63,518），反被吃透补贴的单亲家庭（~$98,900）反超 −$35,382/年。"
             ]
           },
           "sourceIds": [
             "irs_soi_tax_shares_data",
+            "tpc_zero_federal_income_tax_2025",
+            "u_s_treasury_fiscal_data_debt_to_the_pen",
+            "eia_electricity_prices",
             "federalist_no_10_madison"
           ]
         },
@@ -1158,7 +1163,7 @@
               "NYC home insurance averages $3,295/yr ($3,500–$5,000+ for 2-family homes) due to ZIP-pool theft and squatter damage."
             ],
             "zh": [
-              "Con Edison 2026 年 12 月 EAP 费率给福利户减免高达 $200.81/月，全价户电费单近一半是输配与 SBC 政策附加费。",
+              "Con Edison 2026 年 12 月 EAP 费率给福利户燃气取暖减免最高达 $200.81/月，全价户电费单近一半是输配与 SBC 政策附加费。",
               "纽约市房屋保险均价飙升至 $3,295/年（两家庭普遍 $3,500–$5,000+），同邮编盗窃与租霸破坏直接转嫁给守法自住房东。"
             ]
           },
@@ -1188,17 +1193,18 @@
           },
           "nums": {
             "en": [
-              "NY ($74B/yr) & CA ($118B/yr) pull ~$192B/yr in federal matching funds while U.S. debt surpasses $36 Trillion.",
+              "NY ($74B/yr) & CA ($118B/yr) pull ~$192B/yr in federal matching funds while gross U.S. debt topped $40.71T (Nov 2026 official; ~$40.9T late-Dec est., approaching the $41.1T ceiling) and FY2026 net interest hit ~$1.05T/yr.",
               "Until Congress replaces open-ended FMAP matching with fixed per-capita Block Grants under the 10th Amendment, moving to TX or FL cannot stop cross-state bleeding."
             ],
             "zh": [
-              "纽约（$740亿/年）与加州（$1,180亿/年）每年从华盛顿抽取约 $1,920 亿联邦配套资金，全美美债突破 $36 万亿。",
+              "纽约（$740亿/年）与加州（$1,180亿/年）每年从华盛顿抽取约 $1,920 亿联邦配套资金，而美国总债务已达 $40.71T（2026-11 官方；12 月末推算 ~$40.9T，逼近 $41.1T 法定上限），FY2026 净利息突破 ~$1.05T/年。",
               "不把无上限联邦配套改为固定人均整笔拨款（Block Grants）、回归第 10 修正案自负盈亏，搬到德州或佛州依然逃不出跨州吸血。"
             ]
           },
           "sourceIds": [
             "u_s_constitution_10th_amendment",
-            "kff_federal_state_medicaid_fmap_share"
+            "kff_federal_state_medicaid_fmap_share",
+            "u_s_treasury_fiscal_data_debt_to_the_pen"
           ]
         },
         {
@@ -1315,8 +1321,8 @@
           "options": [
             {
               "text": {
-                "en": "Over 70% (and NYC’s top 1% pay ~50% of city income tax), while ~45% of households pay $0 or get refundable cash checks",
-                "zh": "超过 70%（纽约市前 1% 更是缴纳了近 50% 的市级个人所得税），而近 45% 家庭联邦个税为 $0 或倒拿退税"
+                "en": "Over 70% (and NYC’s top 1% pay ~50% of city income tax), while ~40% of U.S. tax units (~76M) owe $0 federal income tax (TPC 2025)",
+                "zh": "超过 70%（纽约市前 1% 更是缴纳了近 50% 的市级个人所得税），而约 40% 美国家庭（约 7,600 万户）联邦个税为 $0（TPC 2025）"
               },
               "correct": true
             },
@@ -1329,8 +1335,8 @@
             }
           ],
           "explanation": {
-            "en": "✅ Spot on! \"Fair Share\" is an unconstitutional slogan for limitless confiscation. The top 10% already pay >70% of federal income taxes; politicians chant it to squeeze working middle-class families.",
-            "zh": "✅ 命中真相！“Fair Share”是一个无上限掠夺创造者的违宪话术。前 10% 已经承担了超 70% 的联邦个税，政客继续喊“Fair Share”的真实目的是向年薪 $12 万双职工中产加税并扩大依赖选票池。"
+            "en": "✅ Spot on! \"Fair Share\" is an open-ended slogan for squeezing builders. The top 10% already pay >70% of federal income taxes, and dividing ~$1.05T/yr in federal net interest across ~111.6M income-tax-paying returns equals ~$788/mo in interest alone (5.0× an average electric bill).",
+            "zh": "✅ 命中真相！“Fair Share”是一个无上限挤压创造者的口号。前 10% 已承担超 70% 联邦个税；而若将 FY2026 约 $1.05T 净利息分摊到 1.116 亿需缴个税申报户，光利息就约 $788/月（约为全美平均电费的 5 倍）。"
           }
         },
         {
@@ -1387,14 +1393,14 @@
         },
         {
           "question": {
-            "en": "4. Compare a married dual-income NYC family earning $120k (-$26k tax, -$24k daycare, -$5,700 bill surcharges) against a full-subsidy single-parent household (~$98,900/yr). What is the net resource gap?",
-            "zh": "4. 纽约市一户年薪 $12 万的双职工完整家庭（交税 -$2.6万 + 自费托儿 -$2.4万 + 账单暗扣 -$5,700）与吃透五重补贴的单亲家庭（~$98,900/年）相比，实际可用生活资源相差多少？"
+            "en": "4. Compare a married dual-income NYC family earning $120k (-$26,782 tax, -$24,000 daycare, -$5,700 bill surcharges = $63,518 net) against a full-subsidy single-parent household (~$98,900/yr). What is the net resource gap?",
+            "zh": "4. 纽约市一户年薪 $12 万的双职工完整家庭（交税 -$26,782 + 自费托儿 -$24,000 + 账单暗扣 -$5,700 = 仅剩 $63,518）与吃透五重补贴的单亲家庭（~$98,900/年）相比，实际可用生活资源相差多少？"
           },
           "options": [
             {
               "text": {
-                "en": "The intact working family ends up with -$34,600/yr LESS usable living resources (a severe marriage & work penalty)",
-                "zh": "双职工完整家庭实际可用生活资源反而比单亲补贴家庭少 -$34,600/年（严重的“婚姻惩罚与逆向淘汰”）"
+                "en": "The intact working family ends up with -$35,382/yr LESS usable living resources (a severe marriage & work penalty)",
+                "zh": "双职工完整家庭实际可用生活资源反而比单亲补贴家庭少 -$35,382/年（严重的“婚姻惩罚与逆向淘汰”）"
               },
               "correct": true
             },
@@ -1407,8 +1413,8 @@
             }
           ],
           "explanation": {
-            "en": "✅ Ledger verified! In practice, \"Fair Share\" translates into a -$34,600/yr penalty against intact working families.",
-            "zh": "✅ 彻底看清账本！政客嘴里的“Fair Share”，在现实税法与福利公式里变成了对完整家庭与勤劳纳税人的双重收割。"
+            "en": "✅ Ledger verified! Matching the interactive calculator above ($120,000 − $26,782 − $24,000 − $5,700 = $63,518 vs. $98,900), \"Fair Share\" translates into a -$35,382/yr penalty against intact working families.",
+            "zh": "✅ 账本完全一致！与上方交互计算器分毫不差（$120,000 − $26,782 − $24,000 − $5,700 = $63,518 vs. $98,900），政客嘴里的“Fair Share”实则对完整工作家庭造成了 −$35,382/年的逆向倒挂。"
           }
         },
         {
@@ -1448,12 +1454,12 @@
     "bullets": [
       {
         "label": {
-          "en": "1. The Entry Door — \"Fair Share\" Numbers Expose the Scam",
-          "zh": "1. 入口数字戳穿骗局：“Fair Share”与海洋法系底线"
+          "en": "1. The Entry Door — $40.7T+ Debt & \"Fair Share\" Numbers",
+          "zh": "1. 入口数字戳穿骗局：$40.7T+ 美债与“Fair Share”"
         },
         "text": {
-          "en": "Top 10% earners already pay >70% of federal income taxes while $120k married working parents end up -$34,600/yr behind full-subsidy single-parent homes—violating basic Common Sense, Common Law, and the 5th/10th/14th Amendments.",
-          "zh": "前 10% 纳税人已交 70%+ 联邦个税，年薪 $12万 双职工家庭实际资源反倒挂 -$34,600/年——政客把“欠债还钱、子不教父之过、杀人偿命”的海洋法系常识全喂了狗。"
+          "en": "Top 10% pay >70% of federal income taxes while ~40% of tax units owe $0 (TPC 2025). Federal debt interest alone (~$1.05T/yr) equals ~$788/mo per income-tax-paying return (5.0× avg electric / 2.8× utilities / 4.2× auto ins. / 1.1× groceries), and $120k married NYC parents invert -$35,382/yr behind full-subsidy homes.",
+          "zh": "前 10% 已交 70%+ 联邦个税、约 40% 家庭个税为 $0（TPC 2025）。光国债净利息（~$1.05T/年）分摊到 1.116 亿纳税户就约 $788/月（电费 5.0× / 水电燃气 2.8× / 车险 4.2× / 买菜 1.1×），年薪 $12万 双职工完整家庭更反倒挂 −$35,382/年。"
         }
       },
       {

@@ -1,4 +1,4 @@
-// Global sticky U.S. National Debt real-time ticker bar across ALL Save USA pages.
+// Global sticky U.S. National Debt Times Square LED ticker bar across ALL Save USA pages.
 // Mounted automatically via site-search.js (embedded at top of #header-root on hub/reports,
 // and inside #search-root on standalone HTML pages so there is only ONE unified sticky bar).
 //
@@ -7,9 +7,13 @@
 //   - https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/avg_interest_rates
 // Falls back cleanly to a verified late-2026 Treasury snapshot if offline or blocked.
 
+const REPO_ROOT_URL = new URL('../../', import.meta.url);
+const FAIR_SHARE_URL = new URL('fair-share-unconstitutional/', REPO_ROOT_URL).href;
+
 const LANG_KEY = 'saveusa_lang';
 const CACHE_KEY = 'saveusa_debt_cache_v1';
 const COLLAPSE_KEY = 'saveusa_debt_collapsed_v1';
+const STYLE_ID = 'su-debt-ticker-style';
 const CACHE_TTL_MS = 6 * 60 * 60 * 1000; // 6 hours
 const SEC_PER_YEAR = 365.25 * 86400;
 const TICK_MS = 250;
@@ -20,7 +24,7 @@ const RATE_API_URL =
   'https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/avg_interest_rates?filter=security_desc:eq:Total%20Interest-bearing%20Debt&sort=-record_date&page[size]=1';
 
 // Verified baseline snapshot (Treasury "Debt to the Penny" Nov 17, 2026; Sept 2026 MTS FY2026 actuals;
-// Census Vintage 2026 released Dec 17, 2026; IRS SOI TY2023 returns with income tax owed).
+// Census Vintage 2026 released Dec 17, 2026; IRS SOI TY2023 returns with federal income tax owed).
 const BASELINE = {
   grossDebt: 40710000000000,
   recordDate: '2026-11-17',
@@ -30,41 +34,67 @@ const BASELINE = {
   avgRatePct: 3.58, // Oct 2026 Treasury weighted average interest rate
   rateDate: '2026-10-31',
   population: 342300000, // U.S. Census Vintage 2026
-  taxpayers: 111572368, // IRS SOI returns with federal income tax owed
+  taxpayers: 111572368, // IRS SOI TY2023 returns with federal income tax owed
+  totalReturns: 160600000, // IRS SOI TY2023 total individual returns filed
+  zeroTaxSharePct: 40, // Tax Policy Center 2025 estimate (~76M tax units owe $0 federal income tax)
   source: 'baseline'
+};
+
+// Verified U.S. average monthly household bills (2025-2026 public benchmarks)
+const BILLS = {
+  electric: 159, // EIA Sept 2026 rate (18.17c/kWh) * ~874 kWh/mo avg
+  gas: 83, // EIA 12-mo avg to Sept 2026 (~53 therms/mo)
+  water: 43, // 2026 U.S. household water avg (~$43-$45/mo)
+  autoIns: 187, // Insurify mid-2026 full-coverage avg
+  groceries: 694, // USDA / Motley Fool 2026 forecast from 2025 $677/mo
+  healthFam: 571 // KFF EHBS 2025 family worker share ($6,850/yr)
 };
 
 const COPY = {
   badgeLive: { en: 'LIVE', zh: '实时' },
   badgeEst: { en: 'EST', zh: '推算' },
-  debtLabel: { en: 'US Debt', zh: '美债' },
-  perPerson: { en: '/ person', zh: '人均负债' },
-  perPayer: { en: '/ payer', zh: '每纳税人' },
-  interestLabel: { en: 'Interest/yr', zh: '年利息' },
-  intPerPerson: { en: '/ person/yr', zh: '人均年息' },
-  intPerDay: { en: '/d', zh: '/天' },
+  debtLabel: { en: 'US DEBT', zh: '美债' },
+  payerMoLabel: { en: '/mo interest per taxpayer', zh: '/月 每纳税户利息' },
+  payerTotalLabel: { en: '/payer debt', zh: '每纳税户负债' },
+  fairShareBtn: { en: 'Fair Share Audit →', zh: '公平份额真相 →' },
+  fairShareTitle: {
+    en: 'Open the Fair Share & follow-the-money audit',
+    zh: '查看“公平份额”与万亿资金去向完整审计'
+  },
   perSec: { en: '/s', zh: '/秒' },
-  details: { en: 'Debt details', zh: '详情' },
+  details: { en: 'Breakdown', zh: '账单' },
   collapse: { en: 'Minimize ticker', zh: '收起' },
-  expand: { en: 'Show live U.S. debt clock', zh: '展开美债实时条' },
-  popTitle: { en: 'U.S. Federal Debt Clock — Everyone Owes a Share', zh: '美国联邦国债实时账单 —— 每个人都有份' },
+  expand: { en: 'Live US Debt & Taxpayer Bill', zh: '展开美债实时滚屏' },
+  popTitle: {
+    en: 'Monthly Debt Bill per Federal Income-Tax Payer',
+    zh: '剔除免缴户后：每户联邦纳税人每月实扛账单'
+  },
   popSourceLive: { en: 'Official U.S. Treasury API (live sync)', zh: '美国财政部官方 API（实时同步）' },
   popSourceBase: { en: 'Verified Treasury snapshot (API offline fallback)', zh: '财政部已核实基准快照（离线/API 备用）' },
+  secCore: { en: 'CONCENTRATED FEDERAL BURDEN', zh: '核心债务集中度（3.1× 放大效应）' },
+  secBills: { en: 'MONTHLY INTEREST IN EVERYDAY BILLS', zh: '把每月净利息换算成日常刚需账单' },
   rowGross: { en: 'Gross Federal Debt (live est.)', zh: '联邦总债务（实时推算）' },
   rowAsOf: { en: 'Official Treasury Base Date', zh: '财政部官方基准日' },
   rowCap: { en: 'Statutory Debt Ceiling (headroom)', zh: '法定债务上限（剩余空间）' },
-  rowPerPop: { en: 'Debt per U.S. Resident (342.3M)', zh: '全美人均负债（按 3.423 亿人口）' },
-  rowPerPayer: { en: 'Debt per Income-Tax Payer (111.6M)', zh: '每户联邦纳税人负债（按 1.116 亿纳税申报）' },
-  rowIntYr: { en: 'Est. Annual Net Interest (~$33k/sec)', zh: '年度净利息（约 $3.3 万/秒）' },
-  rowIntPop: { en: 'Annual Interest per Resident', zh: '人均年付利息' },
-  rowIntPayer: { en: 'Annual Interest per Income-Tax Payer', zh: '每户联邦纳税人年付利息' },
+  rowPerPop: { en: 'Debt / Interest per Resident (342.3M)', zh: '按全美 3.423 亿人口均摊（负债/月息）' },
+  rowPerPayer: { en: 'Debt / Interest per Tax-Paying Return (111.6M)', zh: '按 1.116 亿缴个税申报户（负债/月息）' },
+  rowDeficitMo: { en: 'New Deficit Added / mo per Taxpayer', zh: '每纳税户每月新增赤字' },
   rowRate: { en: 'Avg. Interest Rate on Treasury Debt', zh: '国债加权平均利率' },
-  rowPace: { en: 'FY2026 Deficit Pace Added', zh: 'FY2026 赤字新增速率' },
-  method: {
-    en: 'Gross debt includes intragovernmental holdings. Between official daily Treasury updates, the ticker extrapolates at FY2026’s $1.992T/yr deficit pace (~$63k/sec). Net interest scales gently from FY2026’s actual ~$1.05T.',
-    zh: '总债务含政府内部持有部分；在财政部每日官方更新之间，按 FY2026 实际赤字速率（$1.992 万亿/年，约 $6.3 万/秒）实时推演。净利息以 FY2026 实际约 $1.05 万亿为基准按债务规模动态测算。'
+  rowZeroTax: { en: 'Households Owing $0 Fed. Income Tax', zh: '免缴联邦个税家庭占比（TPC 2025）' },
+  rowBillElectric: { en: 'vs. Avg. Electric Bill (EIA ~$159/mo)', zh: '对比全美平均电费（EIA ~$159/月）' },
+  rowBillUtil: { en: 'vs. Electric + Gas + Water (~$285/mo)', zh: '对比水电燃气三项合计（~$285/月）' },
+  rowBillAuto: { en: 'vs. Full-Coverage Auto Ins. (~$187/mo)', zh: '对比车险全险均价（~$187/月）' },
+  rowBillHealth: { en: 'vs. Family Health Worker Share (~$571/mo)', zh: '对比医保家庭个人自付（KFF ~$571/月）' },
+  rowBillGrocery: { en: 'vs. Avg. Household Groceries (~$694/mo)', zh: '对比美国家庭月均买菜（USDA ~$694/月）' },
+  billComboNote: {
+    en: 'Interest alone covers Electric + Gas + Water + Auto Insurance ($472/mo) with money left over for groceries.',
+    zh: '光是利息一项，就够交完水+电+燃气+全险车险（$472/月），还多出约半个月买菜钱。'
   },
-  ariaBar: { en: 'Live U.S. National Debt Ticker', zh: '美国国债实时数据置顶条' }
+  method: {
+    en: 'Illustrative concentration math: divides gross debt & net interest by IRS SOI TY2023’s 111.6M returns with federal income tax owed (out of 160.6M filed; ~40% of tax units owe $0 federal income tax per TPC 2025 due to age, low income, credits, or non-taxable benefits, though many still pay payroll/sales taxes). Gross debt ticks at FY2026’s $1.992T/yr deficit pace (~$63k/sec).',
+    zh: '集中度折算说明：以 IRS SOI 公布的 1.116 亿“需缴联邦个税申报户”作分母（总申报 1.606 亿；TPC 2025 估算约 40% 家庭联邦个税为 $0，含退休、低收入抵免、儿童家庭及免税福利者，部分仍缴工资税/消费税）。在财政部每日更新间隙，按 FY2026 实际赤字速率（$1.992 万亿/年，约 $6.3 万/秒）实时推演。'
+  },
+  ariaBar: { en: 'Live U.S. National Debt & Taxpayer Bill Ticker', zh: '美国国债与纳税人月均账单时代广场滚屏条' }
 };
 
 function t(key, lang) {
@@ -90,14 +120,84 @@ function fmtUsdInt(n) {
   return '$' + Math.round(n).toLocaleString('en-US');
 }
 
-function fmtTrillion(n, digits = 3) {
+function fmtTrillion(n, digits = 2) {
   return '$' + (n / 1e12).toFixed(digits) + 'T';
+}
+
+function esc(str) {
+  return String(str ?? '')
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;')
+    .replaceAll("'", '&#39;');
 }
 
 const ISO_DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 
 function isIsoDate(val) {
   return typeof val === 'string' && ISO_DATE_RE.test(val);
+}
+
+function ensureStyles() {
+  if (document.getElementById(STYLE_ID)) return;
+  const style = document.createElement('style');
+  style.id = STYLE_ID;
+  style.textContent = `
+    #su-debt-ticker {
+      background: linear-gradient(180deg, #060911 0%, #0b101d 100%);
+      border-bottom: 1.5px solid rgba(245, 158, 11, 0.55);
+      box-shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
+    }
+    .su-led-viewport {
+      position: relative;
+      overflow: hidden;
+      background: repeating-linear-gradient(
+        0deg,
+        rgba(255, 255, 255, 0.018) 0px,
+        rgba(255, 255, 255, 0.018) 1px,
+        transparent 1px,
+        transparent 3px
+      ), #03050a;
+      border-top: 1px solid rgba(244, 63, 94, 0.28);
+      -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 2.5%, #000 97.5%, transparent 100%);
+      mask-image: linear-gradient(90deg, transparent 0%, #000 2.5%, #000 97.5%, transparent 100%);
+    }
+    .su-led-track {
+      display: flex;
+      width: max-content;
+      will-change: transform;
+      animation: su-led-scroll 52s linear infinite;
+    }
+    .su-led-viewport:hover .su-led-track,
+    .su-led-viewport:focus-within .su-led-track {
+      animation-play-state: paused;
+    }
+    @keyframes su-led-scroll {
+      0% { transform: translate3d(0, 0, 0); }
+      100% { transform: translate3d(-50%, 0, 0); }
+    }
+    .su-led-glow-red {
+      text-shadow: 0 0 8px rgba(244, 63, 94, 0.45);
+    }
+    .su-led-glow-amber {
+      text-shadow: 0 0 8px rgba(251, 191, 36, 0.38);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .su-led-viewport {
+        overflow-x: auto;
+        -webkit-mask-image: none;
+        mask-image: none;
+      }
+      .su-led-track {
+        animation: none;
+      }
+      .su-led-track [data-led-dup="1"] {
+        display: none;
+      }
+    }
+  `;
+  document.head.appendChild(style);
 }
 
 function loadCache() {
@@ -115,7 +215,7 @@ function loadCache() {
       return null;
     }
     if (Date.now() - parsed.fetchedAt > CACHE_TTL_MS) return null;
-    return parsed;
+    return { ...BASELINE, ...parsed };
   } catch {
     return null;
   }
@@ -204,10 +304,18 @@ function computeLiveMetrics(snap) {
 
   const debtPerPerson = liveDebt / snap.population;
   const debtPerPayer = liveDebt / snap.taxpayers;
+  const multiplier = snap.population / snap.taxpayers;
+
   const intPerPersonYr = estAnnualInterest / snap.population;
-  const intPerPersonDay = intPerPersonYr / 365;
+  const intPerPersonMo = intPerPersonYr / 12;
   const intPerPayerYr = estAnnualInterest / snap.taxpayers;
+  const intPerPayerMo = intPerPayerYr / 12;
+  const deficitPerPayerMo = snap.annualDeficit / snap.taxpayers / 12;
   const headroom = snap.debtCeiling - liveDebt;
+
+  const utilitiesCombo = BILLS.electric + BILLS.gas + BILLS.water;
+  const utilAndAuto = utilitiesCombo + BILLS.autoIns;
+  const leftAfterUtilAuto = intPerPayerMo - utilAndAuto;
 
   return {
     liveDebt,
@@ -216,11 +324,74 @@ function computeLiveMetrics(snap) {
     interestPerSec,
     debtPerPerson,
     debtPerPayer,
+    multiplier,
     intPerPersonYr,
-    intPerPersonDay,
+    intPerPersonMo,
     intPerPayerYr,
-    headroom
+    intPerPayerMo,
+    deficitPerPayerMo,
+    headroom,
+    utilitiesCombo,
+    utilAndAuto,
+    leftAfterUtilAuto
   };
+}
+
+function buildMarqueeItems(m, lang) {
+  const moInt = fmtUsdInt(m.intPerPayerMo);
+  const moDef = fmtUsdInt(m.deficitPerPayerMo);
+  const popInt = fmtUsdInt(m.intPerPersonMo);
+  const xElec = (m.intPerPayerMo / BILLS.electric).toFixed(1);
+  const xGas = (m.intPerPayerMo / BILLS.gas).toFixed(1);
+  const xWater = (m.intPerPayerMo / BILLS.water).toFixed(1);
+  const xUtil = (m.intPerPayerMo / m.utilitiesCombo).toFixed(1);
+  const xAuto = (m.intPerPayerMo / BILLS.autoIns).toFixed(1);
+  const xHealth = (m.intPerPayerMo / BILLS.healthFam).toFixed(1);
+  const xGroc = (m.intPerPayerMo / BILLS.groceries).toFixed(1);
+  const xDefGroc = (m.deficitPerPayerMo / BILLS.groceries).toFixed(1);
+  const mult = m.multiplier.toFixed(1);
+  const leftOver = fmtUsdInt(Math.max(0, m.leftAfterUtilAuto));
+  const debtT = fmtTrillion(m.liveDebt, 2);
+
+  if (lang === 'zh') {
+    return [
+      { tag: '总债浓缩', cls: 'text-rose-400', text: `美债 ${debtT} · 人均 ${fmtUsdInt(m.debtPerPerson)} → 每纳税户实扛 ${fmtUsdInt(m.debtPerPayer)} (${mult}×)` },
+      { tag: '月息冲击', cls: 'text-amber-300', text: `光联邦利息就 ${moInt}/月（按全美均摊仅 ${popInt}/月）` },
+      { tag: '⚡ 电费换算', cls: 'text-yellow-300', text: `${moInt}/月 ≈ 全美电费 $${BILLS.electric}/月 的 ${xElec} 倍` },
+      { tag: '💧 水电燃气', cls: 'text-cyan-300', text: `${moInt}/月 ≈ 燃气($${BILLS.gas}) ${xGas}× · 水费($${BILLS.water}) ${xWater}× · 三项合计($${m.utilitiesCombo}) ${xUtil}×` },
+      { tag: '🚗 车险换算', cls: 'text-orange-300', text: `${moInt}/月 ≈ 全险车险($${BILLS.autoIns}/月) 的 ${xAuto} 倍` },
+      { tag: '🛒 买菜账单', cls: 'text-emerald-300', text: `${moInt}/月 ≈ 家庭整月买菜($${BILLS.groceries}/月) 的 ${xGroc} 倍——这还只是利息` },
+      { tag: '🏥 家庭医保', cls: 'text-sky-300', text: `${moInt}/月 ≈ 职工家庭医保自付($${BILLS.healthFam}/月) 的 ${xHealth} 倍` },
+      { tag: '组合账单', cls: 'text-amber-200', text: `光利息就能付清水+电+燃气+全险车险($${m.utilAndAuto})，还剩 ${leftOver}/月` },
+      { tag: '税基失衡', cls: 'text-rose-300', text: `约 40% 家庭联邦个税为 $0（TPC 2025）—— 1.116 亿缴个税申报户扛起大头` },
+      { tag: '🚨 新增赤字', cls: 'text-rose-400', text: `每纳税户每月再背新债 +${moDef}（≈ ${xDefGroc} 个月买菜钱）` },
+      { tag: '点击审计', cls: 'text-amber-300 underline decoration-amber-400/70', text: `谁借“公平份额”掏空劳动者、分走万亿？→` }
+    ];
+  }
+
+  return [
+    { tag: 'CONCENTRATED', cls: 'text-rose-400', text: `US DEBT ${debtT} · ${fmtUsdInt(m.debtPerPerson)}/resident → ${fmtUsdInt(m.debtPerPayer)}/taxpayer (${mult}×)` },
+    { tag: 'MONTHLY HIT', cls: 'text-amber-300', text: `INTEREST ALONE: ${moInt}/mo per tax-paying return (vs. ${popInt}/mo per resident)` },
+    { tag: '⚡ ELECTRIC', cls: 'text-yellow-300', text: `${moInt}/mo ≈ ${xElec}× avg electric bill ($${BILLS.electric}/mo, EIA)` },
+    { tag: '💧 UTILITIES', cls: 'text-cyan-300', text: `${moInt}/mo ≈ ${xGas}× gas ($${BILLS.gas}) · ${xWater}× water ($${BILLS.water}) · ${xUtil}× ALL 3 combined ($${m.utilitiesCombo})` },
+    { tag: '🚗 AUTO INS', cls: 'text-orange-300', text: `${moInt}/mo ≈ ${xAuto}× full-coverage auto insurance ($${BILLS.autoIns}/mo)` },
+    { tag: '🛒 GROCERIES', cls: 'text-emerald-300', text: `${moInt}/mo ≈ ${xGroc}× a full month of household groceries ($${BILLS.groceries}/mo) — INTEREST ONLY` },
+    { tag: '🏥 HEALTH', cls: 'text-sky-300', text: `${moInt}/mo ≈ ${xHealth}× worker family health premium share ($${BILLS.healthFam}/mo, KFF)` },
+    { tag: 'BUNDLE', cls: 'text-amber-200', text: `Interest covers Electric+Gas+Water+Auto Ins ($${m.utilAndAuto}) with ${leftOver}/mo left over` },
+    { tag: 'NARROW BASE', cls: 'text-rose-300', text: `~40% of U.S. households owe $0 federal income tax (TPC 2025) — 111.6M returns carry the load` },
+    { tag: '🚨 NEW DEBT', cls: 'text-rose-400', text: `+${moDef}/mo in new deficit per taxpayer (≈ ${xDefGroc}× monthly groceries)` },
+    { tag: 'AUDIT', cls: 'text-amber-300 underline decoration-amber-400/70', text: `Who actually profits from "Fair Share"? →` }
+  ];
+}
+
+function renderMarqueeTrackHtml(items) {
+  const chunk = items
+    .map(
+      (it) =>
+        `<span class="inline-flex items-center gap-1.5 px-3.5 whitespace-nowrap"><span class="px-1 py-px rounded bg-slate-800/90 border border-slate-700/80 text-[9px] font-black tracking-wider text-slate-300">${esc(it.tag)}</span><strong class="${esc(it.cls)} font-extrabold tracking-tight">${esc(it.text)}</strong><span class="text-amber-500/50 pl-2" aria-hidden="true">◆</span></span>`
+    )
+    .join('');
+  return `<div class="inline-flex items-center py-1">${chunk}</div><div class="inline-flex items-center py-1" data-led-dup="1" aria-hidden="true">${chunk}</div>`;
 }
 
 export function mountDebtTicker({ targetContainer = null, variant = 'standalone' } = {}) {
@@ -236,84 +407,89 @@ export function mountDebtTicker({ targetContainer = null, variant = 'standalone'
   }
   if (!container) return;
 
+  ensureStyles();
+
   let lang = detectLang();
   let snap = loadCache() || { ...BASELINE };
   let popOpen = false;
   let collapsed = isCollapsedPref();
+  let lastMarqueeKey = '';
   const reducedMotion = Boolean(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
 
   const root = document.createElement('div');
   root.id = 'su-debt-ticker';
-  root.className = 'su-tts-ignore relative z-30 w-full bg-slate-950 text-slate-100 border-b border-rose-500/40 select-none';
+  root.className = 'su-tts-ignore relative z-30 w-full text-slate-100 select-none';
   root.setAttribute('role', 'region');
   root.setAttribute('aria-label', t('ariaBar', lang));
 
   root.innerHTML = `
-    <div data-debt-full class="max-w-7xl mx-auto px-3 sm:px-6 py-1.5 flex items-center justify-between gap-2 text-[11px] sm:text-xs font-mono">
-      <div class="flex flex-wrap items-center gap-x-3 gap-y-1 min-w-0 flex-1">
-        <span class="inline-flex items-center gap-1.5 px-1.5 py-0.5 rounded bg-rose-600/20 border border-rose-500/50 text-rose-300 text-[10px] font-extrabold tracking-wider shrink-0">
-          <span class="w-1.5 h-1.5 rounded-full bg-rose-500 ${reducedMotion ? '' : 'animate-pulse'}"></span>
-          <span data-debt-badge>EST</span>
-        </span>
+    <div data-debt-full>
+      <div class="max-w-7xl mx-auto px-3 sm:px-6 py-1 flex items-center justify-between gap-2 text-[11px] sm:text-xs font-mono">
+        <div class="flex items-center gap-2 sm:gap-3 min-w-0 flex-1 overflow-hidden">
+          <span class="inline-flex items-center gap-1.5 px-1.5 py-0.5 rounded bg-rose-600/25 border border-rose-500/60 text-rose-300 text-[9px] sm:text-[10px] font-black tracking-widest shrink-0">
+            <span class="w-1.5 h-1.5 rounded-full bg-rose-500 ${reducedMotion ? '' : 'animate-pulse'}"></span>
+            <span data-debt-badge>EST</span>
+          </span>
 
-        <span class="inline-flex items-baseline gap-1 whitespace-nowrap">
-          <span class="text-slate-400 font-semibold" data-lbl-debt></span>
-          <strong data-val-debt class="text-rose-400 font-black tabular-nums tracking-tight text-xs sm:text-[13px]"></strong>
-        </span>
+          <span class="inline-flex items-baseline gap-1 whitespace-nowrap shrink-0">
+            <span class="text-slate-400 font-bold text-[10px]" data-lbl-debt></span>
+            <strong data-val-debt class="su-led-glow-red text-rose-400 font-black tabular-nums tracking-tight text-xs sm:text-[13px]"></strong>
+          </span>
 
-        <span class="hidden sm:inline text-slate-700" aria-hidden="true">|</span>
+          <span class="hidden sm:inline text-slate-700 shrink-0" aria-hidden="true">|</span>
 
-        <span class="inline-flex items-baseline gap-1 whitespace-nowrap">
-          <strong data-val-per-person class="text-amber-300 font-extrabold tabular-nums"></strong>
-          <span class="text-slate-400 text-[10px]" data-lbl-per-person></span>
-        </span>
+          <span class="hidden sm:inline-flex items-baseline gap-1 whitespace-nowrap shrink-0">
+            <strong data-val-payer-mo class="su-led-glow-amber text-amber-300 font-black tabular-nums text-xs sm:text-[13px]"></strong>
+            <span class="text-slate-300 text-[10px] font-semibold" data-lbl-payer-mo></span>
+          </span>
 
-        <span class="hidden xl:inline text-slate-700" aria-hidden="true">|</span>
+          <span class="hidden lg:inline text-slate-700 shrink-0" aria-hidden="true">|</span>
 
-        <span class="hidden xl:inline-flex items-baseline gap-1 whitespace-nowrap">
-          <strong data-val-per-payer class="text-amber-200 font-extrabold tabular-nums"></strong>
-          <span class="text-slate-400 text-[10px]" data-lbl-per-payer></span>
-        </span>
+          <span class="hidden lg:inline-flex items-baseline gap-1 whitespace-nowrap shrink-0">
+            <strong data-val-per-payer class="text-orange-300 font-extrabold tabular-nums"></strong>
+            <span class="text-slate-400 text-[10px]" data-lbl-payer-total></span>
+          </span>
 
-        <span class="hidden md:inline text-slate-700" aria-hidden="true">|</span>
+          <span class="hidden xl:inline text-rose-300/90 text-[10px] tabular-nums whitespace-nowrap shrink-0" data-val-int-sec></span>
+        </div>
 
-        <span class="hidden md:inline-flex items-baseline gap-1 whitespace-nowrap">
-          <span class="text-slate-400 text-[10px]" data-lbl-int></span>
-          <strong data-val-int class="text-orange-300 font-extrabold tabular-nums"></strong>
-          <span data-val-int-sec class="hidden lg:inline text-rose-300/90 text-[10px] tabular-nums"></span>
-        </span>
-
-        <span class="hidden lg:inline text-slate-700" aria-hidden="true">|</span>
-
-        <span class="hidden lg:inline-flex items-baseline gap-1 whitespace-nowrap">
-          <strong data-val-int-person class="text-rose-300 font-extrabold tabular-nums"></strong>
-          <span class="text-slate-400 text-[10px]" data-lbl-int-person></span>
-        </span>
+        <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
+          <a href="${esc(FAIR_SHARE_URL)}" data-link-fair-share
+             class="px-2 py-0.5 rounded bg-amber-500/20 hover:bg-amber-500/35 text-amber-200 border border-amber-400/50 text-[10px] font-black tracking-tight transition no-underline whitespace-nowrap">
+          </a>
+          <button type="button" data-debt-info aria-expanded="false"
+                  class="px-1.5 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-[10px] font-bold transition cursor-pointer">
+            ⓘ <span class="hidden md:inline" data-lbl-details></span>
+          </button>
+          <button type="button" data-debt-collapse
+                  class="w-5 h-5 rounded bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 flex items-center justify-center text-xs font-bold leading-none transition cursor-pointer">
+            −
+          </button>
+        </div>
       </div>
 
-      <div class="flex items-center gap-1 shrink-0">
-        <button type="button" data-debt-info aria-expanded="false"
-                class="px-1.5 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-[10px] font-bold transition cursor-pointer">
-          ⓘ <span class="hidden sm:inline" data-lbl-details></span>
-        </button>
-        <button type="button" data-debt-collapse
-                class="w-5 h-5 rounded bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 flex items-center justify-center text-xs font-bold leading-none transition cursor-pointer">
-          −
-        </button>
-      </div>
+      <a href="${esc(FAIR_SHARE_URL)}"
+         data-led-link
+         class="su-led-viewport block w-full font-mono text-[10.5px] sm:text-[11px] no-underline hover:bg-slate-900/60 transition">
+        <div class="su-led-track" data-led-track></div>
+      </a>
     </div>
 
-    <div data-debt-mini hidden class="max-w-7xl mx-auto px-3 sm:px-6 py-0.5 flex items-center justify-between text-[10px] font-mono text-slate-300">
-      <button type="button" data-debt-expand class="inline-flex items-center gap-1.5 hover:text-white transition cursor-pointer">
-        <span class="w-1.5 h-1.5 rounded-full bg-rose-500"></span>
-        <span data-lbl-expand></span>
-        <strong data-val-mini-debt class="text-rose-400 tabular-nums font-extrabold"></strong>
+    <div data-debt-mini hidden class="max-w-7xl mx-auto px-3 sm:px-6 py-0.5 flex items-center justify-between gap-2 text-[10px] font-mono text-slate-300">
+      <button type="button" data-debt-expand class="inline-flex items-center gap-1.5 hover:text-white transition cursor-pointer min-w-0 truncate">
+        <span class="w-1.5 h-1.5 rounded-full bg-rose-500 shrink-0"></span>
+        <span data-lbl-expand class="truncate"></span>
+        <strong data-val-mini-debt class="text-rose-400 tabular-nums font-extrabold shrink-0"></strong>
+        <strong data-val-mini-mo class="hidden sm:inline text-amber-300 tabular-nums font-extrabold shrink-0"></strong>
       </button>
-      <button type="button" data-debt-expand-btn class="text-slate-400 hover:text-white px-1 cursor-pointer">+</button>
+      <div class="flex items-center gap-2 shrink-0">
+        <a href="${esc(FAIR_SHARE_URL)}" data-mini-fair-share class="text-amber-300 hover:text-amber-200 font-bold no-underline whitespace-nowrap"></a>
+        <button type="button" data-debt-expand-btn class="text-slate-400 hover:text-white px-1 cursor-pointer">+</button>
+      </div>
     </div>
 
     <div data-debt-popover hidden
-         class="absolute right-2 sm:right-6 top-[calc(100%+6px)] z-[60] w-[min(94vw,430px)] rounded-2xl bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 border border-slate-300 dark:border-slate-700 shadow-2xl p-4 space-y-3 text-xs select-text">
+         class="absolute right-2 sm:right-6 top-[calc(100%+6px)] z-[60] w-[min(95vw,460px)] rounded-2xl bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 border border-slate-300 dark:border-slate-700 shadow-2xl p-4 space-y-3 text-xs select-text max-h-[82vh] overflow-y-auto">
       <div class="flex items-start justify-between gap-2 border-b border-slate-200 dark:border-slate-800 pb-2.5">
         <div class="space-y-0.5">
           <div class="font-black text-sm text-slate-950 dark:text-white leading-snug" data-pop-title></div>
@@ -322,14 +498,28 @@ export function mountDebtTicker({ targetContainer = null, variant = 'standalone'
         <button type="button" data-pop-close class="w-6 h-6 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 font-bold text-slate-700 dark:text-slate-300 flex items-center justify-center shrink-0 cursor-pointer">×</button>
       </div>
 
-      <dl class="space-y-1.5 font-mono text-[11px]" data-pop-rows></dl>
+      <div class="space-y-1.5">
+        <div class="font-mono text-[10px] font-black tracking-wider text-rose-700 dark:text-rose-400" data-sec-core></div>
+        <dl class="space-y-1.5 font-mono text-[11px]" data-pop-rows-core></dl>
+      </div>
 
-      <p class="text-[11px] leading-relaxed text-slate-600 dark:text-slate-400 bg-slate-50 dark:bg-slate-950/70 rounded-xl p-2.5 border border-slate-200 dark:border-slate-800" data-pop-method></p>
+      <div class="space-y-1.5 pt-2 border-t border-slate-200 dark:border-slate-800">
+        <div class="font-mono text-[10px] font-black tracking-wider text-amber-700 dark:text-amber-300" data-sec-bills></div>
+        <dl class="space-y-1.5 font-mono text-[11px]" data-pop-rows-bills></dl>
+        <p class="text-[11px] font-bold text-amber-900 dark:text-amber-200 bg-amber-50 dark:bg-amber-950/50 border border-amber-200 dark:border-amber-800/70 rounded-lg px-2.5 py-1.5" data-bill-combo></p>
+      </div>
 
-      <div class="flex flex-wrap gap-3 font-mono text-[10px] font-bold">
-        <a href="https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny" target="_blank" rel="noopener noreferrer" class="text-blue-700 dark:text-blue-300 hover:underline">Treasury API ↗</a>
-        <a href="https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html" target="_blank" rel="noopener noreferrer" class="text-blue-700 dark:text-blue-300 hover:underline">Census 2026 ↗</a>
-        <a href="https://www.cbo.gov/" target="_blank" rel="noopener noreferrer" class="text-blue-700 dark:text-blue-300 hover:underline">CBO ↗</a>
+      <p class="text-[10.5px] leading-relaxed text-slate-600 dark:text-slate-400 bg-slate-50 dark:bg-slate-950/70 rounded-xl p-2.5 border border-slate-200 dark:border-slate-800" data-pop-method></p>
+
+      <div class="flex flex-wrap items-center justify-between gap-2 pt-0.5">
+        <a href="${esc(FAIR_SHARE_URL)}" data-pop-fair-share
+           class="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-rose-700 hover:bg-rose-800 text-white font-mono text-[11px] font-black no-underline transition shadow-sm">
+        </a>
+        <div class="flex flex-wrap gap-2.5 font-mono text-[10px] font-bold">
+          <a href="https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny" target="_blank" rel="noopener noreferrer" class="text-blue-700 dark:text-blue-300 hover:underline">Treasury ↗</a>
+          <a href="https://taxpolicycenter.org/fiscal-facts/who-will-pay-no-federal-individual-income-tax-2025" target="_blank" rel="noopener noreferrer" class="text-blue-700 dark:text-blue-300 hover:underline">TPC ↗</a>
+          <a href="https://www.eia.gov/electricity/data.php" target="_blank" rel="noopener noreferrer" class="text-blue-700 dark:text-blue-300 hover:underline">EIA ↗</a>
+        </div>
       </div>
     </div>
   `;
@@ -340,15 +530,19 @@ export function mountDebtTicker({ targetContainer = null, variant = 'standalone'
   const miniEl = root.querySelector('[data-debt-mini]');
   const popoverEl = root.querySelector('[data-debt-popover]');
   const infoBtn = root.querySelector('[data-debt-info]');
+  const ledTrackEl = root.querySelector('[data-led-track]');
 
   function syncLabels() {
     root.setAttribute('aria-label', t('ariaBar', lang));
     root.querySelector('[data-debt-badge]').textContent = snap.source === 'live' ? t('badgeLive', lang) : t('badgeEst', lang);
     root.querySelector('[data-lbl-debt]').textContent = t('debtLabel', lang);
-    root.querySelector('[data-lbl-per-person]').textContent = t('perPerson', lang);
-    root.querySelector('[data-lbl-per-payer]').textContent = t('perPayer', lang);
-    root.querySelector('[data-lbl-int]').textContent = t('interestLabel', lang);
-    root.querySelector('[data-lbl-int-person]').textContent = t('intPerPerson', lang);
+    root.querySelector('[data-lbl-payer-mo]').textContent = t('payerMoLabel', lang);
+    root.querySelector('[data-lbl-payer-total]').textContent = t('payerTotalLabel', lang);
+    root.querySelector('[data-link-fair-share]').textContent = t('fairShareBtn', lang);
+    root.querySelector('[data-link-fair-share]').title = t('fairShareTitle', lang);
+    root.querySelector('[data-led-link]').title = t('fairShareTitle', lang);
+    root.querySelector('[data-mini-fair-share]').textContent = t('fairShareBtn', lang);
+    root.querySelector('[data-pop-fair-share]').textContent = t('fairShareBtn', lang);
     root.querySelector('[data-lbl-details]').textContent = t('details', lang);
     root.querySelector('[data-debt-collapse]').setAttribute('aria-label', t('collapse', lang));
     root.querySelector('[data-debt-collapse]').title = t('collapse', lang);
@@ -358,43 +552,67 @@ export function mountDebtTicker({ targetContainer = null, variant = 'standalone'
       snap.source === 'live'
         ? `${t('popSourceLive', lang)} · ${snap.recordDate}`
         : `${t('popSourceBase', lang)} · ${snap.recordDate}`;
+    root.querySelector('[data-sec-core]').textContent = t('secCore', lang);
+    root.querySelector('[data-sec-bills]').textContent = t('secBills', lang);
+    root.querySelector('[data-bill-combo]').textContent = t('billComboNote', lang);
     root.querySelector('[data-pop-method]').textContent = t('method', lang);
   }
 
-  function renderValues() {
+  function renderDl(el, rows) {
+    el.innerHTML = rows
+      .map(
+        ([k, v, cls]) =>
+          `<div class="flex items-baseline justify-between gap-2"><dt class="text-slate-600 dark:text-slate-400">${esc(k)}</dt><dd class="tabular-nums text-right shrink-0 ${cls}">${esc(v)}</dd></div>`
+      )
+      .join('');
+  }
+
+  function renderValues(forceMarquee = false) {
     const m = computeLiveMetrics(snap);
+    const perMo = lang === 'zh' ? '/月' : '/mo';
+
     root.querySelector('[data-val-debt]').textContent = fmtUsdInt(m.liveDebt);
-    root.querySelector('[data-val-mini-debt]').textContent = fmtTrillion(m.liveDebt, 3);
-    root.querySelector('[data-val-per-person]').textContent = fmtUsdInt(m.debtPerPerson);
+    root.querySelector('[data-val-mini-debt]').textContent = fmtTrillion(m.liveDebt, 2);
+    root.querySelector('[data-val-mini-mo]').textContent = `${fmtUsdInt(m.intPerPayerMo)}${perMo}`;
+    root.querySelector('[data-val-payer-mo]').textContent = fmtUsdInt(m.intPerPayerMo);
     root.querySelector('[data-val-per-payer]').textContent = fmtUsdInt(m.debtPerPayer);
-    root.querySelector('[data-val-int]').textContent = fmtTrillion(m.estAnnualInterest, 2);
     root.querySelector('[data-val-int-sec]').textContent = `(~$${Math.round(m.interestPerSec).toLocaleString('en-US')}${t('perSec', lang)})`;
-    root.querySelector('[data-val-int-person]').textContent = `${fmtUsdInt(m.intPerPersonYr)}`;
+
+    // Only rebuild marquee track when language or rounded headline numbers change (prevents CSS animation jitter)
+    const marqueeKey = `${lang}|${fmtTrillion(m.liveDebt, 2)}|${Math.round(m.intPerPayerMo)}|${Math.round(m.deficitPerPayerMo)}`;
+    if (forceMarquee || marqueeKey !== lastMarqueeKey) {
+      lastMarqueeKey = marqueeKey;
+      ledTrackEl.innerHTML = renderMarqueeTrackHtml(buildMarqueeItems(m, lang));
+    }
 
     if (popOpen) {
-      const perYr = lang === 'zh' ? '/年' : '/yr';
       const headroomTxt =
         m.headroom >= 0
           ? `${fmtTrillion(snap.debtCeiling, 1)} (${lang === 'zh' ? '余' : 'left'} ${fmtUsdInt(m.headroom / 1e9)}B)`
           : `${fmtTrillion(snap.debtCeiling, 1)} (${lang === 'zh' ? '已超' : 'over'} ${fmtUsdInt(Math.abs(m.headroom) / 1e9)}B)`;
-      const rows = [
+
+      renderDl(root.querySelector('[data-pop-rows-core]'), [
         [t('rowGross', lang), fmtUsdInt(m.liveDebt), 'text-rose-700 dark:text-rose-400 font-black'],
         [t('rowAsOf', lang), snap.recordDate, 'text-slate-900 dark:text-slate-100 font-bold'],
         [t('rowCap', lang), headroomTxt, 'text-amber-700 dark:text-amber-300 font-bold'],
-        [t('rowPerPop', lang), fmtUsdInt(m.debtPerPerson), 'text-rose-700 dark:text-rose-400 font-extrabold'],
-        [t('rowPerPayer', lang), fmtUsdInt(m.debtPerPayer), 'text-rose-700 dark:text-rose-400 font-extrabold'],
-        [t('rowIntYr', lang), `${fmtTrillion(m.estAnnualInterest, 3)} (~$${Math.round(m.interestPerSec).toLocaleString('en-US')}${t('perSec', lang)})`, 'text-orange-700 dark:text-orange-300 font-extrabold'],
-        [t('rowIntPop', lang), `${fmtUsdInt(m.intPerPersonYr)}${perYr} (~$${m.intPerPersonDay.toFixed(2)}${t('intPerDay', lang)})`, 'text-slate-900 dark:text-slate-100 font-bold'],
-        [t('rowIntPayer', lang), `${fmtUsdInt(m.intPerPayerYr)}${perYr}`, 'text-slate-900 dark:text-slate-100 font-bold'],
+        [t('rowPerPop', lang), `${fmtUsdInt(m.debtPerPerson)} / ${fmtUsdInt(m.intPerPersonMo)}${perMo}`, 'text-slate-800 dark:text-slate-200 font-bold'],
+        [t('rowPerPayer', lang), `${fmtUsdInt(m.debtPerPayer)} / ${fmtUsdInt(m.intPerPayerMo)}${perMo} (${m.multiplier.toFixed(1)}×)`, 'text-rose-700 dark:text-rose-400 font-black'],
+        [t('rowDeficitMo', lang), `+${fmtUsdInt(m.deficitPerPayerMo)}${perMo} (+${fmtUsdInt(m.deficitPerSec)}${t('perSec', lang)})`, 'text-rose-700 dark:text-rose-400 font-extrabold'],
         [t('rowRate', lang), `${snap.avgRatePct.toFixed(3)}% (${snap.rateDate})`, 'text-slate-900 dark:text-slate-100 font-bold'],
-        [t('rowPace', lang), `+$${Math.round(m.deficitPerSec).toLocaleString('en-US')}${t('perSec', lang)} (~${fmtTrillion(snap.annualDeficit, 3)}${perYr})`, 'text-rose-700 dark:text-rose-400 font-bold']
-      ];
-      root.querySelector('[data-pop-rows]').innerHTML = rows
-        .map(
-          ([k, v, cls]) =>
-            `<div class="flex items-baseline justify-between gap-2"><dt class="text-slate-600 dark:text-slate-400">${k}</dt><dd class="tabular-nums text-right ${cls}">${v}</dd></div>`
-        )
-        .join('');
+        [t('rowZeroTax', lang), `~${snap.zeroTaxSharePct}% (~${lang === 'zh' ? '7,600 万户' : '76M units'})`, 'text-amber-700 dark:text-amber-300 font-bold']
+      ]);
+
+      const multLbl = (denom) => {
+        const ratio = (m.intPerPayerMo / denom).toFixed(1);
+        return lang === 'zh' ? `${ratio} 倍 (${fmtUsdInt(m.intPerPayerMo)}${perMo})` : `${ratio}× (${fmtUsdInt(m.intPerPayerMo)}${perMo})`;
+      };
+      renderDl(root.querySelector('[data-pop-rows-bills]'), [
+        [t('rowBillElectric', lang), multLbl(BILLS.electric), 'text-amber-700 dark:text-amber-300 font-black'],
+        [t('rowBillUtil', lang), multLbl(m.utilitiesCombo), 'text-amber-700 dark:text-amber-300 font-black'],
+        [t('rowBillAuto', lang), multLbl(BILLS.autoIns), 'text-orange-700 dark:text-orange-300 font-black'],
+        [t('rowBillHealth', lang), multLbl(BILLS.healthFam), 'text-sky-700 dark:text-sky-300 font-extrabold'],
+        [t('rowBillGrocery', lang), multLbl(BILLS.groceries), 'text-emerald-700 dark:text-emerald-300 font-black']
+      ]);
     }
   }
 
@@ -432,7 +650,7 @@ export function mountDebtTicker({ targetContainer = null, variant = 'standalone'
     collapsed = false;
     setCollapsedPref(false);
     applyCollapsed();
-    renderValues();
+    renderValues(true);
   };
   root.querySelector('[data-debt-expand]').addEventListener('click', expand);
   root.querySelector('[data-debt-expand-btn]').addEventListener('click', expand);
@@ -454,19 +672,19 @@ export function mountDebtTicker({ targetContainer = null, variant = 'standalone'
     if (next !== lang) {
       lang = next;
       syncLabels();
-      renderValues();
+      renderValues(true);
     }
   });
   langObserver.observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
 
   syncLabels();
   applyCollapsed();
-  renderValues();
+  renderValues(true);
 
   // Smooth live tick every 250ms (or 2s when user prefers reduced motion)
   const intervalMs = reducedMotion ? 2000 : TICK_MS;
   setInterval(() => {
-    if (!document.hidden) renderValues();
+    if (!document.hidden) renderValues(false);
   }, intervalMs);
 
   // Refresh from official U.S. Treasury Fiscal Data API if cache is missing or stale
@@ -475,7 +693,7 @@ export function mountDebtTicker({ targetContainer = null, variant = 'standalone'
       if (live) {
         snap = live;
         syncLabels();
-        renderValues();
+        renderValues(true);
       }
     });
   }

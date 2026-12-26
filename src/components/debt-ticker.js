@@ -167,15 +167,15 @@ function ensureStyles() {
       display: flex;
       width: max-content;
       will-change: transform;
-      animation: su-led-scroll 52s linear infinite;
+      animation: su-led-scroll 100s linear infinite;
     }
     .su-led-viewport:hover .su-led-track,
     .su-led-viewport:focus-within .su-led-track {
       animation-play-state: paused;
     }
     @keyframes su-led-scroll {
-      0% { transform: translate3d(0, 0, 0); }
-      100% { transform: translate3d(-50%, 0, 0); }
+      0% { transform: translate3d(-50%, 0, 0); }
+      100% { transform: translate3d(0, 0, 0); }
     }
     .su-led-glow-red {
       text-shadow: 0 0 8px rgba(244, 63, 94, 0.45);

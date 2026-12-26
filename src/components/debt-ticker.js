@@ -55,6 +55,11 @@ const COPY = {
   badgeEst: { en: 'EST', zh: '推算' },
   debtLabel: { en: 'US DEBT', zh: '美债' },
   payerMoLabel: { en: '/mo interest per taxpayer', zh: '/月 每纳税户利息' },
+  payerZeroTaxTag: { en: '(~40% owe $0 fed. income tax)', zh: '（约 40% 免缴联邦个税）' },
+  payerZeroTaxTitle: {
+    en: 'Tax Policy Center (2025): ~40% of U.S. tax units (~76M) owe $0 federal individual income tax (retirees, low-income credits, non-taxable benefits; many still pay payroll/sales taxes)',
+    zh: 'Tax Policy Center (2025)：约 40% 美国家庭（约 7,600 万户）联邦个税为 $0（含退休者、低收入抵免、免税福利者；部分仍缴工资税/消费税）'
+  },
   payerTotalLabel: { en: '/payer debt', zh: '每纳税户负债' },
   fairShareBtn: { en: 'Fair Share Audit →', zh: '公平份额真相 →' },
   fairShareTitle: {
@@ -441,16 +446,17 @@ export function mountDebtTicker({ targetContainer = null, variant = 'standalone'
           <span class="hidden sm:inline-flex items-baseline gap-1 whitespace-nowrap shrink-0">
             <strong data-val-payer-mo class="su-led-glow-amber text-amber-300 font-black tabular-nums text-xs sm:text-[13px]"></strong>
             <span class="text-slate-300 text-[10px] font-semibold" data-lbl-payer-mo></span>
+            <span class="hidden md:inline text-rose-300 text-[10px] font-extrabold cursor-help" data-lbl-payer-zero></span>
           </span>
 
-          <span class="hidden lg:inline text-slate-700 shrink-0" aria-hidden="true">|</span>
+          <span class="hidden xl:inline text-slate-700 shrink-0" aria-hidden="true">|</span>
 
-          <span class="hidden lg:inline-flex items-baseline gap-1 whitespace-nowrap shrink-0">
+          <span class="hidden xl:inline-flex items-baseline gap-1 whitespace-nowrap shrink-0">
             <strong data-val-per-payer class="text-orange-300 font-extrabold tabular-nums"></strong>
             <span class="text-slate-400 text-[10px]" data-lbl-payer-total></span>
           </span>
 
-          <span class="hidden xl:inline text-rose-300/90 text-[10px] tabular-nums whitespace-nowrap shrink-0" data-val-int-sec></span>
+          <span class="hidden 2xl:inline text-rose-300/90 text-[10px] tabular-nums whitespace-nowrap shrink-0" data-val-int-sec></span>
         </div>
 
         <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
@@ -537,6 +543,9 @@ export function mountDebtTicker({ targetContainer = null, variant = 'standalone'
     root.querySelector('[data-debt-badge]').textContent = snap.source === 'live' ? t('badgeLive', lang) : t('badgeEst', lang);
     root.querySelector('[data-lbl-debt]').textContent = t('debtLabel', lang);
     root.querySelector('[data-lbl-payer-mo]').textContent = t('payerMoLabel', lang);
+    const zeroTagEl = root.querySelector('[data-lbl-payer-zero]');
+    zeroTagEl.textContent = t('payerZeroTaxTag', lang);
+    zeroTagEl.title = t('payerZeroTaxTitle', lang);
     root.querySelector('[data-lbl-payer-total]').textContent = t('payerTotalLabel', lang);
     root.querySelector('[data-link-fair-share]').textContent = t('fairShareBtn', lang);
     root.querySelector('[data-link-fair-share]').title = t('fairShareTitle', lang);

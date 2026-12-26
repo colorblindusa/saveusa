@@ -2,6 +2,7 @@
 // Resolves data/search-index.json and page links relative to this module so it works from any depth.
 import './ai-analyze.js';
 import './tts-reader.js';
+import './analytics.js';
 import { mountDebtTicker } from './debt-ticker.js';
 import { mountSocialShare } from './social-share.js';
 

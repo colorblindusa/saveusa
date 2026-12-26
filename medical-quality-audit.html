@@ -141,6 +141,7 @@
 
     const SKILL_URL = 'https://saveusa.date/skills/doctor-metrics-audit/SKILL.md';
     const SKILL_RAW_URL = 'https://raw.githubusercontent.com/colorblindusa/saveusa/main/skills/doctor-metrics-audit/SKILL.md';
+    const MAX_PREFILL_ENCODED_LEN = 3800;
 
     const AI_PROVIDERS = [
       {
@@ -189,58 +190,42 @@
       const hasTarget = Boolean(name || loc || spec);
 
       if (state.lang === 'zh') {
-        const targetLines = hasTarget
-          ? [
-              '核验对象（由用户填写）：',
-              '- 医生姓名：' + (name || '（未填）'),
-              '- 执业州/城市：' + (loc || '（未填）'),
-              '- 专科：' + (spec || '（未填）')
-            ]
-          : ['核验对象：请先向我询问医生全名、执业州/城市和专科（可选）。'];
+        const target = hasTarget
+          ? '核验对象：' + [name || '（未填姓名）', loc || '（未填州/城）', spec || '（未填专科）'].join(' ｜ ')
+          : '核验对象：请先问我医生全名、州/城市与专科（可选）。';
         return [
-          '请严格按照 Save USA 的 doctor-metrics-audit 技能规范，核验一位医生的公开可验证硬指标与求学时段学校政策记录。',
+          '请严格按 Save USA `doctor-metrics-audit` 技能核验公开客观指标与求学时段学校政策：',
+          'SKILL 主址：' + SKILL_URL,
+          '备份：' + SKILL_RAW_URL,
+          '规则：先确认实际读到了 SKILL.md（读不到请直说并让我粘贴，勿猜）；若可联网，请查最新公开记录与 2025–2026 进展，查不到标 unverified，严禁编造。',
           '',
-          '技能文件（主地址）：' + SKILL_URL,
-          'GitHub 备份（主地址不可达时用）：' + SKILL_RAW_URL,
+          target,
           '',
-          '请先确认你是否真的读取到了上述 SKILL.md；若无法访问，请直接说明并请我粘贴 SKILL.md 全文，不要猜测或编造规则。',
-          '',
-          ...targetLines,
-          '',
-          '核心要求（摘要，以 SKILL.md 为准）：',
-          '1. 仅查公开记录：执照与处分、NPI、DocInfo、OIG 排除名单、ABMS 认证、医院与手术量/结局（CMS Care Compare）。',
-          '2. 说明为何 SAT/ACT/GPA/MCAT/USMLE/专科考分不可查（FERPA），列机构公开替代（AAMC A-18、CDS、通过率）。',
-          '3. 按 Step 3B 查求学时段内各校 DEI/弱化硬指标历史、评分/AOA、Step 1 P/F、LCME 3.3 与专科委员会改动，标证据等级与校方回应。',
-          '4. 按 Step 3C 输出整届队列 Axis B（0–10 分、6 项明细与 K/6 完整度），与个人 Axis A（N/5）严禁合并或扣减，绝不推断种族或“DEI 录取”。',
-          '5. 可读性（中文）：**结论先行**——开头 3–5 行直给 Axis B/Axis A 并加粗申明“**仅针对相应院校与历史政策事实，绝非医生本人**”；再简述 Why/How，最后用表格呈现。'
+          '摘要要求（以 SKILL.md 为准，结论先行 + 表格）：',
+          '1. 开头 3–5 行直给 Axis B（整届队列制度 0–10 + K/6 完整度）与 Axis A（个人公开 N/5），加粗声明：**仅限院校与历史政策，绝非医生本人**。',
+          '2. 个人 Axis A：仅查公开记录（执照/处分、NPI、DocInfo、OIG、ABMS、手术量/结局）；说明 SAT/ACT/GPA/MCAT/USMLE 受 FERPA 保护，改列 AAMC A-18/CDS/通过率。',
+          '3. 院校 Axis B：按 Step 3B/3C 查求学时段 DEI/弱化硬指标、评分/AOA、Step 1 P/F、LCME 3.3 与专科委员会改动；标证据等级（判例/一手/行政指控非判决/政策/监督组织）与校方回应。',
+          '4. 严禁把 Axis B 合并进 Axis A，严禁推断种族或“DEI 录取”。最后附普通患者下一步实用核查清单。'
         ].join('\n');
       }
 
-      const targetLines = hasTarget
-        ? [
-            'Target physician (provided by user):',
-            '- Name: ' + (name || '(not provided)'),
-            '- State / city: ' + (loc || '(not provided)'),
-            '- Specialty: ' + (spec || '(not provided)')
-          ]
-        : ['Target physician: Ask me for the doctor’s full name, state/city, and specialty (optional) first.'];
+      const target = hasTarget
+        ? 'Target: ' + [name || '(name blank)', loc || '(state/city blank)', spec || '(specialty blank)'].join(' | ')
+        : 'Target: Ask me for the doctor’s full name, state/city, and specialty (optional) first.';
 
       return [
-        'Follow the Save USA doctor-metrics-audit skill instructions to audit a physician’s publicly verifiable objective metrics and school policy timeline.',
+        'Run the Save USA `doctor-metrics-audit` skill using public records only:',
+        'SKILL.md: ' + SKILL_URL,
+        'Backup: ' + SKILL_RAW_URL,
+        'Rules: First confirm you actually fetched SKILL.md (if not, say so and ask me to paste—do not guess). Use web search if available for public records & 2025–2026 updates; mark gaps unverified and never invent facts.',
         '',
-        'Skill file (primary): ' + SKILL_URL,
-        'GitHub backup (use if primary is unreachable): ' + SKILL_RAW_URL,
+        target,
         '',
-        'First confirm you actually fetched SKILL.md from one of those URLs. If you cannot fetch it, say so and ask me to paste SKILL.md — do not guess or invent rules.',
-        '',
-        ...targetLines,
-        '',
-        'Core requirements (summary; SKILL.md governs):',
-        '1. Check public objective records only: state medical board license & discipline, NPI Registry, FSMB DocInfo, HHS-OIG exclusions, ABMS certification, hospital privileges, and public volume/outcome data (e.g., CMS Care Compare).',
-        '2. Explain why individual SAT/ACT/HS GPA/MCAT/USMLE/board numeric scores are unavailable (FERPA & private holders) and list public institution-level substitutes (AAMC Table A-18, CDS Section C, pass rates).',
-        '3. Run the Step 3B lookup for each school’s publicly documented DEI / metric-softening history overlapping the doctor’s exact attendance window (enrollment to graduation), including DOJ/HHS/ED OCR records, Wayback/archived pages, grading/AOA/Step 1 P/F/LCME 3.3, and specialty-board practices. Label evidence tiers (court holding / agency finding not verdict / self-published policy / watchdog) and include school denials.',
-        '4. Output the Step 3C itemized 0–10 Cohort Institutional DEI / Opacity Risk Score (Axis B, 6 dimensions + K-of-6 data completeness + fairness disclaimer) strictly separate from Axis A (N-of-5 individual verification coverage). Never blend them, reduce Axis A, or infer an individual’s race or “DEI admit” status.',
-        '5. Readability (conclusion first): open with a 3–5 line Executive Summary giving Axis B (X/10 severity of documented institutional DEI/opacity + K/6 completeness) and Axis A (N/5), plus an immediate bold disclaimer that this targets only the institutions and historical policy facts — never the individual doctor. Next explain Why/How in crisp bullets, then use compact Markdown tables per the SKILL.md template.'
+        'Key requirements (SKILL.md governs; conclusion first + compact tables):',
+        '1. Lead with a 3–5 line summary giving Axis B (cohort DEI/opacity 0–10 + K/6 completeness) and Axis A (individual public coverage N/5), plus bold scope note: **Institutions & historical policy timeline ONLY — never this individual doctor.**',
+        '2. Axis A (individual): state license/discipline, NPI, DocInfo, HHS-OIG, ABMS, privileges, and volume/outcomes. Explain why SAT/ACT/GPA/MCAT/USMLE/board numeric scores are sealed (FERPA); cite public substitutes (AAMC A-18, CDS §C, pass rates).',
+        '3. Axis B (cohort, Step 3B/3C): check each school’s exact attendance window for DOJ/HHS/ED OCR files, archived policies, grading/AOA, Step 1 P/F, LCME 3.3, and board changes. Label evidence tier (court / primary data / agency finding not verdict / policy / watchdog) + include school denials.',
+        '4. Never blend Axis A & B, reduce Axis A, or infer race/“DEI admit” status. End with practical patient next checks.'
       ].join('\n');
     }
 
@@ -313,14 +298,16 @@
         return;
       }
 
-      if (provider.mode === 'prefill') {
+      if (provider.mode === 'prefill' && encoded.length <= MAX_PREFILL_ENCODED_LEN) {
         window.open(provider.url(encoded), '_blank', 'noopener,noreferrer');
         return;
       }
 
-      // mode === 'copy': start copy and open tab in the same event task so popup blockers do not trigger.
+      const fallbackBaseUrl = provider.mode === 'prefill' ? provider.url('').split('?')[0] : provider.url();
+
+      // mode === 'copy' (or prefill overflow fallback): start copy and open tab in the same event task so popup blockers do not trigger.
       const pending = copyText(prompt);
-      window.open(provider.url(), '_blank', 'noopener,noreferrer');
+      window.open(fallbackBaseUrl, '_blank', 'noopener,noreferrer');
       pending.then((ok) => {
         if (ok) {
           showAIToast(state.lang === 'zh'

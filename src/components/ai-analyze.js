@@ -7,6 +7,7 @@ const RAW_BASE = 'https://raw.githubusercontent.com/colorblindusa/saveusa/main/'
 const REPO_ROOT_URL = new URL('../../', import.meta.url);
 const LANG_KEY = 'saveusa_lang';
 const TOAST_MS = 4200;
+const MAX_PREFILL_ENCODED_LEN = 3800;
 
 export const AI_PROVIDERS = [
   {
@@ -105,8 +106,9 @@ export function getPageContext() {
         title,
         pageUrl: `${SITE_URL}${id}/`,
         backupUrl: `${RAW_BASE}data/reports/${id}.json`,
-        backupLabel: { en: 'Raw JSON dataset', zh: '原始 JSON 数据' },
-        extraUrl: `${RAW_BASE}data/shared/sources.json`
+        backupLabel: { en: 'Raw JSON dataset', zh: '原始 JSON' },
+        extraUrl: `${RAW_BASE}data/shared/sources.json`,
+        extraLabel: { en: 'Sources ledger (via sourceIds)', zh: '来源库（按 sourceIds）' }
       };
     }
   }
@@ -119,25 +121,39 @@ export function getPageContext() {
       title,
       pageUrl: SITE_URL,
       backupUrl: `${SITE_URL}llms.txt`,
-      backupLabel: { en: 'AI index (llms.txt)', zh: 'AI 索引（llms.txt）' },
-      extraUrl: `${SITE_URL}llms-full.txt`
+      backupLabel: { en: 'AI index (llms.txt)', zh: 'AI 索引 (llms.txt)' },
+      extraUrl: `${RAW_BASE}data/registry.json`,
+      extraLabel: { en: 'Registry JSON', zh: '报告目录 JSON' }
     };
   }
 
-  // Standalone HTML audit: "<page>.html"
+  // Standalone HTML calculator or audit: "<page>.html"
   if (/^[a-z0-9-]+\.html$/i.test(rel)) {
     const id = rel.replace(/\.html$/i, '');
-    const extraUrl = id === 'medical-quality-audit'
-      ? `${SITE_URL}skills/doctor-metrics-audit/SKILL.md`
-      : `${SITE_URL}llms.txt`;
+    if (id === 'price-of-a-vote') {
+      return {
+        kind: 'calc',
+        id,
+        title,
+        pageUrl: `${SITE_URL}${rel}`,
+        backupUrl: `${RAW_BASE}${rel}`,
+        backupLabel: { en: 'Raw HTML & formulas', zh: '原始 HTML 与公式' },
+        extraUrl: `${SITE_URL}llms.txt`,
+        extraLabel: { en: 'Site index (llms.txt)', zh: '全站索引 (llms.txt)' }
+      };
+    }
+    const isMed = id === 'medical-quality-audit';
     return {
-      kind: 'standalone',
+      kind: 'audit',
       id,
       title,
       pageUrl: `${SITE_URL}${rel}`,
       backupUrl: `${RAW_BASE}${rel}`,
-      backupLabel: { en: 'Raw HTML source', zh: 'GitHub 原始 HTML' },
-      extraUrl
+      backupLabel: { en: 'Raw HTML source', zh: '原始 HTML' },
+      extraUrl: isMed ? `${SITE_URL}skills/doctor-metrics-audit/SKILL.md` : `${SITE_URL}llms.txt`,
+      extraLabel: isMed
+        ? { en: 'Doctor audit SKILL.md', zh: '医生核验技能 SKILL.md' }
+        : { en: 'Site index (llms.txt)', zh: '全站索引 (llms.txt)' }
     };
   }
 
@@ -151,8 +167,9 @@ export function getPageContext() {
       title,
       pageUrl: `${SITE_URL}${id}/`,
       backupUrl: `${RAW_BASE}data/reports/${id}.json`,
-      backupLabel: { en: 'Raw JSON dataset', zh: '原始 JSON 数据' },
-      extraUrl: `${RAW_BASE}data/shared/sources.json`
+      backupLabel: { en: 'Raw JSON dataset', zh: '原始 JSON' },
+      extraUrl: `${RAW_BASE}data/shared/sources.json`,
+      extraLabel: { en: 'Sources ledger (via sourceIds)', zh: '来源库（按 sourceIds）' }
     };
   }
 
@@ -162,62 +179,122 @@ export function getPageContext() {
     title,
     pageUrl: `${SITE_URL}${rel}`,
     backupUrl: `${SITE_URL}llms.txt`,
-    backupLabel: { en: 'AI index (llms.txt)', zh: 'AI 索引（llms.txt）' },
-    extraUrl: `${SITE_URL}llms-full.txt`
+    backupLabel: { en: 'AI index (llms.txt)', zh: 'AI 索引 (llms.txt)' },
+    extraUrl: `${RAW_BASE}data/registry.json`,
+    extraLabel: { en: 'Registry JSON', zh: '报告目录 JSON' }
   };
 }
 
 export function buildPagePrompt(lang = detectLang()) {
   const ctx = getPageContext();
-  if (lang === 'zh') {
-    const extraLine = ctx.kind === 'report'
-      ? `来源核对库：${ctx.extraUrl}`
-      : (ctx.id === 'medical-quality-audit'
-          ? `配套医生核验技能：${ctx.extraUrl}`
-          : `全站语料索引：${ctx.extraUrl}`);
-    return [
-      '请作为独立的政策与财务分析助手，帮普通人（不管什么学历背景都能看懂）彻底拆解 Save USA 的这一页内容。',
-      '',
+  const isZh = lang === 'zh';
+
+  if (isZh) {
+    const header = [
+      '你是独立的政策与财务核查助手。请用普通人能懂的直白语言分析 Save USA 内容：',
       `标题：${ctx.title}`,
       `主地址：${ctx.pageUrl}`,
       `备份（${ctx.backupLabel.zh}）：${ctx.backupUrl}`,
-      extraLine,
+      `${ctx.extraLabel.zh}：${ctx.extraUrl}`,
       '',
-      '请先确认你是否真的读取到了上述页面或备份文件；若无法访问，请直接说明并请我粘贴正文，不要凭标题猜测。',
+      '规则：先确认实际读到了页面或备份（读不到请直说并让我粘贴，勿猜）；若可联网，请核实 2025–2026 最新进展并注明无法核实项。'
+    ];
+
+    if (ctx.kind === 'hub') {
+      return [
+        ...header,
+        '',
+        '请按结论先行 + 精简表格输出：',
+        '1. 全站导览图：按主线归类 12 份报告与 7 份独立审计/计算器，一句话概括核心因果链。',
+        '2. 证据与边界：区分一手数据/判例、行政指控、模型估算与作者观点，并给出最强反方视角。',
+        '3. 推荐阅读顺序：按“账单税负 / 治安法治 / 教育医疗 / 国际人才”各推荐 2–3 个入口。',
+        '',
+        '最后问我想先深挖哪篇、核查哪个关键论断，或看通俗版总览。'
+      ].join('\n');
+    }
+
+    if (ctx.kind === 'calc') {
+      return [
+        ...header,
+        '',
+        '请按结论先行 + 精简表格输出：',
+        '1. 一句话结论：这台计算器到底在算什么（NY-08/10/11 与净贡献州 4 年净账单）？',
+        '2. 公式与假设审计（表格：项目｜页面假设｜法定/一手依据｜误差或争议）：排查重复计算、税负转嫁与简化前提。',
+        '3. 反方视角：支持现有税负/转移支付的人会如何反驳？',
+        '4. 生活类比：用大白话说明它对普通家庭意味着什么。',
+        '',
+        '最后问我想：① 代入自家情况测算；② 深查某项假设/来源；③ 对比医保或账单报告。'
+      ].join('\n');
+    }
+
+    const extraTip = ctx.id === 'medical-quality-audit'
+      ? '（注：本页审的是制度；如需核查单个医生公开记录，请说明可用配套 SKILL.md。）'
+      : '';
+
+    return [
+      ...header,
       '',
-      '请按以下结构回答（结论先行、少用术语、表格优先）：',
-      '1. 一句话真相：谁在出钱、谁在拿钱，核心数字说明了什么？',
-      '2. 钱流与激励链：政客、机构或法规怎么转移成本、规避问责？尽量列出具体法案/投票/部门与年份。',
-      '3. 独立核查与反方辩护：哪些是法院/一手数据证实的，哪些只是指控或推论？给出支持者最强的辩护理由，帮我两面都看清。',
-      '4. 落到普通人生活：用通俗比喻说明它怎么影响工薪、中产、退休家庭和后代。',
+      `请按结论先行 + 精简表格输出：${extraTip}`,
+      '1. 一句话真相：谁付钱、谁受益，核心数字说明什么？',
+      '2. 核查表（论断/数字｜等级：判例/一手数据/行政指控/估算/观点｜来源或更新｜反方背景）：给最强反方辩护，不偏不倚。',
+      '3. 激励链：政策、法案或机构（含两党）如何转嫁成本、规避问责（列年份/部门）？',
+      '4. 普通人影响：用通俗比喻讲清对工薪、中产、退休家庭的后果。',
       '',
-      '最后问我下一步想看什么：① 更接地气的类比版；② 深挖某条数据或法案来源；③ 普通公民合法核查与监督途径。'
+      '最后问我想：① 更白话类比版；② 深挖某条数据/法案/2025–2026 来源；③ 合法核查与自保/监督途径。'
     ].join('\n');
   }
 
-  const extraLine = ctx.kind === 'report'
-    ? `Sources ledger: ${ctx.extraUrl}`
-    : (ctx.id === 'medical-quality-audit'
-        ? `Companion skill: ${ctx.extraUrl}`
-        : `Full corpus: ${ctx.extraUrl}`);
+  const header = [
+    'Act as an independent policy and fiscal fact-checker. Explain this Save USA page plainly for everyday readers (no jargon or spin):',
+    `Title: ${ctx.title}`,
+    `URL: ${ctx.pageUrl}`,
+    `Backup (${ctx.backupLabel.en}): ${ctx.backupUrl}`,
+    `${ctx.extraLabel.en}: ${ctx.extraUrl}`,
+    '',
+    'Rules: First confirm you actually fetched the page or backup (if not, say so and ask me to paste—do not guess). If web search is available, verify 2025–2026 updates and flag anything unverifiable or changed.'
+  ];
+
+  if (ctx.kind === 'hub') {
+    return [
+      ...header,
+      '',
+      'Structure (conclusion first, compact tables):',
+      '1. Site map & core thesis: group the 12 reports and 7 standalone audits/calculator into the main causal chain.',
+      '2. Evidence & balance: distinguish primary data/court holdings, agency findings, model estimates, and author framing; note the strongest counterargument.',
+      '3. Reading paths: suggest 2–3 starting pages each for bills/taxes, safety/law, schools/doctors, and global talent.',
+      '',
+      'End by asking which report to dive into, which claim to fact-check, or if I want a plain-language overview.'
+    ].join('\n');
+  }
+
+  if (ctx.kind === 'calc') {
+    return [
+      ...header,
+      '',
+      'Structure (conclusion first, compact tables):',
+      '1. Bottom line: what the 4-year net ledger measures (NY-08/10/11 vs. donor-state households).',
+      '2. Formula & assumption audit (table: Item | Page assumption | Statutory/primary basis | Caveat/sensitivity): flag any double-counting, incidence assumptions, or simplifications.',
+      '3. Steelman: how defenders of those transfers or tax rules challenge this framing.',
+      '4. Everyday takeaway: plain analogy for a working or middle-class household.',
+      '',
+      'End by asking if I want to (1) plug in my household numbers, (2) stress-test one assumption/source, or (3) link to the healthcare/bill reports.'
+    ].join('\n');
+  }
+
+  const extraTip = ctx.id === 'medical-quality-audit'
+    ? ' (Note: this page audits institutions; mention that the companion SKILL.md handles individual doctors’ public records.)'
+    : '';
 
   return [
-    'Act as an independent policy and fiscal analyst. Break down this Save USA page clearly so everyday readers from any background can understand it without jargon or spin.',
+    ...header,
     '',
-    `Title: ${ctx.title}`,
-    `Page URL: ${ctx.pageUrl}`,
-    `Backup (${ctx.backupLabel.en}): ${ctx.backupUrl}`,
-    extraLine,
+    `Structure (conclusion first, compact tables):${extraTip}`,
+    '1. Bottom line: who pays, who benefits, and what the headline numbers show.',
+    '2. Claim-check table (Claim/Figure | Tier: Court / Primary Data / Agency Allegation / Estimate / Framing | Source or 2025–2026 update | Steelman counter-context).',
+    '3. Incentive chain: how laws, agencies, or rules (across both parties where relevant) shift costs and blur accountability (cite laws/years).',
+    '4. Everyday impact: simple analogy for working-class, middle-class, and retiree households.',
     '',
-    'First confirm you actually fetched the page or backup file. If you cannot fetch either, say so and ask me to paste the content — do not guess from the URL or title.',
-    '',
-    'Structure your answer (conclusion first, plain language, compact tables where helpful):',
-    '1. Bottom line: who pays, who benefits, and what the documented numbers actually show.',
-    '2. Follow the money & incentives: how policies, bills, agencies, or rules shift costs and dodge accountability (cite specific laws, votes, agencies, and years).',
-    '3. Fact-check & steelman: separate verified primary facts / court holdings from allegations or inferences, and present the strongest counterargument so I am not misled by either side.',
-    '4. Everyday impact: explain with simple analogies how this affects working-class, middle-class, and retiree households.',
-    '',
-    'Then ask what I want next: (1) a simpler analogy walkthrough, (2) a deep fact-check on one claim/bill/source, or (3) lawful ways citizens can verify records and hold institutions accountable.'
+    'End by asking what I want next: (1) simpler analogy walkthrough, (2) deep fact-check on one claim/law/source, or (3) lawful citizen verification and accountability steps.'
   ].join('\n');
 }
 
@@ -346,14 +423,16 @@ function mountGlobalAIAnalyze() {
       return;
     }
 
-    if (provider.mode === 'prefill') {
+    if (provider.mode === 'prefill' && encoded.length <= MAX_PREFILL_ENCODED_LEN) {
       window.open(provider.url(encoded), '_blank', 'noopener,noreferrer');
       return;
     }
 
-    // mode === 'copy': start clipboard write and open tab in same event task to avoid popup blocking
+    const fallbackBaseUrl = provider.mode === 'prefill' ? provider.url('').split('?')[0] : provider.url();
+
+    // mode === 'copy' (or prefill overflow fallback): start clipboard write and open tab in same event task
     const pending = copyText(prompt);
-    window.open(provider.url(), '_blank', 'noopener,noreferrer');
+    window.open(fallbackBaseUrl, '_blank', 'noopener,noreferrer');
     pending.then((ok) => {
       if (ok) {
         showToast(lang === 'zh'

@@ -3,6 +3,7 @@
 import './ai-analyze.js';
 import './tts-reader.js';
 import { mountDebtTicker } from './debt-ticker.js';
+import { mountSocialShare } from './social-share.js';
 
 const REPO_ROOT_URL = new URL('../../', import.meta.url);
 const SEARCH_INDEX_URL = new URL('data/search-index.json', REPO_ROOT_URL);
@@ -304,7 +305,7 @@ export function mountSiteSearch(rootEl, options = {}) {
 
   rootEl.innerHTML = `
     <div class="${maxWidthClass} mx-auto px-4 sm:px-6 py-2">
-      <div class="flex items-center gap-2.5">
+      <div class="su-search-row flex items-center gap-2.5">
         ${variant === 'standalone' ? `
           <a href="${esc(hubHref)}" class="w-8 h-8 shrink-0 rounded-lg bg-slate-950 dark:bg-slate-800 text-white border border-slate-800 dark:border-slate-700 flex items-center justify-center font-mono font-black text-xs shadow-sm hover:opacity-90 transition no-underline" title="Save USA Hub">
             US
@@ -351,6 +352,8 @@ export function mountSiteSearch(rootEl, options = {}) {
     targetContainer: variant === 'standalone' ? rootEl : document.getElementById('header-root'),
     variant
   });
+
+  const shareCtrl = mountSocialShare(rootEl.querySelector('.su-search-row'), { lang });
 
   const inputEl = rootEl.querySelector('.su-search-input');
   const clearBtn = rootEl.querySelector('[data-search-clear]');
@@ -599,6 +602,7 @@ export function mountSiteSearch(rootEl, options = {}) {
       if (ui?.search) uiLabels = ui.search;
       if (nextLang && nextLang !== lang) lang = nextLang;
       syncInputMeta();
+      shareCtrl?.update(lang);
       if (isOpen && inputEl.value.trim()) renderDropdown();
     },
     focus() {

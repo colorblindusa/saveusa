@@ -2,7 +2,7 @@
   "id": "intergenerational-dependency-trap",
   "meta": {
     "version": "2026.1",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-28",
     "llmSources": "Federal Reserve Bank of Atlanta Policy Rules Database (Benefit Cliffs), Brookings Institution Success Sequence, U.S. Dept. of Labor Moynihan Report (1965), CBO Effective Marginal Tax Rates, U.S. BLS Labor Force Participation, Harvard Opportunity Insights, U.S. Census Family Structure, NAEP National Report Card"
   },
   "theme": {
@@ -14,8 +14,8 @@
     "zh": "劳动尊严与代际依赖审计"
   },
   "title": {
-    "en": "THE INTERGENERATIONAL DEPENDENCY TRAP: HOW FREE EVERYTHING & ZERO CRITICISM STRIP AWAY AWE, WORK & DIGNITY",
-    "zh": "多代福利依赖陷阱：直接发钱与“零批评”如何抽空敬畏、劳动尊严与人生出路"
+    "en": "THE INTERGENERATIONAL DEPENDENCY TRAP: WITHOUT EFFORT THERE IS NO VALUE, NO RESPECT, AND NO SHAME",
+    "zh": "多代福利依赖陷阱：没有付出就不知艰辛、不懂尊重，丧失基本价值观才会如此无耻与嚣张"
   },
   "footerNote": {
     "en": "Primary Sources: Atlanta Fed Benefit Cliffs Database · Brookings Success Sequence · U.S. DOL Moynihan Report · CBO · BLS · Harvard Opportunity Insights · NAEP",
@@ -45,12 +45,12 @@
       "type": "hero",
       "showViewSwitcher": true,
       "headline": {
-        "en": "Civilization Rests on Reverence for Nature/God and Respect for Labor — When Handing Over Money Replaces Standards, Recipients Become Victims Too",
-        "zh": "文明的根基是对自然界/神的敬畏与对劳动的尊重：当直接发钱取代标准与批评，受助者自己也沦为受害者"
+        "en": "Without Effort You Cannot Know Hardship, Value, or Respect — When Free Handouts Erase Basic Values, Dependency Turns Shameless and Brazen",
+        "zh": "没有付出就不知付出的艰辛、不懂其价值、不懂得尊重：当吃福利抽空最基本的价值观，才会表现得如此无耻与嚣张"
       },
       "sub": {
-        "en": "Every enduring culture rests on two inseparable foundations: reverence for nature/God (honoring objective cause-and-effect and limits) and respect for labor ('Heaven rewards diligence'; 'Labor builds the world'). When decades of unconditional cash handouts, 80%–120% benefit cliffs, and 'zero-criticism' coddling sever effort from survival—producing real-world breakdowns like NYC's viral 'McTrap'—simply handing over money does not help; it actively harms, turning recipients into BOTH victims (stripped of awe, skills, and choices) AND tools of a $1.2T+/yr patronage machine.",
-        "zh": "古今中外所有历久弥新的文明都建立在两块不可分割的地基上：对自然界/神（客观规律与因果律）的敬畏，以及对劳动的尊重（“天道酬勤”、“劳动改造世界”）。当几十年的直接发钱、80%–120% 福利悬崖与“零批评溺爱”彻底剪断付出与回报的因果链——乃至催生纽约皇后区“McTrap”这样的失序缩影——单纯把钱递过去根本不是帮人，而是在害人：它让所谓“穷人”同时沦为失去敬畏、技能与出路的受害者，以及替幕后大鳄消耗每年 $1.2万亿+ 税金的政治工具。"
+        "en": "Every enduring culture teaches the same lived truth: 'You don't know a parent's sacrifice until you raise a child yourself.' Gratitude, humility, and respect are forged only by paying the price with your own sweat—under reverence for nature/God and respect for labor. When decades of unconditional cash handouts, 80%–120% benefit cliffs, and 'zero-criticism' coddling sever effort from survival—producing breakdowns like NYC's viral 'McTrap'—chronic welfare recipients lose the most basic human values: cost-awareness, gratitude, and shame. That is why unearned dependency turns brazen and arrogant, treating taxpayers' sweat as owed tribute while leaving recipients BOTH stripped of dignity/choices AND used as tools of a $1.2T+/yr patronage machine.",
+        "zh": "古今中外所有文明都讲同一个朴素铁律：“不养儿不知父母恩。”没有亲身付出，就不知道付出的艰辛；不知道艰辛，就不懂其真实价值；不懂其价值，就根本不懂得感恩与尊重。人类对自然界/神的敬畏、对劳动的尊重，从来不是靠口号教出来的，而是靠自己流汗扛责磨出来的。当几十年的无条件发钱、80%–120% 福利悬崖与“零批评溺爱”彻底剪断付出与回报的因果链——催生纽约皇后区“McTrap”这样的失序缩影——长期吃福利者便丧失了最基本的做人价值观（成本感、感恩心与羞耻心），才会表现得如此理直气壮、无耻和嚣张：一边把纳税人血汗当作理所当然的贡品，一边自己也沦为失去技能与出路的受害者，以及替幕后大鳄消耗每年 $1.2万亿+ 税金的政治工具。"
       }
     },
     {
@@ -255,35 +255,35 @@
           },
           "svgLabel": {
             "tag": { "en": "RAY 3 · ZERO CRITICISM TRAP", "zh": "管道 3 · 禁止批评的软性歧视" },
-            "title": { "en": "Never Hearing Honest Criticism", "zh": "从不听批评 → 认为理所当然" },
+            "title": { "en": "Zero Critique → Shameless Hubris", "zh": "零批评 → 无知无畏、理所当然" },
             "line1": { "en": "• Any standard called 'judgmental'", "zh": "• 一切标准与问责都被贴恶意标签" },
-            "line2": { "en": "• Entitlement replaces self-growth", "zh": "• 索取心态彻底取代自省与改进" },
-            "stat": { "en": "▶ Soft Bigotry of Low Expectations", "zh": "▶ 低预期溺爱才是最大的害人陷阱" }
+            "line2": { "en": "• No shame, gratitude, or restraint", "zh": "• 丧失羞耻心、感恩心与基本边界" },
+            "stat": { "en": "▶ Entitlement Turns Brazen", "zh": "▶ 索取演变成理直气壮的嚣张" }
           },
           "views": {
             "trap": {
               "nums": {
                 "en": [
-                  "0 Honest Criticism = 100% Entitlement: When media, bureaucrats, and activists ban every candid critique of work habits, punctuality, or personal conduct, recipients never hear the corrective feedback every human needs to grow.",
-                  "Taking Everyone Else's Sweat for Granted: Told for decades that every setback is someone else's fault and support is unconditionally owed, people genuinely come to believe they deserve everything without effort.",
-                  "Fake Compassion Hurts Recipients Most: Shielding adults from all standards and truth doesn't protect them—it traps them inside an echo chamber with no compass for real-world improvement."
+                  "0 Honest Criticism = 0 Shame & 100% Entitlement: When media, bureaucrats, and activists ban every candid critique of work habits, punctuality, or personal conduct, recipients never hear the corrective feedback every human needs to build humility and restraint.",
+                  "Taking Everyone Else's Sweat for Granted: Told for decades that every setback is someone else's fault and support is unconditionally owed, people stop feeling grateful—and start acting brazen, shameless, and demanding toward the taxpayers paying the bill.",
+                  "Fake Compassion Destroys Basic Values: Shielding adults from all standards, costs, and truth doesn't protect them—it strips away the moral compass of shame, gratitude, and self-reflection, hurting recipients and society alike."
                 ],
                 "zh": [
-                  "零批评反馈 = 100% 索取心态：当媒体、官僚与话术体系把对守时、敬业、守法与个人责任的一切诚实批评贴上“恶意标签”，受助者永远听不到成长必需的纠偏真话。",
-                  "把他人血汗视为理所当然：几十年被反复灌输“一切错都在社会、你天生就该拿”，让人真心相信无需努力也理应坐享其成。",
-                  "虚假同情害得最深的是受助者自己：把成年人当成说不得、碰不得的易碎品，剥夺了他们自我反思与变强的指南针。"
+                  "零批评反馈 = 零羞耻感 + 100% 索取心态：当媒体、官僚与话术体系把对守时、敬业、守法与个人责任的一切诚实批评贴上“恶意标签”，人永远听不到培养谦卑与分寸必需的纠偏真话。",
+                  "把他人血汗视为理所当然的贡品：几十年被反复灌输“一切错都在社会、你天生就该拿”，让人彻底丧失羞耻感与感恩心，反过来对着出钱养活系统的纳税人摆出理直气壮、无耻嚣张的姿态。",
+                  "虚假同情摧毁最基本的做人底线：把成年人当成说不得、碰不得的易碎品，剥夺了他们自省、知耻与变强的指南针，最终既毁了自己也毒化整个社会。"
                 ]
               },
               "trace": {
                 "en": [
                   "1. Institutions treat honest critique of work habits, punctuality, or conduct as taboo.",
-                  "2. Without real feedback or consequences, recipients internalize that support is owed regardless of action.",
-                  "3. Shielded from truth for decades, people lose the internal compass needed to improve — becoming trapped victims of fake compassion."
+                  "2. Without real feedback, costs, or consequences, shame and gratitude vanish—replaced by brazen entitlement.",
+                  "3. Shielded from truth for decades, people lose basic values and the internal compass needed to grow or respect others."
                 ],
                 "zh": [
                   "1. 机构与舆论把对守时、敬业、守法与家庭责任的诚实批评全盘污名化。",
-                  "2. 长期听不到真话、不承担后果，让人真心以为无论做什么别人都欠自己一份供养。",
-                  "3. 在虚假同情中长大，失去自我修正与成长的罗盘——沦为“零批评文化”最深的受害者。"
+                  "2. 长期听不到真话、不付出代价、不承担后果，羞耻心与感恩心彻底归零。",
+                  "3. 在虚假同情中失去最基本的价值观与自省罗盘——从“理所当然”滑向无耻嚣张，也沦为被毁掉一生的受害者。"
                 ]
               },
               "sourceIds": [
@@ -407,36 +407,36 @@
             "zh": "为什么说受助者自己也是受害者：被抽空技能、目标感与尊严，几乎没有选择"
           },
           "svgLabel": {
-            "tag": { "en": "RAY 5 · AGENCY COLLAPSE", "zh": "管道 5 · 能动性与自尊枯萎" },
-            "title": { "en": "Recipients Are Victims Too", "zh": "受助者自己也沦为无选择受害者" },
-            "line1": { "en": "• Never built value with own hands", "zh": "• 缺乏亲手创造价值的成就感与自尊" },
-            "line2": { "en": "• Trapped with few real choices", "zh": "• 既不懂成本，也失去改变命运的选项" },
-            "stat": { "en": "▶ Permanent Political Captivity", "zh": "▶ 被彻底困成永恒的政治票仓" }
+            "tag": { "en": "RAY 5 · VALUE & AGENCY COLLAPSE", "zh": "管道 5 · 价值观与自尊双枯萎" },
+            "title": { "en": "No Effort → No Value or Respect", "zh": "没有付出 → 不懂价值与尊重" },
+            "line1": { "en": "• Never felt cost or hard sacrifice", "zh": "• 没付出过汗水，不懂得艰辛与感恩" },
+            "line2": { "en": "• Basic values & shame vanish", "zh": "• 丧失基本价值观，无耻又嚣张" },
+            "stat": { "en": "▶ Trapped & Shameless Dependency", "zh": "▶ 既丢底线，又沦为永恒政治票仓" }
           },
           "views": {
             "trap": {
               "nums": {
                 "en": [
-                  "Prime-Age Male Non-Work Up ~3x Since 1960s: BLS Current Population Survey trends document millions of able-bodied working-age adults permanently detached from the labor force.",
-                  "Robbed of the Adult Forge of Work: Growing up across 2–3 generations where survival is detached from effort deprives people of solving real problems and earning quiet pride.",
-                  "Both Sides Lose — Only the Patronage Machine Wins: Working families are bled dry by taxes and bills, while multi-generational recipients are left stranded in jobless neighborhoods with few choices."
+                  "No Effort = No Knowledge of Hardship, Value, or Respect: Just as 'you don't know a parent's sacrifice until you raise a child,' people who never sweat to earn food, rent, or bills cannot grasp their real cost—and cannot respect those who pay for them.",
+                  "Loss of Basic Values Breeds Shameless Arrogance: Prime-age male non-work has roughly tripled since the 1960s (BLS). When unconditional handouts replace effort across 2–3 generations, basic values—cost-awareness, gratitude, humility, and shame—disintegrate, giving rise to brazen, arrogant entitlement.",
+                  "Both Sides Lose — Only the Patronage Machine Wins: Working families are bled dry by taxes and insulted by sneering entitlement, while multi-generational recipients are stripped of character, skills, and real choices."
                 ],
                 "zh": [
-                  "壮年男性退出劳动力市场比例较 1960 年代暴增约 3 倍：美国劳工统计局（BLS）数据记录了数百万有劳动能力的成年人永久脱离就业市场。",
-                  "被剥夺了劳动锻造人格的成人礼：在两三代都不靠生产劳动也能拿到基本供给的环境里长大，人永远体味不到靠双手克服困难的踏实尊严。",
-                  "双输格局，唯有官僚机器获利：打工人被重税与账单掏空，受助者被困在企业逃离、机会枯竭的社区里几乎没有选择。"
+                  "没有付出就不知艰辛、不懂价值、不懂得尊重：就像古话说的“不养儿不知父母恩”，从未亲手挣过房租、饭钱和账单的人，永远体会不到背后的汗水，也绝不可能真正尊重出钱供养社会的纳税人。",
+                  "丧失最基本价值观，才会如此无耻与嚣张：美国劳工统计局（BLS）记录壮年男性脱离就业比例较 1960 年代暴增约 3 倍。当两三代人白拿供给、不必扛责，成本感、感恩心、谦卑与羞耻心彻底瓦解——索取便滑向毫无顾忌的无耻与嚣张。",
+                  "双输格局，唯有官僚机器获利：打工人既被重税掏空，又被迫忍受白拿者的倨傲践踏；多代受助者自己也被掏空人格、技能与真正的人生出路。"
                 ]
               },
               "trace": {
                 "en": [
-                  "1. Decades of unconditional aid detach daily survival from personal effort and cause-and-effect.",
-                  "2. People never experience the pride of building something or paying their own way.",
-                  "3. Both taxpayers (bled dry) and recipients (robbed of agency and future) lose — only the political patronage machine wins."
+                  "1. Decades of unconditional aid detach survival from personal effort, sweat, and sacrifice.",
+                  "2. Without paying the price, people never learn hardship, value, gratitude, or shame ('no child raised, no parent's grace known').",
+                  "3. Stripped of basic values, chronic dependency turns shameless and arrogant—draining taxpayers while leaving recipients trapped as political pawns."
                 ],
                 "zh": [
-                  "1. 几十年无条件兜底彻底切断了“日常生存”与“个人努力和因果律”的联系。",
-                  "2. 从未体味过亲手创造价值、养活家庭的踏实自尊，便轻易把一切视作理所当然。",
-                  "3. 纳税人被抽干，受助者被毁掉一生选择权——唯一获利的是永续收割选票与预算的官僚机器。"
+                  "1. 几十年无条件兜底彻底切断“生存”与“付出、流汗、扛责”的联系。",
+                  "2. 没付出就不知艰辛、不懂价值、不知感恩与羞耻（“不养儿不知父母恩”）。",
+                  "3. 最基本的价值观彻底丧失，长期吃福利者表现得无耻又嚣张——一边透支纳税人，一边自己也被困成永恒的政治工具。"
                 ]
               },
               "sourceIds": [
@@ -448,26 +448,26 @@
             "work": {
               "nums": {
                 "en": [
-                  "Earned Success Rebuilds Identity: Studies across psychology and economics confirm that moving from permanent aid into real employment dramatically boosts mental health, family stability, and civic pride.",
-                  "First Real Paycheck Teaches Reality: Earning money through service immediately reveals the exact sweat behind every dollar, product, and public service.",
-                  "Breaking the Generational Chain: When a child watches a parent go to work every morning, multi-generational dependency ends in a single generation."
+                  "Lived Sacrifice Builds Real Values: Like raising a child yourself and suddenly understanding your parents' love, paying your own bills is the only school that teaches true gratitude, humility, and restraint.",
+                  "First Real Paycheck Teaches Reality: Earning money through service immediately reveals the exact sweat behind every dollar, product, meal, and public service.",
+                  "Breaking the Generational Chain: When a child watches a parent work hard every morning, basic values—effort, respect, and shame—return in a single generation."
                 ],
                 "zh": [
-                  "靠双手赢得的成功重塑人格：心理学与经济学实证一致表明，走出永久救济进入真实工作后，心理健康、家庭稳定与公民自尊全面回升。",
-                  "第一张亲手挣来的工资单：让人瞬间明白每一块钱、每一件商品与公共服务背后沉甸甸的汗水。",
-                  "一代人就能斩断恶性循环：只要孩子每天清晨看见父母踏实出门工作，多代福利依赖就能在这一代彻底终结。"
+                  "亲身扛责才会生出真正价值观：正如自己养育儿女后才瞬间读懂父母半生辛劳（“不养儿不知父母恩”），亲手挣钱付账才是学会感恩、谦卑与自重的唯一课堂。",
+                  "第一张亲手挣来的工资单：让人瞬间明白每一块钱、每一顿饭、每一间店铺与公共服务背后沉甸甸的汗水。",
+                  "一代人就能重建底线与尊严：只要孩子每天清晨看见父母踏实出门劳作，敬畏、感恩、知耻与互敬就能在这一代重新生根。"
                 ]
               },
               "trace": {
                 "en": [
-                  "1. First real paycheck teaches exact value of time, effort, and money.",
-                  "2. Mastering a skill creates earned self-respect and mutual respect for coworkers and neighbors.",
-                  "3. Children see a working parent — breaking the multi-generational dependency cycle permanently."
+                  "1. First real paycheck teaches firsthand what time, sweat, and every dollar actually cost.",
+                  "2. Paying the price awakens gratitude ('raising a child teaches a parent's grace') and respect for coworkers and neighbors.",
+                  "3. Children watch a working parent—rebuilding basic values and breaking dependency permanently."
                 ],
                 "zh": [
-                  "1. 靠双手挣来的第一张工资单，让人瞬间明白时间、汗水与每一块钱的分量。",
-                  "2. 掌握一门技能带来货真价实的自尊，并自然懂得尊重邻里与他人的劳动成果。",
-                  "3. 孩子亲眼看见父母勤劳立身——彻底斩断多代依赖的恶性循环。"
+                  "1. 靠双手挣来的第一张工资单，让人切肤明白时间、汗水与每一块钱的真实代价。",
+                  "2. 亲身付出唤醒感恩与敬畏（“不养儿不知父母恩”），自然懂得尊重邻里与他人的劳动。",
+                  "3. 孩子亲眼看见父母勤劳立身——重建基本价值观，彻底斩断多代依赖。"
                 ]
               },
               "sourceIds": [
@@ -528,24 +528,24 @@
                 "en": [
                   "Twin Foundations — Reverence & Labor: Reverence for nature/God humbles us before immutable reality (scarcity, gravity, cause-and-effect), while labor ('Heaven rewards diligence'; 'Labor transforms the world') turns that humility into real creation.",
                   "97%–98% Avoid Poverty (Brookings Success Sequence): Young adults who (1) finish high school, (2) work full-time, and (3) marry before having children escape poverty at a 97%–98% rate across all backgrounds.",
-                  "The Moral School of Hard Work: Earning your own living teaches what every meal, storefront, and public space costs—creating quiet self-respect and instinctive respect for your neighbors' labor."
+                  "The Moral School of Hard Work ('Raise a Child to Know a Parent's Grace'): Just as parenting reveals your parents' sacrifices overnight, earning your own living teaches what every meal, storefront, and public space costs—creating quiet self-respect and instinctive respect for others' labor."
                 ],
                 "zh": [
                   "文明的双重基石——敬畏自然/神与尊重劳动：对自然界/神的敬畏让人在客观因果与稀缺法则面前保持谦卑，而劳动（“天道酬勤”、“劳动改造世界”）把这份敬畏转化为亲手创造世界的力量。",
                   "97%–98% 脱贫铁律（布鲁金斯成功序列）：做到（1）高中毕业、（2）全职工作、（3）结婚后再育，跨越一切族裔与家庭背景，97%–98% 都能彻底摆脱贫困。",
-                  "劳动是最好的道德课堂：亲手流汗挣钱，才会真正懂得一餐一饭、一间商铺与公共秩序背后的血汗——既赢得踏实自尊，也打心底尊重邻里与全社会每一个建设者。"
+                  "劳动是最好的道德课堂（“不养儿不知父母恩”）：正如自己养育孩子才真正体会父母半生恩情，亲手流汗挣钱才会懂得一餐一饭、一间商铺与公共秩序背后的血汗——既赢得踏实自尊，也打心底尊重邻里与全社会每一个建设者。"
                 ]
               },
               "trace": {
                 "en": [
                   "1. Revere nature/God and objective cause-and-effect: accept that real value must be grown, built, and earned—never conjured by handouts.",
-                  "2. Earn self-respect through contribution: master a real craft and stand on your own two feet with quiet pride.",
-                  "3. Respect others through shared sweat: protect your neighbor's shop, home, and labor because you know firsthand what it cost."
+                  "2. Pay the price with your own sweat: lived effort reveals true hardship and awakens gratitude ('raise a child to know a parent's grace').",
+                  "3. Respect others through shared sacrifice: protect your neighbor's shop, home, and labor because you know firsthand what it cost."
                 ],
                 "zh": [
                   "1. 敬畏自然界/神与客观因果律：承认任何真实财富都必须靠耕耘与创造换来，绝非凭空施舍可得。",
-                  "2. 在贡献中赢得自尊：掌握一门真手艺，凭双手养活自己与家人，活得坦荡有底气。",
-                  "3. 在共情中尊重他人：因为自己亲手流过汗，所以打心底珍惜并守护邻里的商铺、家园与劳动成果。"
+                  "2. 亲身付出、体会艰辛：像“不养儿不知父母恩”一样，自己流过汗才懂得感恩与真实价值。",
+                  "3. 在共情中尊重他人：因为自己亲手付过代价，所以打心底珍惜并守护邻里的商铺、家园与劳动成果。"
                 ]
               },
               "sourceIds": [
@@ -559,6 +559,87 @@
       }
     },
     {
+      "type": "comparison-tracks",
+      "pill": {
+        "en": "THE UNIVERSAL VALUE LAW // EFFORT → HARDSHIP → VALUE → RESPECT",
+        "zh": "古今中外共通的人性铁律 // 付出 → 艰辛 → 价值 → 感恩与尊重"
+      },
+      "headline": {
+        "en": "\"You Don't Know a Parent's Sacrifice Until You Raise a Child\" — Why Chronic Handouts Strip Away Basic Values and Breed Shameless Arrogance",
+        "zh": "“不养儿不知父母恩”：没有付出就不知艰辛、不懂价值、不懂尊重——丧失基本价值观才会如此无耻与嚣张"
+      },
+      "sub": {
+        "en": "Human gratitude, restraint, and shame are not abstract lectures—they are born only from personally paying the price. When a multi-generational welfare system lets able-bodied adults collect without effort, sacrifice, or accountability, it destroys the most basic moral chain of civilization. That is why chronic dependency stops looking humble and turns shameless, brazen, and openly contemptuous of the working taxpayers who fund it.",
+        "zh": "人的感恩心、敬畏心与羞耻心，从来不是听大道理听出来的，而是亲身流汗扛责磨出来的。当多代福利体制让有劳动能力的人不必付出、不必吃苦、不必负责就能长期白拿供给，它直接炸断了人类最基本的价值观链条——这正是为何长期吃福利者往往毫无感恩与羞耻，反而表现得理直气壮、无耻和嚣张。"
+      },
+      "tracks": {
+        "topTitle": {
+          "en": "✅ THE NATURAL MORAL FORGE: EFFORT → GRATITUDE → MUTUAL RESPECT",
+          "zh": "✅ 文明正道：亲身付出 → 体会艰辛 → 懂价值知感恩 → 自立互敬"
+        },
+        "topCards": [
+          {
+            "tag": "1. PAY THE PRICE",
+            "b1": { "en": "Sweat, Build & Carry Duty", "zh": "亲身付出、流汗扛责" },
+            "b2": { "en": "• Work shifts, raise your kids", "zh": "• 自己上班挣钱、养家育儿" },
+            "b3": { "en": "• Like parenting teaches grace", "zh": "• 正如“不养儿不知父母恩”" }
+          },
+          {
+            "tag": "2. KNOW THE HARDSHIP",
+            "b1": { "en": "Feel What Things Really Cost", "zh": "切身体会付出的艰辛" },
+            "b2": { "en": "• Every dollar costs real hours", "zh": "• 每块钱都凝结时间与血汗" },
+            "b3": { "en": "• Stores & order aren't 'free'", "zh": "• 商铺、治安与温饱绝非天降" }
+          },
+          {
+            "tag": "3. VALUE & RESPECT",
+            "b1": { "en": "Gratitude Replaces Taking", "zh": "懂得珍惜、感恩与尊重" },
+            "b2": { "en": "• Honor parents & contributors", "zh": "• 敬重父母、劳动者与纳税人" },
+            "b3": { "en": "• Protect others' hard-earned work", "zh": "• 绝不轻易糟蹋他人心血" }
+          },
+          {
+            "tag": "4. DIGNITY & ORDER",
+            "b1": { "en": "Humble, Independent, Safe", "zh": "知耻谦卑 · 尊严秩序" },
+            "b2": { "en": "• Earned pride, zero begging", "zh": "• 靠双手立身，有底气有分寸" },
+            "b3": { "en": "• 97%–98% escape poverty", "zh": "• 成功序列 97%–98% 脱贫" }
+          }
+        ],
+        "bottomTitle": {
+          "en": "❌ THE WELFARE VALUE-COLLAPSE: ZERO EFFORT → ZERO RESPECT → SHAMELESS HUBRIS",
+          "zh": "❌ 福利腐化链：零付出白拿 → 不知艰辛不懂价 → 价值观丧尽 → 无耻与嚣张"
+        },
+        "bottomCards": [
+          {
+            "tag": "1. FREE WITHOUT EFFORT",
+            "b1": { "en": "Handouts Replace Sweat", "zh": "不劳而获、长期白拿" },
+            "b2": { "en": "• Cash, food, housing, Medicaid", "zh": "• 房补、粮票、白卡、现金全包" },
+            "b3": { "en": "• Zero work or conduct bars", "zh": "• 零工作要求、零批评问责" },
+            "b4": { "en": "▶ Cause-and-effect severed", "zh": "▶ 剪断付出与回报因果链" }
+          },
+          {
+            "tag": "2. BLIND TO HARDSHIP",
+            "b1": { "en": "Zero Sense of Real Value", "zh": "不知艰辛、不懂真实价值" },
+            "b2": { "en": "• Never paid full bills or taxes", "zh": "• 从未扛过全额账单与重税" },
+            "b3": { "en": "• Money feels magically endless", "zh": "• 以为资源取之不尽、凭空掉下" },
+            "b4": { "en": "▶ Everything feels 'free'", "zh": "▶ 眼中万物皆廉价理所当然" }
+          },
+          {
+            "tag": "3. ZERO RESPECT",
+            "b1": { "en": "No Gratitude, No Empathy", "zh": "不懂感恩、不尊重他人" },
+            "b2": { "en": "• Taxpayers' sweat invisible", "zh": "• 看不见纳税人与店主血汗" },
+            "b3": { "en": "• Rules mocked as 'oppression'", "zh": "• 把规矩与底线当成压迫" },
+            "b4": { "en": "▶ Basic values erased", "zh": "▶ 成本感与羞耻心彻底归零" }
+          },
+          {
+            "tag": "4. SHAMELESS & BRAZEN",
+            "b1": { "en": "Entitled Arrogance", "zh": "丧失底线 · 无耻嚣张" },
+            "b2": { "en": "• Demands more as owed right", "zh": "• 理直气壮索取，不知羞耻" },
+            "b3": { "en": "• Trashes stores ('McTrap')", "zh": "• 嚣张践踏商铺与公共秩序" },
+            "b4": { "en": "▶ Taxpayers bled & mocked", "zh": "▶ 既丢人格，又反噬出钱人" }
+          }
+        ]
+      }
+    },
+    {
       "type": "pipeline-tabs",
       "badge": {
         "en": "TWO COMPETING CIVILIZATION MODELS // SIDE-BY-SIDE",
@@ -568,8 +649,62 @@
         "en": "Free Everything + Zero Criticism vs. Hard Work + Honest Standards: How Generations Are Shaped",
         "zh": "“免费兜底 + 零批评” vs “天道酬勤 + 诚实标准”：几代人的命运如何被彻底改写"
       },
-      "defaultTabId": "dependency_machine",
+      "defaultTabId": "effort_value_chain",
       "tabs": [
+        {
+          "id": "effort_value_chain",
+          "tone": "rose",
+          "label": {
+            "en": "💔 Why Zero Effort Turns Shameless & Brazen",
+            "zh": "💔 付出→价值→尊重：为何丧失价值观才会无耻嚣张"
+          },
+          "bannerBadge": {
+            "en": "MORAL EROSION CHAIN // \"YOU DON'T KNOW A PARENT'S SACRIFICE UNTIL YOU RAISE A CHILD\"",
+            "zh": "基本价值观瓦解链 // “不养儿不知父母恩”：没有付出就没有敬畏、感恩与羞耻"
+          },
+          "summary": {
+            "en": "Without personally paying the price, you cannot know the hardship; without knowing hardship, you cannot grasp value; without grasping value, you cannot feel gratitude or respect. Just as raising a child teaches a parent's sacrifice, earning your own living is the school of basic human values. When chronic welfare erases effort across generations, entitlement loses all shame—turning brazen and arrogant toward working contributors.",
+            "zh": "没有付出就不知道付出的艰辛，不知道艰辛就不懂其价值，不懂其价值就不懂得尊重。正如“不养儿不知父母恩”，人只有亲身流汗扛责，才能长出最基本的感恩心、敬畏心与羞耻心。当吃福利让人长期不必付出就能白拿一切，最基本的做人价值观被彻底抽空——这才是有些人表现得如此理直气壮、无耻和嚣张的真正根源。"
+          },
+          "steps": [
+            {
+              "num": "01",
+              "title": { "en": "No Effort = Blind to Hardship ('Raise a Child to Know a Parent's Grace')", "zh": "第一环：没有付出，就不知道付出的艰辛" },
+              "desc": {
+                "en": "You never truly grasp a parent's sleepless nights until you raise a child yourself—and you never grasp the sweat behind a paycheck, store, or home until you earn and pay for your own. Free handouts hide the human cost completely.",
+                "zh": "俗话说“不养儿不知父母恩”：不自己熬夜带娃，永远不懂父母半生辛劳；不自己早出晚归挣钱扛账单，永远体会不到一顿饭、一间商铺、一份福利背后沉甸甸的血汗。免费白拿彻底遮蔽了代价。"
+              },
+              "stat": { "en": "Lived sacrifice is the only teacher of real hardship", "zh": "没有亲身扛过代价，任何说教都教不会体会艰辛" }
+            },
+            {
+              "num": "02",
+              "title": { "en": "Blind to Hardship = Zero Sense of Value", "zh": "第二环：不知艰辛，就不懂其真实价值" },
+              "desc": {
+                "en": "When food stamps, housing vouchers, Medicaid, and cash refill automatically regardless of effort, money stops representing human hours and life energy. Everything feels infinitely cheap, replaceable, and magically 'free.'",
+                "zh": "当粮票、房补、白卡与现金不管干不干活都会准时到账，钱就不再代表人类的时间与生命消耗。在白拿者眼里，一切物资与公共服务都显得极其廉价、用之不竭，仿佛是天上凭空掉下来的。"
+              },
+              "stat": { "en": "Zero price paid trains the mind to devalue everything", "zh": "零成本获取的东西，人性本能会将其视作廉价废品" }
+            },
+            {
+              "num": "03",
+              "title": { "en": "Zero Value = Zero Gratitude or Respect", "zh": "第三环：不懂价值，就不懂得感恩与尊重" },
+              "desc": {
+                "en": "You cannot respect what you think cost nothing. People who never built a business, paid full taxes, or kept a family afloat instinctively look past—or sneer at—the taxpayers, shopkeepers, and workers carrying them.",
+                "zh": "人绝不会尊重自己以为“零成本”的东西。从未亲手开店、缴税、养家的人，打心底看不见支撑社会的纳税人、店主与一线打工人，更不可能对父母、社会或他人的劳动怀有一丝感恩与尊重。"
+              },
+              "stat": { "en": "Without respect for labor, civic trust collapses", "zh": "抽空对劳动与付出的尊重，社会底线便瞬间崩盘" }
+            },
+            {
+              "num": "04",
+              "title": { "en": "Basic Values Lost = Shameless, Brazen Entitlement", "zh": "第四环：丧失最基本价值观，才会如此无耻与嚣张" },
+              "desc": {
+                "en": "Gratitude, humility, and shame vanish completely. Instead of thanking contributors, chronic dependency flips the moral order upside down—demanding more as an owed right, mocking rules, and openly trashing working spaces like Queens' 'McTrap.'",
+                "zh": "感恩心、谦卑心与羞耻心彻底清零。原本应当心怀感激的受助，被彻底颠倒成“你们天生欠我的”——理直气壮地伸手、嚣张地践踏秩序与正常营业的商铺（如纽约 McTrap）。这不是单纯的穷，而是最基本做人价值观的全面沦丧。"
+              },
+              "stat": { "en": "When shame and gratitude die, entitlement turns arrogant", "zh": "当知耻与感恩归零，无偿索取必然演变为无耻与嚣张" }
+            }
+          ]
+        },
         {
           "id": "dependency_machine",
           "tone": "rose",
@@ -737,20 +872,20 @@
     {
       "type": "quiz",
       "badge": {
-        "en": "WORK DIGNITY & POLICY REALITY CHECK // 5-QUESTION AUDIT",
-        "zh": "劳动尊严与政策真相测试 // 5 题核验"
+        "en": "WORK DIGNITY & VALUE-EROSION CHECK // 6-QUESTION AUDIT",
+        "zh": "劳动尊严与基本价值观测试 // 6 题核验"
       },
       "title": {
-        "en": "Can You Spot How 'Handing Over Money + Zero Criticism' Destroys Awe, Work & Dignity?",
-        "zh": "你能看穿“直接发钱 + 零批评”如何跨代抽空敬畏、劳动尊严与人生出路吗？"
+        "en": "Can You Spot How 'Free Everything + Zero Criticism' Destroys Value, Respect, and Shame?",
+        "zh": "你能看穿“零付出白拿 + 零批评”如何抽空敬畏、感恩、尊重与羞耻心吗？"
       },
       "restartLabel": {
         "en": "Restart Quiz",
         "zh": "重新测试"
       },
       "completeSummary": {
-        "en": "Every thriving civilization rests on reverence for nature/God (objective cause-and-effect), respect for labor, and honest standards. Ending benefit cliffs, marriage penalties, and cash-without-accountability rescues both taxpayers and recipients.",
-        "zh": "一切繁荣文明都建立在对自然界/神的敬畏、对劳动的尊重与诚实标准之上。消除福利悬崖、婚姻惩罚与“只发钱不讲标准”，才能同时拯救纳税人与被困在依赖陷阱里的受助者。"
+        "en": "Without effort, no one truly learns hardship, value, or respect ('you don't know a parent's sacrifice until you raise a child'). Every thriving civilization rests on reverence for nature/God, respect for labor, and honest standards—ending unearned dependency and restoring basic values rescues both taxpayers and trapped recipients.",
+        "zh": "没有付出就不知艰辛、不懂价值、不懂尊重（“不养儿不知父母恩”）。一切繁荣文明都建立在对自然界/神的敬畏、对劳动的尊重与诚实标准之上——终结不劳而获的依赖陷阱、重建最基本的价值观，才能同时拯救纳税人与被困在依赖里的受助者。"
       },
       "items": [
         {
@@ -882,6 +1017,32 @@
             "en": "✅ Exact truth! Without reverence for natural law/God and respect for labor, unconditional cash handouts harm recipients and communities alike—real rescue requires restoring standards, order, and earned work.",
             "zh": "✅ 一语中的！没有对自然界/神的敬畏、没有对劳动的尊重，单纯发钱只会反噬受助者与整个社区——真正救人的路永远是恢复边界、标准与劳动尊严。"
           }
+        },
+        {
+          "question": {
+            "en": "6. Just like the saying 'you don't know a parent's sacrifice until you raise a child yourself,' why do people living permanently on unearned welfare often act brazen, shameless, and arrogant instead of grateful?",
+            "zh": "6. 就像俗话说“不养儿不知父母恩”，为什么一些长期吃福利、不劳而获的人，往往非但不感恩，反而表现得如此无耻与嚣张？"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Because without personal effort they never learn hardship, never understand true value, and lose the most basic values of gratitude, respect, and shame",
+                "zh": "因为没有亲身付出就不知道付出的艰辛、不懂其价值、不懂得尊重——丧失了最基本的感恩、敬畏与羞耻价值观"
+              },
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Because receiving unconditional free money automatically instills deep humility, gratitude, and respect for taxpayers",
+                "zh": "因为无条件白拿免费福利会自动培养出深厚的谦卑、感恩与对纳税人的尊重"
+              },
+              "correct": false
+            }
+          ],
+          "explanation": {
+            "en": "✅ Exactly! Gratitude, humility, and shame are forged through lived sacrifice—without paying the price, people devalue everything, lose basic respect for contributors, and slide into shameless, brazen entitlement.",
+            "zh": "✅ 切中要害！感恩、谦卑与羞耻心只能从亲身付出与扛责中长出来——不付出代价，就会把一切当成理所当然，丧失最基本价值观，最终滑向无耻与嚣张。"
+          }
         }
       ]
     },
@@ -909,29 +1070,29 @@
   ],
   "shareCard": {
     "title": {
-      "en": "The Intergenerational Dependency Trap: Reverence, Labor & Why Handouts Harm",
-      "zh": "多代福利依赖陷阱：敬畏自然/神、劳动尊严与“直接发钱为何害人”"
+      "en": "The Intergenerational Dependency Trap: Without Effort, No Value, Respect, or Shame",
+      "zh": "多代福利依赖陷阱：没有付出就不知艰辛与尊重，丧失基本价值观才会无耻嚣张"
     },
     "bullets": [
       {
-        "label": { "en": "80%–120% Benefit Cliffs & $10k–$18k Marriage Penalties", "zh": "80%–120% 福利悬崖 & 每年 $1万–$1.8万 婚姻惩罚" },
+        "label": { "en": "Raise a Child to Know a Parent's Grace", "zh": "不养儿不知父母恩：付出 → 艰辛 → 价值 → 尊重" },
         "text": {
-          "en": "Unconditional aid stacks penalize full-time work and intact two-parent families—training rational people away from independence.",
-          "zh": "叠加无条件福利在算术上惩罚全职上班与合法双亲家庭，把几代人锁死在门槛之下。"
+          "en": "Without paying the price yourself, you cannot know hardship, value, or respect—losing gratitude and shame is why chronic dependency turns shameless and brazen.",
+          "zh": "没有亲身付出就不知付出的艰辛、不懂其价值、不懂得尊重；长期吃福利丧失最基本的价值观，才会表现得如此无耻和嚣张。"
         }
       },
       {
-        "label": { "en": "No Awe for Nature/God + No Respect for Labor = Handouts Harm ('McTrap')", "zh": "失去敬畏与劳动尊重 = 直接发钱反成害人（McTrap 警示）" },
+        "label": { "en": "80%–120% Benefit Cliffs & Zero-Criticism Traps ('McTrap')", "zh": "80%–120% 福利悬崖 & 零批评溺爱（McTrap 警示）" },
         "text": {
-          "en": "When cash handouts and zero criticism erase cause-and-effect and labor norms—as seen in Queens' 'McTrap'—handing over money deepens disorder and traps recipients as victims.",
-          "zh": "当无条件发钱与零批评抹平因果律与劳动伦理（如纽约皇后区 McTrap），单纯塞钱根本不是帮人，而是把受助者推向失序与绝望。"
+          "en": "Unconditional aid stacks penalize work and marriage while banning honest feedback—deepening disorder and turning recipients into trapped victims too.",
+          "zh": "无条件补贴惩罚上班与完整家庭，零批评封杀纠偏真话——让受助者同时丢掉底线、技能与人生出路。"
         }
       },
       {
         "label": { "en": "Universal Civilization Code: 97%–98% Poverty Escape", "zh": "跨文化铁律“天道酬勤”：成功序列 97%–98% 脱贫" },
         "text": {
-          "en": "Revering natural law and earning one's living build self-respect and respect for others' work; the Brookings Success Sequence achieves 97%–98% poverty escape.",
-          "zh": "敬畏自然规律与辛勤劳动让人赢得自尊并尊重他人心血；布鲁金斯“毕业+全职+先婚后育”脱贫率高达 97%–98%。"
+          "en": "Revering natural law and earning one's living restore self-respect, gratitude, and respect for others; the Brookings Success Sequence achieves 97%–98% poverty escape.",
+          "zh": "敬畏自然规律与辛勤劳动让人重拾自尊、感恩与互敬；布鲁金斯“毕业+全职+先婚后育”脱贫率高达 97%–98%。"
         }
       }
     ]

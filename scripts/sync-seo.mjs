@@ -127,6 +127,21 @@ const STANDALONE_PAGES = [
     titleZh: '自毁长城（2015–2026）：猎巫逼走华人学者、普林斯顿博士被捕与国会失能',
     descEn: 'Follow-up bilingual audit to global-talent-race-audit.html examining how China Initiative overreach (77 cases, ~1/3 convicted, Xiaoxing Xi / Gang Chen / Sherry Chen $1.8M / Anming Hu / Franklin Tao cleared, U.S.-born Charles Lieber joining Tsinghua 2025, Dr. Jane Ying Wu tragedy), driving out naturalized & U.S.-born citizens who retain passports, consular standing & earned Social Security abroad (worse than 1955’s Qian Xuesen missile-expert blunder!), reverse brain drain (19,955 scientists, 72% unsafe, 89% still wanting U.S. leadership), and the Nov–Dec 2026 ICE detention of Princeton PhD Eva Yi Xie collide with China’s K-Visa (Oct 2025) & Congress’s paralysis.',
     descZh: '承接 global-talent-race-audit.html 的国际竞争续篇：核查“中国行动计划”错案（77 案仅约 1/3 定罪，归化公民郗小星/陈刚/陈霞芬获赔 $180 万、本土出生利伯 2025 加盟清华、吴瑛无指控离世）、“比 1955 逼走钱学森更蠢”的美国公民与福利外流悖论（护照、社保海外可领与领事保护边界）、逆向流失（19,955 人离美、72% 感不安全、89% 仍愿助美领先）与普林斯顿博士谢翌案，对照中国 2025.10 K 签与国会演戏不修法。'
+  },
+  {
+    id: 'wakeup',
+    path: 'wakeup.html',
+    url: `${SITE_URL}wakeup.html`,
+    updatedAt: '2026-12-30',
+    icon: '🕯️',
+    accent: 'rose',
+    pageType: 'audit',
+    badgeEn: 'PERSONAL DECLARATION · DEC 30, 2026',
+    badgeZh: '清醒宣言 · 2026.12.30',
+    titleEn: 'Wake Up: From Believing in the American Dream to Clear-Eyed Resolve',
+    titleZh: '清醒宣言：我是怎么从相信美国梦，走到彻底清醒的',
+    descEn: 'Bilingual personal declaration tracing a 6-step awakening arc—from street warnings, dependency cycles, retail theft, nail salon/massage-parlor tragedies, Jacky Liang, Michelle Obama’s 2024 podcast remarks, Brooklyn voting history, and $40.7T+ debt—to a non-violent free-market response grounded in verified facts and competing perspectives.',
+    descZh: '中英双语个人宣言：以六个递进节点记录普通守法者如何从“我以为只是偶然”走到看清现实（涵盖治安警告、福利依赖、零元购、2018 美甲店与 2026 黄少玲/梁杰财/下东城美甲店案、米歇尔·奥巴马 2024 播客原话、布鲁克林选情与 $40.7 万亿+ 国债），并附一手事实核对与双视角对照，最终落脚于拒绝暴戾、靠自由市场与智慧发声反击。'
   }
 ];
 

@@ -99,10 +99,13 @@ export async function mountHub(rootEl) {
         </p>
         <nav aria-label="Quick Links" class="flex flex-wrap gap-2 pt-1 font-mono text-[11px] font-extrabold">
           <a href="#standalone-audits" class="px-3 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-950 hover:opacity-90 transition no-underline">
-            ${lang === 'zh' ? '🧭 独立专页与计算器 (7) ↓' : '🧭 Standalone Audits & Calc (7) ↓'}
+            ${lang === 'zh' ? '🧭 独立专页与计算器 (8) ↓' : '🧭 Standalone Audits & Calc (8) ↓'}
           </a>
           <a href="#reports" class="px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition no-underline">
             ${lang === 'zh' ? `📊 交互式报告 (${registry.reports.length}) ↓` : `📊 Interactive Reports (${registry.reports.length}) ↓`}
+          </a>
+          <a href="${escapeHtml(new URL('wakeup.html', REPO_ROOT_URL).href)}" class="px-3 py-1.5 rounded-lg bg-rose-100 dark:bg-rose-950/70 text-rose-900 dark:text-rose-200 hover:opacity-90 transition no-underline">
+            🕯️ wakeup.html
           </a>
           <a href="${escapeHtml(new URL('education-pipeline-audit.html', REPO_ROOT_URL).href)}" class="px-3 py-1.5 rounded-lg bg-indigo-100 dark:bg-indigo-950/70 text-indigo-900 dark:text-indigo-300 hover:opacity-90 transition no-underline">
             🏛️ education-pipeline-audit.html
@@ -131,13 +134,30 @@ export async function mountHub(rootEl) {
       <section id="standalone-audits" class="space-y-3 scroll-mt-20" aria-label="Standalone Audits">
         <div class="flex flex-wrap items-baseline justify-between gap-2 px-1">
           <h3 class="text-sm sm:text-base font-black text-slate-950 dark:text-white tracking-tight">
-            ${lang === 'zh' ? '独立深度审计专页与交互计算器（7）' : 'Standalone Deep-Dive Audits & Calculator (7)'}
+            ${lang === 'zh' ? '独立深度审计专页与交互计算器（8）' : 'Standalone Deep-Dive Audits & Calculator (8)'}
           </h3>
           <span class="font-mono text-[11px] font-bold text-slate-500 dark:text-slate-400">
-            ${lang === 'zh' ? '晋升漏斗 · 中美人才战 · 驱逐学者续篇 · 奥巴马时期 · 内部腐败/两党夹杀 · 选票账本 · 医学院审计' : 'Master Pipeline · Talent Race · Scholar Self-Harm · Obama Era · Internal Rot / Dual Squeeze · Vote Ledger · Medical Quality'}
+            ${lang === 'zh' ? '清醒宣言 · 晋升漏斗 · 中美人才战 · 驱逐学者续篇 · 奥巴马时期 · 内部腐败/两党夹杀 · 选票账本 · 医学院审计' : 'Wake Up Declaration · Master Pipeline · Talent Race · Scholar Self-Harm · Obama Era · Internal Rot / Dual Squeeze · Vote Ledger · Medical Quality'}
           </span>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <a href="${escapeHtml(new URL('wakeup.html', REPO_ROOT_URL).href)}" class="md:col-span-2 su-card su-card-hover rounded-2xl p-5 sm:p-6 border-l-4 border-l-rose-600 dark:border-l-amber-400 flex flex-col sm:flex-row sm:items-center justify-between gap-4 no-underline group bg-rose-50/40 dark:bg-rose-950/20">
+          <div class="space-y-1.5 max-w-4xl">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-rose-600 text-white font-mono text-[11px] font-extrabold">
+              <span>🕯️</span>
+              <span>${lang === 'zh' ? '清醒宣言 · 2026.12.30' : 'PERSONAL DECLARATION · DEC 30, 2026'}</span>
+            </span>
+            <h3 class="text-base sm:text-xl font-black text-slate-950 dark:text-white group-hover:text-rose-700 dark:group-hover:text-amber-300 transition leading-snug">
+              ${lang === 'zh' ? '清醒宣言：我是怎么从相信美国梦，走到彻底清醒的' : 'Wake Up: From Believing in the American Dream to Clear-Eyed Resolve'}
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+              ${lang === 'zh' ? '六个递进节点写透普通守法者的心路：从街头提醒、福利依赖与零元购，到美甲店/按摩店/梁杰财案、米歇尔·奥巴马 2024 播客原话、布鲁克林选情与 $40.7 万亿+ 国债——拒绝暴戾，用自由市场价值、一手事实与智慧发声反击。' : 'A 6-step common-sense chronicle from pocket-cash warnings, dependency cycles & retail theft to nail salon/massage-parlor tragedies, Jacky Liang, Michelle Obama’s 2024 podcast clip, Brooklyn voting history & $40.7T+ debt—answered through the free market, facts & lawful wisdom.'}
+            </p>
+          </div>
+          <span class="font-mono text-xs font-extrabold text-rose-700 dark:text-amber-300 whitespace-nowrap">
+            ${lang === 'zh' ? '阅读宣言 →' : 'Read Declaration →'}
+          </span>
+        </a>
         <a href="${escapeHtml(new URL('education-pipeline-audit.html', REPO_ROOT_URL).href)}" class="md:col-span-2 su-card su-card-hover rounded-2xl p-5 sm:p-6 border-l-4 border-l-indigo-600 dark:border-l-indigo-400 flex flex-col sm:flex-row sm:items-center justify-between gap-4 no-underline group bg-indigo-50/40 dark:bg-indigo-950/20">
           <div class="space-y-1.5 max-w-4xl">
             <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-indigo-600 text-white font-mono text-[11px] font-extrabold">

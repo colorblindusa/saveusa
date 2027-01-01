@@ -142,6 +142,21 @@ const STANDALONE_PAGES = [
     titleZh: '清醒宣言：我是怎么从相信美国梦，走到彻底清醒的',
     descEn: 'Bilingual personal declaration tracing a 6-step awakening arc—from street warnings, dependency cycles, retail theft, nail salon/massage-parlor tragedies, Jacky Liang, Michelle Obama’s 2024 podcast remarks, Brooklyn voting history, and $40.7T+ debt & failing infrastructure as evidence of systemic failure—to a non-violent free-market response forged by post-1999 merit and verified facts.',
     descZh: '中英双语个人宣言：以六个递进节点记录普通守法者如何从“我以为只是偶然”走到看清现实（涵盖治安警告、福利依赖、零元购、2018 美甲店与 2026 黄少玲/梁杰财/下东城美甲店案、米歇尔·奥巴马 2024 播客原话、布鲁克林选情、国债爆表与基建翻车等系统性失败证据），并附一手事实核对与双视角对照，最终落脚于拒绝暴戾、以 1999 扩招后精英的清醒与自由市场智慧发声反击。'
+  },
+  {
+    id: 'rule-of-law-logic-audit',
+    path: 'rule-of-law-logic-audit.html',
+    url: `${SITE_URL}rule-of-law-logic-audit.html`,
+    updatedAt: '2027-01-01',
+    icon: '📐',
+    accent: 'red',
+    pageType: 'audit',
+    badgeEn: 'THREE-STAGE LOGIC AUDIT · 2019–2026',
+    badgeZh: '三环逻辑审计 · 2019–2026',
+    titleEn: 'Three-Stage Logic Audit: Broken Statutes, Revolving-Door Courts & the Supporting Coalition',
+    titleZh: '三环合拢：从写废的法条，到放回街头的惯犯，再到仍然投赞成票的人',
+    descEn: 'Bilingual empirical and constitutional audit laying out three gates without labels or name-calling: (1) blanket legislation erasing first-time vs. repeat-offender lines (NRF 2024–2026 + CCJ 24 cities, including the -12.4% drop after 2025 security upgrades), (2) revolving-door release despite United States v. Salerno (1987), USSC (2019, 2x after age 40), DCJ/John Jay (Nov 2025, high-risk pending-case felony re-arrest 11.0% to 22.9% vs. non-significant low-risk DiD), and Sept 30, 2025 Senate Judiciary testimony, and (3) an interactive binary logic fork for continued support under DeShaney (1989) & Castle Rock (2005).',
+    descZh: '中英双语实证与宪政三环审计（全程无情绪化标签）：第一环拆解议会“一刀切”阈值如何抹平初犯与惯犯边界（NRF 2024–2026 与 CCJ 24城，含 2025 年安防升级后均值 -12.4% 的反向验证）；第二环核查司法端在 Salerno (1987) 早已允许危险性羁押、USSC（40岁以上暴力犯再犯 2x）及 DCJ 2025（高风险未结案重罪 11.0%→22.9%，低风险组不显著）与 2025.09.30 参议院听证证词下仍反复放行；第三环以交互式二选一逻辑叉路与 DeShaney / Castle Rock 判例收口。'
   }
 ];
 

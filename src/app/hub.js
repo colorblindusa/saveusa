@@ -140,7 +140,7 @@ export async function mountHub(rootEl) {
             ${lang === 'zh' ? '独立深度审计专页与交互计算器（9）' : 'Standalone Deep-Dive Audits & Calculator (9)'}
           </h3>
           <span class="font-mono text-[11px] font-bold text-slate-500 dark:text-slate-400">
-            ${lang === 'zh' ? '晋升漏斗 · 中美人才战 · 驱逐学者续篇 · 三环逻辑审计 · 清醒宣言 · 奥巴马时期 · 内部腐败/两党夹杀 · 选票账本 · 医学院审计' : 'Master Pipeline · Talent Race · Scholar Self-Harm · Three-Stage Logic Audit · Wake Up Declaration · Obama Era · Internal Rot / Dual Squeeze · Vote Ledger · Medical Quality'}
+            ${lang === 'zh' ? '晋升漏斗 · 中美人才战 · 驱逐学者续篇 · 四幕逻辑与14修正案 · 清醒宣言 · 奥巴马时期 · 内部腐败/两党夹杀 · 选票账本 · 医学院审计' : 'Master Pipeline · Talent Race · Scholar Self-Harm · Four-Act & 14th Amend. Audit · Wake Up Declaration · Obama Era · Internal Rot / Dual Squeeze · Vote Ledger · Medical Quality'}
           </span>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -202,17 +202,17 @@ export async function mountHub(rootEl) {
           <div class="space-y-1.5 max-w-4xl">
             <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-red-600 text-white font-mono text-[11px] font-extrabold">
               <span>📐</span>
-              <span>${lang === 'zh' ? '三环逻辑审计 · 2019–2026' : 'THREE-STAGE LOGIC AUDIT · 2019–2026'}</span>
+              <span>${lang === 'zh' ? '四幕逻辑与第十四修正案审计 · 2019–2027' : 'FOUR-ACT LOGIC & 14TH AMEND. AUDIT · 2019–2027'}</span>
             </span>
             <h3 class="text-base sm:text-xl font-black text-slate-950 dark:text-white group-hover:text-red-700 dark:group-hover:text-red-300 transition leading-snug">
-              ${lang === 'zh' ? '三环合拢：从写废的法条，到放回街头的惯犯，再到仍然投赞成票的人' : 'Three-Stage Logic Audit: Broken Statutes, Revolving-Door Courts & the Supporting Coalition'}
+              ${lang === 'zh' ? '四幕合拢：从写废的法条、放回街头的惯犯，到第十四修正案下的合法自救' : 'Four-Act Logic & 14th Amendment Audit: Statutes, Courts, Voter Fork & Self-Rescue'}
             </h3>
             <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
-              ${lang === 'zh' ? '全程不写情绪化标签，只摆公开记录与判例：第一环立法“一刀切”阈值与 NRF 2019–2025 双向验证（2025 安防升级后 -12.4%）；第二环司法端 Salerno (1987) + USSC (2x) + DCJ 2025 高风险未结案重罪翻倍；第三环支持群体二选一逻辑叉路与 DeShaney / Castle Rock 边界。' : 'Zero labels—only public records & precedent: Act I blanket thresholds & NRF 2019–2025 (-12.4% after 2025 store defense); Act II Salerno (1987) + USSC (2x) + DCJ 2025 doubled high-risk felony re-arrest; Act III binary logic fork & DeShaney / Castle Rock.'}
+              ${lang === 'zh' ? '全程不写情绪化标签，只摆公开记录与判例：第一幕立法“一刀切”阈值与 NRF 2019–2025 双向验证（2025 安防升级后 -12.4%）；第二幕司法端 Salerno (1987) + USSC (2x) + DCJ 2025 高风险未结案重罪翻倍；第三幕支持群体二选一逻辑叉路；第四幕对照 8 项最高法院判例（含 McDonald/Bruen/Rahimi、Armstrong 与 Sparf）划清三条正当自救路径与红线。' : 'Zero labels—only public records & precedent: Act I blanket thresholds & NRF 2019–2025 (-12.4% after 2025 store defense); Act II Salerno (1987) + USSC (2x) + DCJ 2025 doubled high-risk felony re-arrest; Act III binary logic fork; Act IV 14th Amendment self-rescue & boundaries across 8 SCOTUS rulings (incl. McDonald/Bruen/Rahimi, Armstrong & Sparf).'}
             </p>
           </div>
           <span class="font-mono text-xs font-extrabold text-red-700 dark:text-red-300 whitespace-nowrap">
-            ${lang === 'zh' ? '打开三环审计 →' : 'Open Logic Audit →'}
+            ${lang === 'zh' ? '打开四幕审计 →' : 'Open Four-Act Audit →'}
           </span>
         </a>
 

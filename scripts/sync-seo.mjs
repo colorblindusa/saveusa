@@ -151,12 +151,12 @@ const STANDALONE_PAGES = [
     icon: '📐',
     accent: 'red',
     pageType: 'audit',
-    badgeEn: 'THREE-STAGE LOGIC AUDIT · 2019–2026',
-    badgeZh: '三环逻辑审计 · 2019–2026',
-    titleEn: 'Three-Stage Logic Audit: Broken Statutes, Revolving-Door Courts & the Supporting Coalition',
-    titleZh: '三环合拢：从写废的法条，到放回街头的惯犯，再到仍然投赞成票的人',
-    descEn: 'Bilingual empirical and constitutional audit laying out three gates without labels or name-calling: (1) blanket legislation erasing first-time vs. repeat-offender lines (NRF 2024–2026 + CCJ 24 cities, including the -12.4% drop after 2025 security upgrades), (2) revolving-door release despite United States v. Salerno (1987), USSC (2019, 2x after age 40), DCJ/John Jay (Nov 2025, high-risk pending-case felony re-arrest 11.0% to 22.9% vs. non-significant low-risk DiD), and Sept 30, 2025 Senate Judiciary testimony, and (3) an interactive binary logic fork for continued support under DeShaney (1989) & Castle Rock (2005).',
-    descZh: '中英双语实证与宪政三环审计（全程无情绪化标签）：第一环拆解议会“一刀切”阈值如何抹平初犯与惯犯边界（NRF 2024–2026 与 CCJ 24城，含 2025 年安防升级后均值 -12.4% 的反向验证）；第二环核查司法端在 Salerno (1987) 早已允许危险性羁押、USSC（40岁以上暴力犯再犯 2x）及 DCJ 2025（高风险未结案重罪 11.0%→22.9%，低风险组不显著）与 2025.09.30 参议院听证证词下仍反复放行；第三环以交互式二选一逻辑叉路与 DeShaney / Castle Rock 判例收口。'
+    badgeEn: 'FOUR-ACT LOGIC & 14TH AMEND. AUDIT · 2019–2027',
+    badgeZh: '四幕逻辑与第十四修正案审计 · 2019–2027',
+    titleEn: 'Four-Act Logic & 14th Amendment Audit: Broken Statutes, Revolving-Door Courts, Voter Fork & Self-Rescue',
+    titleZh: '四幕合拢：从写废的法条、放回街头的惯犯，到第十四修正案下的合法自救',
+    descEn: 'Bilingual empirical and constitutional audit laying out four acts without labels or name-calling: (1) blanket legislation erasing first-time vs. repeat-offender lines (NRF 2024–2026 + CCJ 24 cities, including the -12.4% drop after 2025 security upgrades), (2) revolving-door release despite United States v. Salerno (1987), USSC (2019, 2x after age 40), DCJ/John Jay (Nov 2025, high-risk pending-case felony re-arrest 11.0% to 22.9% vs. non-significant low-risk DiD), and Sept 30, 2025 Senate Judiciary testimony, (3) an interactive binary logic fork for continued support, and (4) 14th Amendment self-rescue boundaries across 8 Supreme Court rulings (Yick Wo, Sparf, Washington v. Davis, DeShaney, Armstrong, Castle Rock, McDonald, Bruen & Rahimi).',
+    descZh: '中英双语实证与宪政四幕审计（全程无情绪化标签）：第一幕拆解议会“一刀切”阈值如何抹平初犯与惯犯边界（NRF 2024–2026 与 CCJ 24城，含 2025 年安防升级后均值 -12.4% 的反向验证）；第二幕核查司法端在 Salerno (1987) 早已允许危险性羁押、USSC（40岁以上暴力犯再犯 2x）及 DCJ 2025（高风险未结案重罪 11.0%→22.9%，低风险组不显著）与 2025.09.30 参议院听证证词下仍反复放行；第三幕以二选一逻辑叉路收紧支持群体逻辑；第四幕对照 8 项最高法院判例（Yick Wo、Sparf、Washington v. Davis、DeShaney、Armstrong、Castle Rock、McDonald、Bruen 与 Rahimi）阐明第十四修正案下的三条正当自救路径与红线。'
   }
 ];
 
